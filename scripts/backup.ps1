@@ -76,6 +76,7 @@ function Format-Size {
 # ------------------------------------------------------------ preparation ---
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
+Add-Type -AssemblyName System.IO.Compression
 
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $projectName = 'quasarium'

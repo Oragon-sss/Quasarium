@@ -114,6 +114,30 @@ try {
         throw "Repository has no commits yet and nothing to commit. Nothing to tag."
     }
 
+    $commit = (& git rev-parse --short HEAD)
+
+    # -------------------------------------------------------------- backup ---
+    # Backup runs BEFORE tagging on purpose: a tag that promises a checkpoint
+    # with no archive behind it is worse than no tag at all.
+
+    $archivePath = $null
+    if (-not $NoBackup) {
+        Write-Host ""
+        $backupScript = Join-Path $PSScriptRoot 'backup.ps1'
+        if (-not (Test-Path -LiteralPath $backupScript)) {
+            throw "backup.ps1 not found next to checkpoint.ps1."
+        }
+
+        $archivePath = & $backupScript -Mode full -Label $safeName -Dest $Dest
+        if ($null -eq $archivePath -or -not (Test-Path -LiteralPath $archivePath)) {
+            throw "Backup step failed. No tag was created; the commit is intact. Fix the backup and re-run."
+        }
+        Write-Host ""
+    }
+    else {
+        Write-Host "Backup skipped (-NoBackup)." -ForegroundColor Yellow
+    }
+
     # ----------------------------------------------------------------- tag ---
 
     $existing = & git tag --list $tagName
@@ -125,27 +149,7 @@ try {
     & git tag -a $tagName -m $Message
     if ($LASTEXITCODE -ne 0) { throw "git tag failed." }
 
-    $commit = (& git rev-parse --short HEAD)
     Write-Host "Tagged $tagName at $commit" -ForegroundColor Green
-
-    # -------------------------------------------------------------- backup ---
-
-    $archivePath = $null
-    if (-not $NoBackup) {
-        Write-Host ""
-        $backupScript = Join-Path $PSScriptRoot 'backup.ps1'
-        if (-not (Test-Path -LiteralPath $backupScript)) {
-            throw "backup.ps1 not found next to checkpoint.ps1."
-        }
-
-        $archivePath = & $backupScript -Mode full -Label $safeName -Dest $Dest
-        if ($LASTEXITCODE -ne 0 -and $null -eq $archivePath) {
-            throw "Backup step failed. Checkpoint is INCOMPLETE: commit and tag exist, archive does not."
-        }
-    }
-    else {
-        Write-Host "Backup skipped (-NoBackup)." -ForegroundColor Yellow
-    }
 
     # ------------------------------------------------------------- journal ---
 
