@@ -74,24 +74,36 @@ Push-Location $projectRoot
 try {
     # ------------------------------------------------------------ git repo ---
 
-    $null = & git rev-parse --is-inside-work-tree 2>$null
-    if ($LASTEXITCODE -ne 0) {
+    # Native git writes to stderr for ordinary things; keep that from becoming
+    # a terminating error while probing repository state.
+    $previousEap = $ErrorActionPreference
+    $ErrorActionPreference = 'SilentlyContinue'
+    try {
+        $null = & git rev-parse --is-inside-work-tree
+        $insideRepo = ($LASTEXITCODE -eq 0)
+
+        $branch = (& git rev-parse --abbrev-ref HEAD)
+
+        $null = & git rev-parse HEAD
+        $hasCommits = ($LASTEXITCODE -eq 0)
+
+        $status = @(& git status --porcelain)
+    }
+    finally {
+        $ErrorActionPreference = $previousEap
+    }
+
+    if (-not $insideRepo) {
         throw "Not a git repository: $projectRoot. Run 'git init' first."
     }
 
-    $branch = (& git rev-parse --abbrev-ref HEAD 2>$null)
-    $hasCommits = $true
-    $null = & git rev-parse HEAD 2>$null
-    if ($LASTEXITCODE -ne 0) { $hasCommits = $false }
-
     # -------------------------------------------------------------- commit ---
 
-    $status = & git status --porcelain
     $isDirty = -not [string]::IsNullOrWhiteSpace(($status -join ''))
     $committed = $false
 
     if ($isDirty -and -not $NoCommit) {
-        $changeCount = ($status | Where-Object { $_ -ne '' }).Count
+        $changeCount = @($status | Where-Object { $_ -ne '' }).Count
         Write-Host "Committing $changeCount changed path(s)..." -ForegroundColor Cyan
 
         & git add -A

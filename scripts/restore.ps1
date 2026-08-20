@@ -54,7 +54,7 @@ if (-not (Test-Path -LiteralPath $Dest)) {
     throw "Backup directory does not exist: $Dest"
 }
 
-$archives = Get-ChildItem -LiteralPath $Dest -Filter '*.zip' -File | Sort-Object LastWriteTime -Descending
+$archives = @(Get-ChildItem -LiteralPath $Dest -Filter '*.zip' -File | Sort-Object LastWriteTime -Descending)
 
 if ($archives.Count -eq 0) {
     throw "No archives found in $Dest"
@@ -94,17 +94,18 @@ if ($Backup -eq 'latest') {
     $selected = $archives[0]
 }
 else {
-    $matches = $archives | Where-Object { $_.Name -like "*$Backup*" }
-    if ($matches.Count -eq 0) {
+    # Not named $matches: that is an automatic variable in PowerShell.
+    $candidates = @($archives | Where-Object { $_.Name -like "*$Backup*" })
+    if ($candidates.Count -eq 0) {
         throw "No archive matches '$Backup'. Run with -List to see what exists."
     }
-    if ($matches.Count -gt 1) {
+    if ($candidates.Count -gt 1) {
         Write-Host "Multiple archives match '$Backup':" -ForegroundColor Yellow
-        $matches | ForEach-Object { Write-Host "  $($_.Name)" -ForegroundColor Yellow }
+        $candidates | ForEach-Object { Write-Host "  $($_.Name)" -ForegroundColor Yellow }
         Write-Host "Using the newest one." -ForegroundColor Yellow
         Write-Host ""
     }
-    $selected = $matches | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+    $selected = $candidates | Sort-Object LastWriteTime -Descending | Select-Object -First 1
 }
 
 # ------------------------------------------------------------------- verify ---

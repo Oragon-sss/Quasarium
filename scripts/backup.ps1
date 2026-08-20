@@ -139,22 +139,31 @@ $gitState = [ordered]@{
     dirty  = $null
 }
 
+# Native commands write progress to stderr; under ErrorActionPreference='Stop'
+# that turns into a terminating error. Relax it only for this block.
 Push-Location $projectRoot
+$previousEap = $ErrorActionPreference
+$ErrorActionPreference = 'SilentlyContinue'
 try {
-    $null = & git rev-parse --is-inside-work-tree 2>$null
+    $null = & git rev-parse --is-inside-work-tree
     if ($LASTEXITCODE -eq 0) {
-        $gitState.branch = (& git rev-parse --abbrev-ref HEAD 2>$null)
-        $gitState.commit = (& git rev-parse --short HEAD 2>$null)
-        $gitState.tag    = (& git describe --tags --exact-match HEAD 2>$null)
-        $status          = (& git status --porcelain 2>$null)
-        $gitState.dirty  = -not [string]::IsNullOrWhiteSpace(($status -join ''))
+        $gitState.branch = (& git rev-parse --abbrev-ref HEAD)
+        $gitState.commit = (& git rev-parse --short HEAD)
+
+        $tagOutput = & git describe --tags --exact-match HEAD
+        if ($LASTEXITCODE -eq 0) { $gitState.tag = $tagOutput }
+
+        $status = & git status --porcelain
+        $gitState.dirty = -not [string]::IsNullOrWhiteSpace(($status -join ''))
     }
 }
-catch {
-    Write-Step "  git    : not available, continuing without git metadata" 'Yellow'
-}
 finally {
+    $ErrorActionPreference = $previousEap
     Pop-Location
+}
+
+if ($null -eq $gitState.commit) {
+    Write-Step "  git    : no repository metadata, continuing without it" 'Yellow'
 }
 
 # ------------------------------------------------------------- file survey ---
@@ -281,9 +290,9 @@ Write-Utf8 -Path $manifestPath -Text ($manifest | ConvertTo-Json -Depth 5)
 $deleted = @()
 
 if ($Keep -gt 0) {
-    $unlabeled = Get-ChildItem -LiteralPath $Dest -Filter "$projectName`_*.zip" -File |
+    $unlabeled = @(Get-ChildItem -LiteralPath $Dest -Filter "$projectName`_*.zip" -File |
         Where-Object { $_.Name -match "^$projectName`_(full|light)_\d{8}-\d{6}\.zip$" } |
-        Sort-Object LastWriteTime -Descending
+        Sort-Object LastWriteTime -Descending)
 
     if ($unlabeled.Count -gt $Keep) {
         foreach ($old in $unlabeled | Select-Object -Skip $Keep) {

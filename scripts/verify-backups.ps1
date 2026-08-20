@@ -50,7 +50,7 @@ if (-not (Test-Path -LiteralPath $Dest)) {
     exit 1
 }
 
-$archives = Get-ChildItem -LiteralPath $Dest -Filter '*.zip' -File | Sort-Object LastWriteTime -Descending
+$archives = @(Get-ChildItem -LiteralPath $Dest -Filter '*.zip' -File | Sort-Object LastWriteTime -Descending)
 
 if ($archives.Count -eq 0) {
     Write-Host "No archives found in $Dest" -ForegroundColor Red
