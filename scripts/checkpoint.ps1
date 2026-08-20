@@ -211,6 +211,16 @@ $Message
     Write-Host ""
     Write-Host "To return to this state later:" -ForegroundColor Gray
     Write-Host "  git checkout $tagName" -ForegroundColor Gray
+
+    $statusFile = Join-Path $projectRoot 'STATUS.md'
+    if (Test-Path -LiteralPath $statusFile) {
+        $statusAge = (Get-Date) - (Get-Item -LiteralPath $statusFile).LastWriteTime
+        if ($statusAge.TotalHours -gt 1) {
+            Write-Host ""
+            Write-Host ("REMINDER: STATUS.md was last updated {0:N0}h ago." -f $statusAge.TotalHours) -ForegroundColor Yellow
+            Write-Host "          It is the page the Product Director reads. Update it." -ForegroundColor Yellow
+        }
+    }
 }
 finally {
     Pop-Location

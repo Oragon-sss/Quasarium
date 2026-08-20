@@ -6,6 +6,7 @@
 
 | Кто | Что |
 |---|---|
+| **Хочу просто понять, где проект** | [../STATUS.md](../STATUS.md) — одна страница, всё состояние |
 | **Product / Art Director** | [01-master-brief.md](01-master-brief.md) → [14-open-questions.md](14-open-questions.md) → [12-roadmap.md](12-roadmap.md) |
 | **Kimi K3** | [tasks/kimi/KIMI-ONBOARDING.md](tasks/kimi/KIMI-ONBOARDING.md) → [03-art-direction.md](03-art-direction.md) → своё задание |
 | **Claude Opus 5** | [../CLAUDE.md](../CLAUDE.md) → [04-architecture.md](04-architecture.md) → [tasks/opus/](tasks/opus/) |

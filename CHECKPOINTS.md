@@ -43,3 +43,15 @@ Documentation foundation, ownership rules, Kimi task specs and backup automation
 **Замечание:** тег чекпоинта создаётся **после** архива, поэтому внутри самого архива его нет — есть коммит, на который он указывает. Это осознанный порядок: тег, обещающий чекпоинт без архива, хуже отсутствия тега. Тег попадает в следующий по времени архив.
 
 Тестовый каталог восстановления: `D:\Quasarium-restore-drill` — можно удалить.
+
+## cp/20260820-2020-phase-00-complete
+
+| | |
+|---|---|
+| Date | 2026-08-20 20:20 |
+| Branch | main |
+| Commit | a2c5fc1 |
+| Committed now | yes |
+| Archive | quasarium_full_20260820-202010_phase-00-complete.zip |
+
+Phase 0 complete: docs verified, all internal links resolve, backup and restore chain tested end to end.

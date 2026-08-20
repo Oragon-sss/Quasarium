@@ -84,6 +84,8 @@ powershell -ExecutionPolicy Bypass -File scripts/checkpoint.ps1 -Name "<имя>"
 
 Ни одна фаза не заканчивается словом «готово». Она заканчивается **отчётом** по шаблону `docs/reports/templates/opus-phase-report.md`, положенным в `docs/reports/opus/`.
 
+**И обновлением [STATUS.md](STATUS.md)** — это единственная страница, по которой Product Director судит о состоянии проекта. Она обновляется в конце каждой фазы и при каждой приёмке работы Kimi. Устаревший `STATUS.md` хуже отсутствующего: он врёт с видом уверенности.
+
 Минимум в отчёте: что сделано · изменённые файлы · тесты · FPS / frame time p50-p95 · draw calls · triangles · JS heap · риски · принятые допущения · скриншоты · вердикт.
 
 Каждое архитектурно значимое решение — отдельный ADR в `docs/adr/` по шаблону. Мелкие решения — строкой в `docs/DECISION-LOG.md`.
