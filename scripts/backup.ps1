@@ -150,7 +150,8 @@ try {
         $gitState.branch = (& git rev-parse --abbrev-ref HEAD)
         $gitState.commit = (& git rev-parse --short HEAD)
 
-        $tagOutput = & git describe --tags --exact-match HEAD
+        # HEAD usually has no tag; that is normal, so keep the noise off the console.
+        $tagOutput = & git describe --tags --exact-match HEAD 2>$null
         if ($LASTEXITCODE -eq 0) { $gitState.tag = $tagOutput }
 
         $status = & git status --porcelain
