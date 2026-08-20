@@ -79,3 +79,15 @@ Added STATUS.md as the single tracking page; wired it into README, INDEX, CLAUDE
 | Archive | quasarium_full_20260820-212403_decisions-q1-q3.zip |
 
 Product Director decisions recorded: no remote repository (Q1), no external visual reference (Q3). Docs, ADR-0006, Kimi tasks and STATUS.md updated accordingly.
+
+## cp/20260820-2234-storage-inside-project
+
+| | |
+|---|---|
+| Date | 2026-08-20 22:34 |
+| Branch | main |
+| Commit | cc15ca2 |
+| Committed now | yes |
+| Archive | quasarium_full_20260820-223401_storage-inside-project.zip |
+
+All Quasarium storage moved inside the project folder: backups/ and restores/, both excluded from git and from archives. No directories are created outside D:\Quasarium anymore.
