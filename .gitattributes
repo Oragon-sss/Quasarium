@@ -1,0 +1,26 @@
+# Единый LF в репозитории, CRLF в рабочей копии на Windows.
+* text=auto eol=lf
+
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+*.md    text diff=markdown
+*.ts    text diff=typescript
+*.tsx   text diff=typescript
+*.json  text
+*.glsl  text
+*.vert  text
+*.frag  text
+*.csv   text
+
+# Бинарные ассеты — без diff/merge.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.ktx2  binary
+*.glb   binary
+*.gltf  text
+*.mp4   binary
+*.zip   binary

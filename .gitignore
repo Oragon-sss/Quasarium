@@ -1,0 +1,49 @@
+# --- dependencies ---
+node_modules/
+.pnpm-store/
+.npm/
+
+# --- build output ---
+dist/
+build/
+.vite/
+.turbo/
+*.tsbuildinfo
+
+# --- test / tooling output ---
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.playwright/
+
+# --- local env ---
+.env
+.env.local
+.env.*.local
+
+# --- OS / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+
+# --- Quasarium local runtime ---
+/.quasarium/cache/
+/.quasarium/tmp/
+/data/raw-snapshots/*.raw.json
+!/data/raw-snapshots/.gitkeep
+
+# --- backups never live inside the repo ---
+/backups/
+*.zip
+*.7z
+*.bak
+
+# --- heavy source-of-truth assets (см. docs/06-assets-licensing.md) ---
+# Исходники 4K/8K хранятся вне git до подключения Git LFS.
+/assets/source/**
+!/assets/source/.gitkeep
