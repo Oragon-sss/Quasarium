@@ -120,7 +120,7 @@
 | Что именно сделано в фазе, с цифрами | [docs/reports/](docs/reports/) |
 | Почему принято то или иное решение | [docs/DECISION-LOG.md](docs/DECISION-LOG.md) и [docs/adr/](docs/adr/) |
 | Техническая история изменений | `git log --oneline`, `git tag -l` |
-| Состояние архивов | `D:\Quasarium-backups\BACKUP-LOG.md` |
+| Состояние архивов | [backups/BACKUP-LOG.md](backups/BACKUP-LOG.md) |
 
 Быстрая проверка из терминала:
 

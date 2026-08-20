@@ -38,7 +38,7 @@ param(
 
     [switch] $NoCommit,
 
-    [string] $Dest = 'D:\Quasarium-backups'
+    [string] $Dest = ''
 )
 
 $ErrorActionPreference = 'Stop'
@@ -58,6 +58,7 @@ function Write-Utf8 {
 }
 
 $projectRoot    = Split-Path -Parent $PSScriptRoot
+if ($Dest -eq '') { $Dest = Join-Path $projectRoot 'backups' }
 $checkpointsLog = Join-Path $projectRoot 'CHECKPOINTS.md'
 $safeName       = ($Name -replace '[^A-Za-z0-9._-]', '-').Trim('-')
 $timestamp      = Get-Date -Format 'yyyyMMdd-HHmm'

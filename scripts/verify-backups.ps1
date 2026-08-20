@@ -11,7 +11,7 @@
     archive from three weeks ago is its own kind of problem.
 
 .PARAMETER Dest
-    Backup storage directory. Default: D:\Quasarium-backups
+    Backup storage directory. Default: <projectRoot>\backups
 
 .PARAMETER MaxAgeHours
     Warn if the newest archive is older than this. Default: 24.
@@ -25,13 +25,15 @@
 
 [CmdletBinding()]
 param(
-    [string] $Dest = 'D:\Quasarium-backups',
+    [string] $Dest = '',
     [int] $MaxAgeHours = 24,
     [switch] $SkipHash
 )
 
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
+
+if ($Dest -eq '') { $Dest = Join-Path (Split-Path -Parent $PSScriptRoot) 'backups' }
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 Add-Type -AssemblyName System.IO.Compression

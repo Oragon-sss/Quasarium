@@ -24,7 +24,7 @@ SOLAR_SYSTEM  →  PLANET_SYSTEM  →  BODY_DETAIL
 | Код приложения | ещё не создан (ожидает approve Product Director) |
 | Документация | зафиксирована, см. [docs/INDEX.md](docs/INDEX.md) |
 | Версионирование | git, локальный репозиторий |
-| Бэкапы | `scripts/backup.ps1` → `D:\Quasarium-backups\` |
+| Бэкапы | `scripts/backup.ps1` → `backups/` внутри проекта |
 
 ---
 

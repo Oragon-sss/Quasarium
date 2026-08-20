@@ -18,7 +18,9 @@
     Optional label. Labeled archives are NEVER auto-deleted by rotation.
 
 .PARAMETER Dest
-    Backup storage directory. Default: D:\Quasarium-backups
+    Backup storage directory. Default: <projectRoot>\backups
+    It lives inside the project folder but is excluded from git (.gitignore) and
+    from the archive itself (excludedDirs), so archives never nest or get committed.
 
 .PARAMETER Keep
     How many UNLABELED archives to keep. Default: 30.
@@ -36,7 +38,7 @@ param(
 
     [string] $Label = '',
 
-    [string] $Dest = 'D:\Quasarium-backups',
+    [string] $Dest = '',
 
     [ValidateRange(1, 1000)]
     [int] $Keep = 30,
@@ -85,7 +87,11 @@ if (-not (Test-Path -LiteralPath $projectRoot)) {
     throw "Project root not found: $projectRoot"
 }
 
+if ($Dest -eq '') { $Dest = Join-Path $projectRoot 'backups' }
+
 # Directories that must never end up inside an archive.
+# 'backups' and 'restores' live inside the project, so excluding them is what
+# keeps archives from nesting inside each other.
 $excludedDirs = @(
     'node_modules',
     'dist',
@@ -97,7 +103,8 @@ $excludedDirs = @(
     'test-results',
     'playwright-report',
     'blob-report',
-    'backups'
+    'backups',
+    'restores'
 )
 
 if ($Mode -eq 'light') {

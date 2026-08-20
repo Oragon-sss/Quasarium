@@ -14,10 +14,12 @@
     Archive name, a fragment of it, or "latest". Default: latest.
 
 .PARAMETER To
-    Target directory. Default: D:\Quasarium-restore-<timestamp>
+    Target directory. Default: <projectRoot>\restores\<timestamp>
+    Restores live inside the project folder but are excluded from git and from
+    future archives, so a restored copy never ends up inside the next backup.
 
 .PARAMETER Dest
-    Backup storage directory. Default: D:\Quasarium-backups
+    Backup storage directory. Default: <projectRoot>\backups
 
 .PARAMETER List
     Only list available archives and exit.
@@ -32,12 +34,15 @@
 param(
     [string] $Backup = 'latest',
     [string] $To = '',
-    [string] $Dest = 'D:\Quasarium-backups',
+    [string] $Dest = '',
     [switch] $List
 )
 
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
+
+$projectRoot = Split-Path -Parent $PSScriptRoot
+if ($Dest -eq '') { $Dest = Join-Path $projectRoot 'backups' }
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 Add-Type -AssemblyName System.IO.Compression
@@ -139,7 +144,7 @@ else {
 # ------------------------------------------------------------------ extract ---
 
 if ($To -eq '') {
-    $To = "D:\Quasarium-restore-$(Get-Date -Format 'yyyyMMdd-HHmmss')"
+    $To = Join-Path $projectRoot ("restores\restore-$(Get-Date -Format 'yyyyMMdd-HHmmss')")
 }
 
 if (Test-Path -LiteralPath $To) {

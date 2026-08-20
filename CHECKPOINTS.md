@@ -42,7 +42,7 @@ Documentation foundation, ownership rules, Kimi task specs and backup automation
 
 **Замечание:** тег чекпоинта создаётся **после** архива, поэтому внутри самого архива его нет — есть коммит, на который он указывает. Это осознанный порядок: тег, обещающий чекпоинт без архива, хуже отсутствия тега. Тег попадает в следующий по времени архив.
 
-Тестовый каталог восстановления: `D:\Quasarium-restore-drill` — можно удалить.
+Тестовый каталог восстановления удалён вместе с переносом хранилища внутрь проекта (2026-08-20).
 
 ## cp/20260820-2020-phase-00-complete
 
@@ -67,3 +67,15 @@ Phase 0 complete: docs verified, all internal links resolve, backup and restore 
 | Archive | quasarium_full_20260820-205041_status-dashboard.zip |
 
 Added STATUS.md as the single tracking page; wired it into README, INDEX, CLAUDE.md and the checkpoint reminder.
+
+## cp/20260820-2124-decisions-q1-q3
+
+| | |
+|---|---|
+| Date | 2026-08-20 21:24 |
+| Branch | main |
+| Commit | 3a55f24 |
+| Committed now | yes |
+| Archive | quasarium_full_20260820-212403_decisions-q1-q3.zip |
+
+Product Director decisions recorded: no remote repository (Q1), no external visual reference (Q3). Docs, ADR-0006, Kimi tasks and STATUS.md updated accordingly.

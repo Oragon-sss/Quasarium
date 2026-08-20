@@ -20,7 +20,7 @@ powershell -ExecutionPolicy Bypass -File scripts/checkpoint.ps1 -Name "phase-01-
 | `-Message` | что зафиксировано. Попадает в тег и журнал |
 | `-NoBackup` | пропустить ZIP (только если снимок сделан минуту назад) |
 | `-NoCommit` | не коммитить, пометить текущий HEAD |
-| `-Dest` | каталог хранилища, по умолчанию `D:\Quasarium-backups` |
+| `-Dest` | каталог хранилища, по умолчанию `backups/` внутри проекта |
 
 **Когда запускать:** до любого рискованного действия и после любого завершённого.
 
@@ -44,7 +44,7 @@ powershell -ExecutionPolicy Bypass -File scripts/backup.ps1 -Mode light
 
 Что делает помимо архивации: собирает git-состояние, считает SHA-256, пишет манифест, проверяет архив сразу после создания и только потом удаляет старые.
 
-**Не архивируются:** `node_modules`, `dist`, `build`, `coverage`, `.vite`, `.turbo`, `test-results`, `playwright-report`.
+**Не архивируются:** `node_modules`, `dist`, `build`, `coverage`, `.vite`, `.turbo`, `test-results`, `playwright-report`, а также `backups` и `restores` — они лежат внутри проекта, и без этого исключения архивы вкладывались бы друг в друга.
 **Архивируются:** `.git` (история — самое ценное) и `assets/source/**` в режиме `full` (единственная защита тяжёлых исходников).
 
 ---
@@ -69,7 +69,7 @@ powershell -ExecutionPolicy Bypass -File scripts/restore.ps1 -Backup latest
 powershell -ExecutionPolicy Bypass -File scripts/restore.ps1 -Backup "phase-01"
 ```
 
-**Никогда не распаковывает поверх рабочего каталога.** Всегда в новую папку `D:\Quasarium-restore-<timestamp>\`, дальше решает человек.
+**Никогда не распаковывает поверх рабочего каталога.** Всегда в новую папку `restores/restore-<timestamp>/`, дальше решает человек.
 
 Перед распаковкой проверяет SHA-256 и отказывается восстанавливать из повреждённого архива.
 

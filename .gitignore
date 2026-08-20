@@ -37,8 +37,11 @@ desktop.ini
 /data/raw-snapshots/*.raw.json
 !/data/raw-snapshots/.gitkeep
 
-# --- backups never live inside the repo ---
+# --- backups and restores live inside the project folder but never in git ---
+# They are also excluded from the archives themselves (see scripts/backup.ps1),
+# which is what stops archives from nesting inside each other.
 /backups/
+/restores/
 *.zip
 *.7z
 *.bak
