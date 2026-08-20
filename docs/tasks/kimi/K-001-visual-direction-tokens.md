@@ -22,6 +22,7 @@
 ## Обязательный контекст
 
 - [../../03-art-direction.md](../../03-art-direction.md) — палитра и правила
+- [../../16-visual-reference.md](../../16-visual-reference.md) — утверждённый референс: прозрачность, градиент, инвентарь элементов
 - [../../08-accessibility.md](../../08-accessibility.md) — требования к контрасту и размерам целей
 - [KIMI-ONBOARDING.md](KIMI-ONBOARDING.md) — роль и границы
 

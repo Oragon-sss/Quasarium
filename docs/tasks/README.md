@@ -65,6 +65,6 @@ O-XXX    задание для Opus 5
 | ID | Задание | Статус | Зависит от |
 |---|---|---|---|
 | [O-001](opus/O-001-documentation-foundation.md) | Документация и правила проекта | `DONE` | — |
-| [O-002](opus/O-002-repository-bootstrap.md) | Bootstrap репозитория и CI | `READY` | ответ по Q3/Q4 желателен |
-| [O-003](opus/O-003-data-foundation.md) | Схема и набор научных данных | `READY` | O-002 |
+| [O-002](opus/O-002-repository-bootstrap.md) | Bootstrap репозитория и CI | `DONE` | — |
+| [O-003](opus/O-003-data-foundation.md) | Схема и набор научных данных | `READY` — следующая | O-002 ✅ |
 | [O-004](opus/O-004-engine-scale-camera.md) | Движок: масштабы и камера | `BLOCKED` | O-002, O-003 |

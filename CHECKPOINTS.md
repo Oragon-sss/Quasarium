@@ -91,3 +91,15 @@ Product Director decisions recorded: no remote repository (Q1), no external visu
 | Archive | quasarium_full_20260820-223401_storage-inside-project.zip |
 
 All Quasarium storage moved inside the project folder: backups/ and restores/, both excluded from git and from archives. No directories are created outside D:\Quasarium anymore.
+
+## cp/20260820-2252-before-reference-and-bootstrap
+
+| | |
+|---|---|
+| Date | 2026-08-20 22:52 |
+| Branch | main |
+| Commit | efcf69a |
+| Committed now | yes |
+| Archive | quasarium_full_20260820-225202_before-reference-and-bootstrap.zip |
+
+Snapshot before recording the visual reference and starting the application bootstrap.

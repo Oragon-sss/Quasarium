@@ -32,6 +32,7 @@
 | 13 | [Протокол ревью](13-review-protocol.md) | Opus | как проверяется работа Kimi |
 | 14 | [Открытые вопросы](14-open-questions.md) | Product Director | что не решено и что делается пока |
 | 15 | [Глоссарий](15-glossary.md) | все | единые термины |
+| 16 | [Визуальный референс](16-visual-reference.md) | Product Director / Kimi | разбор 8 эталонных изображений |
 
 ---
 
@@ -45,6 +46,7 @@
 | [reports/templates/](reports/templates/) | шаблоны отчётов и вердиктов |
 | [reports/kimi/](reports/kimi/) | сданные отчёты Kimi |
 | [reports/opus/](reports/opus/) | отчёты по фазам и вердикты ревью |
+| [DEV-SETUP.md](DEV-SETUP.md) | как поднять проект с нуля, команды, подводные камни |
 | [DECISION-LOG.md](DECISION-LOG.md) | журнал мелких решений, не тянущих на ADR |
 | [research/](research/) | **архив** исходных research-брифов — не редактировать |
 

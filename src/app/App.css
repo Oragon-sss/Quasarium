@@ -1,0 +1,113 @@
+.app-shell {
+  display: grid;
+  grid-template-rows: var(--zone-top) 1fr;
+  height: 100%;
+  background: var(--gradient-environment);
+}
+
+.app-topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding-inline: var(--space-6);
+  background: var(--panel-bg);
+  backdrop-filter: blur(var(--panel-blur));
+  border-bottom: 1px solid var(--panel-border);
+  z-index: var(--z-panels);
+}
+
+.app-logo {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.app-tagline {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.app-body {
+  display: grid;
+  grid-template-columns: var(--zone-left) 1fr var(--zone-right);
+  min-height: 0;
+}
+
+.app-sidebar,
+.app-inspector {
+  padding: var(--space-4);
+  background: var(--panel-bg);
+  backdrop-filter: blur(var(--panel-blur));
+  overflow-y: auto;
+  z-index: var(--z-panels);
+}
+
+.app-sidebar {
+  border-right: 1px solid var(--panel-border);
+}
+
+.app-inspector {
+  border-left: 1px solid var(--panel-border);
+}
+
+.app-placeholder {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+.app-scene {
+  position: relative;
+  min-width: 0;
+  z-index: var(--z-scene);
+}
+
+.app-scene-status,
+.app-scene-controls {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  padding: var(--space-2) var(--space-4);
+  background: var(--panel-bg-strong);
+  backdrop-filter: blur(var(--panel-blur));
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  z-index: var(--z-labels);
+}
+
+.app-scene-status {
+  top: var(--space-4);
+}
+
+.app-scene-controls {
+  bottom: var(--space-6);
+}
+
+.app-scene-controls button {
+  padding: var(--space-2) var(--space-4);
+  background: transparent;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-pill);
+  transition: border-color var(--duration-fast) var(--ease-standard);
+}
+
+.app-scene-controls button:hover {
+  border-color: var(--accent-hover);
+}
+
+/* Mobile: side panels give way to the scene, inspector becomes a bottom sheet
+   in phase 9. For now they simply collapse. */
+@media (max-width: 768px) {
+  .app-body {
+    grid-template-columns: 1fr;
+  }
+
+  .app-sidebar,
+  .app-inspector {
+    display: none;
+  }
+}

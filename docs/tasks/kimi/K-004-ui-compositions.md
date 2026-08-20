@@ -19,6 +19,7 @@
 
 ## Обязательный контекст
 
+- [../../16-visual-reference.md](../../16-visual-reference.md) — **главный для этого задания**: раскладка и инвентарь элементов взяты из макетов REF-02…REF-05
 - [../../03-art-direction.md](../../03-art-direction.md), раздел 5 — базовые схемы desktop и mobile
 - [../../02-product-scope.md](../../02-product-scope.md) — состояния приложения и содержимое inspector
 - [../../08-accessibility.md](../../08-accessibility.md) — **обязательно**: контраст, размеры целей, фокус

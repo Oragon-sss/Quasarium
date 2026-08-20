@@ -1,0 +1,96 @@
+/**
+ * Quasarium ESLint configuration.
+ *
+ * Two rules here are not style preferences but project invariants, and they are
+ * errors on purpose:
+ *
+ *  1. No setState inside the frame loop (docs/07-performance.md).
+ *     This is the single most common cause of catastrophic frame drops in R3F.
+ *
+ *  2. Layer boundaries (docs/04-architecture.md).
+ *     core/ and data/ must not depend on visual/ or components/. Two agents work
+ *     in parallel here; a boundary that is only written down in prose gets crossed.
+ */
+module.exports = {
+  root: true,
+  env: { browser: true, es2022: true, node: true },
+  parser: '@typescript-eslint/parser',
+  parserOptions: {
+    ecmaVersion: 'latest',
+    sourceType: 'module',
+    ecmaFeatures: { jsx: true },
+  },
+  plugins: ['@typescript-eslint', 'react-hooks'],
+  extends: ['eslint:recommended', 'plugin:@typescript-eslint/recommended'],
+  ignorePatterns: ['dist', 'build', 'coverage', 'node_modules', 'backups', 'restores', '*.cjs'],
+
+  rules: {
+    'react-hooks/rules-of-hooks': 'error',
+    'react-hooks/exhaustive-deps': 'warn',
+
+    '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
+    '@typescript-eslint/no-explicit-any': 'error',
+    '@typescript-eslint/consistent-type-imports': ['error', { prefer: 'type-imports' }],
+
+    'no-restricted-syntax': [
+      'error',
+      {
+        selector: "CallExpression[callee.name='useFrame'] CallExpression[callee.name=/^set[A-Z]/]",
+        message:
+          'No setState inside useFrame. Fast-changing values belong in useRef or a zustand store with a direct subscription. See docs/07-performance.md.',
+      },
+      {
+        selector: "CallExpression[callee.name='useFrame'] NewExpression[callee.name=/Material$|Geometry$/]",
+        message:
+          'Do not create materials or geometry inside the frame loop. Create once, reuse, and give it a path to dispose(). See docs/04-architecture.md.',
+      },
+    ],
+
+    eqeqeq: ['error', 'always', { null: 'ignore' }],
+    'no-console': ['warn', { allow: ['warn', 'error'] }],
+  },
+
+  overrides: [
+    {
+      files: ['src/core/**/*.ts', 'src/core/**/*.tsx'],
+      rules: {
+        'no-restricted-imports': [
+          'error',
+          {
+            patterns: [
+              {
+                group: ['@visual/*', '@components/*', '../visual/*', '../components/*'],
+                message:
+                  'core/ owns the engine and must not depend on presentation. Dependencies point downward only. See docs/04-architecture.md.',
+              },
+            ],
+          },
+        ],
+      },
+    },
+    {
+      files: ['src/data/**/*.ts'],
+      rules: {
+        'no-restricted-imports': [
+          'error',
+          {
+            patterns: [
+              {
+                group: ['@visual/*', '@components/*', '@core/*', 'three', 'three/*'],
+                message:
+                  'data/ holds scientific data and must know nothing about rendering. See docs/04-architecture.md.',
+              },
+            ],
+          },
+        ],
+      },
+    },
+    {
+      files: ['src/tests/**/*.ts', 'src/tests/**/*.tsx', 'scripts/**/*.ts'],
+      rules: {
+        'no-console': 'off',
+        '@typescript-eslint/no-explicit-any': 'warn',
+      },
+    },
+  ],
+};
