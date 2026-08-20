@@ -55,3 +55,15 @@ Documentation foundation, ownership rules, Kimi task specs and backup automation
 | Archive | quasarium_full_20260820-202010_phase-00-complete.zip |
 
 Phase 0 complete: docs verified, all internal links resolve, backup and restore chain tested end to end.
+
+## cp/20260820-2050-status-dashboard
+
+| | |
+|---|---|
+| Date | 2026-08-20 20:50 |
+| Branch | main |
+| Commit | 373d361 |
+| Committed now | yes |
+| Archive | quasarium_full_20260820-205041_status-dashboard.zip |
+
+Added STATUS.md as the single tracking page; wired it into README, INDEX, CLAUDE.md and the checkpoint reminder.
