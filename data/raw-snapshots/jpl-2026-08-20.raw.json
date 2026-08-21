@@ -1,0 +1,125 @@
+{
+  "_comment": "Raw snapshot of values retrieved from NASA/JPL Solar System Dynamics. Kept verbatim so the normalisation step can be re-checked without going back to the service. Do not edit by hand: re-run the sync instead. See docs/05-data-model.md.",
+  "retrievedAt": "2026-08-20",
+  "sources": {
+    "planetPhysical": {
+      "name": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "note": "Page change log states last update 2019-Dec-12, using CODATA 2018 value of G."
+    },
+    "planetElements": {
+      "name": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "note": "Keplerian elements and rates with respect to the mean ecliptic and equinox of J2000, valid 1800 AD - 2050 AD."
+    },
+    "satellitePhysical": {
+      "name": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "note": "GM given in km^3/s^2; mass derived downstream using CODATA 2018 G."
+    },
+    "satelliteElements": {
+      "name": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
+      "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "note": "Epoch 2000-01-01.5. Reference plane differs per system and is recorded per satellite."
+    },
+    "satelliteAbsence": {
+      "name": "NASA/JPL Solar System Dynamics — Planetary Satellites",
+      "url": "https://ssd.jpl.nasa.gov/sats/",
+      "note": "States that no planetary satellites are known around Mercury or Venus."
+    },
+    "sun": {
+      "name": "NASA Science — Sun Facts",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "note": "Values on this page are given to low precision and in rounded form; recorded as printed."
+    }
+  },
+
+  "planetPhysical": {
+    "mercury": { "equatorialRadiusKm": 2440.53, "equatorialRadiusUncertaintyKm": 0.04, "meanRadiusKm": 2439.4, "meanRadiusUncertaintyKm": 0.1, "massE24Kg": 0.330103, "massUncertaintyE24Kg": 0.000021, "bulkDensityGCm3": 5.4289, "densityUncertaintyGCm3": 0.0007, "equatorialGravityMs2": 3.7, "siderealRotationPeriodDays": 58.6462 },
+    "venus": { "equatorialRadiusKm": 6051.8, "equatorialRadiusUncertaintyKm": 1.0, "meanRadiusKm": 6051.8, "meanRadiusUncertaintyKm": 1.0, "massE24Kg": 4.86731, "massUncertaintyE24Kg": 0.00023, "bulkDensityGCm3": 5.243, "densityUncertaintyGCm3": 0.003, "equatorialGravityMs2": 8.87, "siderealRotationPeriodDays": -243.018 },
+    "earth": { "equatorialRadiusKm": 6378.1366, "equatorialRadiusUncertaintyKm": 0.0001, "meanRadiusKm": 6371.0084, "meanRadiusUncertaintyKm": 0.0001, "massE24Kg": 5.97217, "massUncertaintyE24Kg": 0.00028, "bulkDensityGCm3": 5.5134, "densityUncertaintyGCm3": 0.0003, "equatorialGravityMs2": 9.8, "siderealRotationPeriodDays": 0.99726968 },
+    "mars": { "equatorialRadiusKm": 3396.19, "equatorialRadiusUncertaintyKm": 0.1, "meanRadiusKm": 3389.5, "meanRadiusUncertaintyKm": 0.2, "massE24Kg": 0.641691, "massUncertaintyE24Kg": 0.00003, "bulkDensityGCm3": 3.934, "densityUncertaintyGCm3": 0.0007, "equatorialGravityMs2": 3.71, "siderealRotationPeriodDays": 1.02595676 },
+    "jupiter": { "equatorialRadiusKm": 71492, "equatorialRadiusUncertaintyKm": 4, "meanRadiusKm": 69911, "meanRadiusUncertaintyKm": 6, "massE24Kg": 1898.125, "massUncertaintyE24Kg": 0.088, "bulkDensityGCm3": 1.3262, "densityUncertaintyGCm3": 0.0003, "equatorialGravityMs2": 24.79, "siderealRotationPeriodDays": 0.41354 },
+    "saturn": { "equatorialRadiusKm": 60268, "equatorialRadiusUncertaintyKm": 4, "meanRadiusKm": 58232, "meanRadiusUncertaintyKm": 6, "massE24Kg": 568.317, "massUncertaintyE24Kg": 0.026, "bulkDensityGCm3": 0.6871, "densityUncertaintyGCm3": 0.0002, "equatorialGravityMs2": 10.44, "siderealRotationPeriodDays": 0.44401 },
+    "uranus": { "equatorialRadiusKm": 25559, "equatorialRadiusUncertaintyKm": 4, "meanRadiusKm": 25362, "meanRadiusUncertaintyKm": 7, "massE24Kg": 86.8099, "massUncertaintyE24Kg": 0.004, "bulkDensityGCm3": 1.27, "densityUncertaintyGCm3": 0.001, "equatorialGravityMs2": 8.87, "siderealRotationPeriodDays": -0.71833 },
+    "neptune": { "equatorialRadiusKm": 24764, "equatorialRadiusUncertaintyKm": 15, "meanRadiusKm": 24622, "meanRadiusUncertaintyKm": 19, "massE24Kg": 102.4092, "massUncertaintyE24Kg": 0.0048, "bulkDensityGCm3": 1.638, "densityUncertaintyGCm3": 0.004, "equatorialGravityMs2": 11.15, "siderealRotationPeriodDays": 0.67125 }
+  },
+
+  "planetElements": {
+    "_frame": "mean ecliptic and equinox of J2000",
+    "_validity": "1800 AD - 2050 AD",
+    "_rateUnit": "per Julian century",
+    "_note": "The Earth row is the Earth-Moon barycentre, as published.",
+    "mercury": { "aAu": 0.38709927, "aRate": 0.00000037, "e": 0.20563593, "eRate": 0.00001906, "iDeg": 7.00497902, "iRate": -0.00594749, "lDeg": 252.2503235, "lRate": 149472.67411175, "longPeriDeg": 77.45779628, "longPeriRate": 0.16047689, "longNodeDeg": 48.33076593, "longNodeRate": -0.12534081 },
+    "venus": { "aAu": 0.72333566, "aRate": 0.0000039, "e": 0.00677672, "eRate": -0.00004107, "iDeg": 3.39467605, "iRate": -0.0007889, "lDeg": 181.9790995, "lRate": 58517.81538729, "longPeriDeg": 131.60246718, "longPeriRate": 0.00268329, "longNodeDeg": 76.67984255, "longNodeRate": -0.27769418 },
+    "earth": { "aAu": 1.00000261, "aRate": 0.00000562, "e": 0.01671123, "eRate": -0.00004392, "iDeg": -0.00001531, "iRate": -0.01294668, "lDeg": 100.46457166, "lRate": 35999.37244981, "longPeriDeg": 102.93768193, "longPeriRate": 0.32327364, "longNodeDeg": 0.0, "longNodeRate": 0.0 },
+    "mars": { "aAu": 1.52371034, "aRate": 0.00001847, "e": 0.0933941, "eRate": 0.00007882, "iDeg": 1.84969142, "iRate": -0.00813131, "lDeg": -4.55343205, "lRate": 19140.30268499, "longPeriDeg": -23.94362959, "longPeriRate": 0.44441088, "longNodeDeg": 49.55953891, "longNodeRate": -0.29257343 },
+    "jupiter": { "aAu": 5.202887, "aRate": -0.00011607, "e": 0.04838624, "eRate": -0.00013253, "iDeg": 1.30439695, "iRate": -0.00183714, "lDeg": 34.39644051, "lRate": 3034.74612775, "longPeriDeg": 14.72847983, "longPeriRate": 0.21252668, "longNodeDeg": 100.47390909, "longNodeRate": 0.20469106 },
+    "saturn": { "aAu": 9.53667594, "aRate": -0.0012506, "e": 0.05386179, "eRate": -0.00050991, "iDeg": 2.48599187, "iRate": 0.00193609, "lDeg": 49.95424423, "lRate": 1222.49362201, "longPeriDeg": 92.59887831, "longPeriRate": -0.41897216, "longNodeDeg": 113.66242448, "longNodeRate": -0.28867794 },
+    "uranus": { "aAu": 19.18916464, "aRate": -0.00196176, "e": 0.04725744, "eRate": -0.00004397, "iDeg": 0.77263783, "iRate": -0.00242939, "lDeg": 313.23810451, "lRate": 428.48202785, "longPeriDeg": 170.9542763, "longPeriRate": 0.40805281, "longNodeDeg": 74.01692503, "longNodeRate": 0.04240589 },
+    "neptune": { "aAu": 30.06992276, "aRate": 0.00026291, "e": 0.00859048, "eRate": 0.00005105, "iDeg": 1.77004347, "iRate": 0.00035372, "lDeg": -55.12002969, "lRate": 218.45945325, "longPeriDeg": 44.96476227, "longPeriRate": -0.32241464, "longNodeDeg": 131.78422574, "longNodeRate": -0.00508664 }
+  },
+
+  "satellitePhysical": {
+    "_gmUnit": "km^3/s^2",
+    "moon": { "meanRadiusKm": 1737.4, "radiusUncertaintyKm": 0.1, "gm": 4902.8, "gmUncertainty": 0.001, "densityGCm3": 3.344, "densityUncertaintyGCm3": 0.001 },
+    "phobos": { "meanRadiusKm": 11.08, "radiusUncertaintyKm": 0.04, "gm": 0.0007087, "gmUncertainty": 0.0000006, "densityGCm3": 1.872, "densityUncertaintyGCm3": 0.076 },
+    "deimos": { "meanRadiusKm": 6.2, "radiusUncertaintyKm": 0.24, "gm": 0.0000962, "gmUncertainty": 0.0000028, "densityGCm3": 1.471, "densityUncertaintyGCm3": 0.166 },
+    "io": { "meanRadiusKm": 1821.49, "radiusUncertaintyKm": 0.5, "gm": 5959.91547, "gmUncertainty": 0.00135, "densityGCm3": 3.5276, "densityUncertaintyGCm3": 0.0029 },
+    "europa": { "meanRadiusKm": 1560.8, "radiusUncertaintyKm": 0.3, "gm": 3202.7121, "gmUncertainty": 0.00181, "densityGCm3": 3.013, "densityUncertaintyGCm3": 0.0017 },
+    "ganymede": { "meanRadiusKm": 2631.2, "radiusUncertaintyKm": 1.7, "gm": 9887.83275, "gmUncertainty": 0.00247, "densityGCm3": 1.9416, "densityUncertaintyGCm3": 0.0038 },
+    "callisto": { "meanRadiusKm": 2410.3, "radiusUncertaintyKm": 1.5, "gm": 7179.2834, "gmUncertainty": 0.00324, "densityGCm3": 1.834, "densityUncertaintyGCm3": 0.0034 },
+    "titan": { "meanRadiusKm": 2574.76, "radiusUncertaintyKm": 0.02, "gm": 8978.1371, "gmUncertainty": 0.00025, "densityGCm3": 1.8814, "densityUncertaintyGCm3": 0.0001 },
+    "enceladus": { "meanRadiusKm": 252.1, "radiusUncertaintyKm": 0.2, "gm": 7.21037, "gmUncertainty": 0.00009, "densityGCm3": 1.6097, "densityUncertaintyGCm3": 0.0038 },
+    "rhea": { "meanRadiusKm": 763.5, "radiusUncertaintyKm": 0.6, "gm": 153.94175, "gmUncertainty": 0.00041, "densityGCm3": 1.2372, "densityUncertaintyGCm3": 0.0029 },
+    "dione": { "meanRadiusKm": 561.4, "radiusUncertaintyKm": 0.4, "gm": 73.11607, "gmUncertainty": 0.00005, "densityGCm3": 1.4781, "densityUncertaintyGCm3": 0.0032 },
+    "iapetus": { "meanRadiusKm": 734.3, "radiusUncertaintyKm": 2.8, "gm": 120.51511, "gmUncertainty": 0.00242, "densityGCm3": 1.0887, "densityUncertaintyGCm3": 0.0125 },
+    "miranda": { "meanRadiusKm": 235.8, "radiusUncertaintyKm": 0.7, "gm": 4.3, "gmUncertainty": 0.2, "densityGCm3": 1.178, "densityUncertaintyGCm3": 0.053 },
+    "ariel": { "meanRadiusKm": 578.9, "radiusUncertaintyKm": 0.6, "gm": 83.5, "gmUncertainty": 1.4, "densityGCm3": 1.539, "densityUncertaintyGCm3": 0.026 },
+    "titania": { "meanRadiusKm": 788.9, "radiusUncertaintyKm": 1.8, "gm": 226.9, "gmUncertainty": 4.1, "densityGCm3": 1.653, "densityUncertaintyGCm3": 0.032 },
+    "oberon": { "meanRadiusKm": 761.4, "radiusUncertaintyKm": 2.6, "gm": 205.3, "gmUncertainty": 5.8, "densityGCm3": 1.664, "densityUncertaintyGCm3": 0.05 },
+    "triton": { "meanRadiusKm": 1352.6, "radiusUncertaintyKm": 2.4, "gm": 1428.49546, "gmUncertainty": 0.61603, "densityGCm3": 2.0649, "densityUncertaintyGCm3": 0.011 }
+  },
+
+  "satelliteElements": {
+    "_epoch": "2000-01-01.5",
+    "moon": { "aKm": 384400, "e": 0.0554, "iDeg": 5.16, "periodDays": 27.322, "referencePlane": "Ecliptic" },
+    "phobos": { "aKm": 9375, "e": 0.015, "iDeg": 1.1, "periodDays": 0.3187, "referencePlane": "Laplace" },
+    "deimos": { "aKm": 23457, "e": 0.0, "iDeg": 1.8, "periodDays": 1.2625, "referencePlane": "Laplace" },
+    "io": { "aKm": 421800, "e": 0.004, "iDeg": 0.0, "periodDays": 1.762732, "referencePlane": "Laplace" },
+    "europa": { "aKm": 671100, "e": 0.009, "iDeg": 0.5, "periodDays": 3.525463, "referencePlane": "Laplace" },
+    "ganymede": { "aKm": 1070400, "e": 0.001, "iDeg": 0.2, "periodDays": 7.155588, "referencePlane": "Laplace" },
+    "callisto": { "aKm": 1882700, "e": 0.007, "iDeg": 0.3, "periodDays": 16.69044, "referencePlane": "Laplace" },
+    "titan": { "aKm": 1221900, "e": 0.029, "iDeg": 0.3, "periodDays": 15.945448, "referencePlane": "Laplace" },
+    "enceladus": { "aKm": 238400, "e": 0.005, "iDeg": 0.0, "periodDays": 1.370218, "referencePlane": "Laplace" },
+    "rhea": { "aKm": 527200, "e": 0.001, "iDeg": 0.3, "periodDays": 4.517503, "referencePlane": "Laplace" },
+    "dione": { "aKm": 377700, "e": 0.002, "iDeg": 0.0, "periodDays": 2.736916, "referencePlane": "Laplace" },
+    "iapetus": { "aKm": 3561700, "e": 0.028, "iDeg": 7.6, "periodDays": 79.331002, "referencePlane": "Laplace" },
+    "miranda": { "aKm": 129846, "e": 0.001, "iDeg": 4.4, "periodDays": 1.413479, "referencePlane": "Equatorial" },
+    "ariel": { "aKm": 190929, "e": 0.001, "iDeg": 0.0, "periodDays": 2.520379, "referencePlane": "Equatorial" },
+    "titania": { "aKm": 436298, "e": 0.002, "iDeg": 0.1, "periodDays": 8.705869, "referencePlane": "Equatorial" },
+    "oberon": { "aKm": 583511, "e": 0.002, "iDeg": 0.1, "periodDays": 13.463237, "referencePlane": "Equatorial" },
+    "triton": { "aKm": 354800, "e": 0.0, "iDeg": 157.3, "periodDays": 5.876994, "referencePlane": "Laplace" }
+  },
+
+  "satelliteCounts": {
+    "_note": "Only values with an explicit source are recorded. Per-planet confirmed counts were not published on the pages consulted, so they stay null downstream rather than being guessed.",
+    "mercury": 0,
+    "venus": 0
+  },
+
+  "sun": {
+    "_note": "NASA Science publishes these to low precision and in rounded form. Recorded as printed; precision is deliberately not inflated.",
+    "spectralType": "G2 V",
+    "classification": "yellow dwarf main-sequence star",
+    "ageBillionYears": 4.5,
+    "radiusKmApprox": 700000,
+    "diameterKmApprox": 1400000,
+    "photosphereTemperatureCApprox": 5500,
+    "coreTemperatureCApprox": 15000000,
+    "equatorialRotationPeriodDaysApprox": 25,
+    "distanceFromEarthKmApprox": 150000000,
+    "massKg": null,
+    "massNote": "Not stated numerically on the page; only the comparison 'more than 330,000 Earths'. Left null rather than derived from a comparison."
+  }
+}

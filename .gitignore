@@ -34,8 +34,8 @@ desktop.ini
 # --- Quasarium local runtime ---
 /.quasarium/cache/
 /.quasarium/tmp/
-/data/raw-snapshots/*.raw.json
-!/data/raw-snapshots/.gitkeep
+# Raw snapshots ARE versioned: without them the normalisation step cannot be
+# re-checked without going back to the service. See docs/05-data-model.md.
 
 # --- backups and restores live inside the project folder but never in git ---
 # They are also excluded from the archives themselves (see scripts/backup.ps1),

@@ -86,7 +86,9 @@ module.exports = {
       },
     },
     {
-      files: ['src/tests/**/*.ts', 'src/tests/**/*.tsx', 'scripts/**/*.ts'],
+      // Tests, build scripts and ingestion tools are command-line programs:
+      // printing to the console is their interface, not a stray debug statement.
+      files: ['src/tests/**/*.ts', 'src/tests/**/*.tsx', 'scripts/**/*.ts', 'src/data/ingestion/**/*.ts'],
       rules: {
         'no-console': 'off',
         '@typescript-eslint/no-explicit-any': 'warn',

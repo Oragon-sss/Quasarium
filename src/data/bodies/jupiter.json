@@ -1,0 +1,157 @@
+{
+  "id": "jupiter",
+  "kind": "planet",
+  "parentId": "sun",
+  "names": {
+    "ru": "Юпитер",
+    "en": "Jupiter"
+  },
+  "physical": {
+    "radiusKm": 69911,
+    "equatorialRadiusKm": 71492,
+    "polarRadiusKm": null,
+    "massKg": 1.898125e+27,
+    "densityGCm3": 1.3262,
+    "surfaceGravityMs2": 24.79,
+    "rotationPeriodHours": 9.92496,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 778340816.6927108,
+    "eccentricity": 0.04838624,
+    "inclinationDeg": 1.30439695,
+    "orbitalPeriodDays": null,
+    "longitudeOfAscendingNodeDeg": 100.47390909,
+    "argumentOfPeriapsisDeg": 274.25457073999996,
+    "meanAnomalyAtEpochDeg": 19.66796068000002,
+    "epoch": "J2000",
+    "referenceFrame": "mean ecliptic and equinox of J2000"
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": {
+    "knownCount": null,
+    "knownCountAsOf": null,
+    "featured": [
+      "io",
+      "europa",
+      "ganymede",
+      "callisto"
+    ]
+  },
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "jupiter"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 6
+    },
+    {
+      "field": "physical.equatorialRadiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 4
+    },
+    {
+      "field": "physical.massKg",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as ×10^24 kg; converted to kg without rounding.",
+      "uncertainty": 8.8e+22
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.0003
+    },
+    {
+      "field": "physical.surfaceGravityMs2",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as equatorial gravity."
+    },
+    {
+      "field": "physical.rotationPeriodHours",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published sidereal rotation period of 0.41354 days. A negative value means retrograde rotation."
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as 5.202887 au; converted using 1 au = 149597870.7 km (IAU 2012)."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as 1.30439695° with respect to the mean ecliptic of J2000."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived: longitude of perihelion (14.72847983°) minus longitude of ascending node (100.47390909°), normalised to [0, 360)."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived: mean longitude (34.39644051°) minus longitude of perihelion (14.72847983°), normalised to [0, 360)."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    }
+  ],
+  "todo": [
+    "TODO(data): environment.meanTemperatureK — no source consulted published it",
+    "TODO(data): environment.atmosphere — needs a citable source",
+    "TODO(data): physical.axialTiltDeg — needs a citable source",
+    "TODO(data): highlights — editorial text, needs review before release",
+    "TODO(data): orbit.orbitalPeriodDays — derivable from the elements, but no consulted page published it directly",
+    "TODO(data): environment.hasRings — needs a citable source, not assumed",
+    "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted"
+  ]
+}

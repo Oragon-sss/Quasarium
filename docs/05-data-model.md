@@ -50,7 +50,7 @@ interface CelestialBody {
     minTemperatureK: number | null;
     maxTemperatureK: number | null;
     atmosphere: string | null;            // краткое описание, не эссе
-    hasRings: boolean;
+    hasRings: boolean | null;             // null = источник не проверен, а не «колец нет»
   };
 
   satellites: {
@@ -68,14 +68,16 @@ interface CelestialBody {
   };
 
   provenance: FieldProvenance[];          // см. ниже — обязательно непустой
+  todo: string[];                         // задекларированные пробелы, см. раздел 2.1
 }
 
 interface FieldProvenance {
   field: string;                          // 'physical.radiusKm'
-  source: string;                         // 'NASA/JPL Horizons' | 'NASA Science' | ...
+  source: string;                         // 'NASA/JPL Solar System Dynamics — …'
   sourceUrl: string;
   retrievedAt: string;                    // ISO-дата
-  note?: string;
+  note?: string;                          // как получено, если это не прямая цитата
+  uncertainty?: number;                   // опубликованная погрешность, в той же единице
 }
 ```
 
@@ -88,6 +90,18 @@ interface FieldProvenance {
 3. Числа хранятся в СИ или общепринятых астрономических единицах, перечисленных в схеме. Пересчёт для отображения — задача UI, не данных.
 4. `knownCount` спутников всегда сопровождается датой: это меняющаяся величина.
 5. `presentation.visualScaleHint` — единственное поле, связанное с картинкой; оно не участвует ни в каких научных расчётах.
+
+### 2.1 Пробелы декларируются, а не замалчиваются
+
+Поле `todo: string[]` содержит строки вида:
+
+```text
+TODO(data): physical.massKg — NASA Science states mass only as a comparison to Earth, not as a figure
+```
+
+Разница принципиальная: `null` без пояснения выглядит как недоделка, `null` с записью в `todo` — как осознанное решение не выдумывать. Валидатор предупреждает, если ключевое поле пусто, а объяснения нет.
+
+Пример из текущего набора: масса Солнца оставлена `null`, потому что NASA Science публикует её только как сравнение «более 330 000 Земель». Сравнение — не измерение, и выводить из него число означало бы его придумать.
 
 ---
 
@@ -116,16 +130,16 @@ interface FieldProvenance {
    JPL Horizons / NASA Science
               │
               ▼
-   scripts/sync-ephemeris.ts        (запускается вручную/по расписанию, НЕ из браузера)
+   получение данных                 (вручную/по расписанию, НЕ из браузера)
               │
               ▼
    data/raw-snapshots/*.raw.json    сырой ответ + метаданные запроса
               │
               ▼
-   normalizer                       приведение единиц, переименование полей
+   src/data/ingestion/normalize.ts  приведение единиц, вывод провенанса
               │
               ▼
-   validator (zod + доменные проверки)
+   scripts/validate-data.ts         zod + доменные проверки
               │
               ▼
    src/data/bodies/*.json           нормализованный, версионированный, в git
@@ -163,7 +177,7 @@ Browser → JPL API на каждой загрузке страницы   ← Н
 
 ```text
 src/data/bodies/           текущий нормализованный набор (в git)
-data/raw-snapshots/        сырые ответы (в git только по решению; крупные — вне)
+data/raw-snapshots/        сырые ответы — версионируются в git
 docs/reports/opus/         отчёт по каждому обновлению набора данных
 ```
 

@@ -1,0 +1,158 @@
+{
+  "id": "mercury",
+  "kind": "planet",
+  "parentId": "sun",
+  "names": {
+    "ru": "Меркурий",
+    "en": "Mercury"
+  },
+  "physical": {
+    "radiusKm": 2439.4,
+    "equatorialRadiusKm": 2440.53,
+    "polarRadiusKm": null,
+    "massKg": 3.3010299999999994e+23,
+    "densityGCm3": 5.4289,
+    "surfaceGravityMs2": 3.7,
+    "rotationPeriodHours": 1407.5088,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 57909226.54152438,
+    "eccentricity": 0.20563593,
+    "inclinationDeg": 7.00497902,
+    "orbitalPeriodDays": null,
+    "longitudeOfAscendingNodeDeg": 48.33076593,
+    "argumentOfPeriapsisDeg": 29.127030349999984,
+    "meanAnomalyAtEpochDeg": 174.79252722,
+    "epoch": "J2000",
+    "referenceFrame": "mean ecliptic and equinox of J2000"
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": {
+    "knownCount": 0,
+    "knownCountAsOf": "2026-08-20",
+    "featured": []
+  },
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "mercury"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.1
+    },
+    {
+      "field": "physical.equatorialRadiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.04
+    },
+    {
+      "field": "physical.massKg",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as ×10^24 kg; converted to kg without rounding.",
+      "uncertainty": 21000000000000000000
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.0007
+    },
+    {
+      "field": "physical.surfaceGravityMs2",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as equatorial gravity."
+    },
+    {
+      "field": "physical.rotationPeriodHours",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published sidereal rotation period of 58.6462 days. A negative value means retrograde rotation."
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as 0.38709927 au; converted using 1 au = 149597870.7 km (IAU 2012)."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as 7.00497902° with respect to the mean ecliptic of J2000."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived: longitude of perihelion (77.45779628°) minus longitude of ascending node (48.33076593°), normalised to [0, 360)."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived: mean longitude (252.2503235°) minus longitude of perihelion (77.45779628°), normalised to [0, 360)."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "satellites.knownCount",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellites",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/",
+      "retrievedAt": "2026-08-20",
+      "note": "The page states that no planetary satellites are known around Mercury or Venus."
+    }
+  ],
+  "todo": [
+    "TODO(data): environment.meanTemperatureK — no source consulted published it",
+    "TODO(data): environment.atmosphere — needs a citable source",
+    "TODO(data): physical.axialTiltDeg — needs a citable source",
+    "TODO(data): highlights — editorial text, needs review before release",
+    "TODO(data): orbit.orbitalPeriodDays — derivable from the elements, but no consulted page published it directly",
+    "TODO(data): environment.hasRings — needs a citable source, not assumed"
+  ]
+}

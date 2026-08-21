@@ -2,7 +2,7 @@
 
 > **Это единственная страница, которую Product Director должен открывать, чтобы понять состояние проекта.**
 > Обновляется Opus в конце каждой фазы и при каждой приёмке работы Kimi.
-> Последнее обновление: **2026-08-20 23:20**
+> Последнее обновление: **2026-08-21 14:10**
 
 ---
 
@@ -10,13 +10,13 @@
 
 | | |
 |---|---|
-| **Текущая фаза** | 1 — Repository bootstrap · **завершена** ([отчёт](docs/reports/opus/phase-01-bootstrap-2026-08-20.md)) |
-| **Следующая фаза** | 3 — Scientific data foundation ([O-003](docs/tasks/opus/O-003-data-foundation.md)) |
-| **Что делает Opus** | готов брать O-003 — последнюю фазу, которую можно вести без Kimi |
+| **Текущая фаза** | 3 — Scientific data foundation · **завершена** ([отчёт](docs/reports/opus/phase-03-data-2026-08-21.md)) |
+| **Следующая фаза** | 4 — Engine · camera · scale ([O-004](docs/tasks/opus/O-004-engine-scale-camera.md)) — главный ранний рубеж |
+| **Что делает Opus** | готов брать O-004: движок на реальных данных |
 | **Что делает Kimi** | не подключён · K-001…K-004 готовы к выдаче |
 | **Что нужно от Product Director** | положить изображения референса в `assets/inbox/reference/` · дальше блокеров нет |
-| **Код приложения** | работает: `pnpm dev` открывает оболочку с живым Canvas |
-| **Последняя контрольная точка** | `cp/20260820-2252-before-reference-and-bootstrap` |
+| **Код приложения** | оболочка с живым Canvas + каталог из 26 тел с провенансом |
+| **Последняя контрольная точка** | `cp/20260820-2316-phase-01-bootstrap` |
 | **Бэкапы** | 6 архивов, целостность проверена, восстановление протестировано |
 
 ### Что уже можно запустить
@@ -33,9 +33,9 @@ pnpm dev
 |---|---|
 | `pnpm typecheck` | ✅ чисто, `strict` без исключений |
 | `pnpm lint` | ✅ чисто |
-| `pnpm test` | ✅ 14 тестов (11 unit + 3 integration) |
+| `pnpm test` | ✅ 54 теста (51 unit + 3 integration) |
 | `pnpm test:e2e` | ✅ 2 теста в реальном Chromium |
-| `pnpm build` | ✅ 1.6 с, ~267 КБ gzip при бюджете 4 МБ |
+| `pnpm build` | ✅ 2.1 с, ~267 КБ gzip при бюджете 4 МБ |
 | `pnpm check:assets` · `pnpm check:data` | ✅ и **доказано**, что падают на нарушениях |
 
 ---
@@ -65,8 +65,8 @@ pnpm dev
 | 0 | Documentation & Foundation | Opus | ✅ **DONE** · `cp/20260820-2020-phase-00-complete` |
 | 1 | Repository bootstrap | Opus | ✅ **DONE** · [отчёт](docs/reports/opus/phase-01-bootstrap-2026-08-20.md) |
 | 2 | Visual discovery | Kimi | ⬜ READY — ждёт подключения Kimi |
-| 3 | Scientific data foundation | Opus | 🔵 **следующая** |
-| 4 | Engine · camera · scale | Opus | ⬜ ожидает фазу 3 |
+| 3 | Scientific data foundation | Opus | ✅ **DONE** · [отчёт](docs/reports/opus/phase-03-data-2026-08-21.md) |
+| 4 | Engine · camera · scale | Opus | 🔵 **следующая** — главный ранний рубеж |
 | 5 | AssetManager · LOD | Opus | ⬜ |
 | 6 | Solar System scene | Kimi | ⬜ |
 | 7 | Planet System scenes | Kimi + Opus | ⬜ |
@@ -99,8 +99,8 @@ pnpm dev
 |---|---|---|
 | [O-001](docs/tasks/opus/O-001-documentation-foundation.md) | Документация и правила | `DONE` |
 | [O-002](docs/tasks/opus/O-002-repository-bootstrap.md) | Bootstrap репозитория | `DONE` |
-| [O-003](docs/tasks/opus/O-003-data-foundation.md) | Схема и научные данные | `READY` — следующая |
-| [O-004](docs/tasks/opus/O-004-engine-scale-camera.md) | Движок: масштабы и камера | `BLOCKED` |
+| [O-003](docs/tasks/opus/O-003-data-foundation.md) | Схема и научные данные | `DONE` |
+| [O-004](docs/tasks/opus/O-004-engine-scale-camera.md) | Движок: масштабы и камера | `READY` — следующая |
 
 ---
 
@@ -119,8 +119,8 @@ pnpm dev
 | Уровень | Состояние | Проверено |
 |---|---|---|
 | L1 · git | ветка `main`, история непрерывна | 2026-08-20 |
-| L2 · теги и журнал | 6 контрольных точек | 2026-08-20 |
-| L3 · ZIP-архивы | 6 архивов, SHA-256 сходятся | 2026-08-20 |
+| L2 · теги и журнал | 7 контрольных точек | 2026-08-21 |
+| L3 · ZIP-архивы | 7 архивов, SHA-256 сходятся | 2026-08-21 |
 | Восстановление | пройдено: история читается, статус чист | 2026-08-20 |
 | **Принятый риск** | всё на одном диске `D:`, remote не будет (Q1). Защищает от ошибок, не от отказа диска | — |
 

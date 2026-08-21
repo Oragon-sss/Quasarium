@@ -1,0 +1,68 @@
+{
+  "id": "sun",
+  "kind": "star",
+  "parentId": null,
+  "names": {
+    "ru": "Солнце",
+    "en": "Sun"
+  },
+  "physical": {
+    "radiusKm": 700000,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": 600,
+    "axialTiltDeg": null
+  },
+  "orbit": null,
+  "environment": {
+    "meanTemperatureK": 5773.15,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": false
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "sun",
+    "accentColor": "#ff7a18"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA Science — Sun Facts",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "retrievedAt": "2026-08-20",
+      "note": "NASA Science publishes this as an approximate, rounded figure; recorded as printed."
+    },
+    {
+      "field": "physical.rotationPeriodHours",
+      "source": "NASA Science — Sun Facts",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the stated equatorial rotation of about 25 Earth days. NASA Science publishes this as an approximate, rounded figure; recorded as printed."
+    },
+    {
+      "field": "environment.meanTemperatureK",
+      "source": "NASA Science — Sun Facts",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the stated photosphere temperature of about 5500 °C. NASA Science publishes this as an approximate, rounded figure; recorded as printed."
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA Science — Sun Facts",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "retrievedAt": "2026-08-20",
+      "note": "A star has no ring system."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.massKg — NASA Science states mass only as a comparison to Earth, not as a figure",
+    "TODO(data): physical.densityGCm3, surfaceGravityMs2 — not stated on the page consulted",
+    "TODO(data): highlights — editorial text, needs review before release"
+  ]
+}

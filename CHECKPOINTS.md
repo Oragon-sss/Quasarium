@@ -103,3 +103,15 @@ All Quasarium storage moved inside the project folder: backups/ and restores/, b
 | Archive | quasarium_full_20260820-225202_before-reference-and-bootstrap.zip |
 
 Snapshot before recording the visual reference and starting the application bootstrap.
+
+## cp/20260820-2316-phase-01-bootstrap
+
+| | |
+|---|---|
+| Date | 2026-08-20 23:16 |
+| Branch | main |
+| Commit | 3d43630 |
+| Committed now | yes |
+| Archive | quasarium_full_20260820-231615_phase-01-bootstrap.zip |
+
+Phase 1 complete: working application skeleton, all checks green, visual reference recorded as docs/16.
