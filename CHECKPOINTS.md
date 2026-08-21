@@ -127,3 +127,15 @@ Phase 1 complete: working application skeleton, all checks green, visual referen
 | Archive | quasarium_full_20260821-140007_phase-03-data.zip |
 
 Phase 3 complete: 26-body catalogue sourced from JPL SSD and NASA Science, Kepler solver, full validator, 54 tests green.
+
+## cp/20260821-1427-phase-04-engine
+
+| | |
+|---|---|
+| Date | 2026-08-21 14:27 |
+| Branch | main |
+| Commit | eea2269 |
+| Committed now | yes |
+| Archive | quasarium_full_20260821-142712_phase-04-engine.zip |
+
+Phase 4 complete: three scale levels work end to end in a real browser on JPL orbits. 147 tests. Four defects found by tests, all fixed.
