@@ -54,6 +54,9 @@ jobs:
       - name: Data validation
         run: pnpm check:data
 
+      - name: Encoding check
+        run: pnpm check:encoding
+
       - name: Upload Playwright report
         if: failure()
         uses: actions/upload-artifact@v4

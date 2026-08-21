@@ -24,7 +24,8 @@
     "test:visual": "playwright test --grep @visual",
     "check:assets": "tsx scripts/check-asset-licenses.ts",
     "check:data": "tsx scripts/validate-data.ts",
-    "verify": "pnpm typecheck && pnpm lint && pnpm test && pnpm build && pnpm check:assets && pnpm check:data"
+    "verify": "pnpm typecheck && pnpm lint && pnpm test && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:encoding",
+    "check:encoding": "tsx scripts/check-encoding.ts"
   },
   "dependencies": {
     "@react-three/drei": "9.122.0",
