@@ -79,7 +79,7 @@
       "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
       "retrievedAt": "2026-08-20",
-      "note": "Measured with respect to the laplace plane."
+      "note": "Measured with respect to the Laplace plane."
     },
     {
       "field": "orbit.orbitalPeriodDays",

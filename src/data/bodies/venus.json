@@ -20,7 +20,7 @@
     "semiMajorAxisKm": 108209474.53737916,
     "eccentricity": 0.00677672,
     "inclinationDeg": 3.39467605,
-    "orbitalPeriodDays": null,
+    "orbitalPeriodDays": 224.7008011658608,
     "longitudeOfAscendingNodeDeg": 76.67984255,
     "argumentOfPeriapsisDeg": 54.92262462999997,
     "meanAnomalyAtEpochDeg": 50.37663232,
@@ -128,6 +128,13 @@
       "note": "Derived: mean longitude (181.9790995°) minus longitude of perihelion (131.60246718°), normalised to [0, 360)."
     },
     {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published mean longitude rate of 58517.81538729°/century: one revolution is 360°, so the period is 360 × 36525 ÷ rate days."
+    },
+    {
       "field": "orbit.epoch",
       "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
       "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
@@ -152,7 +159,6 @@
     "TODO(data): environment.atmosphere — needs a citable source",
     "TODO(data): physical.axialTiltDeg — needs a citable source",
     "TODO(data): highlights — editorial text, needs review before release",
-    "TODO(data): orbit.orbitalPeriodDays — derivable from the elements, but no consulted page published it directly",
     "TODO(data): environment.hasRings — needs a citable source, not assumed"
   ]
 }

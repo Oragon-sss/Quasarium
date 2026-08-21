@@ -64,9 +64,6 @@
 
 .app-scene-status,
 .app-scene-controls {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
   display: flex;
   gap: var(--space-2);
   align-items: center;
@@ -80,11 +77,22 @@
 }
 
 .app-scene-status {
+  position: absolute;
   top: var(--space-4);
+  left: 50%;
+  transform: translateX(-50%);
 }
 
-.app-scene-controls {
-  bottom: var(--space-6);
+.app-scene-footer {
+  position: absolute;
+  left: 50%;
+  bottom: var(--space-4);
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  z-index: var(--z-labels);
 }
 
 .app-scene-controls button {
@@ -110,4 +118,160 @@
   .app-inspector {
     display: none;
   }
+}
+
+/* --- breadcrumbs ---------------------------------------------------------- */
+
+.app-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+}
+
+.app-crumb {
+  padding: var(--space-1) var(--space-2);
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.app-crumb:hover,
+.app-crumb[aria-current='page'] {
+  color: var(--solar-gold);
+}
+
+.app-crumb-sep {
+  color: var(--text-secondary);
+  opacity: 0.5;
+}
+
+/* --- object lists --------------------------------------------------------- */
+
+.app-sidebar-title {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.app-object-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.app-object {
+  width: 100%;
+  min-height: 36px;
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  transition:
+    background var(--duration-fast) var(--ease-standard),
+    border-color var(--duration-fast) var(--ease-standard);
+}
+
+.app-object:hover {
+  background: rgb(255 122 24 / 10%);
+  border-color: var(--panel-border);
+}
+
+.app-object[aria-current='true'] {
+  background: rgb(255 122 24 / 16%);
+  border-color: var(--solar-orange);
+  color: var(--solar-gold);
+}
+
+/* --- inspector ------------------------------------------------------------ */
+
+.app-card-title {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.app-card-subtitle {
+  margin: 0 0 var(--space-4);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.app-card-section {
+  margin: var(--space-6) 0 var(--space-2);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.app-facts {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.app-fact {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--panel-border);
+  font-size: var(--text-sm);
+}
+
+.app-fact dt {
+  color: var(--text-secondary);
+}
+
+.app-fact dd {
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.app-sources {
+  margin: 0;
+  padding-left: var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.app-card-note {
+  margin-top: var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+/* --- honesty notice ------------------------------------------------------- */
+
+.app-scene-honesty {
+  max-width: 64ch;
+  margin: 0;
+  padding: var(--space-1) var(--space-4);
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  z-index: var(--z-labels);
+  /* A notice must never intercept a click meant for the controls behind it.
+     Without this the scale warning silently swallowed presses on "Назад". */
+  pointer-events: none;
+}
+
+.app-scene-controls button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.app-scene-status {
+  margin: 0;
 }

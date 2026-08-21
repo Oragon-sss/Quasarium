@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Статус** | `BLOCKED` |
+| **Статус** | `DONE` — отчёт: [phase-04-engine](../../reports/opus/phase-04-engine-2026-08-21.md) |
 | **Исполнитель** | Claude Opus 5 |
 | **Ревьюер** | Product Director (приёмка фазы) |
 | **Зависит от** | O-002, O-003 |

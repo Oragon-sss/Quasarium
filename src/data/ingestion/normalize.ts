@@ -188,6 +188,11 @@ function buildPlanet(id: (typeof PLANET_ORDER)[number]): CelestialBody {
   const meanAnomalyDeg = (((elem['lDeg'] as number) - (elem['longPeriDeg'] as number)) % 360 + 360) % 360;
   // Argument of periapsis = longitude of perihelion - longitude of ascending node.
   const argPeriDeg = (((elem['longPeriDeg'] as number) - (elem['longNodeDeg'] as number)) % 360 + 360) % 360;
+  // The mean longitude rate is published in degrees per Julian century, which
+  // is the orbital period stated a different way: one revolution is 360°.
+  const JULIAN_CENTURY_DAYS = 36525;
+  const orbitalPeriodDays = (360 * JULIAN_CENTURY_DAYS) / (elem['lRate'] as number);
+
   // The published inclination for Earth is a tiny negative number; the schema
   // stores inclination in [0, 180], so take the magnitude and say so.
   const inclinationDeg = Math.abs(elem['iDeg'] as number);
@@ -219,7 +224,7 @@ function buildPlanet(id: (typeof PLANET_ORDER)[number]): CelestialBody {
       semiMajorAxisKm,
       eccentricity: elem['e'] as number,
       inclinationDeg,
-      orbitalPeriodDays: null,
+      orbitalPeriodDays,
       longitudeOfAscendingNodeDeg: elem['longNodeDeg'] as number,
       argumentOfPeriapsisDeg: argPeriDeg,
       meanAnomalyAtEpochDeg: meanAnomalyDeg,
@@ -277,6 +282,9 @@ function buildPlanet(id: (typeof PLANET_ORDER)[number]): CelestialBody {
       provenance('orbit.meanAnomalyAtEpochDeg', 'planetElements', {
         note: `Derived: mean longitude (${elem['lDeg']}°) minus longitude of perihelion (${elem['longPeriDeg']}°), normalised to [0, 360).${earthNote}`,
       }),
+      provenance('orbit.orbitalPeriodDays', 'planetElements', {
+        note: `Derived from the published mean longitude rate of ${elem['lRate']}°/century: one revolution is 360°, so the period is 360 × 36525 ÷ rate days.${earthNote}`,
+      }),
       provenance('orbit.epoch', 'planetElements'),
       provenance('orbit.referenceFrame', 'planetElements'),
       ...(knownCount === undefined
@@ -289,7 +297,6 @@ function buildPlanet(id: (typeof PLANET_ORDER)[number]): CelestialBody {
     ],
     todo: [
       ...COMMON_TODO,
-      'TODO(data): orbit.orbitalPeriodDays — derivable from the elements, but no consulted page published it directly',
       'TODO(data): environment.hasRings — needs a citable source, not assumed',
       ...(knownCount === undefined
         ? ['TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted']

@@ -1,73 +1,255 @@
-import { useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { ErrorBoundary } from '@app/providers/ErrorBoundary';
 import { WebGLFallback } from '@app/providers/WebGLFallback';
+import { SceneRoot } from '@app/scene/SceneRoot';
+import { useRouteSync } from '@app/routes/useRouteSync';
+import { useKeyboardNavigation } from '@app/useKeyboardNavigation';
+import { usePrefersReducedMotion } from '@app/usePrefersReducedMotion';
 import { isWebGLAvailable } from '@core/performance/webglSupport';
-import { enter, INITIAL_SCALE_STATE, zoomOut, type ScaleState } from '@core/scale/scaleLevel';
+import { engine, useEngineStore } from '@core/engine/engineStore';
+import { objectRegistry } from '@core/engine/ObjectRegistry';
+import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import type { Insets } from '@core/camera/framing';
 import './App.css';
 
 /**
  * Application shell.
  *
- * Bootstrap stage (O-002): the three-panel layout and a live Canvas exist, the
- * scale vocabulary is wired to real state, and the WebGL fallback path works.
- * Everything visual is a placeholder owned by Kimi from phase 6 onward.
+ * The panels here are placeholders that Kimi replaces from phase 9 onward, but
+ * the navigation they drive is real: every control goes through the engine
+ * facade, never at the camera directly.
  */
+
+/**
+ * Screen area the panels occupy, in CSS pixels.
+ *
+ * PROVISIONAL — replaced by the measured values K-004 delivers. The camera
+ * already accounts for them, so a selected body never ends up underneath the
+ * inspector; only the numbers are still guesses.
+ */
+const DESKTOP_INSETS: Insets = { top: 64, right: 360, bottom: 0, left: 280 };
+const MOBILE_INSETS: Insets = { top: 56, right: 0, bottom: 240, left: 0 };
+const MOBILE_BREAKPOINT = 768;
+
 export function App() {
-  const [scale, setScale] = useState<ScaleState>(INITIAL_SCALE_STATE);
-  const webglAvailable = isWebGLAvailable();
+  const level = useEngineStore((state) => state.scale.level);
+  const path = useEngineStore((state) => state.scale.path);
+  const focusedId = useEngineStore((state) => state.focusedId);
+  const hoveredId = useEngineStore((state) => state.hoveredId);
+
+  const reducedMotion = usePrefersReducedMotion();
+  const webglAvailable = useRef(isWebGLAvailable()).current;
+
+  useRouteSync();
+  useKeyboardNavigation();
+
+  // Tell the engine how much room it actually has. Without this the camera
+  // frames against the whole window and puts objects under the panels.
+  useEffect(() => {
+    const report = () => {
+      const viewport = { width: window.innerWidth, height: window.innerHeight };
+      const insets = viewport.width < MOBILE_BREAKPOINT ? MOBILE_INSETS : DESKTOP_INSETS;
+      useEngineStore.getState().setViewport(viewport, insets);
+    };
+
+    report();
+    window.addEventListener('resize', report);
+    return () => window.removeEventListener('resize', report);
+  }, []);
+
+  const focused = focusedId ? objectRegistry.get(focusedId)?.body : undefined;
+  const distortion = coordinateMapper.getDistortion(level);
+  const planets = objectRegistry.planets;
+  const moons = focusedId && level !== 'SOLAR_SYSTEM' ? objectRegistry.featuredMoons(path[0] ?? focusedId) : [];
 
   return (
     <div className="app-shell">
       <header className="app-topbar">
         <span className="app-logo">QUASARIUM</span>
-        <span className="app-tagline">интерактивный атлас Солнечной системы</span>
+        <nav className="app-breadcrumbs" aria-label="Путь">
+          <button type="button" onClick={() => void engine.resetView()} className="app-crumb">
+            Солнечная система
+          </button>
+          {path.map((id, index) => (
+            <span key={id}>
+              <span className="app-crumb-sep" aria-hidden="true">
+                ›
+              </span>
+              <button
+                type="button"
+                className="app-crumb"
+                aria-current={index === path.length - 1 ? 'page' : undefined}
+                onClick={() => {
+                  void (index === 0 ? engine.enterPlanetSystem(id) : engine.enterBodyDetail(id));
+                }}
+              >
+                {objectRegistry.get(id)?.body.names.ru ?? id}
+              </button>
+            </span>
+          ))}
+        </nav>
       </header>
 
       <div className="app-body">
         <nav className="app-sidebar" aria-label="Навигация по объектам">
-          <p className="app-placeholder">Навигация появится в фазе 9</p>
+          <h2 className="app-sidebar-title">Планеты</h2>
+          <ul className="app-object-list">
+            {planets.map((planet) => (
+              <li key={planet.id}>
+                <button
+                  type="button"
+                  className="app-object"
+                  aria-current={path[0] === planet.id ? 'true' : undefined}
+                  onMouseEnter={() => useEngineStore.getState().setHovered(planet.id)}
+                  onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                  onClick={() => void engine.enterPlanetSystem(planet.id)}
+                >
+                  {planet.names.ru}
+                </button>
+              </li>
+            ))}
+          </ul>
+
+          {moons.length > 0 && (
+            <>
+              {/* "Major moons", never "moons": the catalogue is deliberately partial. */}
+              <h2 className="app-sidebar-title">Основные спутники</h2>
+              <ul className="app-object-list">
+                {moons.map((moon) => (
+                  <li key={moon.id}>
+                    <button
+                      type="button"
+                      className="app-object"
+                      aria-current={focusedId === moon.id ? 'true' : undefined}
+                      onMouseEnter={() => useEngineStore.getState().setHovered(moon.id)}
+                      onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                      onClick={() => void engine.enterBodyDetail(moon.id)}
+                    >
+                      {moon.names.ru}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </nav>
 
         <main className="app-scene">
           <ErrorBoundary fallback={<WebGLFallback reason="scene-error" />}>
             {webglAvailable ? (
               <Canvas
-                camera={{ fov: 45, position: [0, 2, 6] }}
+                camera={{ fov: 45, near: 0.01, far: 4000, position: [0, 40, 110] }}
                 dpr={[1, 1.5]}
                 gl={{ antialias: true, powerPreference: 'high-performance' }}
               >
-                <ambientLight intensity={0.15} />
-                <pointLight position={[6, 3, 4]} intensity={40} color="#ff7a18" />
-                <mesh>
-                  <sphereGeometry args={[1, 48, 48]} />
-                  <meshStandardMaterial color="#6b35ff" roughness={0.7} />
-                </mesh>
+                <SceneRoot reducedMotion={reducedMotion} />
               </Canvas>
             ) : (
               <WebGLFallback reason="no-webgl" />
             )}
           </ErrorBoundary>
 
-          <div className="app-scene-status" role="status">
-            Уровень: <strong>{scale.level}</strong>
-            {scale.path.length > 0 && <> · путь: {scale.path.join(' / ')}</>}
-          </div>
+          <p className="app-scene-status" role="status">
+            {LEVEL_LABELS[level]}
+            {hoveredId && <> · наведено: {objectRegistry.get(hoveredId)?.body.names.ru}</>}
+          </p>
 
-          <div className="app-scene-controls">
-            <button type="button" onClick={() => setScale((state) => enter(state, 'placeholder'))}>
-              Войти глубже
-            </button>
-            <button type="button" onClick={() => setScale((state) => zoomOut(state))}>
-              Назад
-            </button>
+          <div className="app-scene-footer">
+            <div className="app-scene-controls">
+              <button type="button" onClick={() => void engine.zoomOut()} disabled={path.length === 0}>
+                Назад
+              </button>
+              <button type="button" onClick={() => void engine.resetView()} disabled={path.length === 0}>
+                Ко всей системе
+              </button>
+            </div>
+
+            {/* The interface is required to admit when the view is not to scale. */}
+            {distortion.isDistorted && <p className="app-scene-honesty">{distortion.description}</p>}
           </div>
         </main>
 
         <aside className="app-inspector" aria-label="Карточка объекта">
-          <p className="app-placeholder">Инспектор появится в фазе 8</p>
+          {focused ? <BodyCard id={focused.id} /> : <p className="app-placeholder">Выберите объект в сцене.</p>}
         </aside>
       </div>
     </div>
   );
+}
+
+const LEVEL_LABELS: Record<string, string> = {
+  SOLAR_SYSTEM: 'Солнечная система',
+  PLANET_SYSTEM: 'Система планеты',
+  BODY_DETAIL: 'Изучение тела',
+};
+
+/**
+ * Placeholder inspector.
+ *
+ * Deliberately shows only fields the catalogue actually has a source for — a
+ * gap in the data shows up as a missing row, not as an invented number.
+ */
+function BodyCard({ id }: { id: string }) {
+  const body = objectRegistry.require(id).body;
+
+  const rows: Array<[string, string]> = [];
+  if (body.physical.radiusKm !== null) rows.push(['Радиус', `${format(body.physical.radiusKm)} км`]);
+  if (body.physical.massKg !== null) rows.push(['Масса', `${body.physical.massKg.toExponential(3)} кг`]);
+  if (body.physical.densityGCm3 !== null) rows.push(['Плотность', `${body.physical.densityGCm3} г/см³`]);
+  if (body.physical.surfaceGravityMs2 !== null) {
+    rows.push(['Гравитация', `${body.physical.surfaceGravityMs2} м/с²`]);
+  }
+  if (body.orbit?.semiMajorAxisKm != null) {
+    rows.push(['Большая полуось', `${format(body.orbit.semiMajorAxisKm)} км`]);
+  }
+  if (body.orbit?.orbitalPeriodDays != null) {
+    rows.push(['Период обращения', `${formatDays(body.orbit.orbitalPeriodDays)} сут`]);
+  }
+  if (body.orbit?.eccentricity != null) rows.push(['Эксцентриситет', String(body.orbit.eccentricity)]);
+
+  const sources = [...new Set(body.provenance.map((entry) => entry.source))];
+
+  return (
+    <article>
+      <h2 className="app-card-title">{body.names.ru}</h2>
+      <p className="app-card-subtitle">{body.names.en}</p>
+
+      <dl className="app-facts">
+        {rows.map(([label, value]) => (
+          <div key={label} className="app-fact">
+            <dt>{label}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <h3 className="app-card-section">Источники</h3>
+      <ul className="app-sources">
+        {sources.map((source) => (
+          <li key={source}>{source}</li>
+        ))}
+      </ul>
+
+      {body.todo.length > 0 && (
+        <p className="app-card-note">
+          Часть характеристик пока не заполнена: для них не найдено проверенного источника.
+        </p>
+      )}
+    </article>
+  );
+}
+
+function format(value: number): string {
+  return new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 0 }).format(value);
+}
+
+/**
+ * Periods span from a third of a day (Phobos) to 165 years (Neptune), so a
+ * fixed number of decimals is wrong at one end or the other. Showing a derived
+ * value to thirteen digits would also imply a precision the source never had.
+ */
+function formatDays(days: number): string {
+  const digits = days < 10 ? 3 : days < 1000 ? 2 : 0;
+  return new Intl.NumberFormat('ru-RU', { maximumFractionDigits: digits }).format(days);
 }

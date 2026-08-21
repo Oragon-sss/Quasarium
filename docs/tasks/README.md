@@ -67,4 +67,6 @@ O-XXX    задание для Opus 5
 | [O-001](opus/O-001-documentation-foundation.md) | Документация и правила проекта | `DONE` | — |
 | [O-002](opus/O-002-repository-bootstrap.md) | Bootstrap репозитория и CI | `DONE` | — |
 | [O-003](opus/O-003-data-foundation.md) | Схема и набор научных данных | `DONE` | O-002 ✅ |
-| [O-004](opus/O-004-engine-scale-camera.md) | Движок: масштабы и камера | `READY` — следующая | O-002 ✅, O-003 ✅ |
+| [O-004](opus/O-004-engine-scale-camera.md) | Движок: масштабы и камера | `DONE` | O-002 ✅, O-003 ✅ |
+
+**Дальше без Kimi двигаться нельзя:** фаза 5 требует настоящих ассетов, фазы 6–10 целиком его.

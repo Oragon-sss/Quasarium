@@ -2,7 +2,7 @@
 
 > **Это единственная страница, которую Product Director должен открывать, чтобы понять состояние проекта.**
 > Обновляется Opus в конце каждой фазы и при каждой приёмке работы Kimi.
-> Последнее обновление: **2026-08-21 14:10**
+> Последнее обновление: **2026-08-21 14:30**
 
 ---
 
@@ -10,12 +10,12 @@
 
 | | |
 |---|---|
-| **Текущая фаза** | 3 — Scientific data foundation · **завершена** ([отчёт](docs/reports/opus/phase-03-data-2026-08-21.md)) |
-| **Следующая фаза** | 4 — Engine · camera · scale ([O-004](docs/tasks/opus/O-004-engine-scale-camera.md)) — главный ранний рубеж |
-| **Что делает Opus** | готов брать O-004: движок на реальных данных |
+| **Текущая фаза** | 4 — Engine · camera · scale · **завершена** ([отчёт](docs/reports/opus/phase-04-engine-2026-08-21.md)) |
+| **Следующая фаза** | 2 — Visual discovery (**Kimi**). Без него дальше двигаться нельзя |
+| **Что делает Opus** | работа без Kimi исчерпана · ждёт первой сдачи на ревью |
 | **Что делает Kimi** | не подключён · K-001…K-004 готовы к выдаче |
-| **Что нужно от Product Director** | положить изображения референса в `assets/inbox/reference/` · дальше блокеров нет |
-| **Код приложения** | оболочка с живым Canvas + каталог из 26 тел с провенансом |
+| **Что нужно от Product Director** | **выдать Kimi онбординг и K-001** · положить изображения референса в `assets/inbox/reference/` |
+| **Код приложения** | три масштаба работают end-to-end на реальных орбитах |
 | **Последняя контрольная точка** | `cp/20260820-2316-phase-01-bootstrap` |
 | **Бэкапы** | 6 архивов, целостность проверена, восстановление протестировано |
 
@@ -33,9 +33,9 @@ pnpm dev
 |---|---|
 | `pnpm typecheck` | ✅ чисто, `strict` без исключений |
 | `pnpm lint` | ✅ чисто |
-| `pnpm test` | ✅ 54 теста (51 unit + 3 integration) |
-| `pnpm test:e2e` | ✅ 2 теста в реальном Chromium |
-| `pnpm build` | ✅ 2.1 с, ~267 КБ gzip при бюджете 4 МБ |
+| `pnpm test` | ✅ 135 тестов (111 unit + 24 integration) |
+| `pnpm test:e2e` | ✅ 12 в Chromium (+4 пропущено: мобильная навигация — фаза 9) |
+| `pnpm build` | ✅ 1.7 с, ~275 КБ gzip при бюджете 4 МБ |
 | `pnpm check:assets` · `pnpm check:data` | ✅ и **доказано**, что падают на нарушениях |
 
 ---
@@ -64,10 +64,10 @@ pnpm dev
 |---:|---|---|---|
 | 0 | Documentation & Foundation | Opus | ✅ **DONE** · `cp/20260820-2020-phase-00-complete` |
 | 1 | Repository bootstrap | Opus | ✅ **DONE** · [отчёт](docs/reports/opus/phase-01-bootstrap-2026-08-20.md) |
-| 2 | Visual discovery | Kimi | ⬜ READY — ждёт подключения Kimi |
+| 2 | Visual discovery | Kimi | 🔵 **следующая** — ждёт подключения Kimi |
 | 3 | Scientific data foundation | Opus | ✅ **DONE** · [отчёт](docs/reports/opus/phase-03-data-2026-08-21.md) |
-| 4 | Engine · camera · scale | Opus | 🔵 **следующая** — главный ранний рубеж |
-| 5 | AssetManager · LOD | Opus | ⬜ |
+| 4 | Engine · camera · scale | Opus | ✅ **DONE** · [отчёт](docs/reports/opus/phase-04-engine-2026-08-21.md) |
+| 5 | AssetManager · LOD | Opus | ⬜ нужны настоящие ассеты |
 | 6 | Solar System scene | Kimi | ⬜ |
 | 7 | Planet System scenes | Kimi + Opus | ⬜ |
 | 8 | Body Detail · Inspector | Kimi + Opus | ⬜ |
@@ -100,7 +100,7 @@ pnpm dev
 | [O-001](docs/tasks/opus/O-001-documentation-foundation.md) | Документация и правила | `DONE` |
 | [O-002](docs/tasks/opus/O-002-repository-bootstrap.md) | Bootstrap репозитория | `DONE` |
 | [O-003](docs/tasks/opus/O-003-data-foundation.md) | Схема и научные данные | `DONE` |
-| [O-004](docs/tasks/opus/O-004-engine-scale-camera.md) | Движок: масштабы и камера | `READY` — следующая |
+| [O-004](docs/tasks/opus/O-004-engine-scale-camera.md) | Движок: масштабы и камера | `DONE` |
 
 ---
 

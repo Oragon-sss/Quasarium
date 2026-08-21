@@ -115,3 +115,15 @@ Snapshot before recording the visual reference and starting the application boot
 | Archive | quasarium_full_20260820-231615_phase-01-bootstrap.zip |
 
 Phase 1 complete: working application skeleton, all checks green, visual reference recorded as docs/16.
+
+## cp/20260821-1359-phase-03-data
+
+| | |
+|---|---|
+| Date | 2026-08-21 14:00 |
+| Branch | main |
+| Commit | 4d6a76d |
+| Committed now | yes |
+| Archive | quasarium_full_20260821-140007_phase-03-data.zip |
+
+Phase 3 complete: 26-body catalogue sourced from JPL SSD and NASA Science, Kepler solver, full validator, 54 tests green.
