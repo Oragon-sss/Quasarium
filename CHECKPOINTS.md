@@ -151,3 +151,28 @@ Phase 4 complete: three scale levels work end to end in a real browser on JPL or
 | Archive | quasarium_full_20260821-155237_fix-status-encoding.zip |
 
 Restore STATUS.md from git after a PowerShell round-trip mangled it; add check:encoding guard to verify and CI.
+
+## cp/20260913-2126-codex-takeover-baseline
+
+| | |
+|---|---|
+| Date | 2026-09-13 21:26 |
+| Branch | main |
+| Commit | dfe6727 |
+| Committed now | no, tagged existing HEAD |
+| Archive | quasarium_full_20260913-212609_codex-takeover-baseline.zip |
+
+Clean baseline before Codex continues Quasarium
+
+### Проверка восстановления — 2026-09-13
+
+| Шаг | Результат |
+|---|---|
+| `verify-backups.ps1` | 11 архивов проверены, SHA-256 и состав сходятся |
+| `restore.ps1 -Backup latest` | последний архив восстановлен в отдельную папку |
+| `git log` / `git status` | история читается, восстановленная копия чистая |
+| установка зависимостей | успешно, все пакеты получены из локального кеша |
+| production-сборка | успешно |
+| тесты | 135 из 135 прошли |
+
+Рабочая папка не перезаписывалась. Следующая регламентная проверка — перед фазой 6 или до 2026-09-27.

@@ -20,11 +20,13 @@ SOLAR_SYSTEM  →  PLANET_SYSTEM  →  BODY_DETAIL
 
 | Параметр | Значение |
 |---|---|
-| Стадия | `PHASE 0 — Documentation & Foundation` завершена |
-| Код приложения | ещё не создан (ожидает approve Product Director) |
-| Документация | зафиксирована, см. [docs/INDEX.md](docs/INDEX.md) |
+| Стадия | фазы 0, 1, 3 и 4 завершены; следующая — визуальное направление |
+| Код приложения | три масштаба работают end-to-end на научных данных |
+| Документация | принята Codex и сверена с реализацией, см. [docs/INDEX.md](docs/INDEX.md) |
 | Версионирование | git, локальный репозиторий |
 | Бэкапы | `scripts/backup.ps1` → `backups/` внутри проекта |
+
+С 2026-09-13 дальнейшую разработку ведёт **Codex**. Историческое разделение задач между Opus и Kimi сохраняется в документации как полезная граница между движком и визуальным слоем, но больше не является зависимостью от подключения отдельного исполнителя.
 
 ---
 
@@ -33,8 +35,8 @@ SOLAR_SYSTEM  →  PLANET_SYSTEM  →  BODY_DETAIL
 | Участник | Роль | Последнее слово |
 |---|---|---|
 | **Product / Art Director** (человек) | владелец продукта и арт-направления | продукт, scope, визуал, релиз |
-| **Claude Opus 5** | Tech Lead / Architect / Reviewer | архитектура, данные, engine, performance, тесты, CI |
-| **Kimi K3** | Visual / UI / 3D Presentation Engineer | визуальная реализация внутри утверждённой концепции |
+| **Codex** | текущий владелец реализации | архитектура, данные, engine, визуал, UI, проверки и публикация |
+| **Opus / Kimi** | авторы исходной архитектуры и визуального рабочего процесса | исторические решения и спецификации |
 
 Подробные границы ответственности: [docs/09-roles-workflow.md](docs/09-roles-workflow.md).
 
@@ -42,9 +44,9 @@ SOLAR_SYSTEM  →  PLANET_SYSTEM  →  BODY_DETAIL
 
 ## С чего начать
 
-1. **Product Director** — прочитать [docs/01-master-brief.md](docs/01-master-brief.md), затем [docs/14-open-questions.md](docs/14-open-questions.md) (там 9 вопросов, по каждому уже выбрано рабочее допущение, чтобы работа не стояла).
-2. **Kimi K3** — получить [docs/tasks/kimi/KIMI-ONBOARDING.md](docs/tasks/kimi/KIMI-ONBOARDING.md) и задание `K-001`.
-3. **Opus 5** — [CLAUDE.md](CLAUDE.md) загружается автоматически; рабочая очередь в [docs/tasks/opus/](docs/tasks/opus/).
+1. Текущее состояние — [STATUS.md](STATUS.md).
+2. Конституция продукта — [docs/01-master-brief.md](docs/01-master-brief.md).
+3. Следующий рабочий блок — визуальный фундамент по спецификациям [K-001…K-004](docs/tasks/kimi/), выполняемый Codex.
 
 ---
 
