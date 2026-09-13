@@ -176,3 +176,15 @@ Clean baseline before Codex continues Quasarium
 | тесты | 135 из 135 прошли |
 
 Рабочая папка не перезаписывалась. Следующая регламентная проверка — перед фазой 6 или до 2026-09-27.
+
+## cp/20260913-2128-codex-takeover-stage-0
+
+| | |
+|---|---|
+| Date | 2026-09-13 21:28 |
+| Branch | main |
+| Commit | b1b1f98 |
+| Committed now | yes |
+| Archive | quasarium_full_20260913-212821_codex-takeover-stage-0.zip |
+
+Codex takeover completed: restore drill passed and project status refreshed
