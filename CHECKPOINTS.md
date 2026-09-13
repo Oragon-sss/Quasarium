@@ -139,3 +139,15 @@ Phase 3 complete: 26-body catalogue sourced from JPL SSD and NASA Science, Keple
 | Archive | quasarium_full_20260821-142712_phase-04-engine.zip |
 
 Phase 4 complete: three scale levels work end to end in a real browser on JPL orbits. 147 tests. Four defects found by tests, all fixed.
+
+## cp/20260821-1552-fix-status-encoding
+
+| | |
+|---|---|
+| Date | 2026-08-21 15:52 |
+| Branch | main |
+| Commit | 769a37e |
+| Committed now | yes |
+| Archive | quasarium_full_20260821-155237_fix-status-encoding.zip |
+
+Restore STATUS.md from git after a PowerShell round-trip mangled it; add check:encoding guard to verify and CI.
