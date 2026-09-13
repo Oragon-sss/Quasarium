@@ -188,3 +188,15 @@ Clean baseline before Codex continues Quasarium
 | Archive | quasarium_full_20260913-212821_codex-takeover-stage-0.zip |
 
 Codex takeover completed: restore drill passed and project status refreshed
+
+## cp/20260913-2132-before-visual-foundation
+
+| | |
+|---|---|
+| Date | 2026-09-13 21:32 |
+| Branch | main |
+| Commit | b946979 |
+| Committed now | no, tagged existing HEAD |
+| Archive | quasarium_full_20260913-213224_before-visual-foundation.zip |
+
+Preserve stage 0 before design token and framing work

@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
+import { PerspectiveCamera } from 'three';
 import { useEngineStore } from '@core/engine/engineStore';
 
 /**
@@ -21,6 +22,14 @@ export function CameraRig({ reducedMotion }: { reducedMotion: boolean }) {
   const camera = useThree((state) => state.camera);
   const target = useEngineStore((state) => state.camera);
   const isTransitioning = useEngineStore((state) => state.isTransitioning);
+  const fovDeg = useEngineStore((state) => state.fovDeg);
+
+  useEffect(() => {
+    if (camera instanceof PerspectiveCamera) {
+      camera.fov = fovDeg;
+      camera.updateProjectionMatrix();
+    }
+  }, [camera, fovDeg]);
 
   // Where the camera currently is, kept out of React so the frame loop can
   // write to it without causing a render.

@@ -10,7 +10,6 @@ import { isWebGLAvailable } from '@core/performance/webglSupport';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
-import type { Insets } from '@core/camera/framing';
 import './App.css';
 
 /**
@@ -21,18 +20,10 @@ import './App.css';
  * facade, never at the camera directly.
  */
 
-/**
- * Screen area the panels occupy, in CSS pixels.
- *
- * PROVISIONAL — replaced by the measured values K-004 delivers. The camera
- * already accounts for them, so a selected body never ends up underneath the
- * inspector; only the numbers are still guesses.
- */
-const DESKTOP_INSETS: Insets = { top: 64, right: 360, bottom: 0, left: 280 };
-const MOBILE_INSETS: Insets = { top: 56, right: 0, bottom: 240, left: 0 };
-const MOBILE_BREAKPOINT = 768;
-
 export function App() {
+  const sceneRef = useRef<HTMLElement>(null);
+  const footerRef = useRef<HTMLDivElement>(null);
+  const statusRef = useRef<HTMLParagraphElement>(null);
   const level = useEngineStore((state) => state.scale.level);
   const path = useEngineStore((state) => state.scale.path);
   const focusedId = useEngineStore((state) => state.focusedId);
@@ -44,18 +35,30 @@ export function App() {
   useRouteSync();
   useKeyboardNavigation();
 
-  // Tell the engine how much room it actually has. Without this the camera
-  // frames against the whole window and puts objects under the panels.
+  // Canvas occupies the grid's centre cell. Side panels are already excluded;
+  // only measured overlays inside that cell count as camera insets.
   useEffect(() => {
     const report = () => {
-      const viewport = { width: window.innerWidth, height: window.innerHeight };
-      const insets = viewport.width < MOBILE_BREAKPOINT ? MOBILE_INSETS : DESKTOP_INSETS;
-      useEngineStore.getState().setViewport(viewport, insets);
+      const rect = sceneRef.current?.getBoundingClientRect();
+      if (!rect || rect.width <= 0 || rect.height <= 0) return;
+      const footer = footerRef.current?.getBoundingClientRect();
+      const status = statusRef.current?.getBoundingClientRect();
+      useEngineStore.getState().setViewport(
+        { width: rect.width, height: rect.height },
+        { left: 0, right: 0, top: status ? Math.max(0, status.bottom - rect.top) : 0,
+          bottom: footer ? Math.max(0, rect.bottom - footer.top) : 0 },
+      );
     };
-
     report();
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(report);
+    for (const element of [sceneRef.current, footerRef.current, statusRef.current]) {
+      if (element) observer?.observe(element);
+    }
     window.addEventListener('resize', report);
-    return () => window.removeEventListener('resize', report);
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener('resize', report);
+    };
   }, []);
 
   const focused = focusedId ? objectRegistry.get(focusedId)?.body : undefined;
@@ -135,7 +138,7 @@ export function App() {
           )}
         </nav>
 
-        <main className="app-scene">
+        <main className="app-scene" ref={sceneRef}>
           <ErrorBoundary fallback={<WebGLFallback reason="scene-error" />}>
             {webglAvailable ? (
               <Canvas
@@ -150,12 +153,12 @@ export function App() {
             )}
           </ErrorBoundary>
 
-          <p className="app-scene-status" role="status">
+          <p className="app-scene-status" role="status" ref={statusRef}>
             {LEVEL_LABELS[level]}
             {hoveredId && <> · наведено: {objectRegistry.get(hoveredId)?.body.names.ru}</>}
           </p>
 
-          <div className="app-scene-footer">
+          <div className="app-scene-footer" ref={footerRef}>
             <div className="app-scene-controls">
               <button type="button" onClick={() => void engine.zoomOut()} disabled={path.length === 0}>
                 Назад
