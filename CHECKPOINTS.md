@@ -212,3 +212,15 @@ Preserve stage 0 before design token and framing work
 | Archive | quasarium_full_20260913-214520_visual-foundation-stage-1.zip |
 
 Design tokens, contrast validation and measured scene framing complete; awaiting owner visual review
+
+## cp/20260915-1841-before-stage-2-concepts
+
+| | |
+|---|---|
+| Date | 2026-09-15 18:41 |
+| Branch | main |
+| Commit | d4d9429 |
+| Committed now | no, tagged existing HEAD |
+| Archive | quasarium_full_20260915-184119_before-stage-2-concepts.zip |
+
+Preserve visual foundation before Sun, environment and UI concept exploration

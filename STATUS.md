@@ -2,7 +2,7 @@
 
 > **Это единственная страница, которую Product Director должен открывать, чтобы понять состояние проекта.**
 > Обновляется Codex в конце каждой фазы и после каждого решения Product Director.
-> Последнее обновление: **2026-09-13 · этап 1 Codex**
+> Последнее обновление: **2026-09-15 · этап 2 Codex**
 
 ---
 
@@ -10,11 +10,11 @@
 
 | | |
 |---|---|
-| **Текущая фаза** | этап 1 нового плана: визуальная основа технически готова; историческая фаза 2 продолжается |
-| **Следующая фаза** | этап 2 — концепции Солнца, окружения и UI · K-002…K-004 |
-| **Что делает Codex** | подготовил K-001, внедрил токены и исправил кадрирование; [отчёт](docs/reports/codex/stage-01-visual-foundation-2026-09-13.md) |
+| **Текущая фаза** | этап 2: концепции Солнца, окружения и UI готовы к выбору |
+| **Следующая фаза** | этап 3 — выбранный procedural Sun и первая полноценная сцена |
+| **Что делает Codex** | передал 10+10 вариантов и 5 UI-композиций; [экран выбора](docs/reports/codex/stage-02/review.html) |
 | **Роль Opus / Kimi** | их решения и задания сохранены как спецификации; отдельного подключения больше не требуется |
-| **Что нужно от Product Director** | по возможности вернуть 8 исходных изображений REF-01…08; это улучшит визуальную точность, но не блокирует старт |
+| **Что нужно от Product Director** | выбрать Солнце и окружение; рекомендация `A+C+J` и `01+08+10`. Возврат REF-01…08 повысит точность, но не блокирует выбор |
 | **Код приложения** | три масштаба работают end-to-end на реальных орбитах |
 | **Последняя контрольная точка** | актуальный тег и архив — в [CHECKPOINTS.md](CHECKPOINTS.md) |
 | **Бэкапы** | исходная точка этапа сохранена; восстановление проверено для последнего архива, существовавшего до передачи проекта, а не для всех новых архивов |
@@ -75,7 +75,7 @@ pnpm dev
 |---:|---|---|---|
 | 0 | Documentation & Foundation | Opus | ✅ **DONE** · `cp/20260820-2020-phase-00-complete` |
 | 1 | Repository bootstrap | Opus | ✅ **DONE** · [отчёт](docs/reports/opus/phase-01-bootstrap-2026-08-20.md) |
-| 2 | Visual discovery | Codex | 🔵 K-001 технически готов; концепции и визуальный выбор впереди |
+| 2 | Visual discovery | Codex | 🟡 концепты готовы, ожидается выбор Product Director |
 | 3 | Scientific data foundation | Opus | ✅ **DONE** · [отчёт](docs/reports/opus/phase-03-data-2026-08-21.md) |
 | 4 | Engine · camera · scale | Opus | ✅ **DONE** · [отчёт](docs/reports/opus/phase-04-engine-2026-08-21.md) |
 | 5 | AssetManager · LOD | Codex | ⬜ нужны настоящие ассеты |
@@ -101,9 +101,9 @@ pnpm dev
 | ID | Задание | Статус |
 |---|---|---|
 | [K-001](docs/tasks/kimi/K-001-visual-direction-tokens.md) | Visual direction + design tokens | `TECHNICAL DONE / AWAITING VISUAL REVIEW` |
-| [K-002](docs/tasks/kimi/K-002-sun-concepts.md) | 10 вариантов Солнца | `READY` |
-| [K-003](docs/tasks/kimi/K-003-menu-wallpapers.md) | 10 чистых wallpapers | `READY` |
-| [K-004](docs/tasks/kimi/K-004-ui-compositions.md) | UI-композиции | `READY` |
+| [K-002](docs/tasks/kimi/K-002-sun-concepts.md) | 10 вариантов Солнца | `CONCEPT GATE READY` |
+| [K-003](docs/tasks/kimi/K-003-menu-wallpapers.md) | 10 чистых wallpapers | `CONCEPT GATE READY` |
+| [K-004](docs/tasks/kimi/K-004-ui-compositions.md) | UI-композиции | `CONCEPT GATE READY` |
 | [K-005](docs/tasks/kimi/K-005-sun-shader.md) | Production-шейдер Солнца | `BLOCKED` — ждёт выбора варианта |
 
 ### Opus 5
