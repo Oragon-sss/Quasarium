@@ -5,6 +5,17 @@
   background: var(--gradient-environment);
 }
 
+.scene-body-label {
+  display: block;
+  white-space: nowrap;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-pill);
+}
+
 .app-topbar {
   display: flex;
   align-items: center;
@@ -114,7 +125,9 @@
 /* Mobile: side panels give way to the scene, inspector becomes a bottom sheet
    in phase 9. For now they simply collapse. */
 @media (max-width: 63.99rem) {
-  .app-shell { --zone-top: 3.5rem; }
+  .app-shell {
+    --zone-top: 3.5rem;
+  }
   .app-body {
     grid-template-columns: 1fr;
   }
@@ -288,13 +301,33 @@
   text-align: center;
 }
 
-.app-scene-controls { flex-wrap: wrap; justify-content: center; border-radius: var(--radius-lg); }
-.app-fact { flex-wrap: wrap; }
-.app-fact dd { overflow-wrap: anywhere; }
-.app-fallback { padding: var(--space-6); background: var(--panel-bg-strong); }
+.app-scene-controls {
+  flex-wrap: wrap;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+}
+.app-fact {
+  flex-wrap: wrap;
+}
+.app-fact dd {
+  overflow-wrap: anywhere;
+}
+.app-fallback {
+  padding: var(--space-6);
+  background: var(--panel-bg-strong);
+}
 @media (pointer: coarse) {
-  button, a, [role='button'] { min-height: var(--target-touch); min-width: var(--target-touch); }
+  button,
+  a,
+  [role='button'] {
+    min-height: var(--target-touch);
+    min-width: var(--target-touch);
+  }
 }
 @supports not (backdrop-filter: blur(1px)) {
-  .app-topbar, .app-sidebar, .app-inspector { background: var(--deep-space); }
+  .app-topbar,
+  .app-sidebar,
+  .app-inspector {
+    background: var(--deep-space);
+  }
 }

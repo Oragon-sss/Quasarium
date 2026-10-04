@@ -1,19 +1,24 @@
 import { CameraRig } from '@app/scene/CameraRig';
 import { BodyMarkers } from '@app/scene/BodyMarkers';
+import { CosmicEnvironment } from '@visual/environment/CosmicEnvironment';
+import { OrbitPaths } from '@visual/orbits/OrbitPaths';
+import { SceneDiagnostics } from '@visual/SceneDiagnostics';
 
 /**
  * Everything inside the Canvas.
  *
- * SCAFFOLDING alongside BodyMarkers: replaced by Kimi's production scene in
- * phase 6. The lighting here is a placeholder, not an art decision.
+ * Visual materials stay separate from scientific positions and camera state.
  */
 export function SceneRoot({ reducedMotion }: { reducedMotion: boolean }) {
   return (
     <>
       <CameraRig reducedMotion={reducedMotion} />
+      <CosmicEnvironment />
+      <OrbitPaths />
+      <SceneDiagnostics />
       <ambientLight intensity={0.35} />
       <pointLight position={[0, 0, 0]} intensity={2.4} distance={0} decay={0} color="#ffb45a" />
-      <BodyMarkers />
+      <BodyMarkers reducedMotion={reducedMotion} />
     </>
   );
 }

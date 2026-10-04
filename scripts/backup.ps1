@@ -93,6 +93,7 @@ if ($Dest -eq '') { $Dest = Join-Path $projectRoot 'backups' }
 # 'backups' and 'restores' live inside the project, so excluding them is what
 # keeps archives from nesting inside each other.
 $excludedDirs = @(
+    '.sites-runtime',
     'node_modules',
     'dist',
     'build',

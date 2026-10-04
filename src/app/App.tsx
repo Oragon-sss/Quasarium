@@ -6,6 +6,7 @@ import { SceneRoot } from '@app/scene/SceneRoot';
 import { useRouteSync } from '@app/routes/useRouteSync';
 import { useKeyboardNavigation } from '@app/useKeyboardNavigation';
 import { usePrefersReducedMotion } from '@app/usePrefersReducedMotion';
+import { useSceneTools } from '@app/useSceneTools';
 import { isWebGLAvailable } from '@core/performance/webglSupport';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
@@ -34,6 +35,17 @@ export function App() {
 
   useRouteSync();
   useKeyboardNavigation();
+  useSceneTools();
+
+  // The QA bridge uses this exact store instance, including after Vite HMR.
+  // Production builds do not expose it.
+  useEffect(() => {
+    if (!import.meta.env.DEV) return;
+    Object.assign(window, { __quasariumQA: { engine, useEngineStore } });
+    return () => {
+      Reflect.deleteProperty(window, '__quasariumQA');
+    };
+  }, []);
 
   // Canvas occupies the grid's centre cell. Side panels are already excluded;
   // only measured overlays inside that cell count as camera insets.
@@ -45,8 +57,12 @@ export function App() {
       const status = statusRef.current?.getBoundingClientRect();
       useEngineStore.getState().setViewport(
         { width: rect.width, height: rect.height },
-        { left: 0, right: 0, top: status ? Math.max(0, status.bottom - rect.top) : 0,
-          bottom: footer ? Math.max(0, rect.bottom - footer.top) : 0 },
+        {
+          left: 0,
+          right: 0,
+          top: status ? Math.max(0, status.bottom - rect.top) : 0,
+          bottom: footer ? Math.max(0, rect.bottom - footer.top) : 0,
+        },
       );
     };
     report();
@@ -64,7 +80,8 @@ export function App() {
   const focused = focusedId ? objectRegistry.get(focusedId)?.body : undefined;
   const distortion = coordinateMapper.getDistortion(level);
   const planets = objectRegistry.planets;
-  const moons = focusedId && level !== 'SOLAR_SYSTEM' ? objectRegistry.featuredMoons(path[0] ?? focusedId) : [];
+  const moons =
+    focusedId && level !== 'SOLAR_SYSTEM' ? objectRegistry.featuredMoons(path[0] ?? focusedId) : [];
 
   return (
     <div className="app-shell">
@@ -96,6 +113,18 @@ export function App() {
 
       <div className="app-body">
         <nav className="app-sidebar" aria-label="Навигация по объектам">
+          <button
+            type="button"
+            className="app-object"
+            onClick={() =>
+              void (async () => {
+                await engine.resetView();
+                await engine.focusObject('sun');
+              })()
+            }
+          >
+            Солнце
+          </button>
           <h2 className="app-sidebar-title">Планеты</h2>
           <ul className="app-object-list">
             {planets.map((planet) => (
@@ -154,7 +183,7 @@ export function App() {
           </ErrorBoundary>
 
           <p className="app-scene-status" role="status" ref={statusRef}>
-            {LEVEL_LABELS[level]}
+            {focusedId === 'sun' ? 'Солнце · изучение' : LEVEL_LABELS[level]}
             {hoveredId && <> · наведено: {objectRegistry.get(hoveredId)?.body.names.ru}</>}
           </p>
 
@@ -163,7 +192,11 @@ export function App() {
               <button type="button" onClick={() => void engine.zoomOut()} disabled={path.length === 0}>
                 Назад
               </button>
-              <button type="button" onClick={() => void engine.resetView()} disabled={path.length === 0}>
+              <button
+                type="button"
+                onClick={() => void engine.resetView()}
+                disabled={path.length === 0 && focusedId === null}
+              >
                 Ко всей системе
               </button>
             </div>
@@ -174,7 +207,11 @@ export function App() {
         </main>
 
         <aside className="app-inspector" aria-label="Карточка объекта">
-          {focused ? <BodyCard id={focused.id} /> : <p className="app-placeholder">Выберите объект в сцене.</p>}
+          {focused ? (
+            <BodyCard id={focused.id} />
+          ) : (
+            <p className="app-placeholder">Выберите объект в сцене.</p>
+          )}
         </aside>
       </div>
     </div>

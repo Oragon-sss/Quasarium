@@ -120,19 +120,21 @@ function computeCameraTarget(
 
   let radius: number;
 
-  if (level === 'SOLAR_SYSTEM' || focusedId === null) {
+  if (level === 'SOLAR_SYSTEM' && focusedId === objectRegistry.root.id) {
+    radius = coordinateMapper.toSceneRadius(objectRegistry.root.physical.radiusKm ?? 1, level);
+  } else if (level === 'SOLAR_SYSTEM' || focusedId === null) {
     // Frame the whole system, not the Sun: the outermost orbit is what has to fit.
     radius = config.targetExtent;
   } else if (level === 'PLANET_SYSTEM') {
     const moons = objectRegistry.featuredMoons(focusedId);
-    const farthestKm = moons.reduce(
-      (max, moon) => Math.max(max, moon.orbit?.semiMajorAxisKm ?? 0),
-      0,
-    );
+    const farthestKm = moons.reduce((max, moon) => Math.max(max, moon.orbit?.semiMajorAxisKm ?? 0), 0);
     radius =
       farthestKm > 0
         ? coordinateMapper.toSceneDistance(farthestKm, level) * 1.15
-        : coordinateMapper.toSceneRadius(objectRegistry.require(focusedId).body.physical.radiusKm ?? 1, level) * 3;
+        : coordinateMapper.toSceneRadius(
+            objectRegistry.require(focusedId).body.physical.radiusKm ?? 1,
+            level,
+          ) * 3;
   } else {
     const body = objectRegistry.require(focusedId).body;
     radius = coordinateMapper.toSceneRadius(body.physical.radiusKm ?? 1, level);

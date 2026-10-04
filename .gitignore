@@ -34,6 +34,7 @@ desktop.ini
 # --- Quasarium local runtime ---
 /.quasarium/cache/
 /.quasarium/tmp/
+/.sites-runtime/
 # Raw snapshots ARE versioned: without them the normalisation step cannot be
 # re-checked without going back to the service. See docs/05-data-model.md.
 

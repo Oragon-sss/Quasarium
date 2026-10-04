@@ -236,3 +236,15 @@ Preserve visual foundation before Sun, environment and UI concept exploration
 | Archive | quasarium_full_20260915-185352_stage-02-concept-selection.zip |
 
 Ten Sun directions, ten environment compositions and five UI layouts prepared for Product Director selection
+
+## cp/20261004-1757-before-stage-3-scene
+
+| | |
+|---|---|
+| Date | 2026-10-04 17:58 |
+| Branch | main |
+| Commit | c69dc26 |
+| Committed now | no, tagged existing HEAD |
+| Archive | quasarium_full_20261004-175754_before-stage-3-scene.zip |
+
+Preserve concept selection before approved A+C+J Sun and 01+08+10 environment implementation

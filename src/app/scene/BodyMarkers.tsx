@@ -1,6 +1,9 @@
 import { useMemo, useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
-import type { Group, Mesh } from 'three';
+import { Html } from '@react-three/drei';
+import { Vector3, DoubleSide, type Group } from 'three';
+import { Sun } from '@visual/sun/Sun';
+import { PlanetMaterial } from '@visual/bodies/PlanetMaterial';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
@@ -8,14 +11,7 @@ import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
 
 /**
- * Placeholder bodies — grey spheres on real orbits.
- *
- * SCAFFOLDING. This file belongs to the engine only until Kimi delivers the
- * production scene in `src/visual/**` (phase 6), at which point it is deleted.
- * It exists to prove the engine works end to end without borrowing Kimi's
- * ownership of how anything looks.
- *
- * Two things here are not placeholders and must survive into the real scene:
+ * Scientific scene composition with procedural visual materials.
  *   - positions come from the Kepler solver and the CoordinateMapper, never
  *     from hand-placed coordinates;
  *   - the click target is a separate invisible sphere sized in CSS pixels, so
@@ -34,7 +30,7 @@ interface Marker {
   isFocusOrigin: boolean;
 }
 
-export function BodyMarkers() {
+export function BodyMarkers({ reducedMotion }: { reducedMotion: boolean }) {
   const level = useEngineStore((state) => state.scale.level);
   const focusedId = useEngineStore((state) => state.focusedId);
   const hoveredId = useEngineStore((state) => state.hoveredId);
@@ -43,7 +39,10 @@ export function BodyMarkers() {
   const cameraDistance = useEngineStore((state) => state.camera.distance);
 
   const markers = useMemo<Marker[]>(() => {
-    const visible = objectRegistry.visibleAt(level, focusedId);
+    const visible =
+      level === 'SOLAR_SYSTEM' && focusedId === objectRegistry.root.id
+        ? [objectRegistry.root]
+        : objectRegistry.visibleAt(level, focusedId);
 
     return visible.map((body) => ({
       body,
@@ -60,7 +59,7 @@ export function BodyMarkers() {
   const elapsedDays = useRef(0);
 
   useFrame((_, delta) => {
-    elapsedDays.current += delta * DAYS_PER_SECOND;
+    if (!reducedMotion) elapsedDays.current += delta * DAYS_PER_SECOND;
 
     // Positions are written straight onto the Three.js objects. No React state
     // is touched here, which is the rule that keeps the frame loop cheap.
@@ -83,8 +82,9 @@ export function BodyMarkers() {
     <group>
       {markers.map((marker) => (
         <BodyMarker
-          key={marker.body.id}
+          key={`${level}:${marker.body.id}`}
           marker={marker}
+          reducedMotion={reducedMotion}
           isHovered={hoveredId === marker.body.id}
           hitRadius={hitRadiusFor(marker.sceneRadius, cameraDistance, fovDeg, viewportHeight)}
           onRegister={(group) => {
@@ -132,6 +132,7 @@ async function selectBody(body: CelestialBody): Promise<void> {
 }
 
 interface BodyMarkerProps {
+  reducedMotion: boolean;
   marker: Marker;
   isHovered: boolean;
   hitRadius: number;
@@ -139,28 +140,55 @@ interface BodyMarkerProps {
   onSelect: () => void;
 }
 
-function BodyMarker({ marker, isHovered, hitRadius, onRegister, onSelect }: BodyMarkerProps) {
-  const meshRef = useRef<Mesh>(null);
+function BodyMarker({ marker, isHovered, hitRadius, onRegister, onSelect, reducedMotion }: BodyMarkerProps) {
+  const groupRef = useRef<Group | null>(null);
   const { body, sceneRadius } = marker;
-
-  // Placeholder colouring: warm for the star, cool for everything else. The
-  // real materials are Kimi's, and nothing here should outlive phase 6.
-  const colour = body.kind === 'star' ? '#ff8a2b' : body.kind === 'planet' ? '#8b7bb8' : '#6f6a86';
+  const sunDirection = useMemo(() => new Vector3(-1, 0.3, 1), []);
+  const level = useEngineStore((state) => state.scale.level);
+  useFrame(() => {
+    const group = groupRef.current;
+    if (!group) return;
+    if (level === 'SOLAR_SYSTEM') sunDirection.copy(group.position).negate().normalize();
+    else {
+      const planetId = body.kind === 'planet' ? body.id : body.parentId;
+      if (!planetId) return;
+      const p = objectRegistry.positionOf(planetId, 0).position;
+      sunDirection.set(-p.x, -p.z, -p.y).normalize();
+    }
+  });
 
   return (
-    <group ref={onRegister}>
-      <mesh ref={meshRef}>
-        <sphereGeometry args={[sceneRadius, 32, 24]} />
-        <meshStandardMaterial
-          color={colour}
-          // Placeholders carry their own faint glow so a three-pixel Neptune is
-          // still findable against a near-black background. Real materials are
-          // Kimi's; this only has to be verifiable.
-          emissive={colour}
-          emissiveIntensity={body.kind === 'star' ? 1.6 : 0.45}
-          roughness={0.75}
-        />
-      </mesh>
+    <group
+      ref={(group) => {
+        groupRef.current = group;
+        onRegister(group);
+      }}
+    >
+      {body.kind === 'star' ? (
+        <Sun radius={sceneRadius} reducedMotion={reducedMotion} />
+      ) : (
+        <mesh>
+          <sphereGeometry args={[sceneRadius, 32, 24]} />
+          <PlanetMaterial id={body.id} sunDirection={sunDirection} />
+        </mesh>
+      )}
+      {(body.id === 'saturn' || body.id === 'uranus') && (
+        <mesh rotation={[-Math.PI / 2.7, 0, 0.2]}>
+          <ringGeometry args={[sceneRadius * 1.3, sceneRadius * 2.25, 80]} />
+          <meshBasicMaterial
+            color="#a4947e"
+            side={DoubleSide}
+            transparent
+            opacity={0.52}
+            depthWrite={false}
+          />
+        </mesh>
+      )}
+      <Html position={[0, sceneRadius * 1.6, 0]} center style={{ pointerEvents: 'none' }}>
+        <span className="scene-body-label" aria-hidden="true">
+          {body.names.ru}
+        </span>
+      </Html>
 
       {/* Invisible collar so a body only a few pixels wide is still clickable. */}
       <mesh

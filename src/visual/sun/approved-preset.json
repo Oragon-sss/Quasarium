@@ -1,0 +1,13 @@
+{
+  "id": "quasarium-a-c-j",
+  "approvedAt": "2026-10-04",
+  "surface": "A",
+  "activity": "C",
+  "corona": "J",
+  "granulationScale": 95,
+  "activityStrength": 0.65,
+  "limbDarkening": 0.5,
+  "coronaStrength": 0.18,
+  "rotationRadiansPerSecond": 0.012,
+  "mobile": { "granulationScale": 55, "coronaStrength": 0.1 }
+}

@@ -1,0 +1,276 @@
+{
+  "measurements": [
+    {
+      "name": "solar-system",
+      "state": {
+        "level": "SOLAR_SYSTEM",
+        "path": [],
+        "focusedId": null,
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 56.525188418631174,
+        "calls": 23,
+        "triangles": 18436,
+        "geometries": 21,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "sun-closeup",
+      "state": {
+        "level": "SOLAR_SYSTEM",
+        "path": [],
+        "focusedId": "sun",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 58.39271575751407,
+        "calls": 3,
+        "triangles": 6020,
+        "geometries": 3,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "jupiter",
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "jupiter"
+        ],
+        "focusedId": "jupiter",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 59.958029376577386,
+        "calls": 10,
+        "triangles": 7362,
+        "geometries": 10,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "europa",
+      "state": {
+        "level": "BODY_DETAIL",
+        "path": [
+          "jupiter",
+          "europa"
+        ],
+        "focusedId": "europa",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 60.36615536862939,
+        "calls": 2,
+        "triangles": 1474,
+        "geometries": 2,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "moon",
+      "state": {
+        "level": "BODY_DETAIL",
+        "path": [
+          "earth",
+          "moon"
+        ],
+        "focusedId": "moon",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 60.95732986618701,
+        "calls": 2,
+        "triangles": 1474,
+        "geometries": 2,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "saturn",
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "saturn"
+        ],
+        "focusedId": "saturn",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 59.33544303517669,
+        "calls": 14,
+        "triangles": 9154,
+        "geometries": 13,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "titan",
+      "state": {
+        "level": "BODY_DETAIL",
+        "path": [
+          "saturn",
+          "titan"
+        ],
+        "focusedId": "titan",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 61.20434353405727,
+        "calls": 2,
+        "triangles": 1474,
+        "geometries": 2,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "mobile-system",
+      "state": {
+        "level": "SOLAR_SYSTEM",
+        "path": [],
+        "focusedId": null,
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 57.5682382133995,
+        "calls": 23,
+        "triangles": 14580,
+        "geometries": 21,
+        "textures": 0,
+        "lowQuality": true
+      },
+      "overflow": false
+    },
+    {
+      "name": "mobile-sun",
+      "state": {
+        "level": "SOLAR_SYSTEM",
+        "path": [],
+        "focusedId": "sun",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 57.79770802192328,
+        "calls": 3,
+        "triangles": 2164,
+        "geometries": 3,
+        "textures": 0,
+        "lowQuality": true
+      },
+      "overflow": false
+    }
+  ],
+  "cycles": [
+    {
+      "fps": 58.882235528942125,
+      "calls": 1,
+      "triangles": 2,
+      "geometries": 1,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    },
+    {
+      "fps": 59.05511811023624,
+      "calls": 4,
+      "triangles": 2946,
+      "geometries": 4,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    },
+    {
+      "fps": 60.44391597019205,
+      "calls": 4,
+      "triangles": 2946,
+      "geometries": 4,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    },
+    {
+      "fps": 59.95203836501991,
+      "calls": 4,
+      "triangles": 2946,
+      "geometries": 4,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    }
+  ],
+  "frames": {
+    "p50": 16.699999999999818,
+    "p95": 16.800000000000182
+  },
+  "errors": [
+    "TypeError: Cannot read properties of null (reading 'trim')\n    at onFirstUse (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25420:55)\n    at WebGLProgram.getUniforms (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25464:7)\n    at setProgram (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:31088:34)\n    at WebGLRenderer.renderBufferDirect (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30465:23)\n    at renderObject (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30905:15)\n    at renderObjects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30887:11)\n    at renderScene (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30806:37)\n    at WebGLRenderer.render (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30717:9)\n    at render$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:16984:61)\n    at loop (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:17004:19)",
+    "TypeError: Cannot read properties of null (reading 'trim')\n    at onFirstUse (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25420:55)\n    at WebGLProgram.getUniforms (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25464:7)\n    at setProgram (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:31088:34)\n    at WebGLRenderer.renderBufferDirect (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30465:23)\n    at renderObject (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30905:15)\n    at renderObjects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30887:11)\n    at renderScene (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30806:37)\n    at WebGLRenderer.render (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30717:9)\n    at render$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:16984:61)\n    at loop (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:17004:19)",
+    "TypeError: Cannot read properties of null (reading 'trim')\n    at onFirstUse (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25420:55)\n    at WebGLProgram.getUniforms (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25464:7)\n    at setProgram (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:31088:34)\n    at WebGLRenderer.renderBufferDirect (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30465:23)\n    at renderObject (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30905:15)\n    at renderObjects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30887:11)\n    at renderScene (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30806:37)\n    at WebGLRenderer.render (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30717:9)\n    at render$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:16984:61)\n    at loop (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:17004:19)"
+  ]
+}

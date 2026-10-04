@@ -79,6 +79,16 @@ describe('reference journeys: the other two', () => {
 });
 
 describe('navigation rules', () => {
+  it('frames the Sun without changing scale and restores the system overview', async () => {
+    const overviewDistance = useEngineStore.getState().camera.distance;
+    await engine.focusObject('sun');
+    expect(engine.getState().level).toBe('SOLAR_SYSTEM');
+    expect(engine.getState().focusedId).toBe('sun');
+    expect(useEngineStore.getState().camera.distance).toBeLessThan(overviewDistance);
+    await engine.resetView();
+    expect(engine.getState().focusedId).toBeNull();
+    expect(useEngineStore.getState().camera.distance).toBeCloseTo(overviewDistance);
+  });
   it('treats zooming out at the top as a no-op, not an error', async () => {
     await engine.zoomOut();
     expect(engine.getState().level).toBe('SOLAR_SYSTEM');
@@ -165,10 +175,9 @@ describe('camera targeting', () => {
   });
 
   it('keeps the object clear of the panels', () => {
-    useEngineStore.getState().setViewport(
-      { width: 1280, height: 800 },
-      { top: 64, right: 360, bottom: 0, left: 280 },
-    );
+    useEngineStore
+      .getState()
+      .setViewport({ width: 1280, height: 800 }, { top: 64, right: 360, bottom: 0, left: 280 });
 
     // A wider right panel pushes the subject left; without this the inspector
     // would sit on top of whatever the reader just selected.
