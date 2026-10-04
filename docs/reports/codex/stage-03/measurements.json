@@ -11,7 +11,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 56.525188418631174,
+        "fps": 58.27160493827162,
         "calls": 23,
         "triangles": 18436,
         "geometries": 21,
@@ -31,7 +31,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 58.39271575751407,
+        "fps": 59.95203837216102,
         "calls": 3,
         "triangles": 6020,
         "geometries": 3,
@@ -53,7 +53,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 59.958029376577386,
+        "fps": 60.00393468283438,
         "calls": 10,
         "triangles": 7362,
         "geometries": 10,
@@ -76,7 +76,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 60.36615536862939,
+        "fps": 60.00393468283438,
         "calls": 2,
         "triangles": 1474,
         "geometries": 2,
@@ -99,7 +99,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 60.95732986618701,
+        "fps": 59.958029383719925,
         "calls": 2,
         "triangles": 1474,
         "geometries": 2,
@@ -121,7 +121,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 59.33544303517669,
+        "fps": 59.9101347978033,
         "calls": 14,
         "triangles": 9154,
         "geometries": 13,
@@ -144,7 +144,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 61.20434353405727,
+        "fps": 60.009837678307925,
         "calls": 2,
         "triangles": 1474,
         "geometries": 2,
@@ -164,7 +164,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 57.5682382133995,
+        "fps": 59.90415335320666,
         "calls": 23,
         "triangles": 14580,
         "geometries": 21,
@@ -184,7 +184,7 @@
       },
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "diagnostics": {
-        "fps": 57.79770802192328,
+        "fps": 59.9820054012398,
         "calls": 3,
         "triangles": 2164,
         "geometries": 3,
@@ -196,24 +196,7 @@
   ],
   "cycles": [
     {
-      "fps": 58.882235528942125,
-      "calls": 1,
-      "triangles": 2,
-      "geometries": 1,
-      "textures": 0,
-      "lowQuality": false,
-      "state": {
-        "level": "PLANET_SYSTEM",
-        "path": [
-          "earth"
-        ],
-        "focusedId": "earth",
-        "hoveredId": null,
-        "isTransitioning": false
-      }
-    },
-    {
-      "fps": 59.05511811023624,
+      "fps": 59.92808629359011,
       "calls": 4,
       "triangles": 2946,
       "geometries": 4,
@@ -230,7 +213,7 @@
       }
     },
     {
-      "fps": 60.44391597019205,
+      "fps": 59.93407251880039,
       "calls": 4,
       "triangles": 2946,
       "geometries": 4,
@@ -247,7 +230,24 @@
       }
     },
     {
-      "fps": 59.95203836501991,
+      "fps": 59.92808629359013,
+      "calls": 4,
+      "triangles": 2946,
+      "geometries": 4,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    },
+    {
+      "fps": 59.904153353206645,
       "calls": 4,
       "triangles": 2946,
       "geometries": 4,
@@ -265,12 +265,8 @@
     }
   ],
   "frames": {
-    "p50": 16.699999999999818,
-    "p95": 16.800000000000182
+    "p50": 16.69999999999709,
+    "p95": 17.099999999998545
   },
-  "errors": [
-    "TypeError: Cannot read properties of null (reading 'trim')\n    at onFirstUse (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25420:55)\n    at WebGLProgram.getUniforms (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25464:7)\n    at setProgram (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:31088:34)\n    at WebGLRenderer.renderBufferDirect (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30465:23)\n    at renderObject (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30905:15)\n    at renderObjects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30887:11)\n    at renderScene (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30806:37)\n    at WebGLRenderer.render (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30717:9)\n    at render$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:16984:61)\n    at loop (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:17004:19)",
-    "TypeError: Cannot read properties of null (reading 'trim')\n    at onFirstUse (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25420:55)\n    at WebGLProgram.getUniforms (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25464:7)\n    at setProgram (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:31088:34)\n    at WebGLRenderer.renderBufferDirect (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30465:23)\n    at renderObject (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30905:15)\n    at renderObjects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30887:11)\n    at renderScene (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30806:37)\n    at WebGLRenderer.render (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30717:9)\n    at render$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:16984:61)\n    at loop (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:17004:19)",
-    "TypeError: Cannot read properties of null (reading 'trim')\n    at onFirstUse (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25420:55)\n    at WebGLProgram.getUniforms (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:25464:7)\n    at setProgram (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:31088:34)\n    at WebGLRenderer.renderBufferDirect (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30465:23)\n    at renderObject (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30905:15)\n    at renderObjects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30887:11)\n    at renderScene (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30806:37)\n    at WebGLRenderer.render (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-4TDSUKBY.js?v=b54e4772:30717:9)\n    at render$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:16984:61)\n    at loop (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-66T2FOKD.js?v=b54e4772:17004:19)"
-  ]
+  "errors": []
 }

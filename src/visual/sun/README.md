@@ -9,6 +9,6 @@ Approved 2026-10-04: restrained photosphere/granulation A, local activity C, wea
 - uLow: simpler macro noise. Sphere 40×28 instead of 64×48, weaker corona on narrow canvas.
 - uStrength: corona opacity. Corona is a camera-facing transparent plane, no bloom pipeline.
 
-R3F owns/disposes declarative materials and geometry. Body identity includes scale: avoid retaining a material attached to geometry reconstructed for another scale. No material/geometry allocations inside useFrame. Diagnostics and test bridge are development-only.
+R3F owns/disposes declarative materials and geometry. Body identity includes scale. No material/geometry allocations inside useFrame. WebGL capability probing runs once per App mount and releases its temporary context, never on every render. Diagnostics and test bridge are development-only.
 
 Remaining acceptance: actual mobile-class GPU testing, middle-distance tuning, visual approval by owner. Desktop viewport emulation is not a physical-phone benchmark. This is a first working implementation, not a final solar physics model.

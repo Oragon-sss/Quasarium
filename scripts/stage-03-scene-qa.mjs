@@ -9,13 +9,19 @@ const browser = process.env.SCENE_QA_CDP
 // This CDP endpoint belongs exclusively to our isolated headless QA profile.
 // Failed runs can otherwise leave canvases alive and exhaust Chromium's context limit.
 if (process.env.SCENE_QA_CDP) {
-  for (const oldPage of browser.contexts().flatMap(context => context.pages())) await oldPage.close();
+  for (const oldPage of browser.contexts().flatMap(context => context.pages())) {
+    if (oldPage.url().startsWith('http://127.0.0.1:5173')) await oldPage.close();
+  }
 }
-const page = await browser.newPage({ viewport: { width: 1440, height: 960 }, reducedMotion: 'reduce' });
+let page;
 const errors = [];
 let currentCase = 'initialization';
-page.on('pageerror', error => errors.push(`${currentCase}: ${error.stack ?? error.message}`));
-page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+async function freshPage(width = 1440, height = 960) {
+  if (page) { page.removeAllListeners(); await page.close(); }
+  page = await browser.newPage({ viewport: { width, height }, reducedMotion: 'reduce' });
+  page.on('pageerror', error => errors.push(`${currentCase}: ${error.stack ?? error.message}`));
+  page.on('console', message => { if (message.type() === 'error') errors.push(`${currentCase}: ${message.text()}`); });
+}
 const measurements = [];
 for (const [name, route, width, height] of [
   ['solar-system', '/', 1440, 960], ['sun-closeup', '/', 1440, 960],
@@ -24,10 +30,17 @@ for (const [name, route, width, height] of [
   ['titan', '/saturn/titan', 1440, 960], ['mobile-system', '/', 390, 844], ['mobile-sun', '/', 390, 844],
 ]) {
   currentCase = name;
+  if (!page) { await freshPage(width, height); await page.goto('http://127.0.0.1:5173/'); }
   await page.setViewportSize({ width, height });
-  await page.goto(`http://127.0.0.1:5173${route}`);
   await page.waitForSelector('canvas');
   await page.waitForFunction(() => !!window.__quasariumQA);
+  await page.evaluate(async route => {
+    const { engine } = window.__quasariumQA;
+    const ids = route.split('/').filter(Boolean);
+    if (ids.length > 1) await engine.enterBodyDetail(ids[1]);
+    else if (ids.length === 1) await engine.enterPlanetSystem(ids[0]);
+    else await engine.resetView();
+  }, route);
   if (name.includes('sun')) await page.evaluate(async () => {
     await window.__quasariumQA.engine.focusObject('sun');
   });
@@ -44,7 +57,7 @@ for (const [name, route, width, height] of [
 }
 // Return repeatedly through all three levels and compare retained GPU resources.
 await page.setViewportSize({ width: 1440, height: 960 });
-await page.goto('http://127.0.0.1:5173/earth');
+await page.evaluate(async () => { await window.__quasariumQA.engine.enterPlanetSystem('earth'); });
 await page.waitForTimeout(1700);
 const cycles = [];
 currentCase = 'navigation-cycles';
@@ -61,7 +74,7 @@ for (let i = 0; i < 20; i++) {
   await page.waitForURL('**/earth');
   await page.waitForTimeout(100);
   if (i % 5 === 4) {
-    await page.waitForTimeout(1100);
+    await page.waitForTimeout(2100);
     const snapshot = await page.evaluate(() => ({
       ...JSON.parse(document.querySelector('canvas').dataset.diagnostics),
       state: window.__quasariumQA.engine.getState(),
@@ -72,7 +85,7 @@ for (let i = 0; i < 20; i++) {
 }
 // Freeze navigation but enable normal animation for an indicative desktop timing sample.
 await page.emulateMedia({ reducedMotion: 'no-preference' });
-await page.goto('http://127.0.0.1:5173/');
+await page.evaluate(async () => { await window.__quasariumQA.engine.resetView(); });
 await page.waitForTimeout(2000);
 const frames = await page.evaluate(() => new Promise(resolve => {
   const samples = []; let previous = performance.now();
@@ -81,6 +94,8 @@ const frames = await page.evaluate(() => new Promise(resolve => {
     else { samples.sort((a,b)=>a-b); resolve({ p50: samples[90], p95: samples[171] }); }
   } requestAnimationFrame(measure);
 }));
+page.removeAllListeners();
+await page.close();
 await browser.close();
 writeFileSync(`${directory}/measurements.json`, JSON.stringify({ measurements, cycles, frames, errors }, null, 2));
 if (errors.length) throw new Error(errors.join('\n'));

@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { ErrorBoundary } from '@app/providers/ErrorBoundary';
 import { WebGLFallback } from '@app/providers/WebGLFallback';
@@ -31,7 +31,9 @@ export function App() {
   const hoveredId = useEngineStore((state) => state.hoveredId);
 
   const reducedMotion = usePrefersReducedMotion();
-  const webglAvailable = useRef(isWebGLAvailable()).current;
+  // A probe creates a WebGL context: evaluating it on every render exhausts
+  // the browser's context limit and evicts the live scene during navigation.
+  const [webglAvailable] = useState(isWebGLAvailable);
 
   useRouteSync();
   useKeyboardNavigation();

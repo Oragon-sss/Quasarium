@@ -17,6 +17,28 @@ const desktopOnly = () =>
     'mobile navigation is phase 9 (Kimi); only deep links work below 768px today',
   );
 
+test('keeps WebGL alive across repeated scene navigation', async ({ page }) => {
+  desktopOnly();
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.goto('/earth');
+  await expect(page.locator('canvas')).toBeVisible();
+  for (let index = 0; index < 20; index++) {
+    await page.getByRole('button', { name: 'Луна', exact: true }).click();
+    await expect(page).toHaveURL(/\/earth\/moon$/);
+    await page.getByRole('button', { name: 'Назад' }).click();
+    await expect(page).toHaveURL(/\/earth$/);
+  }
+  await page.waitForTimeout(1200);
+  const healthy = await page.locator('canvas').evaluate((canvas) => {
+    const context = (canvas as HTMLCanvasElement).getContext('webgl2');
+    return context !== null && !context.isContextLost();
+  });
+  expect(healthy).toBe(true);
+  expect(errors).toEqual([]);
+});
+
 test('descends from the system to the Moon and climbs back out', async ({ page }) => {
   desktopOnly();
   await page.goto('/');
