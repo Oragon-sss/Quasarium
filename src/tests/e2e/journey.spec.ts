@@ -19,6 +19,8 @@ const desktopOnly = () =>
 
 test('keeps WebGL alive across repeated scene navigation', async ({ page }) => {
   desktopOnly();
+  // Twenty full UI journeys on CI's software GPU exceed the normal 30s budget.
+  test.setTimeout(120_000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
