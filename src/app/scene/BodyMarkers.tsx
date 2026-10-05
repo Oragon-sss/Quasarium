@@ -9,6 +9,7 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
 import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
+import { surfaceQuality } from '@core/assets/AssetManager';
 
 /**
  * Scientific scene composition with procedural visual materials.
@@ -145,6 +146,16 @@ function BodyMarker({ marker, isHovered, hitRadius, onRegister, onSelect, reduce
   const { body, sceneRadius } = marker;
   const sunDirection = useMemo(() => new Vector3(-1, 0.3, 1), []);
   const level = useEngineStore((state) => state.scale.level);
+  const viewport = useEngineStore((state) => state.viewport);
+  const cameraDistance = useEngineStore((state) => state.camera.distance);
+  const fov = useEngineStore((state) => state.fovDeg);
+  const previousQuality = useRef<ReturnType<typeof surfaceQuality>>('low');
+  const quality = surfaceQuality(
+    projectedDiameterPx(sceneRadius, cameraDistance, fov, viewport.height),
+    viewport.width < 768,
+    previousQuality.current,
+  );
+  previousQuality.current = quality;
   useFrame(() => {
     const group = groupRef.current;
     if (!group) return;
@@ -169,7 +180,7 @@ function BodyMarker({ marker, isHovered, hitRadius, onRegister, onSelect, reduce
       ) : (
         <mesh>
           <sphereGeometry args={[sceneRadius, 32, 24]} />
-          <PlanetMaterial id={body.id} sunDirection={sunDirection} />
+          <PlanetMaterial id={body.id} sunDirection={sunDirection} quality={quality} />
         </mesh>
       )}
       {(body.id === 'saturn' || body.id === 'uranus') && (

@@ -260,3 +260,15 @@ Preserve concept selection before approved A+C+J Sun and 01+08+10 environment im
 | Archive | quasarium_full_20261004-184125_stage-3-scene.zip |
 
 Approved Sun A+C+J and environment 01+08+10; 136 tests; 20 navigation cycles clean; private Sites published; GitHub stage synchronization required
+
+## cp/20261005-1735-before-stage-4
+
+| | |
+|---|---|
+| Date | 2026-10-05 17:36 |
+| Branch | main |
+| Commit | 3e34bfd |
+| Committed now | no, tagged existing HEAD |
+| Archive | quasarium_full_20261005-173554_before-stage-4.zip |
+
+Before stage 4: sourced maps and mobile navigation

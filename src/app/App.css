@@ -5,6 +5,45 @@
   background: var(--gradient-environment);
 }
 
+.app-mobile-controls,
+.mobile-panel-close {
+  display: none;
+}
+.app-mobile-controls button,
+.mobile-panel-close {
+  color: var(--text-primary);
+  background: var(--panel-bg-strong);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-pill);
+  padding: var(--space-2) var(--space-4);
+  min-height: var(--target-touch);
+}
+.app-card-note a {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+@media (max-width: 63.99rem) {
+  .app-mobile-controls {
+    display: flex;
+    gap: var(--space-2);
+  }
+  .mobile-panel-close {
+    display: block;
+    margin-bottom: var(--space-4);
+  }
+  .app-sidebar.mobile-panel-open,
+  .app-inspector.mobile-panel-open {
+    display: block;
+    position: fixed;
+    inset: var(--zone-top) 0 auto;
+    max-height: calc(100dvh - var(--zone-top) - 11rem);
+    background: var(--panel-bg-strong);
+    border: 1px solid var(--panel-border);
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    z-index: 30;
+  }
+}
+
 .scene-body-label {
   display: block;
   white-space: nowrap;
@@ -27,7 +66,9 @@
   z-index: var(--z-panels);
   min-width: 0;
   overflow-x: auto;
+  scrollbar-width: none;
 }
+.app-topbar::-webkit-scrollbar { display: none; }
 
 .app-logo {
   flex-shrink: 0;

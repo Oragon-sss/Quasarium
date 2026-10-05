@@ -9,6 +9,8 @@
 
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
+import { createHash } from 'node:crypto';
+import { surfaceMaps } from '../src/visual/bodies/surfaceMaps';
 
 const REGISTRY_PATH = 'assets/licenses/asset-registry.csv';
 const ASSET_ROOT = 'public/assets';
@@ -139,17 +141,27 @@ for (const row of rows) {
   seenIds.add(id);
 
   if (!VALID_STATUSES.includes(status as (typeof VALID_STATUSES)[number])) {
-    problems.push(`line ${row.line}: commercial_use_status "${status}" is not one of ${VALID_STATUSES.join(', ')}`);
+    problems.push(
+      `line ${row.line}: commercial_use_status "${status}" is not one of ${VALID_STATUSES.join(', ')}`,
+    );
   }
 
   // unclear = blocked for a project treated as potentially commercial (Q7).
   if (isProductionBuild && (status === 'unclear' || status === 'blocked')) {
-    problems.push(`line ${row.line}: asset "${id}" has status "${status}" and must not ship in a production build`);
+    problems.push(
+      `line ${row.line}: asset "${id}" has status "${status}" and must not ship in a production build`,
+    );
   }
 
   const isExternal = sourceOrg !== 'own' && sourceOrg !== 'Kimi K3';
   if (isExternal && sourceUrl.length === 0) {
     problems.push(`line ${row.line}: external asset "${id}" has no source_url`);
+  }
+  if (file.startsWith('public/assets/surfaces/') && row.values['required_credit'] === 'yes') {
+    const credit = surfaceMaps[row.values['object_id'] ?? ''];
+    if (!credit?.credit || !credit.source || !credit.licenseUrl) {
+      problems.push(`line ${row.line}: required surface credit is not exposed in the object's card`);
+    }
   }
 
   if (file.length > 0 && file !== 'reference-only') {
@@ -176,8 +188,28 @@ for (const file of listFilesRecursively(ASSET_ROOT)) {
 }
 
 // --- report -----------------------------------------------------------------
+const surfaceProvenancePath = 'assets/licenses/surface-provenance.json';
+if (existsSync(surfaceProvenancePath)) {
+  const derivatives = JSON.parse(readFileSync(surfaceProvenancePath, 'utf8')) as Array<{
+    file: string;
+    sha256: string;
+    bytes: number;
+  }>;
+  for (const item of derivatives) {
+    if (!registeredFiles.has(item.file) || !existsSync(item.file)) {
+      problems.push(`surface derivative "${item.file}" is missing or unregistered`);
+      continue;
+    }
+    const bytes = readFileSync(item.file);
+    if (bytes.length !== item.bytes || createHash('sha256').update(bytes).digest('hex') !== item.sha256) {
+      problems.push(`surface derivative "${item.file}" differs from its pinned SHA-256`);
+    }
+  }
+}
 
-console.log(`asset-license-check: ${rows.length} registry row(s), ${registeredFiles.size} registered file(s)`);
+console.log(
+  `asset-license-check: ${rows.length} registry row(s), ${registeredFiles.size} registered file(s)`,
+);
 
 for (const warning of warnings) {
   console.warn(`  WARN  ${warning}`);

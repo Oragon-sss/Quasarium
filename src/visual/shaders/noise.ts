@@ -18,7 +18,9 @@ export const sphereVertex = `
 varying vec3 vPosition;
 varying vec3 vNormal;
 varying vec3 vView;
+varying vec2 vUv;
 void main() {
+  vUv=uv;
   vPosition=normalize(position); vNormal=normalize(normalMatrix*normal);
   vec4 mv=modelViewMatrix*vec4(position,1.0); vView=normalize(-mv.xyz);
   gl_Position=projectionMatrix*mv;

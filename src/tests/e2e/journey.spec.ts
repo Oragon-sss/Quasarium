@@ -1,21 +1,24 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 
 /**
  * The gate for phase 4 (docs/12-roadmap.md): the three reference journeys must
  * work in a real browser, through the same engine facade, on placeholder
  * spheres. A beautiful planet without a working scale transition is not a pass.
  *
- * The panel-driven journeys are desktop-only for now, and deliberately so: the
- * mobile shell — a bottom sheet instead of side panels — is phase 9 and belongs
- * to Kimi. Below 768px the panels are hidden and there is nothing to tap yet.
- * Skipping keeps that gap visible instead of papering over it with a half-built
- * mobile navigation that would have to be thrown away.
+ * Stage 4 exposes the same navigation through a compact panel on narrow screens.
+ * Only the long software-GPU stress test remains desktop-only.
  */
 const desktopOnly = () =>
   test.skip(
     test.info().project.name === 'mobile',
-    'mobile navigation is phase 9 (Kimi); only deep links work below 768px today',
+    '20-cycle software-GPU regression runs once on desktop; mobile journeys are tested separately',
   );
+
+async function selectObject(page: Page, name: string) {
+  const button = page.getByRole('button', { name, exact: true });
+  if (!(await button.isVisible())) await page.getByRole('button', { name: 'Объекты', exact: true }).click();
+  await button.click();
+}
 
 test('keeps WebGL alive across repeated scene navigation', async ({ page }) => {
   desktopOnly();
@@ -42,15 +45,14 @@ test('keeps WebGL alive across repeated scene navigation', async ({ page }) => {
 });
 
 test('descends from the system to the Moon and climbs back out', async ({ page }) => {
-  desktopOnly();
   await page.goto('/');
   await expect(page.getByRole('status')).toContainText('Солнечная система');
 
-  await page.getByRole('button', { name: 'Земля', exact: true }).click();
+  await selectObject(page, 'Земля');
   await expect(page).toHaveURL(/\/earth$/);
   await expect(page.getByRole('status')).toContainText('Система планеты');
 
-  await page.getByRole('button', { name: 'Луна', exact: true }).click();
+  await selectObject(page, 'Луна');
   await expect(page).toHaveURL(/\/earth\/moon$/);
   await expect(page.getByRole('status')).toContainText('Изучение тела');
 
@@ -63,34 +65,33 @@ test('descends from the system to the Moon and climbs back out', async ({ page }
 });
 
 test('reaches Europa and Titan through the same controls', async ({ page }) => {
-  desktopOnly();
   await page.goto('/');
 
-  await page.getByRole('button', { name: 'Юпитер', exact: true }).click();
-  await page.getByRole('button', { name: 'Европа', exact: true }).click();
+  await selectObject(page, 'Юпитер');
+  await selectObject(page, 'Европа');
   await expect(page).toHaveURL(/\/jupiter\/europa$/);
 
   await page.getByRole('button', { name: 'Ко всей системе' }).click();
   await expect(page).toHaveURL(/\/$/);
 
-  await page.getByRole('button', { name: 'Сатурн', exact: true }).click();
-  await page.getByRole('button', { name: 'Титан', exact: true }).click();
+  await selectObject(page, 'Сатурн');
+  await selectObject(page, 'Титан');
   await expect(page).toHaveURL(/\/saturn\/titan$/);
 });
 
 test('opens a deep link directly at the body it names', async ({ page }) => {
-  desktopOnly();
   await page.goto('/jupiter/europa');
 
   await expect(page.getByRole('status')).toContainText('Изучение тела');
+  if (test.info().project.name === 'mobile')
+    await page.getByRole('button', { name: 'Карточка', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Европа' })).toBeVisible();
 });
 
 test('the browser back button behaves like zooming out', async ({ page }) => {
-  desktopOnly();
   await page.goto('/');
 
-  await page.getByRole('button', { name: 'Марс', exact: true }).click();
+  await selectObject(page, 'Марс');
   await expect(page).toHaveURL(/\/mars$/);
 
   await page.goBack();

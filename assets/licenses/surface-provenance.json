@@ -1,0 +1,137 @@
+[
+  {
+    "body": "earth",
+    "tier": "low",
+    "file": "public/assets/surfaces/earth-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 73008,
+    "sha256": "8951d1f472bba385b95d117a71e5458c753555c8d2f25f3c6e4a53a4cb157a16",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/january/world.200401.3x5400x2700.jpg",
+    "source_sha256": "99f5faad74efe985fbf1714c8be7296ca9999759a1215b65f99b7f1df278dde5",
+    "source_size": [
+      5400,
+      2700
+    ]
+  },
+  {
+    "body": "earth",
+    "tier": "medium",
+    "file": "public/assets/surfaces/earth-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 234944,
+    "sha256": "21ed75b69769755827b792e74957c5c8909fcea79301a77af91651be8d3a668a",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/january/world.200401.3x5400x2700.jpg",
+    "source_sha256": "99f5faad74efe985fbf1714c8be7296ca9999759a1215b65f99b7f1df278dde5",
+    "source_size": [
+      5400,
+      2700
+    ]
+  },
+  {
+    "body": "earth",
+    "tier": "high",
+    "file": "public/assets/surfaces/earth-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 793748,
+    "sha256": "6016c2b5d865b5f7ac7199b55bce253c15f59c163c04bc7142c2982a4aabc2ed",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/january/world.200401.3x5400x2700.jpg",
+    "source_sha256": "99f5faad74efe985fbf1714c8be7296ca9999759a1215b65f99b7f1df278dde5",
+    "source_size": [
+      5400,
+      2700
+    ]
+  },
+  {
+    "body": "jupiter",
+    "tier": "low",
+    "file": "public/assets/surfaces/jupiter-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 57804,
+    "sha256": "fa23a85b33d4c63cb3a3a7bf6ebf85e46bd77a25ce53b63ccb4d50e30438fd45",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/jupiter/hlsp_opal_hst_wfc3-uvis_jupiter-2024c_f395n-f467m-f658n_v1_globalmap.tif",
+    "source_sha256": "b352755811130a1ede851f9c62de48454cc249f2047a763782870ac8d8a158e2",
+    "source_size": [
+      3600,
+      1800
+    ]
+  },
+  {
+    "body": "jupiter",
+    "tier": "medium",
+    "file": "public/assets/surfaces/jupiter-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 158658,
+    "sha256": "36e8c0cd4eba418ba43ab9527ac10ba59d8a411f39cf05a060a2df551741ba0d",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/jupiter/hlsp_opal_hst_wfc3-uvis_jupiter-2024c_f395n-f467m-f658n_v1_globalmap.tif",
+    "source_sha256": "b352755811130a1ede851f9c62de48454cc249f2047a763782870ac8d8a158e2",
+    "source_size": [
+      3600,
+      1800
+    ]
+  },
+  {
+    "body": "jupiter",
+    "tier": "high",
+    "file": "public/assets/surfaces/jupiter-high.webp",
+    "width": 3600,
+    "height": 1800,
+    "bytes": 352258,
+    "sha256": "47834e519e3fc066a51a22d1dcced63164c1e1bbf8adf31b0703fecdf224931d",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/jupiter/hlsp_opal_hst_wfc3-uvis_jupiter-2024c_f395n-f467m-f658n_v1_globalmap.tif",
+    "source_sha256": "b352755811130a1ede851f9c62de48454cc249f2047a763782870ac8d8a158e2",
+    "source_size": [
+      3600,
+      1800
+    ]
+  },
+  {
+    "body": "saturn",
+    "tier": "low",
+    "file": "public/assets/surfaces/saturn-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 23174,
+    "sha256": "b5ff76994e1f4b510d2ce70fcc7095dad5cacc5cfab4db8cff21b11a3f403617",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/saturn/hlsp_opal_hst_wfc3-uvis_saturn-2025a_f395n-f502n-f631n_v1_globalmap.tif",
+    "source_sha256": "c34a13a8253a39bcc1f8376b24c077b89f05ce0b5202706f535ded20314440d7",
+    "source_size": [
+      1800,
+      900
+    ]
+  },
+  {
+    "body": "saturn",
+    "tier": "medium",
+    "file": "public/assets/surfaces/saturn-medium.webp",
+    "width": 1800,
+    "height": 900,
+    "bytes": 60686,
+    "sha256": "4d7aa2517dbc5a7990b4429f0dae28721802cb912fe8e7e33d5ce596a5fee694",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/saturn/hlsp_opal_hst_wfc3-uvis_saturn-2025a_f395n-f502n-f631n_v1_globalmap.tif",
+    "source_sha256": "c34a13a8253a39bcc1f8376b24c077b89f05ce0b5202706f535ded20314440d7",
+    "source_size": [
+      1800,
+      900
+    ]
+  },
+  {
+    "body": "saturn",
+    "tier": "high",
+    "file": "public/assets/surfaces/saturn-high.webp",
+    "width": 1800,
+    "height": 900,
+    "bytes": 60686,
+    "sha256": "4d7aa2517dbc5a7990b4429f0dae28721802cb912fe8e7e33d5ce596a5fee694",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/saturn/hlsp_opal_hst_wfc3-uvis_saturn-2025a_f395n-f502n-f631n_v1_globalmap.tif",
+    "source_sha256": "c34a13a8253a39bcc1f8376b24c077b89f05ce0b5202706f535ded20314440d7",
+    "source_size": [
+      1800,
+      900
+    ]
+  }
+]

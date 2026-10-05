@@ -11,6 +11,7 @@ import { isWebGLAvailable } from '@core/performance/webglSupport';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import './App.css';
 
 /**
@@ -34,6 +35,26 @@ export function App() {
   // A probe creates a WebGL context: evaluating it on every render exhausts
   // the browser's context limit and evicts the live scene during navigation.
   const [webglAvailable] = useState(isWebGLAvailable);
+  const [mobilePanel, setMobilePanel] = useState<'objects' | 'facts' | null>(null);
+  useEffect(() => {
+    if (!mobilePanel) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      event.stopImmediatePropagation();
+      event.preventDefault();
+      setMobilePanel(null);
+      document
+        .querySelector<HTMLButtonElement>(
+          `button[aria-controls="${mobilePanel === 'objects' ? 'object-navigation' : 'object-inspector'}"]`,
+        )
+        ?.focus();
+    };
+    window.addEventListener('keydown', closeOnEscape, true);
+    return () => window.removeEventListener('keydown', closeOnEscape, true);
+  }, [mobilePanel]);
+  useEffect(() => {
+    setMobilePanel(null);
+  }, [focusedId, level]);
 
   useRouteSync();
   useKeyboardNavigation();
@@ -114,7 +135,14 @@ export function App() {
       </header>
 
       <div className="app-body">
-        <nav className="app-sidebar" aria-label="Навигация по объектам">
+        <nav
+          id="object-navigation"
+          className={`app-sidebar ${mobilePanel === 'objects' ? 'mobile-panel-open' : ''}`}
+          aria-label="Навигация по объектам"
+        >
+          <button className="mobile-panel-close" type="button" onClick={() => setMobilePanel(null)}>
+            Закрыть список
+          </button>
           <button
             type="button"
             className="app-object"
@@ -190,6 +218,24 @@ export function App() {
           </p>
 
           <div className="app-scene-footer" ref={footerRef}>
+            <div className="app-mobile-controls">
+              <button
+                type="button"
+                aria-controls="object-navigation"
+                aria-expanded={mobilePanel === 'objects'}
+                onClick={() => setMobilePanel(mobilePanel === 'objects' ? null : 'objects')}
+              >
+                Объекты
+              </button>
+              <button
+                type="button"
+                aria-controls="object-inspector"
+                aria-expanded={mobilePanel === 'facts'}
+                onClick={() => setMobilePanel(mobilePanel === 'facts' ? null : 'facts')}
+              >
+                Карточка
+              </button>
+            </div>
             <div className="app-scene-controls">
               <button type="button" onClick={() => void engine.zoomOut()} disabled={path.length === 0}>
                 Назад
@@ -208,7 +254,14 @@ export function App() {
           </div>
         </main>
 
-        <aside className="app-inspector" aria-label="Карточка объекта">
+        <aside
+          id="object-inspector"
+          className={`app-inspector ${mobilePanel === 'facts' ? 'mobile-panel-open' : ''}`}
+          aria-label="Карточка объекта"
+        >
+          <button className="mobile-panel-close" type="button" onClick={() => setMobilePanel(null)}>
+            Закрыть карточку
+          </button>
           {focused ? (
             <BodyCard id={focused.id} />
           ) : (
@@ -234,6 +287,7 @@ const LEVEL_LABELS: Record<string, string> = {
  */
 function BodyCard({ id }: { id: string }) {
   const body = objectRegistry.require(id).body;
+  const map = surfaceMaps[id];
 
   const rows: Array<[string, string]> = [];
   if (body.physical.radiusKm !== null) rows.push(['Радиус', `${format(body.physical.radiusKm)} км`]);
@@ -256,6 +310,44 @@ function BodyCard({ id }: { id: string }) {
     <article>
       <h2 className="app-card-title">{body.names.ru}</h2>
       <p className="app-card-subtitle">{body.names.en}</p>
+      <h3 className="app-card-section">Визуальные материалы</h3>
+      {map ? (
+        <div className="app-card-note">
+          <a href={map.source} target="_blank" rel="noreferrer">
+            {map.name}
+          </a>
+          <p>{map.description}</p>
+          <p>
+            {map.credit} ·{' '}
+            <a href={map.licenseUrl} target="_blank" rel="noreferrer">
+              {map.license}
+            </a>
+          </p>
+          <p>
+            Quasarium: уменьшение и WebP-сжатие. При сбое загрузки используется художественная замена.
+            Ориентация и освещение учебные; не текущий вид с Земли.
+          </p>
+          {(id === 'jupiter' || id === 'saturn') && (
+            <details>
+              <summary>Благодарности OPAL</summary>
+              <p>
+                Использованы данные NASA/ESA HST, программа OPAL (PI: Amy Simon, GO13937), архив STScI,
+                управляемый AURA по контракту NASA NAS 5-26555.{' '}
+                <a href="https://doi.org/10.17909/T9G593" target="_blank" rel="noreferrer">
+                  DOI: 10.17909/T9G593
+                </a>{' '}
+                ·{' '}
+                <a href="https://archive.stsci.edu/hlsp/opal" target="_blank" rel="noreferrer">
+                  OPAL и публикации Simon et al. 2015 / Wong et al. 2020
+                </a>
+                .
+              </p>
+            </details>
+          )}
+        </div>
+      ) : (
+        <p className="app-card-note">Художественная визуализация. Проверенная карта пока не подключена.</p>
+      )}
 
       <dl className="app-facts">
         {rows.map(([label, value]) => (

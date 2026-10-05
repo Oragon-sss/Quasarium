@@ -4,6 +4,7 @@ import { useFrame, useThree } from '@react-three/fiber';
 /** Development-only diagnostics, never exposed in the published UI. */
 export function SceneDiagnostics() {
   const gl = useThree((state) => state.gl);
+  const scene = useThree((state) => state.scene);
   const timer = useRef({ seconds: 0, frames: 0 });
   useEffect(() => {
     if (!import.meta.env.DEV) return;
@@ -26,6 +27,21 @@ export function SceneDiagnostics() {
       textures: gl.info.memory.textures,
       lowQuality: gl.domElement.clientWidth < 768,
     });
+    const surfaces: Array<{ mapped: boolean; width: number }> = [];
+    scene.traverse((object) => {
+      const mesh = object as unknown as {
+        material?: {
+          uniforms?: {
+            uHasMap?: { value: boolean };
+            uMap?: { value: { image?: { width?: number } } | null };
+          };
+        };
+      };
+      const uniforms = mesh.material?.uniforms;
+      if (uniforms?.uHasMap)
+        surfaces.push({ mapped: uniforms.uHasMap.value, width: uniforms.uMap?.value?.image?.width ?? 0 });
+    });
+    gl.domElement.dataset.surfaces = JSON.stringify(surfaces);
     timer.current = { seconds: 0, frames: 0 };
   });
   return null;
