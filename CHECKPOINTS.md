@@ -272,3 +272,15 @@ Approved Sun A+C+J and environment 01+08+10; 136 tests; 20 navigation cycles cle
 | Archive | quasarium_full_20261005-173554_before-stage-4.zip |
 
 Before stage 4: sourced maps and mobile navigation
+
+## cp/20261005-1758-stage-4-maps-mobile
+
+| | |
+|---|---|
+| Date | 2026-10-05 17:58 |
+| Branch | main |
+| Commit | 3cb45cd |
+| Committed now | yes |
+| Archive | quasarium_full_20261005-175847_stage-4-maps-mobile.zip |
+
+Stage 4 first iteration: three sourced maps, managed textures, mobile navigation; private Sites published; 143 tests and clean 20-cycle QA
