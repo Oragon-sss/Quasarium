@@ -29,3 +29,5 @@
 Исходная точка cp/20261005-2222-before-planet-detail, SHA 5adfb09; полный ZIP quasarium_full_20261005-222233_before-planet-detail.zip, SHA-256 40FE0EE0376AD189A202E93EF71F252F35BE7FF3556E562B09E37AA3DC49A47C.
 
 Обновление публикуется в прежнем owner-private Sites без смены project_id. Заключительная контрольная точка и проверенный полный ZIP отражаются в CHECKPOINTS.md и backups/BACKUP-LOG.md. Финальный GitHub SHA, все cp/* теги и успешный Actions проверяются при сдаче и записываются во второй мозг.
+
+Публикация подтверждена succeeded 2026-10-05: https://quasarium.orionelz.chatgpt.site. Исходники bb1e399c6a024fcd5097fc18eabd461707a30e73, версия appgprj_6ac26d04377081919cc30a6620316c9f~appgver_079edc33e36881919a5e5237bb512c55, deployment appgdep_6ac3fb2698c881918da14777ec64c9a1. Аудитория owner-private сохранена. Последующее описание публикации и checkpoint не меняют приложение.
