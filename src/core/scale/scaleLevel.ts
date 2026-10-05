@@ -24,6 +24,9 @@ export type BodyId = string;
  *   []                        -> SOLAR_SYSTEM
  *   ['jupiter']               -> PLANET_SYSTEM
  *   ['jupiter', 'europa']     -> BODY_DETAIL
+ *   ['jupiter', 'jupiter']    -> BODY_DETAIL of the planet itself
+ * The repeated ID is an inspection step, not a physical child relationship.
+ * Its public URL is /jupiter/detail; exactly three scales remain.
  */
 export type NavigationPath = readonly BodyId[];
 
@@ -76,11 +79,13 @@ export function fromPath(path: NavigationPath): ScaleState {
 
 /** The URL representation of a state: '/', '/jupiter', '/jupiter/europa'. */
 export function toRoute(state: ScaleState): string {
+  if (state.path.length === 2 && state.path[0] === state.path[1]) return `/${state.path[0]}/detail`;
   return `/${state.path.join('/')}`;
 }
 
 /** Parses a URL path back into a state. Unknown extra segments are ignored, not fatal. */
 export function fromRoute(route: string): ScaleState {
   const segments = route.split('/').filter((segment) => segment.length > 0);
+  if (segments[0] && segments[1] === 'detail') return fromPath([segments[0], segments[0]]);
   return fromPath(segments);
 }

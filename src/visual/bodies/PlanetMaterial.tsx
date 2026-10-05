@@ -21,20 +21,23 @@ const colors: Record<string, [string, string]> = {
 const fragment = `
 uniform vec3 uColorA, uColorB, uSun;
 uniform float uGas;
+uniform float uRotation;
 uniform sampler2D uMap;
 uniform bool uHasMap;
+uniform bool uInspectionLight;
 varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView;
 ${noiseGLSL}
 void main(){
-  vec3 p=vPosition;
+  float a=uRotation*6.28318530718;
+  vec3 p=vec3(cos(a)*vPosition.x-sin(a)*vPosition.z,vPosition.y,sin(a)*vPosition.x+cos(a)*vPosition.z);
   float n=fbm(p*18.0);
   float bands=.5+.5*sin(p.y*42.0+noise3(p*7.0)*3.0);
   float pattern=mix(n,bands,uGas);
   vec3 color=mix(uColorB,uColorA,smoothstep(.17,.83,pattern));
-  if(uHasMap) color=texture2D(uMap,vUv).rgb;
-  float light=max(0.0,dot(p,normalize(uSun)));
-  color*=.085+.915*pow(light,.68);
+  if(uHasMap) color=texture2D(uMap,vec2(fract(vUv.x+uRotation),vUv.y)).rgb;
+  float light=max(0.0,dot(vPosition,normalize(uSun)));
+  color*=uInspectionLight ? .55+.45*pow(light,.68) : .085+.915*pow(light,.68);
   float rim=pow(1.0-max(0.0,dot(normalize(vNormal),normalize(vView))),4.0);
   color+=uColorA*rim*light*.16;
   gl_FragColor=vec4(color,1.0);
@@ -45,10 +48,14 @@ export function PlanetMaterial({
   id,
   sunDirection,
   quality,
+  rotation,
+  inspectionLight,
 }: {
   id: string;
   sunDirection: Vector3;
   quality: SurfaceQuality;
+  rotation: number;
+  inspectionLight: boolean;
 }) {
   const texture = useSurfaceTexture(id, quality);
   const uniforms = useMemo(() => {
@@ -60,6 +67,8 @@ export function PlanetMaterial({
       uGas: { value: ['jupiter', 'saturn', 'uranus', 'neptune', 'venus', 'titan'].includes(id) ? 1 : 0 },
       uMap: { value: null as Texture | null },
       uHasMap: { value: false },
+      uRotation: { value: 0 },
+      uInspectionLight: { value: false },
     };
   }, [id, sunDirection]);
   useLayoutEffect(() => {
@@ -67,6 +76,8 @@ export function PlanetMaterial({
     // stable and change values, otherwise an async map is never uploaded.
     uniforms.uMap.value = texture;
     uniforms.uHasMap.value = texture !== null;
-  }, [texture, uniforms]);
+    uniforms.uRotation.value = rotation / 360;
+    uniforms.uInspectionLight.value = inspectionLight;
+  }, [texture, uniforms, rotation, inspectionLight]);
   return <shaderMaterial vertexShader={sphereVertex} fragmentShader={fragment} uniforms={uniforms} />;
 }

@@ -25,6 +25,27 @@ beforeEach(() => {
 });
 
 describe('reference journey: Earth and the Moon', () => {
+  it('inspects a planet, restores the deep link, then returns to its system', async () => {
+    await engine.enterPlanetSystem('earth');
+    const systemDistance = useEngineStore.getState().camera.distance;
+    await engine.enterBodyDetail('earth');
+    expect(currentRoute()).toBe('/earth/detail');
+    expect(engine.getState().level).toBe('BODY_DETAIL');
+    expect(useEngineStore.getState().camera.distance).toBeLessThan(systemDistance);
+    applyRoute('/jupiter/detail');
+    expect(engine.getState().focusedId).toBe('jupiter');
+    expect(engine.getState().level).toBe('BODY_DETAIL');
+    await engine.zoomOut();
+    expect(currentRoute()).toBe('/jupiter');
+    expect(engine.getState().level).toBe('PLANET_SYSTEM');
+  });
+  it('does not treat a star or moon as a planet-detail route', () => {
+    applyRoute('/sun/detail');
+    expect(engine.getState().level).toBe('SOLAR_SYSTEM');
+    applyRoute('/moon/detail');
+    expect(currentRoute()).toBe('/earth/moon');
+    expect(engine.getState().focusedId).toBe('moon');
+  });
   it('goes down to the Moon and back up again', async () => {
     expect(engine.getState().level).toBe('SOLAR_SYSTEM');
 

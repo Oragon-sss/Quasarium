@@ -20,6 +20,7 @@ import { frameObject, NO_INSETS, type Insets, type Viewport } from '@core/camera
 import {
   enter as enterScale,
   fromRoute,
+  fromPath,
   INITIAL_SCALE_STATE,
   toRoute,
   zoomOut as zoomOutScale,
@@ -137,7 +138,9 @@ function computeCameraTarget(
           ) * 3;
   } else {
     const body = objectRegistry.require(focusedId).body;
-    radius = coordinateMapper.toSceneRadius(body.physical.radiusKm ?? 1, level);
+    radius =
+      coordinateMapper.toSceneRadius(body.physical.radiusKm ?? 1, level) *
+      (body.id === 'saturn' || body.id === 'uranus' ? 2.4 : 1);
   }
 
   const framing = frameObject({ radius, fovDeg, viewport, insets, fill: 0.62 });
@@ -274,7 +277,8 @@ export const engine: EngineFacade = {
 
     // The path comes from the catalogue, so entering a moon directly from a
     // search result works exactly like arriving at it by zooming in.
-    const next = fromRoute(`/${entry.path.join('/')}`);
+    if (entry.body.kind === 'star') throw new Error('Stars use focusObject, not body detail');
+    const next = entry.body.kind === 'planet' ? fromPath([id, id]) : fromRoute(`/${entry.path.join('/')}`);
     useEngineStore.getState().navigate(next, id);
     await whenSettled();
   },
@@ -310,6 +314,16 @@ export function currentRoute(): string {
 export function applyRoute(route: string): void {
   const parsed = fromRoute(route);
   const known = parsed.path.filter((id) => objectRegistry.has(id));
+  if (
+    known.length === 2 &&
+    known[0] === known[1] &&
+    objectRegistry.require(known[0]!).body.kind !== 'planet'
+  ) {
+    const entry = objectRegistry.require(known[0]!);
+    const next = fromRoute(`/${entry.path.join('/')}`);
+    useEngineStore.getState().navigate(next, entry.body.id === objectRegistry.root.id ? null : entry.body.id);
+    return;
+  }
   const next = fromRoute(`/${known.join('/')}`);
   const focusedId = next.path.length > 0 ? (next.path[next.path.length - 1] ?? null) : null;
 

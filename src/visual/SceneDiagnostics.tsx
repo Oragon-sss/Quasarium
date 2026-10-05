@@ -27,19 +27,27 @@ export function SceneDiagnostics() {
       textures: gl.info.memory.textures,
       lowQuality: gl.domElement.clientWidth < 768,
     });
-    const surfaces: Array<{ mapped: boolean; width: number }> = [];
+    const surfaces: Array<{ mapped: boolean; width: number; rotation: number; inspectionLight: boolean }> =
+      [];
     scene.traverse((object) => {
       const mesh = object as unknown as {
         material?: {
           uniforms?: {
             uHasMap?: { value: boolean };
+            uRotation?: { value: number };
+            uInspectionLight?: { value: boolean };
             uMap?: { value: { image?: { width?: number } } | null };
           };
         };
       };
       const uniforms = mesh.material?.uniforms;
       if (uniforms?.uHasMap)
-        surfaces.push({ mapped: uniforms.uHasMap.value, width: uniforms.uMap?.value?.image?.width ?? 0 });
+        surfaces.push({
+          mapped: uniforms.uHasMap.value,
+          width: uniforms.uMap?.value?.image?.width ?? 0,
+          rotation: uniforms.uRotation?.value ?? 0,
+          inspectionLight: uniforms.uInspectionLight?.value ?? false,
+        });
     });
     gl.domElement.dataset.surfaces = JSON.stringify(surfaces);
     timer.current = { seconds: 0, frames: 0 };

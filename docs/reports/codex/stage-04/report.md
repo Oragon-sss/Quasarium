@@ -43,6 +43,8 @@
 
 ## Сохранение
 
+Финальная проверка первой итерации завершена: GitHub main 5adfb093194374b934cdddf91d119619776d1afb, все 20 cp/* тегов совпали; Actions https://github.com/Oragon-sss/Quasarium/actions/runs/37329197333 — success, 143 unit/integration и 21 e2e, один объявленный mobile-пропуск стресс-теста.
+
 Исходное состояние: cp/20261005-1735-before-stage-4, SHA 3e34bfd, ZIP quasarium_full_20261005-173554_before-stage-4.zip, SHA-256 0539B1F3EE50EE1BA775F1F548668D361BAD0D61910CB6A311780D33EAC5C8BD.
 
 Sites обновляется в прежнем проекте с закрытым доступом; новый Site не создаётся. Публикация считается готовой только при ответе succeeded. Заключительная контрольная точка и полный ZIP — CHECKPOINTS.md и backups/BACKUP-LOG.md. GitHub main и все cp/* теги сверяются scripts/sync-github.ps1.

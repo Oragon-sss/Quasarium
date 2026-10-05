@@ -31,7 +31,15 @@ interface Marker {
   isFocusOrigin: boolean;
 }
 
-export function BodyMarkers({ reducedMotion }: { reducedMotion: boolean }) {
+export function BodyMarkers({
+  reducedMotion,
+  surfaceRotation,
+  inspectionLight,
+}: {
+  reducedMotion: boolean;
+  surfaceRotation: number;
+  inspectionLight: boolean;
+}) {
   const level = useEngineStore((state) => state.scale.level);
   const focusedId = useEngineStore((state) => state.focusedId);
   const hoveredId = useEngineStore((state) => state.hoveredId);
@@ -86,6 +94,8 @@ export function BodyMarkers({ reducedMotion }: { reducedMotion: boolean }) {
           key={`${level}:${marker.body.id}`}
           marker={marker}
           reducedMotion={reducedMotion}
+          surfaceRotation={level === 'BODY_DETAIL' ? surfaceRotation : 0}
+          inspectionLight={level === 'BODY_DETAIL' && inspectionLight}
           isHovered={hoveredId === marker.body.id}
           hitRadius={hitRadiusFor(marker.sceneRadius, cameraDistance, fovDeg, viewportHeight)}
           onRegister={(group) => {
@@ -122,6 +132,10 @@ async function selectBody(body: CelestialBody): Promise<void> {
       await engine.enterPlanetSystem(body.id);
       return;
     }
+    if (level === 'PLANET_SYSTEM') {
+      await engine.enterBodyDetail(body.id);
+      return;
+    }
   }
 
   if (body.kind === 'moon') {
@@ -133,6 +147,8 @@ async function selectBody(body: CelestialBody): Promise<void> {
 }
 
 interface BodyMarkerProps {
+  inspectionLight: boolean;
+  surfaceRotation: number;
   reducedMotion: boolean;
   marker: Marker;
   isHovered: boolean;
@@ -141,7 +157,16 @@ interface BodyMarkerProps {
   onSelect: () => void;
 }
 
-function BodyMarker({ marker, isHovered, hitRadius, onRegister, onSelect, reducedMotion }: BodyMarkerProps) {
+function BodyMarker({
+  marker,
+  isHovered,
+  hitRadius,
+  onRegister,
+  onSelect,
+  reducedMotion,
+  surfaceRotation,
+  inspectionLight,
+}: BodyMarkerProps) {
   const groupRef = useRef<Group | null>(null);
   const { body, sceneRadius } = marker;
   const sunDirection = useMemo(() => new Vector3(-1, 0.3, 1), []);
@@ -179,8 +204,20 @@ function BodyMarker({ marker, isHovered, hitRadius, onRegister, onSelect, reduce
         <Sun radius={sceneRadius} reducedMotion={reducedMotion} />
       ) : (
         <mesh>
-          <sphereGeometry args={[sceneRadius, 32, 24]} />
-          <PlanetMaterial id={body.id} sunDirection={sunDirection} quality={quality} />
+          <sphereGeometry
+            args={[
+              sceneRadius,
+              level === 'BODY_DETAIL' ? (viewport.width < 768 ? 40 : 64) : 32,
+              level === 'BODY_DETAIL' ? (viewport.width < 768 ? 28 : 48) : 24,
+            ]}
+          />
+          <PlanetMaterial
+            id={body.id}
+            sunDirection={sunDirection}
+            quality={quality}
+            rotation={surfaceRotation}
+            inspectionLight={inspectionLight}
+          />
         </mesh>
       )}
       {(body.id === 'saturn' || body.id === 'uranus') && (

@@ -9,7 +9,15 @@ import { SceneDiagnostics } from '@visual/SceneDiagnostics';
  *
  * Visual materials stay separate from scientific positions and camera state.
  */
-export function SceneRoot({ reducedMotion }: { reducedMotion: boolean }) {
+export function SceneRoot({
+  reducedMotion,
+  surfaceRotation,
+  inspectionLight,
+}: {
+  reducedMotion: boolean;
+  surfaceRotation: number;
+  inspectionLight: boolean;
+}) {
   return (
     <>
       <CameraRig reducedMotion={reducedMotion} />
@@ -18,7 +26,11 @@ export function SceneRoot({ reducedMotion }: { reducedMotion: boolean }) {
       <SceneDiagnostics />
       <ambientLight intensity={0.35} />
       <pointLight position={[0, 0, 0]} intensity={2.4} distance={0} decay={0} color="#ffb45a" />
-      <BodyMarkers reducedMotion={reducedMotion} />
+      <BodyMarkers
+        reducedMotion={reducedMotion}
+        surfaceRotation={surfaceRotation}
+        inspectionLight={inspectionLight}
+      />
     </>
   );
 }

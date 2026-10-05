@@ -36,6 +36,11 @@ export function App() {
   // the browser's context limit and evicts the live scene during navigation.
   const [webglAvailable] = useState(isWebGLAvailable);
   const [mobilePanel, setMobilePanel] = useState<'objects' | 'facts' | null>(null);
+  const [surfaceRotation, setSurfaceRotation] = useState(0);
+  const [inspectionLight, setInspectionLight] = useState(true);
+  useEffect(() => {
+    setSurfaceRotation(0);
+  }, [focusedId, level]);
   useEffect(() => {
     if (!mobilePanel) return;
     const closeOnEscape = (event: KeyboardEvent) => {
@@ -115,7 +120,7 @@ export function App() {
             Солнечная система
           </button>
           {path.map((id, index) => (
-            <span key={id}>
+            <span key={`${index}:${id}`}>
               <span className="app-crumb-sep" aria-hidden="true">
                 ›
               </span>
@@ -127,7 +132,9 @@ export function App() {
                   void (index === 0 ? engine.enterPlanetSystem(id) : engine.enterBodyDetail(id));
                 }}
               >
-                {objectRegistry.get(id)?.body.names.ru ?? id}
+                {index === 1 && id === path[0]
+                  ? 'Крупный план'
+                  : (objectRegistry.get(id)?.body.names.ru ?? id)}
               </button>
             </span>
           ))}
@@ -205,7 +212,11 @@ export function App() {
                 dpr={[1, 1.5]}
                 gl={{ antialias: true, powerPreference: 'high-performance' }}
               >
-                <SceneRoot reducedMotion={reducedMotion} />
+                <SceneRoot
+                  reducedMotion={reducedMotion}
+                  surfaceRotation={surfaceRotation}
+                  inspectionLight={inspectionLight}
+                />
               </Canvas>
             ) : (
               <WebGLFallback reason="no-webgl" />
@@ -218,6 +229,40 @@ export function App() {
           </p>
 
           <div className="app-scene-footer" ref={footerRef}>
+            {level === 'BODY_DETAIL' && (
+              <label
+                className="app-map-light"
+                title="Подсветка ночной стороны для изучения карты — не физическое освещение"
+              >
+                <input
+                  type="checkbox"
+                  checked={inspectionLight}
+                  onChange={(event) => setInspectionLight(event.target.checked)}
+                />{' '}
+                Учебный свет
+              </label>
+            )}
+            {level === 'BODY_DETAIL' && (
+              <label className="app-map-control">
+                <span>Поворот карты · {surfaceRotation}°</span>
+                <input
+                  aria-label="Поворот карты"
+                  type="range"
+                  min="0"
+                  max="360"
+                  step="5"
+                  value={surfaceRotation}
+                  onChange={(event) => setSurfaceRotation(Number(event.target.value))}
+                />
+              </label>
+            )}
+            {focused?.kind === 'planet' && level === 'PLANET_SYSTEM' && (
+              <div className="app-scene-controls">
+                <button type="button" onClick={() => void engine.enterBodyDetail(focused.id)}>
+                  Рассмотреть планету
+                </button>
+              </div>
+            )}
             <div className="app-mobile-controls">
               <button
                 type="button"

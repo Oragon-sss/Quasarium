@@ -10,6 +10,13 @@ import {
 } from '@core/scale/scaleLevel';
 
 describe('scale level machine', () => {
+  it('encodes planet inspection inside the existing third scale', () => {
+    const state = enter(enter(INITIAL_SCALE_STATE, 'earth'), 'earth');
+    expect(state.level).toBe('BODY_DETAIL');
+    expect(toRoute(state)).toBe('/earth/detail');
+    expect(fromRoute('/earth/detail')).toEqual(state);
+    expect(zoomOut(state)).toEqual(fromRoute('/earth'));
+  });
   it('starts at the solar system with an empty path', () => {
     expect(INITIAL_SCALE_STATE.level).toBe('SOLAR_SYSTEM');
     expect(INITIAL_SCALE_STATE.path).toEqual([]);

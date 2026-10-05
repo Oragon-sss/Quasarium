@@ -284,3 +284,15 @@ Before stage 4: sourced maps and mobile navigation
 | Archive | quasarium_full_20261005-175847_stage-4-maps-mobile.zip |
 
 Stage 4 first iteration: three sourced maps, managed textures, mobile navigation; private Sites published; 143 tests and clean 20-cycle QA
+
+## cp/20261005-2222-before-planet-detail
+
+| | |
+|---|---|
+| Date | 2026-10-05 22:22 |
+| Branch | main |
+| Commit | 5adfb09 |
+| Committed now | no, tagged existing HEAD |
+| Archive | quasarium_full_20261005-222233_before-planet-detail.zip |
+
+Before planet detail routes and high-quality map view
