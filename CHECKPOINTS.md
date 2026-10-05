@@ -296,3 +296,15 @@ Stage 4 first iteration: three sourced maps, managed textures, mobile navigation
 | Archive | quasarium_full_20261005-222233_before-planet-detail.zip |
 
 Before planet detail routes and high-quality map view
+
+## cp/20261005-2232-stage-4-planet-detail
+
+| | |
+|---|---|
+| Date | 2026-10-05 22:32 |
+| Branch | main |
+| Commit | 4d083bd |
+| Committed now | yes |
+| Archive | quasarium_full_20261005-223244_stage-4-planet-detail.zip |
+
+Planet detail, deep links, map rotation and explicit teaching light; 146 tests; clean 20-cycle resource QA; private Sites published
