@@ -45,7 +45,7 @@
         }
       ],
       "diagnostics": {
-        "fps": 59.952038372161006,
+        "fps": 59.95203837216102,
         "calls": 23,
         "triangles": 18436,
         "geometries": 21,
@@ -66,7 +66,7 @@
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "surfaces": [],
       "diagnostics": {
-        "fps": 59.94604855772729,
+        "fps": 59.95203836501991,
         "calls": 3,
         "triangles": 6020,
         "geometries": 3,
@@ -98,7 +98,7 @@
         }
       ],
       "diagnostics": {
-        "fps": 59.95203836501993,
+        "fps": 59.952038372161034,
         "calls": 4,
         "triangles": 2946,
         "geometries": 4,
@@ -142,7 +142,7 @@
         }
       ],
       "diagnostics": {
-        "fps": 59.9580293765774,
+        "fps": 60.039370078740184,
         "calls": 10,
         "triangles": 7362,
         "geometries": 10,
@@ -171,7 +171,7 @@
         }
       ],
       "diagnostics": {
-        "fps": 59.946048550587584,
+        "fps": 59.95802938371995,
         "calls": 2,
         "triangles": 1474,
         "geometries": 2,
@@ -200,7 +200,7 @@
         }
       ],
       "diagnostics": {
-        "fps": 59.958029383719925,
+        "fps": 59.95203836501991,
         "calls": 2,
         "triangles": 1474,
         "geometries": 2,
@@ -248,7 +248,7 @@
         }
       ],
       "diagnostics": {
-        "fps": 59.95203837216102,
+        "fps": 59.95802938371994,
         "calls": 14,
         "triangles": 9154,
         "geometries": 13,
@@ -277,7 +277,7 @@
         }
       ],
       "diagnostics": {
-        "fps": 59.94604855772729,
+        "fps": 59.964021585618994,
         "calls": 2,
         "triangles": 1474,
         "geometries": 2,
@@ -331,7 +331,7 @@
         }
       ],
       "diagnostics": {
-        "fps": 59.95203837216105,
+        "fps": 59.9460485577273,
         "calls": 23,
         "triangles": 14580,
         "geometries": 21,
@@ -355,20 +355,16 @@
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "surfaces": [
         {
-          "mapped": true,
-          "width": 1024
-        },
-        {
           "mapped": false,
           "width": 0
         }
       ],
       "diagnostics": {
-        "fps": 59.95203837216102,
-        "calls": 4,
-        "triangles": 2946,
-        "geometries": 4,
-        "textures": 1,
+        "fps": 59.9580293765774,
+        "calls": 2,
+        "triangles": 1474,
+        "geometries": 2,
+        "textures": 0,
         "lowQuality": true
       },
       "overflow": false
@@ -385,7 +381,7 @@
       "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "surfaces": [],
       "diagnostics": {
-        "fps": 59.94005994005999,
+        "fps": 59.952038365019895,
         "calls": 3,
         "triangles": 2164,
         "geometries": 3,
@@ -397,7 +393,7 @@
   ],
   "cycles": [
     {
-      "fps": 59.95203837216102,
+      "fps": 59.952038372161034,
       "calls": 4,
       "triangles": 2946,
       "geometries": 4,
@@ -414,7 +410,7 @@
       }
     },
     {
-      "fps": 59.95802938371995,
+      "fps": 59.952038372161034,
       "calls": 4,
       "triangles": 2946,
       "geometries": 4,
@@ -431,7 +427,7 @@
       }
     },
     {
-      "fps": 59.9460485577273,
+      "fps": 59.9580293765774,
       "calls": 4,
       "triangles": 2946,
       "geometries": 4,
@@ -448,7 +444,7 @@
       }
     },
     {
-      "fps": 59.95802938371995,
+      "fps": 59.95203836501988,
       "calls": 4,
       "triangles": 2946,
       "geometries": 4,

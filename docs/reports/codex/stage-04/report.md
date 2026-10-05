@@ -46,3 +46,5 @@
 Исходное состояние: cp/20261005-1735-before-stage-4, SHA 3e34bfd, ZIP quasarium_full_20261005-173554_before-stage-4.zip, SHA-256 0539B1F3EE50EE1BA775F1F548668D361BAD0D61910CB6A311780D33EAC5C8BD.
 
 Sites обновляется в прежнем проекте с закрытым доступом; новый Site не создаётся. Публикация считается готовой только при ответе succeeded. Заключительная контрольная точка и полный ZIP — CHECKPOINTS.md и backups/BACKUP-LOG.md. GitHub main и все cp/* теги сверяются scripts/sync-github.ps1.
+
+Публикация подтверждена 2026-10-05: https://quasarium.orionelz.chatgpt.site ; private, исходники 246e77d7a62934484134825c862175ac635be4d5, версия appgprj_6ac26d04377081919cc30a6620316c9f~appgver_73a68610e5c081919e4a8500d503ea33, deployment appgdep_6ac3bacddd908191b3aa9ecccc420646 — succeeded. Последующие снимки QA и запись публикации не меняют приложение. Финальная проверка GitHub относится к окончательному коммиту журнала, не только к этому SHA реализации.
