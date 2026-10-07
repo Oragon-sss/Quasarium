@@ -1,5 +1,38 @@
 import { expect, test } from '@playwright/test';
 
+test('loads the Moon map and discloses its source processing', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/earth/moon');
+  await expect
+    .poll(
+      async () =>
+        page.locator('canvas').evaluate((canvas) => {
+          const maps = JSON.parse((canvas as HTMLCanvasElement).dataset.surfaces ?? '[]');
+          return maps.length === 1 && maps[0].mapped && maps[0].width >= 2048 && maps[0].mapOffset === 0.25;
+        }),
+      { timeout: 15000 },
+    )
+    .toBe(true);
+  if (test.info().project.name === 'mobile')
+    await page.getByRole('button', { name: 'Карточка', exact: true }).click();
+  await expect(page.getByRole('link', { name: 'LRO · NASA CGI Moon Kit 2019' })).toBeVisible();
+  await expect(page.getByText(/не для научных измерений/)).toBeVisible();
+  await expect(page.getByText(/полюса дополнены/)).toBeVisible();
+  if (test.info().project.name === 'mobile')
+    await page.getByRole('button', { name: 'Закрыть карточку', exact: true }).click();
+  await page.getByRole('slider', { name: 'Поворот карты' }).fill('180');
+  await expect
+    .poll(async () =>
+      page.locator('canvas').evaluate((canvas) => {
+        const map = JSON.parse((canvas as HTMLCanvasElement).dataset.surfaces ?? '[]')[0];
+        return map?.rotation === 0.5 && map?.mapOffset === 0.25;
+      }),
+    )
+    .toBe(true);
+  await page.getByRole('button', { name: 'Назад', exact: true }).click();
+  await expect(page).toHaveURL(/\/earth$/);
+});
+
 test('loads local mapped planets and exposes attribution', async ({ page }) => {
   const maps: string[] = [];
   const errors: string[] = [];

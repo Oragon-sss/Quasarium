@@ -1,14 +1,19 @@
 import { useEffect, useState } from 'react';
-import { SRGBColorSpace, TextureLoader, type Texture } from 'three';
+import { RepeatWrapping, SRGBColorSpace, TextureLoader, type Texture } from 'three';
 import { AssetManager, type SurfaceQuality } from '@core/assets/AssetManager';
 import { surfaceMaps, surfaceUrl } from './surfaceMaps';
 
 const loader = new TextureLoader();
-export const surfaceAssets = new AssetManager<Texture>(async (url) => {
-  const texture = await loader.loadAsync(url);
+export function configureSurfaceTexture(texture: Texture): Texture {
   texture.colorSpace = SRGBColorSpace;
+  // Longitude is cyclic. ClampToEdge + fract(U) leaves a filtering seam when
+  // the antimeridian faces the camera; north/south remain clamped by default.
+  texture.wrapS = RepeatWrapping;
   texture.anisotropy = 2;
   return texture;
+}
+export const surfaceAssets = new AssetManager<Texture>(async (url) => {
+  return configureSurfaceTexture(await loader.loadAsync(url));
 });
 
 /** Low first; previous level stays visible until upgrade finishes. On any

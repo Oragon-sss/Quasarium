@@ -27,14 +27,20 @@ export function SceneDiagnostics() {
       textures: gl.info.memory.textures,
       lowQuality: gl.domElement.clientWidth < 768,
     });
-    const surfaces: Array<{ mapped: boolean; width: number; rotation: number; inspectionLight: boolean }> =
-      [];
+    const surfaces: Array<{
+      mapped: boolean;
+      width: number;
+      rotation: number;
+      mapOffset: number;
+      inspectionLight: boolean;
+    }> = [];
     scene.traverse((object) => {
       const mesh = object as unknown as {
         material?: {
           uniforms?: {
             uHasMap?: { value: boolean };
             uRotation?: { value: number };
+            uMapOffset?: { value: number };
             uInspectionLight?: { value: boolean };
             uMap?: { value: { image?: { width?: number } } | null };
           };
@@ -46,6 +52,7 @@ export function SceneDiagnostics() {
           mapped: uniforms.uHasMap.value,
           width: uniforms.uMap?.value?.image?.width ?? 0,
           rotation: uniforms.uRotation?.value ?? 0,
+          mapOffset: uniforms.uMapOffset?.value ?? 0,
           inspectionLight: uniforms.uInspectionLight?.value ?? false,
         });
     });

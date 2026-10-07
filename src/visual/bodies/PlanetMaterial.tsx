@@ -3,6 +3,7 @@ import { Color, type Vector3, type Texture } from 'three';
 import { noiseGLSL, sphereVertex } from '@visual/shaders/noise';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
 import { useSurfaceTexture } from './useSurfaceTexture';
+import { surfaceMaps } from './surfaceMaps';
 
 const colors: Record<string, [string, string]> = {
   earth: ['#315c7c', '#a6b596'],
@@ -22,6 +23,7 @@ const fragment = `
 uniform vec3 uColorA, uColorB, uSun;
 uniform float uGas;
 uniform float uRotation;
+uniform float uMapOffset;
 uniform sampler2D uMap;
 uniform bool uHasMap;
 uniform bool uInspectionLight;
@@ -35,7 +37,9 @@ void main(){
   float bands=.5+.5*sin(p.y*42.0+noise3(p*7.0)*3.0);
   float pattern=mix(n,bands,uGas);
   vec3 color=mix(uColorB,uColorA,smoothstep(.17,.83,pattern));
-  if(uHasMap) color=texture2D(uMap,vec2(fract(vUv.x+uRotation),vUv.y)).rgb;
+  // RepeatWrapping handles longitude; fract() would break implicit texture
+  // derivatives at the antimeridian and select a blurred mip as a seam.
+  if(uHasMap) color=texture2D(uMap,vec2(vUv.x+uRotation+uMapOffset,vUv.y)).rgb;
   float light=max(0.0,dot(vPosition,normalize(uSun)));
   color*=uInspectionLight ? .55+.45*pow(light,.68) : .085+.915*pow(light,.68);
   float rim=pow(1.0-max(0.0,dot(normalize(vNormal),normalize(vView))),4.0);
@@ -68,6 +72,7 @@ export function PlanetMaterial({
       uMap: { value: null as Texture | null },
       uHasMap: { value: false },
       uRotation: { value: 0 },
+      uMapOffset: { value: surfaceMaps[id]?.uvOffset ?? 0 },
       uInspectionLight: { value: false },
     };
   }, [id, sunDirection]);

@@ -133,5 +133,50 @@
       1800,
       900
     ]
+  },
+  {
+    "body": "moon",
+    "tier": "low",
+    "file": "public/assets/surfaces/moon-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 111012,
+    "sha256": "4eb79862d2736349a8924fd48a21372e110401e6877f732eb1dd4e29f965bdfc",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif",
+    "source_sha256": "918649a7f8ed2f1329b2cd95bb0d25483befdcb60ae1a66db681a637cc21344f",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "moon",
+    "tier": "medium",
+    "file": "public/assets/surfaces/moon-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 409116,
+    "sha256": "e3398a8661abdf433dc46e8794bd945a7f72324530142be06fd5a6905a012a17",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif",
+    "source_sha256": "918649a7f8ed2f1329b2cd95bb0d25483befdcb60ae1a66db681a637cc21344f",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "moon",
+    "tier": "high",
+    "file": "public/assets/surfaces/moon-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1761958,
+    "sha256": "d28a295805c797a104bab69c87d8341b7baa64d9e4884db495c9b9c643b10aa4",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif",
+    "source_sha256": "918649a7f8ed2f1329b2cd95bb0d25483befdcb60ae1a66db681a637cc21344f",
+    "source_size": [
+      4096,
+      2048
+    ]
   }
 ]

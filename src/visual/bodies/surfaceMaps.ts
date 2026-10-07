@@ -5,6 +5,8 @@ export interface SurfaceMap {
   license: string;
   licenseUrl: string;
   description: string;
+  /** Texture-only educational framing, in turns; never an ephemeris angle. */
+  uvOffset?: number;
 }
 const opal = {
   credit: 'NASA/ESA HST · OPAL (Amy Simon) · STScI/AURA',
@@ -12,6 +14,18 @@ const opal = {
   licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
 };
 export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
+  moon: {
+    name: 'LRO · NASA CGI Moon Kit 2019',
+    source: 'https://svs.gsfc.nasa.gov/4720/',
+    credit: 'NASA Scientific Visualization Studio · Ernie Wright · LROC/ASU · LOLA',
+    license: 'NASA Media Guidelines',
+    licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
+    description:
+      'Карта для визуализации на основе LRO, не для научных измерений. Цвета обработаны; полюса дополнены альбедо LOLA, небольшие пробелы восстановлены NASA. Центр исходника — 0° долготы; север сверху. Рельеф не моделируется.',
+    // SphereGeometry faces the +Z camera at u=.25; the map's near-side
+    // central meridian is u=.5. Keep north up and do not mirror the source.
+    uvOffset: 0.25,
+  },
   earth: {
     name: 'Blue Marble Next Generation',
     source: 'https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/',

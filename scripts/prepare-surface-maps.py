@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from datetime import date
 from urllib.request import urlopen
 from PIL import Image
 
@@ -22,14 +23,19 @@ SOURCES = [
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--offline', action='store_true', help='Use only already downloaded originals')
+    parser.add_argument('--body', choices=[item[0] for item in SOURCES], help='Update one body without rewriting other assets or their provenance')
     args = parser.parse_args()
     registry = ROOT / "assets/licenses/asset-registry.csv"
     with registry.open(encoding="utf-8", newline="") as stream:
         reader = csv.DictReader(stream)
         columns = reader.fieldnames
-        rows = [row for row in reader if not row["asset_id"].startswith("surface-")]
-    provenance = []
+        rows = list(reader)
+    provenance_path = ROOT / "assets/licenses/surface-provenance.json"
+    provenance = json.loads(provenance_path.read_text(encoding="utf-8")) if provenance_path.exists() else []
+    verified = date.today().isoformat()
     for body, url, page, org, author, license_name, notes in SOURCES:
+        if args.body and body != args.body:
+            continue
         original = ROOT / "assets/source/surfaces" / (body + Path(url).suffix)
         original.parent.mkdir(parents=True, exist_ok=True)
         if not original.exists():
@@ -43,12 +49,15 @@ def main():
             # Projection must be a whole 360 x 180 globe; don't stretch arbitrary photos.
             if abs(image.width / image.height - 2) > 0.02:
                 raise ValueError(f"{body}: unexpected whole-globe aspect {image.size}")
+            retrieved = next((row["retrieved_at"] for row in rows if row["asset_id"].startswith(f"surface-{body}-")), verified)
+            rows = [row for row in rows if not row["asset_id"].startswith(f"surface-{body}-")]
+            provenance = [item for item in provenance if item["body"] != body]
             for tier, target in [("low", 1024), ("medium", 2048), ("high", 4096)]:
                 width = min(target, image.width)  # never invent higher source resolution
                 output = ROOT / f"public/assets/surfaces/{body}-{tier}.webp"
                 output.parent.mkdir(parents=True, exist_ok=True)
                 image.resize((width, width // 2), Image.Resampling.LANCZOS).save(output, "WEBP", quality=90, method=6)
-                rows.append(dict(zip(columns, [f"surface-{body}-{tier}", output.relative_to(ROOT).as_posix(), page, org, author, "Credit retained; no endorsement", license_name, "allowed", "yes", "yes", "2026-10-05", "2026-10-05", body, notes + "; resize and WebP conversion only"])))
+                rows.append(dict(zip(columns, [f"surface-{body}-{tier}", output.relative_to(ROOT).as_posix(), page, org, author, "Credit retained; no endorsement", license_name, "allowed", "yes", "yes", retrieved, verified, body, notes + "; resize and WebP conversion only"])))
                 provenance.append({"body": body, "tier": tier, "file": output.relative_to(ROOT).as_posix(), "width": width, "height": width // 2, "bytes": output.stat().st_size, "sha256": hashlib.sha256(output.read_bytes()).hexdigest(), "source_url": url, "source_sha256": hashlib.sha256(original.read_bytes()).hexdigest(), "source_size": image.size})
                 print(body, tier, width, output.stat().st_size, flush=True)
     with registry.open("w", encoding="utf-8", newline="") as stream:
