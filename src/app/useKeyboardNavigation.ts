@@ -14,9 +14,19 @@ export function useKeyboardNavigation(): void {
     const onKeyDown = (event: KeyboardEvent) => {
       // Never steal keys from a text field.
       const target = event.target as HTMLElement | null;
-      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)) {
+      if (
+        target &&
+        (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)
+      ) {
         return;
       }
+      // Native controls own activation. A stale scene hover must not hijack
+      // Enter/Space intended for a search result, link or checkbox label.
+      if (
+        (event.key === 'Enter' || event.key === ' ') &&
+        target?.closest('button, a, select, [role="button"]')
+      )
+        return;
 
       const state = useEngineStore.getState();
 

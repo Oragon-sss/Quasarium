@@ -1,6 +1,14 @@
-import { fireEvent, render, screen } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { beforeEach, describe, expect, it } from 'vitest';
 import { App } from '@app/App';
+import { engine, useEngineStore } from '@core/engine/engineStore';
+
+beforeEach(async () => {
+  window.history.replaceState(null, '', '/');
+  useEngineStore.getState().setRendererAttached(false);
+  await engine.resetView();
+  useEngineStore.getState().setHovered(null);
+});
 
 /**
  * jsdom has no WebGL, so these tests exercise the 2D fallback path — which is
@@ -62,5 +70,54 @@ describe('application shell', () => {
     expect(screen.getByLabelText('Карточка объекта')).toHaveClass('mobile-panel-open');
     fireEvent.click(screen.getByRole('button', { name: 'Закрыть карточку' }));
     expect(screen.getByLabelText('Карточка объекта')).not.toHaveClass('mobile-panel-open');
+  });
+  it('searches the whole catalogue in either language and restores the list after clearing', () => {
+    render(<App />);
+    const input = screen.getByRole('searchbox', { name: 'Найти объект' });
+    fireEvent.change(input, { target: { value: '  EUROPA  ' } });
+    expect(screen.getByRole('button', { name: 'Европа Спутник · Юпитер' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Земля' })).not.toBeInTheDocument();
+    fireEvent.change(input, { target: { value: 'Земля' } });
+    expect(screen.getByRole('button', { name: 'Земля Планета' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Очистить поиск' }));
+    expect(input).toHaveValue('');
+    expect(input).toHaveFocus();
+    expect(screen.getByRole('button', { name: 'Земля' })).toBeInTheDocument();
+  });
+  it('shows an honest empty result without changing the scene', () => {
+    render(<App />);
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'несуществующий объект' } });
+    expect(screen.getByText(/Ничего не найдено/)).toBeInTheDocument();
+    expect(screen.getByRole('status')).toHaveTextContent('Солнечная система');
+    expect(screen.getByText(/список спутников неполный/)).toBeInTheDocument();
+  });
+  it('opens a moon directly and closes the compact panel even on repeated selection', async () => {
+    render(<App />);
+    for (let index = 0; index < 2; index++) {
+      fireEvent.click(screen.getByRole('button', { name: 'Объекты' }));
+      fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'europa' } });
+      fireEvent.click(screen.getByRole('button', { name: 'Европа Спутник · Юпитер' }));
+      await waitFor(() => expect(window.location.pathname).toBe('/jupiter/europa'));
+      expect(screen.getByLabelText('Навигация по объектам')).not.toHaveClass('mobile-panel-open');
+      expect(screen.getByRole('searchbox')).toHaveValue('');
+      expect(screen.getByRole('main')).toHaveFocus();
+    }
+  });
+  it('returns to solar scale when finding the Sun from a moon detail', async () => {
+    window.history.replaceState(null, '', '/saturn/titan');
+    render(<App />);
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'sun' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Солнце Звезда' }));
+    await waitFor(() => expect(engine.getState().focusedId).toBe('sun'));
+    expect(engine.getState().level).toBe('SOLAR_SYSTEM');
+    expect(window.location.pathname).toBe('/');
+  });
+  it('does not hijack Enter on a native result button for a stale scene hover', () => {
+    render(<App />);
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'earth' } });
+    const result = screen.getByRole('button', { name: 'Земля Планета' });
+    act(() => useEngineStore.getState().setHovered('saturn'));
+    expect(fireEvent.keyDown(result, { key: 'Enter' })).toBe(true);
+    expect(engine.getState().focusedId).toBeNull();
   });
 });

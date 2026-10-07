@@ -1,0 +1,17 @@
+{
+  "measurements": [
+    {
+      "width": 1440,
+      "healthy": true,
+      "overflow": false,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "width": 390,
+      "healthy": true,
+      "overflow": false,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  ],
+  "errors": []
+}

@@ -279,6 +279,50 @@
   color: var(--solar-gold);
 }
 
+.app-search {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  font-size: var(--text-sm);
+}
+.app-search-field {
+  display: flex;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-sm);
+  background: var(--panel-bg-strong);
+}
+.app-search-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--target-touch);
+  padding: var(--space-2);
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+}
+.app-search-field input::-webkit-search-cancel-button {
+  display: none;
+}
+.app-search-field button {
+  flex-shrink: 0;
+  min-width: var(--target-touch);
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: var(--text-lg);
+}
+.app-search-note {
+  margin: 0;
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+.app-search-result {
+  display: grid;
+  gap: var(--space-1);
+}
+
 /* --- inspector ------------------------------------------------------------ */
 
 .app-card-title {

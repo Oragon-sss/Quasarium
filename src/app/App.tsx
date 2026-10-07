@@ -36,6 +36,8 @@ export function App() {
   // the browser's context limit and evicts the live scene during navigation.
   const [webglAvailable] = useState(isWebGLAvailable);
   const [mobilePanel, setMobilePanel] = useState<'objects' | 'facts' | null>(null);
+  const [searchQuery, setSearchQuery] = useState('');
+  const searchRef = useRef<HTMLInputElement>(null);
   const [surfaceRotation, setSurfaceRotation] = useState(0);
   const [inspectionLight, setInspectionLight] = useState(true);
   useEffect(() => {
@@ -110,6 +112,22 @@ export function App() {
   const planets = objectRegistry.planets;
   const moons =
     focusedId && level !== 'SOLAR_SYSTEM' ? objectRegistry.featuredMoons(path[0] ?? focusedId) : [];
+  const searching = searchQuery.trim().length > 0;
+  const searchResults = objectRegistry.search(searchQuery);
+  const selectSearchResult = (id: string) => {
+    const body = objectRegistry.require(id).body;
+    useEngineStore.getState().setHovered(null);
+    setSearchQuery('');
+    setMobilePanel(null);
+    sceneRef.current?.focus({ preventScroll: true });
+    if (body.kind === 'planet') void engine.enterPlanetSystem(id);
+    else if (body.kind === 'moon') void engine.enterBodyDetail(id);
+    else
+      void (async () => {
+        await engine.resetView();
+        await engine.focusObject(id);
+      })();
+  };
 
   return (
     <div className="app-shell">
@@ -150,61 +168,125 @@ export function App() {
           <button className="mobile-panel-close" type="button" onClick={() => setMobilePanel(null)}>
             Закрыть список
           </button>
-          <button
-            type="button"
-            className="app-object"
-            onClick={() =>
-              void (async () => {
-                await engine.resetView();
-                await engine.focusObject('sun');
-              })()
-            }
-          >
-            Солнце
-          </button>
-          <h2 className="app-sidebar-title">Планеты</h2>
-          <ul className="app-object-list">
-            {planets.map((planet) => (
-              <li key={planet.id}>
+          <div className="app-search">
+            <label htmlFor="catalog-search">Найти объект</label>
+            <div className="app-search-field">
+              <input
+                ref={searchRef}
+                id="catalog-search"
+                type="search"
+                autoComplete="off"
+                spellCheck={false}
+                placeholder="Земля, Europa…"
+                aria-describedby="catalog-search-hint"
+                value={searchQuery}
+                onChange={(event) => setSearchQuery(event.target.value)}
+              />
+              {searchQuery.length > 0 && (
                 <button
                   type="button"
-                  className="app-object"
-                  aria-current={path[0] === planet.id ? 'true' : undefined}
-                  onMouseEnter={() => useEngineStore.getState().setHovered(planet.id)}
-                  onMouseLeave={() => useEngineStore.getState().setHovered(null)}
-                  onClick={() => void engine.enterPlanetSystem(planet.id)}
+                  aria-label="Очистить поиск"
+                  onClick={() => {
+                    setSearchQuery('');
+                    searchRef.current?.focus();
+                  }}
                 >
-                  {planet.names.ru}
+                  ×
                 </button>
-              </li>
-            ))}
-          </ul>
-
-          {moons.length > 0 && (
+              )}
+            </div>
+            <p id="catalog-search-hint" className="app-search-note">
+              Русское или английское название. В каталоге {objectRegistry.all.length} объектов; список
+              спутников неполный.
+            </p>
+          </div>
+          {searching ? (
             <>
-              {/* "Major moons", never "moons": the catalogue is deliberately partial. */}
-              <h2 className="app-sidebar-title">Основные спутники</h2>
-              <ul className="app-object-list">
-                {moons.map((moon) => (
-                  <li key={moon.id}>
+              <p className="app-search-note" aria-live="polite" aria-atomic="true">
+                {searchResults.length > 0
+                  ? `Найдено: ${searchResults.length}`
+                  : 'Ничего не найдено. Попробуйте другое название.'}
+              </p>
+              <ul className="app-object-list" aria-label="Результаты поиска">
+                {searchResults.map((body) => (
+                  <li key={body.id}>
                     <button
                       type="button"
-                      className="app-object"
-                      aria-current={focusedId === moon.id ? 'true' : undefined}
-                      onMouseEnter={() => useEngineStore.getState().setHovered(moon.id)}
-                      onMouseLeave={() => useEngineStore.getState().setHovered(null)}
-                      onClick={() => void engine.enterBodyDetail(moon.id)}
+                      className="app-object app-search-result"
+                      onClick={() => selectSearchResult(body.id)}
                     >
-                      {moon.names.ru}
+                      <span>{body.names.ru}</span>
+                      <span className="app-search-note">
+                        {body.kind === 'moon'
+                          ? `Спутник · ${objectRegistry.require(body.parentId!).body.names.ru}`
+                          : body.kind === 'planet'
+                            ? 'Планета'
+                            : 'Звезда'}
+                      </span>
                     </button>
                   </li>
                 ))}
               </ul>
             </>
+          ) : (
+            <>
+              <button
+                type="button"
+                className="app-object"
+                onClick={() =>
+                  void (async () => {
+                    await engine.resetView();
+                    await engine.focusObject('sun');
+                  })()
+                }
+              >
+                Солнце
+              </button>
+              <h2 className="app-sidebar-title">Планеты</h2>
+              <ul className="app-object-list">
+                {planets.map((planet) => (
+                  <li key={planet.id}>
+                    <button
+                      type="button"
+                      className="app-object"
+                      aria-current={path[0] === planet.id ? 'true' : undefined}
+                      onMouseEnter={() => useEngineStore.getState().setHovered(planet.id)}
+                      onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                      onClick={() => void engine.enterPlanetSystem(planet.id)}
+                    >
+                      {planet.names.ru}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+
+              {moons.length > 0 && (
+                <>
+                  {/* "Major moons", never "moons": the catalogue is deliberately partial. */}
+                  <h2 className="app-sidebar-title">Основные спутники</h2>
+                  <ul className="app-object-list">
+                    {moons.map((moon) => (
+                      <li key={moon.id}>
+                        <button
+                          type="button"
+                          className="app-object"
+                          aria-current={focusedId === moon.id ? 'true' : undefined}
+                          onMouseEnter={() => useEngineStore.getState().setHovered(moon.id)}
+                          onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                          onClick={() => void engine.enterBodyDetail(moon.id)}
+                        >
+                          {moon.names.ru}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+            </>
           )}
         </nav>
 
-        <main className="app-scene" ref={sceneRef}>
+        <main className="app-scene" ref={sceneRef} tabIndex={-1} aria-label="Сцена атласа">
           <ErrorBoundary fallback={<WebGLFallback reason="scene-error" />}>
             {webglAvailable ? (
               <Canvas
