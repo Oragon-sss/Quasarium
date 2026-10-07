@@ -31,3 +31,5 @@
 Обновление публикуется в прежнем owner-private Sites без смены project_id. Заключительная контрольная точка и проверенный полный ZIP отражаются в CHECKPOINTS.md и backups/BACKUP-LOG.md. Финальный GitHub SHA, все cp/* теги и успешный Actions проверяются при сдаче и записываются во второй мозг.
 
 Публикация подтверждена succeeded 2026-10-05: https://quasarium.orionelz.chatgpt.site. Исходники bb1e399c6a024fcd5097fc18eabd461707a30e73, версия appgprj_6ac26d04377081919cc30a6620316c9f~appgver_079edc33e36881919a5e5237bb512c55, deployment appgdep_6ac3fb2698c881918da14777ec64c9a1. Аудитория owner-private сохранена. Последующее описание публикации и checkpoint не меняют приложение.
+
+Допроверка 2026-10-07: отложенный Actions 37364114186 для f7751a6 завершён с conclusion failure; единственное задание cancelled, выполненных шагов нет. Он не подтверждает тесты этой итерации. Следующий полный Actions 37610811003 для 8a57f0f успешно проверил сохранённый крупный план вместе с поиском: 151 unit/integration, 25 e2e, 1 объявленный mobile-пропуск. Подробности в ../stage-04-search/report.md.
