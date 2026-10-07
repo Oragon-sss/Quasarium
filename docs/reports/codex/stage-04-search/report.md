@@ -19,7 +19,7 @@
 
 ## Сохранение и ограничения
 
-Прежний owner-private Site appgprj_6ac26d04377081919cc30a6620316c9f сохранён, второй сайт не создаётся. Результат публикации добавляется после подтверждения native Sites.
+Публикация подтверждена succeeded 2026-10-07: https://quasarium.orionelz.chatgpt.site. Прежний owner-private Site appgprj_6ac26d04377081919cc30a6620316c9f сохранён, второй сайт не создан. Исходники 5d1d054d679cdc6094406a1f296f41eb11aa4616; версия appgprj_6ac26d04377081919cc30a6620316c9f~appgver_b9da1caeb14c8191a0a442114e3592e7; deployment appgdep_6ac6252cc5e081918eb418466e5c9a54. Последующие изменения отчёта/журнала не меняют приложение.
 
 Полный checkpoint/ZIP с SHA-256 и отдельный коммит журнала — в CHECKPOINTS.md и backups/BACKUP-LOG.md. GitHub-приёмка открыта: повторные чтения Actions 37364114186 для предыдущего f7751a6015c17c4705a19faae1e1babcb55083a3 завершились TLS handshake timeout; альтернативный GitHub-коннектор дал 404. Не считать прошлый или новый CI успешным без доказательства. Синхронизация нового SHA выполняется scripts/sync-github.ps1; её фактический результат фиксируется отдельно.
 
