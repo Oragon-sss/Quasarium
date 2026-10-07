@@ -178,5 +178,149 @@
       4096,
       2048
     ]
+  },
+  {
+    "body": "europa",
+    "tier": "low",
+    "file": "public/assets/surfaces/europa-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 132920,
+    "sha256": "da5acb4a06c32a9cde459e6db180e109f62fbe8b4fd13bb144470c3a634d4ec0",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Europa_Voyager_GalileoSSI_global_mosaic_500m.tif",
+    "source_sha256": "a323f0c9ccb47d5af9902ea8297fe81f9a9708795645b80801f103c3f7c9a624",
+    "source_size": [
+      19631,
+      9816
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "europa",
+    "tier": "medium",
+    "file": "public/assets/surfaces/europa-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 524966,
+    "sha256": "d5f7a1e8c6c15dffb54c6520a41e8371ca02d44c9ab5bad0d4693dc584560088",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Europa_Voyager_GalileoSSI_global_mosaic_500m.tif",
+    "source_sha256": "a323f0c9ccb47d5af9902ea8297fe81f9a9708795645b80801f103c3f7c9a624",
+    "source_size": [
+      19631,
+      9816
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "europa",
+    "tier": "high",
+    "file": "public/assets/surfaces/europa-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1737510,
+    "sha256": "13fd5550c6d4d8b2acde01b78b1f9bc03fb2a6b0d919139ed57576a1ecbced5a",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Europa_Voyager_GalileoSSI_global_mosaic_500m.tif",
+    "source_sha256": "a323f0c9ccb47d5af9902ea8297fe81f9a9708795645b80801f103c3f7c9a624",
+    "source_size": [
+      19631,
+      9816
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "titan",
+    "tier": "low",
+    "file": "public/assets/surfaces/titan-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 86470,
+    "sha256": "0db18ebe02e00a74d68af07a2cfc6c3086c1405d89dd622e17797baa229daea1",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Titan_ISS_P19658_Mosaic_Global_4km.tif",
+    "source_sha256": "ca0fe5f6f9bdba1b6d03245969a42336a010ddc17d636e5e06fffa939d10ca83",
+    "source_size": [
+      4040,
+      2020
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "titan",
+    "tier": "medium",
+    "file": "public/assets/surfaces/titan-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 290658,
+    "sha256": "0b2dba9f5ed092dc29ebc331ed8f2c35d3c8f4e74621e52158b99106f479c5d9",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Titan_ISS_P19658_Mosaic_Global_4km.tif",
+    "source_sha256": "ca0fe5f6f9bdba1b6d03245969a42336a010ddc17d636e5e06fffa939d10ca83",
+    "source_size": [
+      4040,
+      2020
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "titan",
+    "tier": "high",
+    "file": "public/assets/surfaces/titan-high.webp",
+    "width": 4040,
+    "height": 2020,
+    "bytes": 1039668,
+    "sha256": "ffdc2a8093af7715e15a169b69250e91626d5975827b38413b82c81af6451122",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Titan_ISS_P19658_Mosaic_Global_4km.tif",
+    "source_sha256": "ca0fe5f6f9bdba1b6d03245969a42336a010ddc17d636e5e06fffa939d10ca83",
+    "source_size": [
+      4040,
+      2020
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
   }
 ]

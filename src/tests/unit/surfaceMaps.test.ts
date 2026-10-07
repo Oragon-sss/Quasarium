@@ -63,3 +63,49 @@ describe('Moon map registration and educational framing', () => {
       expect(createHash('sha256').update(readFileSync(entry.file)).digest('hex')).toBe(entry.sha256);
   });
 });
+
+describe('USGS satellite maps', () => {
+  it.each(['europa', 'titan'])('keeps %s monochrome, north-up and centred on 180° west', (id) => {
+    expect(surfaceMaps[id]?.monochrome).toBe(true);
+    expect(surfaceMaps[id]?.uvOffset).toBe(0.25);
+    expect(surfaceMaps[id]?.description).toContain('180° западной долготы');
+    expect(surfaceMaps[id]?.description).toContain('карта не отражена');
+    expect(surfaceMaps[id]?.credit).toContain('USGS');
+  });
+  it('distinguishes infrared surface albedo and missing data from clouds or relief', () => {
+    expect(surfaceMaps.titan?.description).toContain('не видимые облака и не радар');
+    expect(surfaceMaps.titan?.description).toContain('3–5%');
+    expect(surfaceMaps.titan?.description).toContain('серая область — нет данных');
+    expect(surfaceMaps.europa?.description).toContain('83° ю. ш. нет данных');
+  });
+  it.each([
+    ['europa', 4096],
+    ['titan', 4040],
+  ] as const)('pins %s tiers without upscaling the original', (id, high) => {
+    const all = JSON.parse(readFileSync('assets/licenses/surface-provenance.json', 'utf8')) as Array<{
+      body: string;
+      tier: string;
+      width: number;
+      height: number;
+      file: string;
+      sha256: string;
+      source_sha256: string;
+      source_mapping: { central_meridian_degrees: number; mirrored: boolean; longitude_direction: string };
+    }>;
+    const maps = all.filter((entry) => entry.body === id);
+    expect(maps.map((entry) => [entry.tier, entry.width, entry.height])).toEqual([
+      ['low', 1024, 512],
+      ['medium', 2048, 1024],
+      ['high', high, high / 2],
+    ]);
+    expect(new Set(maps.map((entry) => entry.source_sha256)).size).toBe(1);
+    for (const entry of maps) {
+      expect(entry.source_mapping).toMatchObject({
+        central_meridian_degrees: 180,
+        mirrored: false,
+        longitude_direction: 'positive-west',
+      });
+      expect(createHash('sha256').update(readFileSync(entry.file)).digest('hex')).toBe(entry.sha256);
+    }
+  });
+});

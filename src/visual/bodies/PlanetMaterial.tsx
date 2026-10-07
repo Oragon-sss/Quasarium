@@ -26,6 +26,7 @@ uniform float uRotation;
 uniform float uMapOffset;
 uniform sampler2D uMap;
 uniform bool uHasMap;
+uniform bool uMapMonochrome;
 uniform bool uInspectionLight;
 varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView;
@@ -43,7 +44,8 @@ void main(){
   float light=max(0.0,dot(vPosition,normalize(uSun)));
   color*=uInspectionLight ? .55+.45*pow(light,.68) : .085+.915*pow(light,.68);
   float rim=pow(1.0-max(0.0,dot(normalize(vNormal),normalize(vView))),4.0);
-  color+=uColorA*rim*light*.16;
+  vec3 rimColor=uHasMap && uMapMonochrome ? vec3(.65) : uColorA;
+  color+=rimColor*rim*light*.16;
   gl_FragColor=vec4(color,1.0);
   #include <tonemapping_fragment>
   #include <colorspace_fragment>
@@ -71,6 +73,7 @@ export function PlanetMaterial({
       uGas: { value: ['jupiter', 'saturn', 'uranus', 'neptune', 'venus', 'titan'].includes(id) ? 1 : 0 },
       uMap: { value: null as Texture | null },
       uHasMap: { value: false },
+      uMapMonochrome: { value: surfaceMaps[id]?.monochrome ?? false },
       uRotation: { value: 0 },
       uMapOffset: { value: surfaceMaps[id]?.uvOffset ?? 0 },
       uInspectionLight: { value: false },

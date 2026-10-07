@@ -16,8 +16,16 @@ const desktopOnly = () =>
 
 async function selectObject(page: Page, name: string) {
   const button = page.getByRole('button', { name, exact: true });
-  if (!(await button.isVisible())) await page.getByRole('button', { name: 'Объекты', exact: true }).click();
+  const compact = page.getByRole('button', { name: 'Объекты', exact: true });
+  if (test.info().project.name === 'mobile') {
+    // Route navigation and its panel-closing effect need to settle before the
+    // next selection. A visibility snapshot can still see the previous panel.
+    await expect(compact).toHaveAttribute('aria-expanded', 'false');
+    await compact.click();
+    await expect(compact).toHaveAttribute('aria-expanded', 'true');
+  }
   await button.click();
+  if (test.info().project.name === 'mobile') await expect(compact).toHaveAttribute('aria-expanded', 'false');
 }
 
 test('keeps WebGL alive across repeated scene navigation', async ({ page }) => {
