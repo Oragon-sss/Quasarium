@@ -34,6 +34,7 @@ export function SceneDiagnostics() {
       mapOffset: number;
       inspectionLight: boolean;
     }> = [];
+    const rings: Array<{ body: string; style: number; inspectionLight: boolean; sun: number[] }> = [];
     scene.traverse((object) => {
       const mesh = object as unknown as {
         material?: {
@@ -47,6 +48,25 @@ export function SceneDiagnostics() {
         };
       };
       const uniforms = mesh.material?.uniforms;
+      const ring = object as unknown as {
+        userData: { ringModel?: string };
+        material?: {
+          uniforms?: {
+            uRingStyle: { value: number };
+            uInspectionLight: { value: boolean };
+            uSun: { value: { toArray(): number[] } };
+          };
+        };
+      };
+      if (ring.userData.ringModel && ring.material?.uniforms) {
+        const data = ring.material.uniforms;
+        rings.push({
+          body: ring.userData.ringModel,
+          style: data.uRingStyle.value,
+          inspectionLight: data.uInspectionLight.value,
+          sun: data.uSun.value.toArray(),
+        });
+      }
       if (uniforms?.uHasMap)
         surfaces.push({
           mapped: uniforms.uHasMap.value,
@@ -57,6 +77,7 @@ export function SceneDiagnostics() {
         });
     });
     gl.domElement.dataset.surfaces = JSON.stringify(surfaces);
+    gl.domElement.dataset.rings = JSON.stringify(rings);
     timer.current = { seconds: 0, frames: 0 };
   });
   return null;

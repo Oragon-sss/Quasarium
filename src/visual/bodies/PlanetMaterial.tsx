@@ -1,5 +1,6 @@
 import { useLayoutEffect, useMemo } from 'react';
-import { Color, type Vector3, type Texture } from 'three';
+import { Color, Vector2, type Vector3, type Texture } from 'three';
+import { ringModels, ringNormal, ringShadowGLSL } from './rings';
 import { noiseGLSL, sphereVertex } from '@visual/shaders/noise';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
 import { useSurfaceTexture } from './useSurfaceTexture';
@@ -28,9 +29,13 @@ uniform sampler2D uMap;
 uniform bool uHasMap;
 uniform bool uMapMonochrome;
 uniform bool uInspectionLight;
+uniform vec3 uRingNormal;
+uniform vec2 uRingBounds;
+uniform float uRingStyle;
 varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView;
 ${noiseGLSL}
+${ringShadowGLSL}
 void main(){
   float a=uRotation*6.28318530718;
   vec3 p=vec3(cos(a)*vPosition.x-sin(a)*vPosition.z,vPosition.y,sin(a)*vPosition.x+cos(a)*vPosition.z);
@@ -42,6 +47,7 @@ void main(){
   // derivatives at the antimeridian and select a blurred mip as a seam.
   if(uHasMap) color=texture2D(uMap,vec2(vUv.x+uRotation+uMapOffset,vUv.y)).rgb;
   float light=max(0.0,dot(vPosition,normalize(uSun)));
+  if(uRingStyle>0.0) light*=ringTransmission(vPosition,normalize(uSun),uRingNormal,uRingBounds,uRingStyle);
   color*=uInspectionLight ? .55+.45*pow(light,.68) : .085+.915*pow(light,.68);
   float rim=pow(1.0-max(0.0,dot(normalize(vNormal),normalize(vView))),4.0);
   vec3 rimColor=uHasMap && uMapMonochrome ? vec3(.65) : uColorA;
@@ -66,6 +72,7 @@ export function PlanetMaterial({
   const texture = useSurfaceTexture(id, quality);
   const uniforms = useMemo(() => {
     const pair = colors[id] ?? ['#b1aca3', '#79736b'];
+    const ring = id === 'saturn' || id === 'uranus' ? ringModels[id] : null;
     return {
       uColorA: { value: new Color(pair[0]) },
       uColorB: { value: new Color(pair[1]) },
@@ -77,6 +84,9 @@ export function PlanetMaterial({
       uRotation: { value: 0 },
       uMapOffset: { value: surfaceMaps[id]?.uvOffset ?? 0 },
       uInspectionLight: { value: false },
+      uRingNormal: { value: ringNormal },
+      uRingBounds: { value: new Vector2(ring?.inner ?? 0, ring?.outer ?? 0) },
+      uRingStyle: { value: ring?.style ?? 0 },
     };
   }, [id, sunDirection]);
   useLayoutEffect(() => {

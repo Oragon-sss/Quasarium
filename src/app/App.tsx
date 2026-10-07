@@ -438,6 +438,13 @@ function BodyCard({ id }: { id: string }) {
       <h2 className="app-card-title">{body.names.ru}</h2>
       <p className="app-card-subtitle">{body.names.en}</p>
       <h3 className="app-card-section">Визуальные материалы</h3>
+      {(id === 'saturn' || id === 'uranus') && (
+        <p className="app-card-note">
+          Кольца: художественный профиль, не измеренная карта. Полосы, прозрачность и наклон условные.
+          Геометрические тени планеты и колец рассчитаны для направленного света; рассеяние в частицах, точная
+          оптическая толщина и актуальная ориентация оси не моделируются.
+        </p>
+      )}
       {map ? (
         <div className="app-card-note">
           <a href={map.source} target="_blank" rel="noreferrer">

@@ -1,7 +1,8 @@
-import { useMemo, useRef } from 'react';
+import { useMemo, useRef, type MutableRefObject } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
-import { Vector3, DoubleSide, type Group } from 'three';
+import { Vector3, type Group } from 'three';
+import { PlanetRings } from '@visual/bodies/PlanetRings';
 import { Sun } from '@visual/sun/Sun';
 import { PlanetMaterial } from '@visual/bodies/PlanetMaterial';
 import { engine, useEngineStore } from '@core/engine/engineStore';
@@ -93,6 +94,7 @@ export function BodyMarkers({
         <BodyMarker
           key={`${level}:${marker.body.id}`}
           marker={marker}
+          elapsedDays={elapsedDays}
           reducedMotion={reducedMotion}
           surfaceRotation={level === 'BODY_DETAIL' ? surfaceRotation : 0}
           inspectionLight={level === 'BODY_DETAIL' && inspectionLight}
@@ -147,6 +149,7 @@ async function selectBody(body: CelestialBody): Promise<void> {
 }
 
 interface BodyMarkerProps {
+  elapsedDays: MutableRefObject<number>;
   inspectionLight: boolean;
   surfaceRotation: number;
   reducedMotion: boolean;
@@ -158,6 +161,7 @@ interface BodyMarkerProps {
 }
 
 function BodyMarker({
+  elapsedDays,
   marker,
   isHovered,
   hitRadius,
@@ -188,7 +192,7 @@ function BodyMarker({
     else {
       const planetId = body.kind === 'planet' ? body.id : body.parentId;
       if (!planetId) return;
-      const p = objectRegistry.positionOf(planetId, 0).position;
+      const p = objectRegistry.positionOf(planetId, elapsedDays.current).position;
       sunDirection.set(-p.x, -p.z, -p.y).normalize();
     }
   });
@@ -221,16 +225,12 @@ function BodyMarker({
         </mesh>
       )}
       {(body.id === 'saturn' || body.id === 'uranus') && (
-        <mesh rotation={[-Math.PI / 2.7, 0, 0.2]}>
-          <ringGeometry args={[sceneRadius * 1.3, sceneRadius * 2.25, 80]} />
-          <meshBasicMaterial
-            color="#a4947e"
-            side={DoubleSide}
-            transparent
-            opacity={0.52}
-            depthWrite={false}
-          />
-        </mesh>
+        <PlanetRings
+          id={body.id}
+          radius={sceneRadius}
+          sunDirection={sunDirection}
+          inspectionLight={inspectionLight}
+        />
       )}
       <Html position={[0, sceneRadius * 1.6, 0]} center style={{ pointerEvents: 'none' }}>
         <span className="scene-body-label" aria-hidden="true">

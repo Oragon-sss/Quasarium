@@ -1,0 +1,371 @@
+{
+  "measurements": [
+    {
+      "body": "saturn",
+      "width": 1440,
+      "inspectionLight": true,
+      "rings": [
+        {
+          "body": "saturn",
+          "style": 1,
+          "inspectionLight": true,
+          "sun": [
+            -0.6993631980353944,
+            0.040245727369453387,
+            -0.7136325375585176
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "mapped": true,
+          "width": 1800,
+          "rotation": 0,
+          "mapOffset": 0,
+          "inspectionLight": true
+        }
+      ],
+      "diagnostics": {
+        "fps": 51.834130779035455,
+        "calls": 3,
+        "triangles": 6274,
+        "geometries": 3,
+        "textures": 1,
+        "lowQuality": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "overflow": false
+    },
+    {
+      "body": "saturn",
+      "width": 1440,
+      "inspectionLight": false,
+      "rings": [
+        {
+          "body": "saturn",
+          "style": 1,
+          "inspectionLight": false,
+          "sun": [
+            -0.6993631980353944,
+            0.040245727369453387,
+            -0.7136325375585176
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "mapped": true,
+          "width": 1800,
+          "rotation": 0,
+          "mapOffset": 0,
+          "inspectionLight": false
+        }
+      ],
+      "diagnostics": {
+        "fps": 56.8521843261738,
+        "calls": 3,
+        "triangles": 6274,
+        "geometries": 3,
+        "textures": 1,
+        "lowQuality": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "overflow": false
+    },
+    {
+      "body": "saturn",
+      "width": 390,
+      "inspectionLight": true,
+      "rings": [
+        {
+          "body": "saturn",
+          "style": 1,
+          "inspectionLight": true,
+          "sun": [
+            -0.6993631980353944,
+            0.040245727369453387,
+            -0.7136325375585176
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "mapped": true,
+          "width": 1800,
+          "rotation": 0,
+          "mapOffset": 0,
+          "inspectionLight": true
+        }
+      ],
+      "diagnostics": {
+        "fps": 57.15411904091971,
+        "calls": 3,
+        "triangles": 2418,
+        "geometries": 3,
+        "textures": 1,
+        "lowQuality": true
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "overflow": false
+    },
+    {
+      "body": "saturn",
+      "width": 390,
+      "inspectionLight": false,
+      "rings": [
+        {
+          "body": "saturn",
+          "style": 1,
+          "inspectionLight": false,
+          "sun": [
+            -0.6993631980353944,
+            0.040245727369453387,
+            -0.7136325375585176
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "mapped": true,
+          "width": 1800,
+          "rotation": 0,
+          "mapOffset": 0,
+          "inspectionLight": false
+        }
+      ],
+      "diagnostics": {
+        "fps": 56.66003976143141,
+        "calls": 3,
+        "triangles": 2418,
+        "geometries": 3,
+        "textures": 1,
+        "lowQuality": true
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "overflow": false
+    },
+    {
+      "body": "uranus",
+      "width": 1440,
+      "inspectionLight": true,
+      "rings": [
+        {
+          "body": "uranus",
+          "style": 2,
+          "inspectionLight": true,
+          "sun": [
+            -0.7241086293132872,
+            0.011948441591430102,
+            0.689582429951321
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "mapped": false,
+          "width": 0,
+          "rotation": 0,
+          "mapOffset": 0,
+          "inspectionLight": true
+        }
+      ],
+      "diagnostics": {
+        "fps": 56.83517798519801,
+        "calls": 3,
+        "triangles": 6274,
+        "geometries": 3,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "overflow": false
+    },
+    {
+      "body": "uranus",
+      "width": 1440,
+      "inspectionLight": false,
+      "rings": [
+        {
+          "body": "uranus",
+          "style": 2,
+          "inspectionLight": false,
+          "sun": [
+            -0.7241086293132872,
+            0.011948441591430102,
+            0.689582429951321
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "mapped": false,
+          "width": 0,
+          "rotation": 0,
+          "mapOffset": 0,
+          "inspectionLight": false
+        }
+      ],
+      "diagnostics": {
+        "fps": 57.210495162663236,
+        "calls": 3,
+        "triangles": 6274,
+        "geometries": 3,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "overflow": false
+    },
+    {
+      "body": "uranus",
+      "width": 390,
+      "inspectionLight": true,
+      "rings": [
+        {
+          "body": "uranus",
+          "style": 2,
+          "inspectionLight": true,
+          "sun": [
+            -0.7241086293132872,
+            0.011948441591430102,
+            0.689582429951321
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "mapped": false,
+          "width": 0,
+          "rotation": 0,
+          "mapOffset": 0,
+          "inspectionLight": true
+        }
+      ],
+      "diagnostics": {
+        "fps": 56.24629958687687,
+        "calls": 3,
+        "triangles": 2418,
+        "geometries": 3,
+        "textures": 0,
+        "lowQuality": true
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "overflow": false
+    },
+    {
+      "body": "uranus",
+      "width": 390,
+      "inspectionLight": false,
+      "rings": [
+        {
+          "body": "uranus",
+          "style": 2,
+          "inspectionLight": false,
+          "sun": [
+            -0.7241086293132872,
+            0.011948441591430102,
+            0.689582429951321
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "mapped": false,
+          "width": 0,
+          "rotation": 0,
+          "mapOffset": 0,
+          "inspectionLight": false
+        }
+      ],
+      "diagnostics": {
+        "fps": 56.665672533403956,
+        "calls": 3,
+        "triangles": 2418,
+        "geometries": 3,
+        "textures": 0,
+        "lowQuality": true
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "overflow": false
+    }
+  ],
+  "cycles": [
+    {
+      "body": "saturn",
+      "count": 20,
+      "samples": [
+        {
+          "fps": 56.86920083401417,
+          "calls": 13,
+          "triangles": 9090,
+          "geometries": 13,
+          "textures": 2,
+          "lowQuality": false
+        },
+        {
+          "fps": 56.93736889286037,
+          "calls": 13,
+          "triangles": 9090,
+          "geometries": 13,
+          "textures": 2,
+          "lowQuality": false
+        },
+        {
+          "fps": 57.114721811915324,
+          "calls": 13,
+          "triangles": 9090,
+          "geometries": 13,
+          "textures": 2,
+          "lowQuality": false
+        },
+        {
+          "fps": 57.114721811915324,
+          "calls": 13,
+          "triangles": 9090,
+          "geometries": 13,
+          "textures": 2,
+          "lowQuality": false
+        }
+      ]
+    },
+    {
+      "body": "uranus",
+      "count": 20,
+      "samples": [
+        {
+          "fps": 56.9373688928604,
+          "calls": 11,
+          "triangles": 7618,
+          "geometries": 11,
+          "textures": 0,
+          "lowQuality": false
+        },
+        {
+          "fps": 56.755949413462616,
+          "calls": 11,
+          "triangles": 7618,
+          "geometries": 11,
+          "textures": 0,
+          "lowQuality": false
+        },
+        {
+          "fps": 56.66003976143141,
+          "calls": 11,
+          "triangles": 7618,
+          "geometries": 11,
+          "textures": 0,
+          "lowQuality": false
+        },
+        {
+          "fps": 56.682577564288565,
+          "calls": 11,
+          "triangles": 7618,
+          "geometries": 11,
+          "textures": 0,
+          "lowQuality": false
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
