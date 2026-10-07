@@ -347,3 +347,17 @@ Catalogue search complete: private Sites published; 151 tests and 25 e2e passed 
 | SHA-256 | F178A38AB825AF7998D7790B5A017531E9A64960D1656C5874CA485D25E7F59D |
 
 LRO-based Moon visualization published privately; source limitations and hashes retained; mip seam fixed; 155 tests and 20-cycle browser QA pass. Exact final GitHub CI is the handoff gate.
+
+## cp/20261007-1512-stage-4-satellite-maps
+
+| | |
+|---|---|
+| Date | 2026-10-07 15:12 |
+| Branch | main |
+| Commit | c7240fc |
+| Committed now | yes |
+| Archive | quasarium_full_20261007-151240_stage-4-satellite-maps.zip |
+
+Europa Voyager-Galileo and Titan Cassini ISS infrared maps published; 160 tests and full local e2e passed; provenance and gaps retained
+
+SHA-256 ZIP: `E5A7D401170C82BBB80899A0129F42D84668AFE830F5FFD1B5AD38E62E2EAABF`. Оригиналы Европы/Титана и четыре прежних оригинала включены; финальная сверка GitHub/CI выполняется после отдельного коммита журнала.
