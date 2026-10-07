@@ -308,3 +308,16 @@ Before planet detail routes and high-quality map view
 | Archive | quasarium_full_20261005-223244_stage-4-planet-detail.zip |
 
 Planet detail, deep links, map rotation and explicit teaching light; 146 tests; clean 20-cycle resource QA; private Sites published
+
+## cp/20261007-1356-stage-4-catalog-search
+
+| | |
+|---|---|
+| Date | 2026-10-07 13:56 |
+| Branch | main |
+| Commit | bea651d |
+| Committed now | yes |
+| Archive | quasarium_full_20261007-135625_stage-4-catalog-search.zip |
+| SHA-256 | E2CEEE3F2D903FF669C882C25DE94B28D1B8EABD71F46FCBA76AB6FA40C74CDF |
+
+Catalogue search published privately; 151 tests and desktop/narrow browser QA pass. GitHub Actions verification remains open due API TLS timeouts.
