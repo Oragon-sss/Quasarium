@@ -321,3 +321,16 @@ Planet detail, deep links, map rotation and explicit teaching light; 146 tests; 
 | SHA-256 | E2CEEE3F2D903FF669C882C25DE94B28D1B8EABD71F46FCBA76AB6FA40C74CDF |
 
 Catalogue search published privately; 151 tests and desktop/narrow browser QA pass. GitHub Actions verification remains open due API TLS timeouts.
+
+## cp/20261007-1404-stage-4-search-verified
+
+| | |
+|---|---|
+| Date | 2026-10-07 14:05 |
+| Branch | main |
+| Commit | cb2a1f6 |
+| Committed now | yes |
+| Archive | quasarium_full_20261007-140449_stage-4-search-verified.zip |
+| SHA-256 | E174B8B72CC7BB8ED35888BB4B1202E064C6D9F883AC37D4F98447FCC6C5984D |
+
+Catalogue search complete: private Sites published; 151 tests and 25 e2e passed on GitHub. Final documentation and verified full archive saved.
