@@ -361,3 +361,17 @@ LRO-based Moon visualization published privately; source limitations and hashes 
 Europa Voyager-Galileo and Titan Cassini ISS infrared maps published; 160 tests and full local e2e passed; provenance and gaps retained
 
 SHA-256 ZIP: `E5A7D401170C82BBB80899A0129F42D84668AFE830F5FFD1B5AD38E62E2EAABF`. Оригиналы Европы/Титана и четыре прежних оригинала включены; финальная сверка GitHub/CI выполняется после отдельного коммита журнала.
+
+## cp/20261007-1723-stage-4-rings-light
+
+| | |
+|---|---|
+| Date | 2026-10-07 17:23 |
+| Branch | main |
+| Commit | 41fdbbf |
+| Committed now | yes |
+| Archive | quasarium_full_20261007-172310_stage-4-rings-light.zip |
+
+Separate artistic Saturn/Uranus rings with geometric shadows and filtered bands; 166 tests, 35 local e2e, 40 navigation cycles; private Sites updated
+
+SHA-256 ZIP: `A52AB08DB412FC66B75C3AE986F194E5B961A1AD123FA54F36719560BA1B0F5F`. Полный архив: история, отчёт света/колец, все шесть оригиналов карт; 720 файлов. Прежний этап спутников дополнительно принят успешным CI точного SHA и сверкой 26 тегов. Итоговые GitHub/CI этой итерации проверяются после отдельного коммита журнала.
