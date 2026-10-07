@@ -334,3 +334,16 @@ Catalogue search published privately; 151 tests and desktop/narrow browser QA pa
 | SHA-256 | E174B8B72CC7BB8ED35888BB4B1202E064C6D9F883AC37D4F98447FCC6C5984D |
 
 Catalogue search complete: private Sites published; 151 tests and 25 e2e passed on GitHub. Final documentation and verified full archive saved.
+
+## cp/20261007-1429-stage-4-moon-map
+
+| | |
+|---|---|
+| Date | 2026-10-07 14:29 |
+| Branch | main |
+| Commit | 60566d3 |
+| Committed now | yes |
+| Archive | quasarium_full_20261007-142940_stage-4-moon-map.zip |
+| SHA-256 | F178A38AB825AF7998D7790B5A017531E9A64960D1656C5874CA485D25E7F59D |
+
+LRO-based Moon visualization published privately; source limitations and hashes retained; mip seam fixed; 155 tests and 20-cycle browser QA pass. Exact final GitHub CI is the handoff gate.
