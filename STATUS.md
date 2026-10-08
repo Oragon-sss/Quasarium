@@ -2,7 +2,7 @@
 
 > **Это единственная страница, которую Product Director должен открывать, чтобы понять состояние проекта.**
 > Обновляется Codex в конце каждой фазы и после каждого решения Product Director.
-> Последнее обновление: **2026-10-08 · этап 5 Codex, итерация 1**
+> Последнее обновление: **2026-10-08 · этап 5 Codex, итерация 2**
 
 ---
 
@@ -10,9 +10,9 @@
 
 | | |
 |---|---|
-| **Текущая фаза** | этап 5: production-baseline и исправление утечки WebGL-буферов орбит |
-| **Следующая фаза** | длинный прогон/удерживающие ссылки JS heap, затем LOD/KTX2 и оставшиеся научные карты |
-| **Что делает Codex** | [отчёт baseline](docs/reports/codex/stage-05-baseline/report.md): 22 окна замеров, стабильные GPU-ресурсы после исправления, рост JS heap остаётся открытым. Исправление опубликовано в прежнем закрытом [Sites](https://quasarium.orionelz.chatgpt.site), succeeded. Финальный CI точного SHA проверяется при сдаче и фиксируется во втором мозге. Прежний этап света/колец принят: GitHub 1350b92, все 27 тегов, Actions 37636789076 success |
+| **Текущая фаза** | этап 5: длинный прогон и анализ удерживаемой памяти |
+| **Следующая фаза** | контроль без Playwright UtilityScript/Network-agent, затем LOD/KTX2 и оставшиеся научные карты |
+| **Что делает Codex** | [отчёт heap](docs/reports/codex/stage-05-heap/report.md): 720 циклов, DOM/listeners/backing storage стабильны; прирост снимков преимущественно V8 code и browser/DevTools records, обычные object/closure почти неизменны. Общий heap всё ещё монотонен, критерий памяти открыт. App bundle и прежний закрытый [Sites](https://quasarium.orionelz.chatgpt.site) не менялись. Финальный CI точного SHA проверяется при сдаче и фиксируется во втором мозге. Прежняя итерация baseline принята: GitHub 92f0626, все 28 тегов, Actions 37736072710 success |
 | **Роль Opus / Kimi** | их решения и задания сохранены как спецификации; отдельного подключения больше не требуется |
 | **Что нужно от Product Director** | оценить первую рабочую сцену; микс `A+C+J` и `01+08+10` утверждён 2026-10-04 |
 | **Код приложения** | три масштаба, Sun, окружение и орбиты; шесть карт с источниками/ограничениями; AssetManager, поиск и mobile-панели; отдельные художественные кольца Сатурна/Урана с геометрическими тенями; остальные поверхности художественные |
@@ -34,7 +34,8 @@ pnpm dev
 | `pnpm typecheck` | ✅ чисто, `strict` без исключений |
 | `pnpm lint` | ✅ чисто |
 | `pnpm test` | ✅ 168 тестов (134 unit + 34 integration) |
-| `pnpm test:e2e` | ✅ полный локальный повтор через CDP: 35 passed, 1 прежний объявленный mobile-skip, 0 failures/retries; новая 20-cycle защита GPU-буферов прошла. CI точного SHA проверяется при сдаче |
+| `pnpm test:diagnostics` · `pnpm lint:diagnostics` | ✅ тест heap-анализатора и отдельный lint скриптов; добавлены в verify/CI |
+| `pnpm test:e2e` | ✅ предыдущий точный SHA 92f0626: локальный/CI 35 passed, 1 прежний объявленный mobile-skip. App bundle неизменен; CI текущего итогового SHA проверяется при сдаче |
 | `pnpm build` | ✅ ~299 КБ gzip суммарно при бюджете 4 МБ; предупреждение о крупном Three.js chunk сохраняется |
 | `pnpm check:assets` · `pnpm check:data` | ✅ и **доказано**, что падают на нарушениях |
 
@@ -86,7 +87,7 @@ pnpm dev
 | 8 | Body Detail · Inspector | Codex | ⬜ |
 | 9 | Menu · search · mobile | Codex | 🟡 поиск по всему текущему каталогу и mobile-панели работают; финальный дизайн/приёмка впереди |
 | 10 | Visual polish | Codex | ⬜ |
-| 11 | Performance hardening | Codex | 🟡 production-baseline и утечка orbit-buffer закрыты; монотонный JS heap, реальный телефон/сеть и LOD остаются открытыми |
+| 11 | Performance hardening | Codex | 🟡 GPU-утечка исправлена; 720-cycle heap анализ отделил code/DevTools от обычных объектов. Плато общего heap, реальный телефон/сеть и LOD остаются открытыми |
 | 12 | Tests · accessibility | Codex | ⬜ |
 | 13 | Release candidate | Codex + Product Director | ⬜ |
 
