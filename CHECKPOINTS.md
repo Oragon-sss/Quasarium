@@ -375,3 +375,17 @@ SHA-256 ZIP: `E5A7D401170C82BBB80899A0129F42D84668AFE830F5FFD1B5AD38E62E2EAABF`.
 Separate artistic Saturn/Uranus rings with geometric shadows and filtered bands; 166 tests, 35 local e2e, 40 navigation cycles; private Sites updated
 
 SHA-256 ZIP: `A52AB08DB412FC66B75C3AE986F194E5B961A1AD123FA54F36719560BA1B0F5F`. Полный архив: история, отчёт света/колец, все шесть оригиналов карт; 720 файлов. Прежний этап спутников дополнительно принят успешным CI точного SHA и сверкой 26 тегов. Итоговые GitHub/CI этой итерации проверяются после отдельного коммита журнала.
+
+## cp/20261008-0908-stage-5-performance-baseline
+
+| | |
+|---|---|
+| Date | 2026-10-08 09:08 |
+| Branch | main |
+| Commit | fe27906 |
+| Committed now | yes |
+| Archive | quasarium_full_20261008-090808_stage-5-performance-baseline.zip |
+
+Production baseline; orbit GPU buffer ownership fixed; JS heap trend remains open; private Sites deployed and local checks passed.
+
+SHA-256 ZIP: `0B2C0E0B1AC9C761F3F35203E80C47E34D50C81DB79724935F9723343364507D`. Полный архив: история, before/after JSON, 18 снимков, отчёт и все шесть оригиналов карт; 806 файлов. Повторно проверены хеш и обязательные записи. Итоговые main/28 тегов и CI проверяются после отдельного коммита журнала; общая приёмка JS heap остаётся открытой.
