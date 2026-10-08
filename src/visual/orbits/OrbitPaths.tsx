@@ -1,4 +1,5 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
+import { createOrbitGeometry } from './orbitGeometry';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { useEngineStore } from '@core/engine/engineStore';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
@@ -26,13 +27,21 @@ export function OrbitPaths() {
   return (
     <group>
       {paths.map((path) => (
-        <lineLoop key={path.id} raycast={() => null}>
-          <bufferGeometry>
-            <bufferAttribute attach="attributes-position" args={[path.positions, 3]} />
-          </bufferGeometry>
-          <lineBasicMaterial color="#B8AEC9" transparent opacity={0.19} depthWrite={false} />
-        </lineLoop>
+        <OrbitLine key={path.id} positions={path.positions} />
       ))}
     </group>
+  );
+}
+
+function OrbitLine({ positions }: { positions: Float32Array }) {
+  const geometry = useMemo(() => createOrbitGeometry(positions), [positions]);
+  // Primitives are not auto-disposed by R3F. Dispose the whole object while its
+  // attributes are still attached, including replacements with the same key.
+  useEffect(() => () => geometry.dispose(), [geometry]);
+  return (
+    <lineLoop raycast={() => null}>
+      <primitive object={geometry} attach="geometry" />
+      <lineBasicMaterial color="#B8AEC9" transparent opacity={0.19} depthWrite={false} />
+    </lineLoop>
   );
 }

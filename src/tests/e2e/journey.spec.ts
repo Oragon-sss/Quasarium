@@ -1,4 +1,5 @@
-import { expect, test, type Page } from '@playwright/test';
+import type { Page } from '@playwright/test';
+import { expect, test } from './fixtures';
 
 /**
  * The gate for phase 4 (docs/12-roadmap.md): the three reference journeys must
@@ -35,13 +36,39 @@ test('keeps WebGL alive across repeated scene navigation', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
+  // Count actual WebGL buffers, not only Three's geometry objects. A detached
+  // position attribute used to leak while geometry counts looked unchanged.
+  await page.addInitScript(() => {
+    const buffers = new Set<WebGLBuffer>();
+    const prototype = WebGL2RenderingContext.prototype;
+    const create = prototype.createBuffer;
+    const remove = prototype.deleteBuffer;
+    prototype.createBuffer = function () {
+      const buffer = create.call(this);
+      if (buffer) buffers.add(buffer);
+      document.documentElement.dataset.liveBuffers = String(buffers.size);
+      return buffer;
+    };
+    prototype.deleteBuffer = function (buffer) {
+      if (buffer) buffers.delete(buffer);
+      document.documentElement.dataset.liveBuffers = String(buffers.size);
+      remove.call(this, buffer);
+    };
+  });
   await page.goto('/earth');
   await expect(page.locator('canvas')).toBeVisible();
+  await page.waitForTimeout(4500);
+  const initialBuffers = await page.locator('html').getAttribute('data-live-buffers');
+  expect(Number(initialBuffers)).toBeGreaterThan(0);
   for (let index = 0; index < 20; index++) {
     await page.getByRole('button', { name: 'Луна', exact: true }).click();
     await expect(page).toHaveURL(/\/earth\/moon$/);
     await page.getByRole('button', { name: 'Назад' }).click();
     await expect(page).toHaveURL(/\/earth$/);
+    if (index % 5 === 4) {
+      await page.waitForTimeout(4500);
+      await expect(page.locator('html')).toHaveAttribute('data-live-buffers', initialBuffers!);
+    }
   }
   await page.waitForTimeout(1200);
   const healthy = await page.locator('canvas').evaluate((canvas) => {
