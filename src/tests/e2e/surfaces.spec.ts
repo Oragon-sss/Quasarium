@@ -1,5 +1,66 @@
 import { expect, test } from './fixtures';
 
+test('retains the visible map during LOD changes and failed replacements', async ({ page }) => {
+  test.setTimeout(60000);
+  const errors: string[] = [];
+  const requests: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('request', (request) => {
+    if (request.url().includes('/assets/surfaces/earth-')) requests.push(request.url());
+  });
+  await page.setViewportSize({ width: 1440, height: 960 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/earth/detail');
+  const mapWidth = () =>
+    page.locator('canvas').evaluate((canvas) => {
+      const map = JSON.parse((canvas as HTMLCanvasElement).dataset.surfaces ?? '[]')[0];
+      return map?.mapped ? map.width : 0;
+    });
+  await expect.poll(mapWidth, { timeout: 15000 }).toBe(4096);
+  // Expire the released intermediate levels so this is a real replacement request.
+  await page.waitForTimeout(4500);
+  const initialRequests = requests.length;
+  let releaseMedium!: () => void;
+  const mediumGate = new Promise<void>((resolve) => {
+    releaseMedium = resolve;
+  });
+  let mediumRequested = false;
+  await page.route('**/earth-medium.webp', async (route) => {
+    mediumRequested = true;
+    await mediumGate;
+    await route.continue();
+  });
+  try {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await expect.poll(() => mediumRequested).toBe(true);
+    await expect(page.getByRole('button', { name: 'Карточка', exact: true })).toBeInViewport({ ratio: 1 });
+    await expect(page.getByRole('button', { name: 'Назад', exact: true })).toBeInViewport({ ratio: 1 });
+    for (let sample = 0; sample < 5; sample++) {
+      expect(await mapWidth()).toBe(4096);
+      await page.waitForTimeout(100);
+    }
+  } finally {
+    releaseMedium();
+  }
+  await expect.poll(mapWidth, { timeout: 15000 }).toBe(2048);
+  await page.unroute('**/earth-medium.webp');
+  await page.waitForTimeout(4500);
+  let highRequested = false;
+  await page.route('**/earth-high.webp', async (route) => {
+    highRequested = true;
+    await route.fulfill({ status: 404, body: 'Missing replacement' });
+  });
+  await page.setViewportSize({ width: 1440, height: 960 });
+  await expect.poll(() => highRequested).toBe(true);
+  await page.waitForTimeout(500);
+  expect(await mapWidth()).toBe(2048);
+  expect(requests.slice(initialRequests).map((url) => url.split('/').pop())).toEqual([
+    'earth-medium.webp',
+    'earth-high.webp',
+  ]);
+  expect(errors).toEqual([]);
+});
+
 for (const body of [
   {
     path: '/jupiter/europa',

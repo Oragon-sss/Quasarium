@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-08",
+  "browser": "154.0.4258.62",
+  "mode": "local production + external WebGL probe, not physical mobile",
+  "requests": [
+    "earth-low.webp",
+    "earth-medium.webp",
+    "earth-high.webp",
+    "earth-medium.webp",
+    "earth-high.webp"
+  ],
+  "replacementRequests": [
+    "earth-medium.webp",
+    "earth-high.webp"
+  ],
+  "errors": [],
+  "canvas": {
+    "datasetKeys": [
+      "engine"
+    ],
+    "healthy": true
+  },
+  "controls": [
+    {
+      "name": "Карточка",
+      "rect": {
+        "x": 197.546875,
+        "y": 718.3125,
+        "width": 101.90625,
+        "height": 44
+      }
+    },
+    {
+      "name": "Назад",
+      "rect": {
+        "x": 85.640625,
+        "y": 779.3125,
+        "width": 72.09375,
+        "height": 39.6875
+      }
+    }
+  ],
+  "samples": [
+    {
+      "phase": "desktop-settled",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "medium-pending",
+      "sizes": [
+        {
+          "width": 4096,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "phase": "narrow-settled",
+      "sizes": [
+        {
+          "width": 2048,
+          "height": 1024
+        }
+      ]
+    },
+    {
+      "phase": "failed-high-keeps-medium",
+      "sizes": [
+        {
+          "width": 2048,
+          "height": 1024
+        }
+      ]
+    }
+  ]
+}
