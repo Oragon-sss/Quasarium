@@ -389,3 +389,17 @@ SHA-256 ZIP: `A52AB08DB412FC66B75C3AE986F194E5B961A1AD123FA54F36719560BA1B0F5F`.
 Production baseline; orbit GPU buffer ownership fixed; JS heap trend remains open; private Sites deployed and local checks passed.
 
 SHA-256 ZIP: `0B2C0E0B1AC9C761F3F35203E80C47E34D50C81DB79724935F9723343364507D`. Полный архив: история, before/after JSON, 18 снимков, отчёт и все шесть оригиналов карт; 806 файлов. Повторно проверены хеш и обязательные записи. Итоговые main/28 тегов и CI проверяются после отдельного коммита журнала; общая приёмка JS heap остаётся открытой.
+
+## cp/20261008-0942-stage-5-heap-analysis
+
+| | |
+|---|---|
+| Date | 2026-10-08 09:42 |
+| Branch | main |
+| Commit | 3393bc8 |
+| Committed now | yes |
+| Archive | quasarium_full_20261008-094227_stage-5-heap-analysis.zip |
+
+Stage 5 iteration 2: 720 Earth-Moon cycles, early and late heap comparisons; V8 code and browser diagnostics dominate growth, memory release gate remains open; application bundle unchanged.
+
+SHA-256 ZIP: `44A98524A59AB527033C5E94481E0807442448CB47A7012A57420169AE84191D`. Полный архив: история, отчёт, три прогона, два агрегированных сравнения, инструменты и все шесть оригиналов карт; 843 файла. Хеш и обязательные записи проверены; raw heaps/.sites-runtime исключены. App bundle неизменен, Sites остаётся owner-private без повторного deploy. Итоговые main/29 тегов и CI проверяются после отдельного коммита журнала; общая приёмка heap не закрыта.
