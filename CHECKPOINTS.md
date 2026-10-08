@@ -403,3 +403,17 @@ SHA-256 ZIP: `0B2C0E0B1AC9C761F3F35203E80C47E34D50C81DB79724935F9723343364507D`.
 Stage 5 iteration 2: 720 Earth-Moon cycles, early and late heap comparisons; V8 code and browser diagnostics dominate growth, memory release gate remains open; application bundle unchanged.
 
 SHA-256 ZIP: `44A98524A59AB527033C5E94481E0807442448CB47A7012A57420169AE84191D`. Полный архив: история, отчёт, три прогона, два агрегированных сравнения, инструменты и все шесть оригиналов карт; 843 файла. Хеш и обязательные записи проверены; raw heaps/.sites-runtime исключены. App bundle неизменен, Sites остаётся owner-private без повторного deploy. Итоговые main/29 тегов и CI проверяются после отдельного коммита журнала; общая приёмка heap не закрыта.
+
+## cp/20261008-1417-stage-5-native-heap-user-testing
+
+| | |
+|---|---|
+| Date | 2026-10-08 14:18 |
+| Branch | main |
+| Commit | d6bd2e2 |
+| Committed now | yes |
+| Archive | quasarium_full_20261008-141751_stage-5-native-heap-user-testing.zip |
+
+Stage 5 iteration 3: 900 minimal-CDP cycles, late heap fluctuation with remaining drift; user testing gate and feedback register added; application and private Site unchanged.
+
+SHA-256 ZIP: `F486F24AB333A69427BEF4750709BC274B9A186ABE77159E813EF965B095CF7B`. Полный архив: история, инструкция и реестр ручной проверки, отчёт/оба прогона/агрегаты, инструменты и все шесть оригиналов карт; 862 файла. Хеш и обязательные записи повторно проверены; raw heaps/.sites-runtime исключены. 168 тестов приложения + 2 диагностических, verify прошёл. Общая память и пользовательская приёмка остаются открытыми; Sites/bundle неизменны. Итоговые main/30 тегов и Actions проверяются после отдельного коммита журнала.
