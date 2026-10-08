@@ -417,3 +417,17 @@ SHA-256 ZIP: `44A98524A59AB527033C5E94481E0807442448CB47A7012A57420169AE84191D`.
 Stage 5 iteration 3: 900 minimal-CDP cycles, late heap fluctuation with remaining drift; user testing gate and feedback register added; application and private Site unchanged.
 
 SHA-256 ZIP: `F486F24AB333A69427BEF4750709BC274B9A186ABE77159E813EF965B095CF7B`. Полный архив: история, инструкция и реестр ручной проверки, отчёт/оба прогона/агрегаты, инструменты и все шесть оригиналов карт; 862 файла. Хеш и обязательные записи повторно проверены; raw heaps/.sites-runtime исключены. 168 тестов приложения + 2 диагностических, verify прошёл. Общая память и пользовательская приёмка остаются открытыми; Sites/bundle неизменны. Итоговые main/30 тегов и Actions проверяются после отдельного коммита журнала.
+
+## cp/20261008-1510-stage-5-continuous-lod
+
+| | |
+|---|---|
+| Date | 2026-10-08 15:10 |
+| Branch | main |
+| Commit | 3ef5dd0 |
+| Committed now | yes |
+| Archive | quasarium_full_20261008-151030_stage-5-continuous-lod.zip |
+
+Stage 5 iteration 4: continuous surface leases, regression controls, resize footer fix, owner-private Sites v9; 178 application tests, 2 diagnostics, 37 e2e and one existing skip. KTX2, full memory, physical mobile and user acceptance remain open.
+
+SHA-256 ZIP: `9D36624D48737065197818B09EBBE8AF407D1C85143191FBBB165B6AD17DE1FD`. 916 файлов, полный архив с историей, новым загрузчиком/тестами, production JSON и снимками, документацией и всеми шестью научными оригиналами. Хеш и обязательный состав повторно проверены; raw heaps/.sites-runtime исключены. Полное восстановление и rebuild нового ZIP не заявляются. Sites v9/source `6533347`, native succeeded, owner-private. Итоговые main/31 cp/* тегов и Actions проверяются после отдельного коммита этого журнала; финальный результат CI сохраняется во втором мозге.
