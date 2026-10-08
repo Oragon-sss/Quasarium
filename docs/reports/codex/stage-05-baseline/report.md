@@ -53,3 +53,7 @@ Edge через legacy remote-debugging-pipe локально завершалс
 ## Сохранение
 
 Существующий owner-private Sites, без второго проекта и изменения аудитории. Полный checkpoint/ZIP с SHA-256 и всеми исходниками, отдельный коммит CHECKPOINTS.md, scripts/sync-github.ps1 и проверка Actions точного итогового SHA обязательны. Итог CI записывается во второй мозг без изменения уже проверенного SHA. Носитель ZIP/source пока D:, не независимая копия; полное восстановление нового ZIP отдельно не заявляется.
+
+Публикация подтверждена succeeded 2026-10-08: https://quasarium.orionelz.chatgpt.site. Исходники edde84086e5e470a8132e1abfec23615758a9779; версия appgprj_6ac26d04377081919cc30a6620316c9f~appgver_f573c37c1af08191ad55c15279afd56e; deployment appgdep_6ac7330be5808191a6f36cdff2615fe2. Последующий checkpoint меняет только отчёт/STATUS и журнал.
+
+При повторении portable-пакетирования на этой Windows: для процесса helper добавить D:/sss/Git/bin в начало PATH, чтобы bash не выбирал отсутствующий WSL; TAR_OPTIONS=--force-local и archivePath с прямыми слешами D:/Quasarium/.sites-runtime/… устраняют трактовку D: как удалённого tar-хоста. Это настройки одного запуска, не глобальные изменения; плагины не редактировались. Истёкший credential обновлялся native-инструментом для того же Site; секреты не сохранены.
