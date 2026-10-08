@@ -1,0 +1,9 @@
+{
+  "method": "Actual object/native node names decoded from snapshot metadata, not source-string search",
+  "snapshots": [
+    { "label": "late-300-120", "utilityScriptObjects": 2, "inspectorResourceRecords": 262 },
+    { "label": "late-300-300", "utilityScriptObjects": 2, "inspectorResourceRecords": 640 },
+    { "label": "native-300-120", "utilityScriptObjects": 0, "inspectorResourceRecords": 0 },
+    { "label": "native-300-300", "utilityScriptObjects": 0, "inspectorResourceRecords": 0 }
+  ]
+}

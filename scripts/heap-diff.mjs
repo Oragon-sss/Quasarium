@@ -17,6 +17,12 @@ function decode(snapshot) {
   return { nodes, width };
 }
 const base = decode(before), current = decode(after), oldIds = new Set(base.nodes.map(node => node.id));
+function diagnosticMarkers(nodes) {
+  return {
+    utilityScriptObjects: nodes.filter(node => node.type === 'object' && node.name === 'UtilityScript').length,
+    inspectorResourceRecords: nodes.filter(node => node.type === 'native' && node.name === 'blink::NetworkResourcesData::ResourceData').length,
+  };
+}
 function totals(nodes) {
   const result = new Map();
   for (const node of nodes) {
@@ -82,6 +88,7 @@ const growing = [...groups.values()].sort((a, b) => b.bytes - a.bytes).slice(0, 
 const summary = { firstPath, secondPath, beforeNodes: base.nodes.length, afterNodes: current.nodes.length,
   beforeBytes: base.nodes.reduce((sum, node) => sum + node.size, 0), afterBytes: current.nodes.reduce((sum, node) => sum + node.size, 0),
   note: 'New surviving node IDs and shallow bytes, not dominator retained sizes. Excludes weak edges; shortest strong paths may be diagnostic roots. Net growth compares class totals, including replacement objects.',
+  diagnosticMarkers: { before: diagnosticMarkers(base.nodes), after: diagnosticMarkers(current.nodes) },
   typeDeltas, netGrowth: netGrowth.slice(0, 50), growing };
 writeFileSync(output, JSON.stringify(summary, null, 2) + '\n');
 console.log(JSON.stringify(summary.netGrowth.slice(0, 20), null, 2));
