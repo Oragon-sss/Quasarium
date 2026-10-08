@@ -31,7 +31,11 @@ Edge 154.0.4258.62: во всех 10 samples ожидания остаётся �
 
 ## Публикация и сохранение
 
-Публикация выполняется в прежний owner-private проект Sites, без нового project_id и без расширения аудитории. Точная опубликованная версия/SHA записывается после успешного deploy. Полный checkpoint, ZIP/SHA-256 и отдельный журнал — в CHECKPOINTS.md; scripts/sync-github.ps1 сверяет main и все cp/* теги. Финальный Actions проверяется для итогового SHA при сдаче, результат сохраняется во втором мозге.
+Прежний owner-private Sites успешно обновлён: https://quasarium.orionelz.chatgpt.site, **версия 9**, source SHA `6533347f45c81062ec3b19863cadb7edee3e0f8d`. Deployment `appgdep_6ac787ed05148191b828dc7d0bceb79d`, saved version `appgprj_6ac26d04377081919cc30a6620316c9f~appgver_44250d322b308191b7faba71d960ec8f`, native succeeded; get_site_version подтвердил номер и тот же SHA. До публикации get_site: owner / custom / один разрешённый аккаунт / 0 групп / 0 внешних посетителей; private-операция не меняет аудиторию. Новый project_id не создавался.
+
+Архив deployment: 28 файлов, 12 288 000 bytes, SHA-256 `3a90ace3ff38258c70528e1ede93fa8c5ad9b3f9d67db90b21035c93f4c35912`. App JS `index-Dg4iSzAc.js` SHA-256 `162B2A7B5141DB6F880E21F1B1F6B08EB71AE7E070DE86082DD513F3C845B7F0`; CSS `index-BmTrlS2v.css` `96A0F9EF3994CF250038C7448426A8F9505630C2C4310986FA3463824FCC75E3`. Дальнейшие коммиты уточняют документы и журнал, приложение/dist не меняют. Приватная hosted-сессия пользователя отдельно не автоматизировалась, native succeeded подтверждает deploy, не его ручную приёмку.
+
+Полный checkpoint, ZIP/SHA-256 и отдельный журнал — в CHECKPOINTS.md; scripts/sync-github.ps1 сверяет main и все cp/* теги. Финальный Actions проверяется для итогового SHA при сдаче, результат сохраняется во втором мозге.
 
 ## Дальше
 
