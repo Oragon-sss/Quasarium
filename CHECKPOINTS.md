@@ -431,3 +431,17 @@ SHA-256 ZIP: `F486F24AB333A69427BEF4750709BC274B9A186ABE77159E813EF965B095CF7B`.
 Stage 5 iteration 4: continuous surface leases, regression controls, resize footer fix, owner-private Sites v9; 178 application tests, 2 diagnostics, 37 e2e and one existing skip. KTX2, full memory, physical mobile and user acceptance remain open.
 
 SHA-256 ZIP: `9D36624D48737065197818B09EBBE8AF407D1C85143191FBBB165B6AD17DE1FD`. 916 файлов, полный архив с историей, новым загрузчиком/тестами, production JSON и снимками, документацией и всеми шестью научными оригиналами. Хеш и обязательный состав повторно проверены; raw heaps/.sites-runtime исключены. Полное восстановление и rebuild нового ZIP не заявляются. Sites v9/source `6533347`, native succeeded, owner-private. Итоговые main/31 cp/* тегов и Actions проверяются после отдельного коммита этого журнала; финальный результат CI сохраняется во втором мозге.
+
+## cp/20261009-1051-stage-5-ktx-pilot
+
+| | |
+|---|---|
+| Date | 2026-10-09 10:51 |
+| Branch | main |
+| Commit | e5eef70 |
+| Committed now | yes |
+| Archive | quasarium_full_20261009-105138_stage-5-ktx-pilot.zip |
+
+Stage 5 iteration 5: six KTX2 codec probes, 27 browser-lab loads, measured BC7 mip payload and quality/transfer tradeoffs; published v9 unchanged. Owner feedback Markdown added; user acceptance and physical mobile remain open.
+
+SHA-256 ZIP: `079541F26E7B113CEC5E8B430BC884ECC560B1E97AE2CB8D5BF1B4F4B5596A40`. 416 файлов, полный архив: Git history (packed objects), скрипт/standalone lab/JSON/девять QA crops, рабочий MD владельца с имеющимся вложением и все шесть научных оригиналов. Хеш/обязательный состав повторно проверены; кандидаты, инструменты и raw heaps из .sites-runtime исключены. 178 тестов приложения + 2 diagnostics, verify прошёл; JS/CSS хеши совпадают с Sites v9, повторного deploy нет. Финальные main/32 cp/* тегов и Actions проверяются после отдельного коммита журнала. KTX2 не внедрён, user/physical-mobile/memory gates открыты; полного restore/rebuild нового ZIP не заявлено.
