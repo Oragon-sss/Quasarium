@@ -1,13 +1,13 @@
-import { useMemo, useRef, type MutableRefObject } from 'react';
+import { useEffect, useMemo, useRef, type MutableRefObject } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
-import { Vector3, type Group } from 'three';
+import { SphereGeometry, Vector3, type Group, type Mesh } from 'three';
 import { PlanetRings } from '@visual/bodies/PlanetRings';
 import { Sun } from '@visual/sun/Sun';
 import { PlanetMaterial } from '@visual/bodies/PlanetMaterial';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import { coordinateMapper, PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
 import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
 import { surfaceQuality } from '@core/assets/AssetManager';
@@ -36,11 +36,14 @@ export function BodyMarkers({
   reducedMotion,
   surfaceRotation,
   inspectionLight,
+  clock,
 }: {
   reducedMotion: boolean;
   surfaceRotation: number;
   inspectionLight: boolean;
+  clock: MutableRefObject<number>;
 }) {
+  const continuous = useEngineStore((s) => s.continuous);
   const level = useEngineStore((state) => state.scale.level);
   const focusedId = useEngineStore((state) => state.focusedId);
   const hoveredId = useEngineStore((state) => state.hoveredId);
@@ -49,21 +52,24 @@ export function BodyMarkers({
   const cameraDistance = useEngineStore((state) => state.camera.distance * state.view.zoom);
 
   const markers = useMemo<Marker[]>(() => {
-    const visible =
-      level === 'SOLAR_SYSTEM' && focusedId === objectRegistry.root.id
+    const visible = continuous
+      ? PROTOTYPE_IDS.map((id) => objectRegistry.require(id).body)
+      : level === 'SOLAR_SYSTEM' && focusedId === objectRegistry.root.id
         ? [objectRegistry.root]
         : objectRegistry.visibleAt(level, focusedId);
 
     return visible.map((body) => ({
       body,
-      sceneRadius: coordinateMapper.toSceneRadius(body.physical.radiusKm ?? 1, level),
+      sceneRadius: continuous
+        ? coordinateMapper.prototypeRadius(body.id)
+        : coordinateMapper.toSceneRadius(body.physical.radiusKm ?? 1, level),
       // Whatever the level is centred on sits at the origin; everything else
       // orbits around it.
       isFocusOrigin:
         (level === 'SOLAR_SYSTEM' && body.parentId === null) ||
         (level !== 'SOLAR_SYSTEM' && body.id === focusedId),
     }));
-  }, [level, focusedId]);
+  }, [level, focusedId, continuous]);
 
   const groups = useRef(new Map<string, Group>());
   const elapsedDays = useRef(0);
@@ -77,11 +83,16 @@ export function BodyMarkers({
       const group = groups.current.get(marker.body.id);
       if (!group) continue;
 
-      if (marker.isFocusOrigin) {
+      if (!continuous && marker.isFocusOrigin) {
         group.position.set(0, 0, 0);
         continue;
       }
 
+      if (continuous) {
+        const p = coordinateMapper.prototypePosition(marker.body.id, clock.current);
+        group.position.set(p.x, p.y, p.z);
+        continue;
+      }
       const { position } = objectRegistry.positionOf(marker.body.id, elapsedDays.current);
       const scene = coordinateMapper.toScene(position, level);
       group.position.set(scene.x, scene.z, scene.y);
@@ -92,12 +103,13 @@ export function BodyMarkers({
     <group>
       {markers.map((marker) => (
         <BodyMarker
-          key={`${level}:${marker.body.id}`}
+          key={continuous ? marker.body.id : `${level}:${marker.body.id}`}
           marker={marker}
-          elapsedDays={elapsedDays}
+          elapsedDays={continuous ? clock : elapsedDays}
           reducedMotion={reducedMotion}
           surfaceRotation={level === 'BODY_DETAIL' ? surfaceRotation : 0}
           inspectionLight={level === 'BODY_DETAIL' && inspectionLight}
+          continuous={continuous}
           isHovered={hoveredId === marker.body.id}
           hitRadius={hitRadiusFor(marker.sceneRadius, cameraDistance, fovDeg, viewportHeight)}
           onRegister={(group) => {
@@ -149,6 +161,7 @@ async function selectBody(body: CelestialBody): Promise<void> {
 }
 
 interface BodyMarkerProps {
+  continuous: boolean;
   elapsedDays: MutableRefObject<number>;
   inspectionLight: boolean;
   surfaceRotation: number;
@@ -170,8 +183,11 @@ function BodyMarker({
   reducedMotion,
   surfaceRotation,
   inspectionLight,
+  continuous,
 }: BodyMarkerProps) {
   const groupRef = useRef<Group | null>(null);
+  const hitRef = useRef<Mesh>(null);
+  const surfaceRef = useRef<Mesh>(null);
   const { body, sceneRadius } = marker;
   const sunDirection = useMemo(() => new Vector3(-1, 0.3, 1), []);
   const level = useEngineStore((state) => state.scale.level);
@@ -179,15 +195,62 @@ function BodyMarker({
   const cameraDistance = useEngineStore((state) => state.camera.distance * state.view.zoom);
   const fov = useEngineStore((state) => state.fovDeg);
   const previousQuality = useRef<ReturnType<typeof surfaceQuality>>('low');
+  const target = useEngineStore((s) => s.camera);
+  const view = useEngineStore((s) => s.view);
+  const geometries = useMemo(
+    () =>
+      continuous && body.kind !== 'star'
+        ? [
+            new SphereGeometry(sceneRadius, 16, 12),
+            new SphereGeometry(sceneRadius, 40, 28),
+            new SphereGeometry(sceneRadius, 64, 48),
+          ]
+        : [],
+    [continuous, body.kind, sceneRadius],
+  );
+  useEffect(() => () => geometries.forEach((g) => g.dispose()), [geometries]);
+  let textureDistance = cameraDistance;
+  if (continuous) {
+    const focused = useEngineStore.getState().focusedId;
+    const pivot = focused
+      ? coordinateMapper.prototypePosition(focused, elapsedDays.current)
+      : { x: target.lookAtX, y: target.lookAtY, z: target.lookAtZ };
+    const p = coordinateMapper.prototypePosition(body.id, elapsedDays.current);
+    const r = target.distance * Math.hypot(1, 0.6);
+    textureDistance = Math.hypot(
+      pivot.x + r * Math.sin(view.polar) * Math.sin(view.azimuth) - p.x,
+      pivot.y + r * Math.cos(view.polar) - p.y,
+      pivot.z + r * Math.sin(view.polar) * Math.cos(view.azimuth) - p.z,
+    );
+  }
+  // Event-driven texture prefetch. The mesh's geometry LOD below follows the
+  // actual rendered camera without React/store writes in the frame loop.
   const quality = surfaceQuality(
-    projectedDiameterPx(sceneRadius, cameraDistance, fov, viewport.height),
+    projectedDiameterPx(sceneRadius, textureDistance, fov, viewport.height),
     viewport.width < 768,
     previousQuality.current,
   );
   previousQuality.current = quality;
-  useFrame(() => {
+  const liveGeometryQuality = useRef<ReturnType<typeof surfaceQuality>>('low');
+  useFrame(({ camera, size }) => {
     const group = groupRef.current;
     if (!group) return;
+    if (continuous) {
+      const diameter = projectedDiameterPx(
+        sceneRadius,
+        camera.position.distanceTo(group.position),
+        fov,
+        size.height,
+      );
+      const next = surfaceQuality(diameter, size.width < 768, liveGeometryQuality.current);
+      hitRef.current?.scale.setScalar(Math.max(1, MIN_HIT_TARGET_PX / Math.max(diameter, 0.01)));
+      liveGeometryQuality.current = next;
+      group.userData.geometryLOD = next;
+      if (surfaceRef.current && geometries.length)
+        surfaceRef.current.geometry = geometries[next === 'high' ? 2 : next === 'medium' ? 1 : 0]!;
+      sunDirection.copy(group.position).negate().normalize();
+      return;
+    }
     if (level === 'SOLAR_SYSTEM') sunDirection.copy(group.position).negate().normalize();
     else {
       const planetId = body.kind === 'planet' ? body.id : body.parentId;
@@ -199,23 +262,49 @@ function BodyMarker({
 
   return (
     <group
-      userData={{ atlasBodyId: body.id }}
+      userData={{ atlasBodyId: body.id, geometryLOD: quality, sceneRadius }}
       ref={(group) => {
         groupRef.current = group;
         onRegister(group);
       }}
     >
       {body.kind === 'star' ? (
-        <Sun radius={sceneRadius} reducedMotion={reducedMotion} />
+        <Sun radius={sceneRadius} reducedMotion={reducedMotion} {...(continuous ? { quality } : {})} />
       ) : (
-        <mesh>
-          <sphereGeometry
-            args={[
-              sceneRadius,
-              level === 'BODY_DETAIL' ? (viewport.width < 768 ? 40 : 64) : 32,
-              level === 'BODY_DETAIL' ? (viewport.width < 768 ? 28 : 48) : 24,
-            ]}
-          />
+        <mesh
+          ref={surfaceRef}
+          userData={{ surfaceBodyId: body.id }}
+          {...(continuous ? { geometry: geometries[0]! } : {})}
+        >
+          {!continuous && (
+            <sphereGeometry
+              args={[
+                sceneRadius,
+                continuous
+                  ? quality === 'high'
+                    ? 64
+                    : quality === 'medium'
+                      ? 40
+                      : 16
+                  : level === 'BODY_DETAIL'
+                    ? viewport.width < 768
+                      ? 40
+                      : 64
+                    : 32,
+                continuous
+                  ? quality === 'high'
+                    ? 48
+                    : quality === 'medium'
+                      ? 28
+                      : 12
+                  : level === 'BODY_DETAIL'
+                    ? viewport.width < 768
+                      ? 28
+                      : 48
+                    : 24,
+              ]}
+            />
+          )}
           <PlanetMaterial
             id={body.id}
             sunDirection={sunDirection}
@@ -241,6 +330,7 @@ function BodyMarker({
 
       {/* Invisible collar so a body only a few pixels wide is still clickable. */}
       <mesh
+        ref={hitRef}
         visible={false}
         onPointerOver={(event) => {
           event.stopPropagation();
@@ -252,7 +342,7 @@ function BodyMarker({
           onSelect();
         }}
       >
-        <sphereGeometry args={[Math.max(hitRadius, sceneRadius), 12, 8]} />
+        <sphereGeometry args={[continuous ? sceneRadius : Math.max(hitRadius, sceneRadius), 12, 8]} />
         <meshBasicMaterial transparent opacity={0} depthWrite={false} />
       </mesh>
 

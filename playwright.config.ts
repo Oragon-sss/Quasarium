@@ -10,7 +10,9 @@ const reporter: ReporterDescription[] = process.env.CI
  * factor and animation handling are pinned here on purpose.
  */
 export default defineConfig({
-  testDir: './src/tests/e2e',
+  // The shipped prototype contains only Sun/Earth/Moon. Historical atlas
+  // journeys remain in e2e/ for restoration, not silently reported as coverage.
+  testDir: './src/tests/e2e-continuous',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,

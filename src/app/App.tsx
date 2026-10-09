@@ -10,7 +10,7 @@ import { useSceneTools } from '@app/useSceneTools';
 import { isWebGLAvailable } from '@core/performance/webglSupport';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import { coordinateMapper, isPrototypeBody, PROTOTYPE_DISCLOSURE } from '@core/scale/CoordinateMapper';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import './App.css';
 
@@ -27,6 +27,8 @@ export function App() {
   const footerRef = useRef<HTMLDivElement>(null);
   const statusRef = useRef<HTMLParagraphElement>(null);
   const level = useEngineStore((state) => state.scale.level);
+  const continuous = useEngineStore((s) => s.continuous);
+  const paused = useEngineStore((s) => s.paused);
   const path = useEngineStore((state) => state.scale.path);
   const focusedId = useEngineStore((state) => state.focusedId);
   const hoveredId = useEngineStore((state) => state.hoveredId);
@@ -105,11 +107,16 @@ export function App() {
 
   const focused = focusedId ? objectRegistry.get(focusedId)?.body : undefined;
   const distortion = coordinateMapper.getDistortion(level);
-  const planets = objectRegistry.planets;
-  const moons =
-    focusedId && level !== 'SOLAR_SYSTEM' ? objectRegistry.featuredMoons(path[0] ?? focusedId) : [];
+  const planets = objectRegistry.planets.filter((body) => !continuous || isPrototypeBody(body.id));
+  const moons = continuous
+    ? [objectRegistry.require('moon').body]
+    : focusedId && level !== 'SOLAR_SYSTEM'
+      ? objectRegistry.featuredMoons(path[0] ?? focusedId)
+      : [];
   const searching = searchQuery.trim().length > 0;
-  const searchResults = objectRegistry.search(searchQuery);
+  const searchResults = objectRegistry
+    .search(searchQuery)
+    .filter((b) => !continuous || isPrototypeBody(b.id));
   const selectSearchResult = (id: string) => {
     const body = objectRegistry.require(id).body;
     useEngineStore.getState().setHovered(null);
@@ -120,7 +127,7 @@ export function App() {
     else if (body.kind === 'moon') void engine.enterBodyDetail(id);
     else
       void (async () => {
-        await engine.resetView();
+        if (!continuous) await engine.resetView();
         await engine.focusObject(id);
       })();
   };
@@ -173,7 +180,7 @@ export function App() {
                 type="search"
                 autoComplete="off"
                 spellCheck={false}
-                placeholder="Земля, Europa…"
+                placeholder={continuous ? 'Солнце, Земля, Луна…' : 'Земля, Europa…'}
                 aria-describedby="catalog-search-hint"
                 value={searchQuery}
                 onChange={(event) => setSearchQuery(event.target.value)}
@@ -192,8 +199,9 @@ export function App() {
               )}
             </div>
             <p id="catalog-search-hint" className="app-search-note">
-              Русское или английское название. В каталоге {objectRegistry.all.length} объектов; список
-              спутников неполный.
+              {continuous
+                ? 'В прототипе 3 объекта: Солнце, Земля и Луна. Остальной каталог сохранён, но пока не включён.'
+                : `Русское или английское название. В каталоге ${objectRegistry.all.length} объектов; список спутников неполный.`}
             </p>
           </div>
           {searching ? (
@@ -231,7 +239,7 @@ export function App() {
                 className="app-object"
                 onClick={() =>
                   void (async () => {
-                    await engine.resetView();
+                    if (!continuous) await engine.resetView();
                     await engine.focusObject('sun');
                   })()
                 }
@@ -302,7 +310,11 @@ export function App() {
           </ErrorBoundary>
 
           <p className="app-scene-status" role="status" ref={statusRef}>
-            {focusedId === 'sun' ? 'Солнце · изучение' : LEVEL_LABELS[level]}
+            {continuous
+              ? `Непрерывная сцена${focused ? ` · ${focused.names.ru}` : ''}`
+              : focusedId === 'sun'
+                ? 'Солнце · изучение'
+                : LEVEL_LABELS[level]}
             {hoveredId && <> · наведено: {objectRegistry.get(hoveredId)?.body.names.ru}</>}
           </p>
 
@@ -346,6 +358,15 @@ export function App() {
               </button>
             </div>
             <div className="app-scene-controls">
+              {continuous && (
+                <button
+                  type="button"
+                  aria-pressed={paused}
+                  onClick={() => useEngineStore.getState().setPaused(!paused)}
+                >
+                  {paused ? 'Продолжить орбиты' : 'Пауза орбит'}
+                </button>
+              )}
               {webglAvailable && (
                 <button
                   type="button"
@@ -356,7 +377,11 @@ export function App() {
                   ↺ Ракурс
                 </button>
               )}
-              <button type="button" onClick={() => void engine.zoomOut()} disabled={path.length === 0}>
+              <button
+                type="button"
+                onClick={() => void engine.zoomOut()}
+                disabled={path.length === 0 && (!continuous || focusedId === null)}
+              >
                 Назад
               </button>
               <button
@@ -369,7 +394,11 @@ export function App() {
             </div>
 
             {/* The interface is required to admit when the view is not to scale. */}
-            {distortion.isDistorted && <p className="app-scene-honesty">{distortion.description}</p>}
+            {(continuous || distortion.isDistorted) && (
+              <p className="app-scene-honesty">
+                {continuous ? PROTOTYPE_DISCLOSURE : distortion.description}
+              </p>
+            )}
           </div>
         </main>
 
@@ -385,6 +414,12 @@ export function App() {
             <BodyCard id={focused.id} />
           ) : (
             <p className="app-placeholder">Выберите объект в сцене.</p>
+          )}
+          {continuous && (
+            <details className="app-card-note">
+              <summary>Масштаб прототипа</summary>
+              <p>{coordinateMapper.prototypeScaleDescription()}</p>
+            </details>
           )}
         </aside>
       </div>

@@ -1,0 +1,231 @@
+import { test, expect } from '../e2e/fixtures';
+import type { Page } from '@playwright/test';
+type Body = { id: string; uuid: string; world: number[]; radius: number; lod: string; x: number; y: number };
+test.describe.configure({ timeout: 90_000 });
+
+test('touch drag and pinch operate on the same persistent world', async ({ page }) => {
+  await ready(page, '/earth/detail');
+  const first = identity(await bodies(page));
+  const canvas = await page.locator('canvas').boundingBox();
+  const top = await page.getByRole('status').boundingBox(),
+    bottom = await page.locator('.app-scene-footer').boundingBox();
+  const x = canvas!.x + canvas!.width / 2,
+    y = (top!.y + top!.height + bottom!.y) / 2;
+  const initial = await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().view.azimuth);
+  const session = await page.context().newCDPSession(page);
+  const touch = (
+    type: 'touchStart' | 'touchMove' | 'touchEnd',
+    touchPoints: Array<{ x: number; y: number; id: number }>,
+  ) => session.send('Input.dispatchTouchEvent', { type, touchPoints });
+  await touch('touchStart', [{ x, y, id: 0 }]);
+  await touch('touchMove', [{ x: x + 50, y: y - 20, id: 0 }]);
+  await touch('touchEnd', []);
+  await expect
+    .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().view.azimuth))
+    .not.toBe(initial);
+  const d = await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance);
+  await touch('touchStart', [
+    { x: x - 30, y, id: 0 },
+    { x: x + 30, y, id: 1 },
+  ]);
+  await touch('touchMove', [
+    { x: x - 50, y, id: 0 },
+    { x: x + 50, y, id: 1 },
+  ]);
+  await touch('touchEnd', []);
+  await expect
+    .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance))
+    .toBeLessThan(d);
+  expect(identity(await bodies(page))).toEqual(first);
+  await session.detach();
+});
+
+test('normal-motion orbits advance and the pause freezes scientific positions', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/earth/detail');
+  await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
+  await settled(page);
+  const first = (await bodies(page)).find((b) => b.id === 'moon')!.world;
+  await expect.poll(async () => (await bodies(page)).find((b) => b.id === 'moon')!.world).not.toEqual(first);
+  await page.getByRole('button', { name: 'Пауза орбит', exact: true }).click();
+  await page.waitForTimeout(1100);
+  const paused = identity(await bodies(page));
+  await page.waitForTimeout(1300);
+  expect(identity(await bodies(page))).toEqual(paused);
+});
+
+test('a failed 4K upgrade retains a sourced Earth map and live scene', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('**/earth-high.webp', (route) => route.fulfill({ status: 404, body: 'Missing upgrade' }));
+  await ready(page, '/earth/detail');
+  await expect
+    .poll(
+      () =>
+        page.locator('canvas').evaluate((c) => {
+          const list = JSON.parse((c as HTMLCanvasElement).dataset.surfaces!) as Array<{
+            id: string;
+            mapped: boolean;
+            width: number;
+          }>;
+          const earth = list.find((s) => s.id === 'earth');
+          return earth?.mapped ? earth.width : 0;
+        }),
+      { timeout: 15000 },
+    )
+    .toBe(2048);
+  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(['earth', 'moon', 'sun']);
+  expect(errors).toEqual([]);
+});
+async function ready(page: Page, route = '/') {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto(route);
+  await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
+  await settled(page);
+}
+async function settled(page: Page) {
+  await expect
+    .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().isTransitioning))
+    .toBe(false);
+}
+async function bodies(page: Page): Promise<Body[]> {
+  return page
+    .locator('canvas')
+    .evaluate((c) => JSON.parse((c as HTMLCanvasElement).dataset.bodies!) as Body[]);
+}
+const identity = (list: Body[]) => list.map((b) => [b.id, b.uuid, b.world, b.radius]);
+async function choose(page: Page, name: string, route: string) {
+  const open = page.getByRole('button', { name: 'Объекты', exact: true });
+  if (await open.isVisible()) await open.click();
+  await page
+    .getByRole('navigation', { name: 'Навигация по объектам' })
+    .getByRole('button', { name, exact: true })
+    .click();
+  await expect(page).toHaveURL(new RegExp(`${route.replaceAll('/', '\\/')}$`));
+  await settled(page);
+}
+async function aim(page: Page) {
+  const c = await page.locator('canvas').boundingBox(),
+    top = await page.getByRole('status').boundingBox(),
+    bottom = await page.locator('.app-scene-footer').boundingBox();
+  await page.mouse.move(c!.x + c!.width / 2, (top!.y + top!.height + bottom!.y) / 2);
+}
+test('only three bodies are active and adapted scale is disclosed', async ({ page }) => {
+  await ready(page);
+  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(['earth', 'moon', 'sun']);
+  await expect(page.locator('.app-scene-honesty')).toContainText('не в реальном масштабе');
+  const open = page.getByRole('button', { name: 'Объекты', exact: true });
+  if (await open.isVisible()) await open.click();
+  await expect(
+    page
+      .getByRole('navigation', { name: 'Навигация по объектам' })
+      .getByRole('button', { name: 'Юпитер', exact: true }),
+  ).toHaveCount(0);
+  await page.getByRole('searchbox', { name: 'Найти объект' }).fill('Europa');
+  await expect(page.getByRole('list', { name: 'Результаты поиска' }).getByRole('button')).toHaveCount(0);
+});
+test('all world positions radii and instances persist through every view', async ({ page }) => {
+  await ready(page);
+  const first = identity(await bodies(page));
+  for (const [name, route] of [
+    ['Земля', '/earth'],
+    ['Луна', '/earth/moon'],
+    ['Солнце', '/sun'],
+  ] as const) {
+    await choose(page, name, route);
+    await page.waitForTimeout(1100);
+    expect(identity(await bodies(page))).toEqual(first);
+  }
+  await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
+  await expect(page).toHaveURL(/\/$/);
+  expect(identity(await bodies(page))).toEqual(first);
+});
+test('wheel moves the camera continuously without rescaling bodies', async ({ page }) => {
+  await ready(page, '/earth/detail');
+  const first = identity(await bodies(page));
+  const start = await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance);
+  await aim(page);
+  await page.mouse.wheel(0, -120);
+  await expect
+    .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance))
+    .toBeLessThan(start);
+  for (let i = 0; i < 8; i++) {
+    await page.mouse.wheel(0, -120);
+    await page.waitForTimeout(80);
+  }
+  const near = await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance);
+  expect(near).toBeGreaterThanOrEqual(1.5);
+  await page.waitForTimeout(1100);
+  expect(identity(await bodies(page))).toEqual(first);
+  for (let i = 0; i < 8; i++) {
+    await page.mouse.wheel(0, 120);
+    await page.waitForTimeout(80);
+  }
+  await expect
+    .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance))
+    .toBeGreaterThan(near);
+});
+test('LOD changes while the sourced Moon map and instance remain intact', async ({ page }) => {
+  await ready(page, '/earth/moon');
+  await expect(page.locator('canvas')).toHaveAttribute('data-surfaces', /"mapOffset":0.25/);
+  await expect.poll(async () => (await bodies(page)).find((b) => b.id === 'moon')?.lod).not.toBe('low');
+  await expect(page.getByRole('slider', { name: 'Поворот карты' })).toHaveCount(0);
+  const uuid = (await bodies(page)).find((b) => b.id === 'moon')!.uuid;
+  await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
+  await expect.poll(async () => (await bodies(page)).find((b) => b.id === 'moon')?.lod).toBe('low');
+  expect((await bodies(page)).find((b) => b.id === 'moon')!.uuid).toBe(uuid);
+});
+test('drag reset and native Ctrl wheel preserve navigation', async ({ page }) => {
+  await ready(page, '/earth/detail');
+  const c = await page.locator('canvas').boundingBox(),
+    before = await page.locator('canvas').getAttribute('data-camera');
+  await aim(page);
+  await page.mouse.down();
+  await page.mouse.move(c!.x + c!.width / 2 + 60, c!.y + c!.height / 2 - 30, { steps: 8 });
+  await page.mouse.up();
+  await expect.poll(() => page.locator('canvas').getAttribute('data-camera')).not.toBe(before);
+  await expect(page).toHaveURL(/\/earth\/detail$/);
+  expect(
+    await page.locator('canvas').evaluate((c) => {
+      const e = new WheelEvent('wheel', { deltaY: 120, ctrlKey: true, cancelable: true });
+      c.dispatchEvent(e);
+      return !e.defaultPrevented;
+    }),
+  ).toBe(true);
+  await page.getByRole('button', { name: 'Сбросить ракурс', exact: true }).click();
+  await expect(page).toHaveURL(/\/earth\/detail$/);
+});
+test('Back reload and inactive deep links retain only the prototype world', async ({ page }) => {
+  await ready(page, '/earth/detail');
+  await choose(page, 'Луна', '/earth/moon');
+  await page.goBack();
+  await expect(page).toHaveURL(/\/earth\/detail$/);
+  await page.reload();
+  await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
+  await page.goto('/jupiter/europa');
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
+  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(['earth', 'moon', 'sun']);
+});
+test('scientific cards keyboard and pause work for the three active bodies', async ({ page }) => {
+  await ready(page, '/earth/moon');
+  const card = page.getByRole('button', { name: 'Карточка', exact: true });
+  if (await card.isVisible()) await card.click();
+  const panel = page.getByRole('complementary', { name: 'Карточка объекта' });
+  await expect(panel.getByRole('heading', { name: 'Луна', exact: true })).toBeVisible();
+  await expect(panel).toContainText('Источники');
+  if (await card.isVisible())
+    await page.getByRole('button', { name: 'Закрыть карточку', exact: true }).click();
+  await page.getByRole('button', { name: 'Пауза орбит', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Продолжить орбиты' })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  await page.getByRole('main', { name: 'Сцена атласа' }).focus();
+  await page.keyboard.press('ArrowRight');
+  expect(await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().hoveredId)).toMatch(
+    /^(sun|earth|moon)$/,
+  );
+  await page.keyboard.press('Home');
+  await expect(page).toHaveURL(/\/$/);
+});

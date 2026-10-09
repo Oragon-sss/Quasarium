@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
-import { engine } from '@core/engine/engineStore';
+import { engine, useEngineStore } from '@core/engine/engineStore';
+import { isPrototypeBody } from '@core/scale/CoordinateMapper';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 interface SceneTool {
@@ -47,7 +48,8 @@ export function useSceneTools() {
             !('id' in input) ||
             typeof input.id !== 'string' ||
             Object.keys(input).length !== 1 ||
-            !objectRegistry.has(input.id)
+            !objectRegistry.has(input.id) ||
+            (useEngineStore.getState().continuous && !isPrototypeBody(input.id))
           )
             throw new Error('Unknown body or invalid input');
           const body = objectRegistry.require(input.id).body;

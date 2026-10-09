@@ -1,8 +1,9 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type MutableRefObject } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import { PerspectiveCamera } from 'three';
 import { useEngineStore } from '@core/engine/engineStore';
 import { useCameraGestures } from './useCameraGestures';
+import { coordinateMapper } from '@core/scale/CoordinateMapper';
 
 /**
  * Moves the camera toward whatever target the engine has set.
@@ -19,7 +20,13 @@ const DAMPING = 3.2;
 /** Below this, the camera counts as arrived. Scene units. */
 const SETTLE_EPSILON = 0.01;
 
-export function CameraRig({ reducedMotion }: { reducedMotion: boolean }) {
+export function CameraRig({
+  reducedMotion,
+  clock,
+}: {
+  reducedMotion: boolean;
+  clock: MutableRefObject<number>;
+}) {
   useCameraGestures();
   const camera = useThree((state) => state.camera);
   const target = useEngineStore((state) => state.camera);
@@ -81,6 +88,13 @@ export function CameraRig({ reducedMotion }: { reducedMotion: boolean }) {
   }, [reducedMotion, target]);
 
   useFrame((_, delta) => {
+    const state = useEngineStore.getState();
+    if (state.continuous && state.focusedId) {
+      const p = coordinateMapper.prototypePosition(state.focusedId, clock.current);
+      desired.lookX = p.x;
+      desired.lookY = p.y;
+      desired.lookZ = p.z;
+    }
     const now = current.current;
     // Frame-rate independent damping: the same easing at 30 and at 144 fps.
     const t = reducedMotion ? 1 : 1 - Math.exp(-DAMPING * delta);

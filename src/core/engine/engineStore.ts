@@ -14,7 +14,7 @@
  */
 
 import { create } from 'zustand';
-import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import { coordinateMapper, isPrototypeBody } from '@core/scale/CoordinateMapper';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { frameObject, NO_INSETS, type Insets, type Viewport } from '@core/camera/framing';
 import {
@@ -52,6 +52,11 @@ export interface CameraTarget {
 }
 
 interface EngineStore {
+  continuous: boolean;
+  viewportReady: boolean;
+  paused: boolean;
+  setContinuousPrototype(enabled: boolean): void;
+  setPaused(paused: boolean): void;
   scale: ScaleState;
   focusedId: BodyId | null;
   hoveredId: BodyId | null;
@@ -126,7 +131,26 @@ function computeCameraTarget(
   viewport: Viewport,
   insets: Insets,
   fovDeg: number,
+  continuous = false,
 ): CameraTarget {
+  if (continuous) {
+    const overview = coordinateMapper.prototypeOverview();
+    const p = focusedId ? coordinateMapper.prototypePosition(focusedId) : overview.centre;
+    const radius = !focusedId
+      ? overview.radius
+      : level === 'PLANET_SYSTEM'
+        ? 7.8
+        : coordinateMapper.prototypeRadius(focusedId);
+    const framing = frameObject({ radius, fovDeg, viewport, insets, fill: 0.72 });
+    return {
+      lookAtX: p.x,
+      lookAtY: p.y,
+      lookAtZ: p.z,
+      distance: framing.distance,
+      offsetX: framing.offsetX,
+      offsetY: framing.offsetY,
+    };
+  }
   const config = coordinateMapper.config(level);
 
   let radius: number;
@@ -172,7 +196,36 @@ function fovFor(viewport: Viewport): number {
 
 const initialViewport: Viewport = { width: 1280, height: 800 };
 
+function defaultView(continuous: boolean): CameraView {
+  if (!continuous) return DEFAULT_VIEW;
+  const p = coordinateMapper.prototypePosition('earth');
+  // Start across the Sun–Earth line rather than looking down it: both bodies
+  // remain distinguishable in the first overview, without changing their orbits.
+  return { ...DEFAULT_VIEW, azimuth: Math.atan2(p.x, p.z) + Math.PI / 2 };
+}
+
 export const useEngineStore = create<EngineStore>((set, get) => ({
+  continuous: false,
+  viewportReady: false,
+  paused: false,
+  setContinuousPrototype(continuous) {
+    const s = get();
+    set({
+      continuous,
+      viewportReady: false,
+      scale: INITIAL_SCALE_STATE,
+      focusedId: null,
+      hoveredId: null,
+      view: defaultView(continuous),
+      isTransitioning: false,
+      camera: computeCameraTarget('SOLAR_SYSTEM', null, s.viewport, s.insets, s.fovDeg, continuous),
+    });
+    clearWatchdog();
+    resolvePending();
+  },
+  setPaused(paused) {
+    set({ paused });
+  },
   scale: INITIAL_SCALE_STATE,
   focusedId: null,
   hoveredId: null,
@@ -191,11 +244,22 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
 
     set({
       viewport,
+      viewportReady: true,
       insets: nextInsets,
       fovDeg,
       // Reframing on resize is not a transition: the object should stay put
       // relative to the panels rather than sliding across the screen.
-      camera: computeCameraTarget(state.scale.level, state.focusedId, viewport, nextInsets, fovDeg),
+      camera:
+        state.continuous && state.viewportReady
+          ? state.camera
+          : computeCameraTarget(
+              state.scale.level,
+              state.focusedId,
+              viewport,
+              nextInsets,
+              fovDeg,
+              state.continuous,
+            ),
     });
   },
 
@@ -212,13 +276,21 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
 
   navigate(next, focusedId, preserveOrientation = false) {
     const state = get();
+    if (state.continuous && focusedId && !isPrototypeBody(focusedId)) return;
 
     const sameLevel = next.level === state.scale.level;
     const sameFocus = focusedId === state.focusedId;
-    if (sameLevel && sameFocus) return;
+    if (sameLevel && sameFocus && !state.continuous) return;
 
-    const camera = computeCameraTarget(next.level, focusedId, state.viewport, state.insets, state.fovDeg);
-    const view = preserveOrientation ? { ...state.view, zoom: 1 } : DEFAULT_VIEW;
+    const camera = computeCameraTarget(
+      next.level,
+      focusedId,
+      state.viewport,
+      state.insets,
+      state.fovDeg,
+      state.continuous,
+    );
+    const view = preserveOrientation ? { ...state.view, zoom: 1 } : defaultView(state.continuous);
 
     // With no renderer there is no journey to animate, so the move is instant
     // and the promise resolves immediately rather than waiting on nothing.
@@ -272,11 +344,49 @@ export const engine: EngineFacade = {
   },
 
   resetCamera() {
-    useEngineStore.setState({ view: DEFAULT_VIEW });
+    const s = useEngineStore.getState();
+    useEngineStore.setState({
+      view: defaultView(s.continuous),
+      ...(s.continuous
+        ? {
+            camera: computeCameraTarget(s.scale.level, s.focusedId, s.viewport, s.insets, s.fovDeg, true),
+          }
+        : {}),
+    });
   },
 
   zoomCamera(pixels, candidateId) {
     const state = useEngineStore.getState();
+    if (state.continuous) {
+      if (!Number.isFinite(pixels) || pixels === 0) return;
+      if (state.isTransitioning) state.reportTransitionComplete();
+      const id =
+        pixels < 0 && candidateId && isPrototypeBody(candidateId)
+          ? candidateId
+          : (state.focusedId ?? (candidateId && isPrototypeBody(candidateId) ? candidateId : null));
+      const min = id ? coordinateMapper.prototypeRadius(id) * 1.5 : 12;
+      const max =
+        computeCameraTarget('SOLAR_SYSTEM', null, state.viewport, state.insets, state.fovDeg, true).distance *
+        1.8;
+      const distance = Math.max(min, Math.min(max, state.camera.distance * wheelZoom(DEFAULT_VIEW, pixels)));
+      // Routes describe the view only. They never recompose or resize the world.
+      const scale =
+        !id || id === 'sun'
+          ? INITIAL_SCALE_STATE
+          : id === 'moon'
+            ? fromPath(['earth', 'moon'])
+            : distance < 8
+              ? fromPath(['earth', 'earth'])
+              : fromPath(['earth']);
+      const p = id ? coordinateMapper.prototypePosition(id) : null;
+      useEngineStore.setState({
+        focusedId: id,
+        scale,
+        view: { ...state.view, zoom: 1 },
+        camera: { ...state.camera, distance, ...(p ? { lookAtX: p.x, lookAtY: p.y, lookAtZ: p.z } : {}) },
+      });
+      return;
+    }
     // A wheel burst must not queue multiple scale changes while the camera travels.
     if (state.isTransitioning || !Number.isFinite(pixels) || pixels === 0) return;
     const zoom = wheelZoom(state.view, pixels);
@@ -337,6 +447,8 @@ export const engine: EngineFacade = {
   },
 
   async focusObject(id: BodyId) {
+    if (useEngineStore.getState().continuous && !isPrototypeBody(id))
+      throw new RangeError('Body is not active in this prototype');
     if (!objectRegistry.has(id)) throw new Error(`cannot focus unknown body "${id}"`);
 
     const { scale } = useEngineStore.getState();
@@ -346,6 +458,8 @@ export const engine: EngineFacade = {
   },
 
   async enterPlanetSystem(id: BodyId) {
+    if (useEngineStore.getState().continuous && !isPrototypeBody(id))
+      throw new RangeError('Body is not active in this prototype');
     if (!objectRegistry.has(id)) throw new Error(`cannot enter unknown body "${id}"`);
 
     const next = enterScale(INITIAL_SCALE_STATE, id);
@@ -354,6 +468,8 @@ export const engine: EngineFacade = {
   },
 
   async enterBodyDetail(id: BodyId) {
+    if (useEngineStore.getState().continuous && !isPrototypeBody(id))
+      throw new RangeError('Body is not active in this prototype');
     const entry = objectRegistry.get(id);
     if (!entry) throw new Error(`cannot enter unknown body "${id}"`);
 
@@ -366,6 +482,12 @@ export const engine: EngineFacade = {
   },
 
   async zoomOut() {
+    const s = useEngineStore.getState();
+    if (s.continuous && s.focusedId === 'sun') {
+      s.navigate(INITIAL_SCALE_STATE, null);
+      await whenSettled();
+      return;
+    }
     const { scale } = useEngineStore.getState();
     const next = zoomOutScale(scale);
     if (next === scale) return; // already at the top: a no-op, not an error
@@ -389,13 +511,24 @@ export const engine: EngineFacade = {
 
 /** Current route for the address bar, e.g. '/jupiter/europa'. */
 export function currentRoute(): string {
-  return toRoute(useEngineStore.getState().scale);
+  const s = useEngineStore.getState();
+  if (s.continuous && s.focusedId === 'sun') return '/sun';
+  return toRoute(s.scale);
 }
 
 /** Restores state from a route, ignoring segments that name no known body. */
 export function applyRoute(route: string): void {
+  const s = useEngineStore.getState();
+  if (s.continuous && route.replace(/\/$/, '') === '/sun') {
+    s.navigate(INITIAL_SCALE_STATE, 'sun');
+    return;
+  }
   const parsed = fromRoute(route);
   const known = parsed.path.filter((id) => objectRegistry.has(id));
+  if (s.continuous && known.some((id) => !isPrototypeBody(id))) {
+    s.navigate(INITIAL_SCALE_STATE, null);
+    return;
+  }
   if (
     known.length === 2 &&
     known[0] === known[1] &&

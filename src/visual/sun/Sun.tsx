@@ -3,6 +3,7 @@ import { useFrame, useThree } from '@react-three/fiber';
 import type { Mesh, ShaderMaterial } from 'three';
 import { noiseGLSL, sphereVertex } from '@visual/shaders/noise';
 import preset from './approved-preset.json';
+import type { SurfaceQuality } from '@core/assets/AssetManager';
 
 const surfaceFragment = `
 uniform float uTime, uScale, uActivity, uLimb, uLow;
@@ -48,8 +49,16 @@ void main() {
   #include <colorspace_fragment>
 }`;
 
-export function Sun({ radius, reducedMotion }: { radius: number; reducedMotion: boolean }) {
-  const low = useThree((state) => state.size.width < 768);
+export function Sun({
+  radius,
+  reducedMotion,
+  quality,
+}: {
+  radius: number;
+  reducedMotion: boolean;
+  quality?: SurfaceQuality;
+}) {
+  const low = useThree((state) => state.size.width < 768) || quality === 'low';
   const sphere = useRef<Mesh>(null);
   const corona = useRef<Mesh>(null);
   const surface = useRef<ShaderMaterial>(null);

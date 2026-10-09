@@ -3,6 +3,10 @@ import { BodyMarkers } from '@app/scene/BodyMarkers';
 import { CosmicEnvironment } from '@visual/environment/CosmicEnvironment';
 import { OrbitPaths } from '@visual/orbits/OrbitPaths';
 import { SceneDiagnostics } from '@visual/SceneDiagnostics';
+import { useRef } from 'react';
+import { useFrame } from '@react-three/fiber';
+import { useEngineStore } from '@core/engine/engineStore';
+import { PrototypeOrbits } from './PrototypeOrbits';
 
 /**
  * Everything inside the Canvas.
@@ -18,11 +22,16 @@ export function SceneRoot({
   surfaceRotation: number;
   inspectionLight: boolean;
 }) {
+  const clock = useRef(0);
+  const continuous = useEngineStore((s) => s.continuous);
+  useFrame((_, delta) => {
+    if (continuous && !reducedMotion && !useEngineStore.getState().paused) clock.current += delta * 0.05;
+  });
   return (
     <>
-      <CameraRig reducedMotion={reducedMotion} />
+      <CameraRig reducedMotion={reducedMotion} clock={clock} />
       <CosmicEnvironment />
-      <OrbitPaths />
+      {continuous ? <PrototypeOrbits clock={clock} /> : <OrbitPaths />}
       <SceneDiagnostics />
       <ambientLight intensity={0.35} />
       <pointLight position={[0, 0, 0]} intensity={2.4} distance={0} decay={0} color="#ffb45a" />
@@ -30,6 +39,7 @@ export function SceneRoot({
         reducedMotion={reducedMotion}
         surfaceRotation={surfaceRotation}
         inspectionLight={inspectionLight}
+        clock={clock}
       />
     </>
   );

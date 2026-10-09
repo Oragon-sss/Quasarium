@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
+import { PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
 
 /**
  * The whole atlas, reachable from the keyboard.
@@ -47,7 +48,9 @@ export function useKeyboardNavigation(): void {
         case 'ArrowRight':
         case 'ArrowLeft': {
           event.preventDefault();
-          const siblings = objectRegistry.visibleAt(state.scale.level, state.focusedId);
+          const siblings = state.continuous
+            ? PROTOTYPE_IDS.map((id) => objectRegistry.require(id).body)
+            : objectRegistry.visibleAt(state.scale.level, state.focusedId);
           if (siblings.length === 0) break;
 
           const selectable = siblings.filter((body) => body.id !== state.focusedId || siblings.length === 1);

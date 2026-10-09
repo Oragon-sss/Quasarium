@@ -42,7 +42,7 @@ export function useCameraGestures() {
       const before = useEngineStore.getState();
       engine.zoomCamera(pixels, id);
       const after = useEngineStore.getState();
-      if (after.scale !== before.scale || after.focusedId !== before.focusedId) {
+      if (!after.continuous && (after.scale !== before.scale || after.focusedId !== before.focusedId)) {
         blockUntil = now + 450;
         wheelCandidate = null;
         wheelOrigin = null;
@@ -125,10 +125,10 @@ export function useCameraGestures() {
     canvas.addEventListener('wheel', wheel, { passive: false });
     const unsubscribe = useEngineStore.subscribe((next, previous) => {
       if (
-        next.scale !== previous.scale ||
-        next.focusedId !== previous.focusedId ||
+        (!next.continuous && (next.scale !== previous.scale || next.focusedId !== previous.focusedId)) ||
         (next.view.zoom === 1 && previous.view.zoom !== 1)
-      ) wheelOrigin = null;
+      )
+        wheelOrigin = null;
     });
     return () => {
       unsubscribe();

@@ -14,6 +14,7 @@ import { applyRoute, currentRoute, useEngineStore } from '@core/engine/engineSto
  */
 export function useRouteSync(): void {
   const scale = useEngineStore((state) => state.scale);
+  const focus = useEngineStore((state) => state.focusedId);
 
   // Restore whatever the address bar already says, once, on mount.
   useEffect(() => {
@@ -28,7 +29,7 @@ export function useRouteSync(): void {
     if (window.location.pathname === route) return;
 
     window.history.pushState({ route }, '', route);
-  }, [scale]);
+  }, [scale, focus]);
 
   // Address bar -> engine.
   useEffect(() => {

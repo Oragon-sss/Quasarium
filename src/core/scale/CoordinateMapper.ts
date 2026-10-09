@@ -13,6 +13,14 @@
  */
 
 import type { ScaleLevel } from './scaleLevel';
+import { objectRegistry } from '@core/engine/ObjectRegistry';
+
+export const PROTOTYPE_IDS = ['sun', 'earth', 'moon'] as const;
+export function isPrototypeBody(id: string): boolean {
+  return (PROTOTYPE_IDS as readonly string[]).includes(id);
+}
+export const PROTOTYPE_DISCLOSURE =
+  'Непрерывный прототип: Солнце, Земля и Луна. Размеры и расстояния адаптированы независимо, не в реальном масштабе. Орбиты — учебная модель, не положение на сегодня.';
 
 export interface ScientificPosition {
   /** Kilometres from the origin of the current level (the Sun, or the parent planet). */
@@ -130,6 +138,62 @@ export class CoordinateMapper {
 
   config(level: ScaleLevel): LevelConfig {
     return this.configs[level];
+  }
+
+  /** Fixed presentation space, independent of UI route and camera distance.
+   * Scientific elements remain in kilometres. Each parent-child distance uses
+   * one fixed linear factor; neither positions nor radii morph during zoom.
+   */
+  prototypeRadius(id: string): number {
+    if (!isPrototypeBody(id)) throw new RangeError(`inactive prototype body: ${id}`);
+    if (id === 'sun') return 6;
+    if (id === 'earth') return 1;
+    return (
+      objectRegistry.require('moon').body.physical.radiusKm! /
+      objectRegistry.require('earth').body.physical.radiusKm!
+    );
+  }
+
+  prototypeLocalPosition(id: string, days: number): ScenePosition {
+    if (!isPrototypeBody(id)) throw new RangeError(`inactive prototype body: ${id}`);
+    if (id === 'sun') return { x: 0, y: 0, z: 0 };
+    const body = objectRegistry.require(id).body;
+    const p = objectRegistry.positionOf(id, days).position;
+    const factor = (id === 'earth' ? 60 : 6) / body.orbit!.semiMajorAxisKm!;
+    return { x: p.x * factor, y: p.z * factor, z: p.y * factor };
+  }
+
+  prototypePosition(id: string, days = 0): ScenePosition {
+    const local = this.prototypeLocalPosition(id, days);
+    if (id !== 'moon') return local;
+    const earth = this.prototypeLocalPosition('earth', days);
+    return { x: local.x + earth.x, y: local.y + earth.y, z: local.z + earth.z };
+  }
+
+  prototypeOverview(): { centre: ScenePosition; radius: number } {
+    const points = PROTOTYPE_IDS.map((id) => ({
+      p: this.prototypePosition(id),
+      r: this.prototypeRadius(id),
+    }));
+    const centre = { x: 0, y: 0, z: 0 };
+    for (const axis of ['x', 'y', 'z'] as const) {
+      centre[axis] =
+        (Math.min(...points.map(({ p, r }) => p[axis] - r)) +
+          Math.max(...points.map(({ p, r }) => p[axis] + r))) /
+        2;
+    }
+    const radius = Math.max(
+      ...points.map(({ p, r }) => Math.hypot(p.x - centre.x, p.y - centre.y, p.z - centre.z) + r),
+    );
+    return { centre, radius };
+  }
+
+  prototypeScaleDescription(): string {
+    const earth = objectRegistry.require('earth').body;
+    const moon = objectRegistry.require('moon').body;
+    const sun = objectRegistry.require('sun').body;
+    const unit = earth.physical.radiusKm!;
+    return `Радиус Земли = 1, Луны = ${this.prototypeRadius('moon').toFixed(3)}, Солнца = 6 (реально ≈ ${(sun.physical.radiusKm! / unit).toFixed(0)} радиусов Земли). Полуось земной орбиты = 60 вместо ≈ ${(earth.orbit!.semiMajorAxisKm! / unit).toFixed(0)}, лунной = 6 вместо ≈ ${(moon.orbit!.semiMajorAxisKm! / unit).toFixed(0)} радиусов Земли. Научные значения и периоды не изменены; фаза орбит частично приближённая.`;
   }
 
   /** Converts a distance in kilometres to scene units. */

@@ -4,6 +4,7 @@ import { App } from '@app/App';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 
 beforeEach(async () => {
+  useEngineStore.getState().setContinuousPrototype(false);
   window.history.replaceState(null, '', '/');
   useEngineStore.getState().setRendererAttached(false);
   await engine.resetView();
@@ -16,6 +17,23 @@ beforeEach(async () => {
  * render the scene (docs/08-accessibility.md).
  */
 describe('application shell', () => {
+  it('restricts the continuous fallback, search and menu to three active bodies', () => {
+    useEngineStore.getState().setContinuousPrototype(true);
+    render(<App />);
+    expect(screen.getByRole('status')).toHaveTextContent('Непрерывная сцена');
+    expect(screen.getByRole('button', { name: /^Луна$/ })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^Юпитер$/ })).not.toBeInTheDocument();
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'europa' } });
+    expect(screen.queryByRole('button', { name: 'Европа Спутник · Юпитер' })).not.toBeInTheDocument();
+    expect(screen.getByRole('alert')).toHaveTextContent('Атлас работает');
+  });
+  it('restores a continuous Sun deep link and keeps scientific presentation disclosure', () => {
+    useEngineStore.getState().setContinuousPrototype(true);
+    window.history.replaceState(null, '', '/sun');
+    render(<App />);
+    expect(screen.getByRole('status')).toHaveTextContent('Солнце');
+    expect(screen.getByText(/не в реальном масштабе/)).toBeInTheDocument();
+  });
   it('has no legacy map rotation slider in body detail', () => {
     window.history.replaceState(null, '', '/earth/detail');
     render(<App />);

@@ -35,6 +35,7 @@ export function SceneDiagnostics() {
       quaternion: camera.quaternion.toArray(),
     });
     const surfaces: Array<{
+      id: string | null;
       mapped: boolean;
       width: number;
       rotation: number;
@@ -42,14 +43,28 @@ export function SceneDiagnostics() {
       inspectionLight: boolean;
     }> = [];
     const rings: Array<{ body: string; style: number; inspectionLight: boolean; sun: number[] }> = [];
-    const bodies: Array<{ id: string; x: number; y: number }> = [];
+    const bodies: Array<{
+      id: string;
+      x: number;
+      y: number;
+      uuid: string;
+      world: number[];
+      lod: unknown;
+      radius: unknown;
+    }> = [];
     scene.traverse((object) => {
       if (typeof object.userData.atlasBodyId === 'string') {
+        object.getWorldPosition(point.current);
+        const world = point.current.toArray();
         object.getWorldPosition(point.current).project(camera);
         bodies.push({
           id: object.userData.atlasBodyId,
           x: ((point.current.x + 1) * gl.domElement.clientWidth) / 2,
           y: ((1 - point.current.y) * gl.domElement.clientHeight) / 2,
+          uuid: object.uuid,
+          world,
+          lod: object.userData.geometryLOD,
+          radius: object.userData.sceneRadius,
         });
       }
       const mesh = object as unknown as {
@@ -85,6 +100,7 @@ export function SceneDiagnostics() {
       }
       if (uniforms?.uHasMap)
         surfaces.push({
+          id: typeof object.userData.surfaceBodyId === 'string' ? object.userData.surfaceBodyId : null,
           mapped: uniforms.uHasMap.value,
           width: uniforms.uMap?.value?.image?.width ?? 0,
           rotation: uniforms.uRotation?.value ?? 0,
