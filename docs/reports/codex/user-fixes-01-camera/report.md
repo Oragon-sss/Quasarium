@@ -40,4 +40,6 @@
 
 MD владельца SHA-256 `E1F72F36B8981F0A266EED8915EC378B9DA9E3B4605A84B2577E16DB15C86CCB`; его скриншот `782684C8E9A5BFA774AB75A84429DDBD681D6954810EF32D4C2F73935FA8112A` — без изменений в ходе блока.
 
+Итог после дополнительной просьбы: **Sites 11**, source `048981b842c9172170462cd7b590b496b82356db`; saved version `appgprj_6ac26d04377081919cc30a6620316c9f~appgver_2d987230f0988191b0204e266e30206b`, deployment `appgdep_6ac8a81392e88191bf60e6ffd9876ad0`, native succeeded. Финальный повторный e2e после удаления slider: **49 passed / 1 прежний skip**, 2.6 min, без retries. Production QA переснят и проверяет legacyMapSliderAbsent=true; учебный свет/UV сохранены. Промежуточная v10 не финальный пользовательский результат. Итоговый checkpoint/GitHub CI следует после обновления отчёта.
+
 Перед сдачей: полный checkpoint (Git/tag/ZIP/SHA-256), отдельный CHECKPOINTS-коммит, sync-github main и всех cp/* тегов, Actions точного итогового SHA. Заполненный MD владельца и metadata вложения сохраняются без правок. Архивы не публикуются в Git/Sites. Полный restore/rebuild нового ZIP не заявляется; D: не независимый носитель.
