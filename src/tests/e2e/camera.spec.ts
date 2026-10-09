@@ -37,6 +37,11 @@ async function wheelToRoute(page: Page, delta: number, route: string) {
   // Resolve layout once per burst, not three remote layout queries per wheel event.
   await wheelAtCentre(page, delta, 30, route);
   await expect(page).toHaveURL(new RegExp(`${route.replaceAll('/', '\\/')}$`));
+  // URL updates before the new camera commits. Input is intentionally blocked
+  // during that transition; wait for its actual completion, not a guessed delay.
+  await expect
+    .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().isTransitioning))
+    .toBe(false);
 }
 
 test('drags without selecting a body and resets the view without navigating', async ({ page }) => {
