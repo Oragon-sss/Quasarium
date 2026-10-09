@@ -459,3 +459,17 @@ SHA-256 ZIP: `079541F26E7B113CEC5E8B430BC884ECC560B1E97AE2CB8D5BF1B4F4B5596A40`.
 User-approved camera UX: spherical drag, wheel scale transitions, gesture guards, production QA, 189 app tests and 49 e2e pass with one declared skip; owner-private Sites 10 succeeded; owner feedback preserved.
 
 SHA-256 ZIP: `578211E69A737BC5DD190E12AA21E7332E8F72C61A36F8D23C44F53B1694F36E`. Полный архив 488 файлов / 210042105 bytes: Git history, камера/тесты/отчёт/production PNG/JSON, неизменённый заполненный MD/скриншот владельца, все шесть научных оригиналов. Хеш и обязательный состав проверены повторно, runtime/raw heaps исключены. Промежуточная точка перед дополнительным прямым запросом владельца убрать ползунок карты; финальный checkpoint и GitHub CI всего блока следуют после этого изменения. Sites 10 succeeded, source 2c83778. Physical mobile/user acceptance/memory открыты, полный restore/rebuild не заявляется.
+
+## cp/20261009-1139-user-fixes-01-camera-no-slider
+
+| | |
+|---|---|
+| Date | 2026-10-09 11:40 |
+| Branch | main |
+| Commit | 72a7abf |
+| Committed now | yes |
+| Archive | quasarium_full_20261009-113946_user-fixes-01-camera-no-slider.zip |
+
+Final owner camera UX: drag/wheel/reset, legacy map slider removed by direct request, scientific UV unchanged; verify 190 app + 2 diagnostic, final local 49 e2e / one declared skip; owner-private Sites 11 succeeded.
+
+SHA-256 ZIP: `402B1805C7C8204E022898C4E78EBBE8245CA65CBC9DDFDA59AF5C8A40A67EDF`. 532 файла / 212282817 bytes. Git history, final camera/тесты/отчёт/production PNG/JSON без slider, MD владельца и снимок, все шесть научных оригиналов включены; runtime исключён. Хеш/состав проверяются перед отдельным коммитом этого журнала. Sites 11 native succeeded, source 048981b. 190 app tests + 2 diagnostic, финальный локальный e2e 49 pass / 1 прежний skip. main/34 cp/* тегов и Actions точного итогового SHA сверяются после журнала. Physical mobile/user acceptance/memory открыты; полный restore/rebuild нового ZIP не заявляется.
