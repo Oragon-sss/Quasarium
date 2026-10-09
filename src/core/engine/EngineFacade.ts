@@ -34,6 +34,12 @@ export interface EngineFacade {
   zoomOut(): Promise<void>;
   resetView(): Promise<void>;
 
+  /** Normalised drag distances; event-level intentions, never frame updates. */
+  rotateCamera(dx: number, dy: number): void;
+  /** Normalised wheel pixels. Candidate is the body under/near the pointer. */
+  zoomCamera(pixels: number, candidateId?: BodyId | null): void;
+  resetCamera(): void;
+
   // --- read-only state for the UI -------------------------------------------
 
   getState(): EngineState;

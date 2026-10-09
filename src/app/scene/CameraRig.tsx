@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import { PerspectiveCamera } from 'three';
 import { useEngineStore } from '@core/engine/engineStore';
+import { useCameraGestures } from './useCameraGestures';
 
 /**
  * Moves the camera toward whatever target the engine has set.
@@ -19,31 +20,44 @@ const DAMPING = 3.2;
 const SETTLE_EPSILON = 0.01;
 
 export function CameraRig({ reducedMotion }: { reducedMotion: boolean }) {
+  useCameraGestures();
   const camera = useThree((state) => state.camera);
   const target = useEngineStore((state) => state.camera);
+  const view = useEngineStore((state) => state.view);
   const isTransitioning = useEngineStore((state) => state.isTransitioning);
   const fovDeg = useEngineStore((state) => state.fovDeg);
+  const viewport = useEngineStore((state) => state.viewport);
+  const insets = useEngineStore((state) => state.insets);
 
   useEffect(() => {
     if (camera instanceof PerspectiveCamera) {
       camera.fov = fovDeg;
+      // Shift the frustum, not the orbit's pivot: panels must not make the
+      // camera rotate around an empty point beside the inspected body.
+      camera.setViewOffset(
+        viewport.width,
+        viewport.height,
+        (insets.right - insets.left) / 2,
+        (insets.bottom - insets.top) / 2,
+        viewport.width,
+        viewport.height,
+      );
       camera.updateProjectionMatrix();
     }
-  }, [camera, fovDeg]);
+  }, [camera, fovDeg, viewport, insets]);
 
   // Where the camera currently is, kept out of React so the frame loop can
   // write to it without causing a render.
-  const current = useRef({ x: 0, y: 0, z: 0, lookX: 0, lookY: 0, lookZ: 0 });
+  const current = useRef({ radius: 0, azimuth: 0, polar: 0, lookX: 0, lookY: 0, lookZ: 0 });
   const initialised = useRef(false);
 
+  const radius = target.distance * Math.hypot(1, 0.6) * view.zoom;
   const desired = {
-    x: target.offsetX,
-    // ~31° above the orbital plane. Lower than this and the system reads as a
-    // line rather than a disc; higher and the sense of depth goes.
-    y: target.distance * 0.6 + target.offsetY,
-    z: target.distance,
-    lookX: target.lookAtX + target.offsetX,
-    lookY: target.lookAtY + target.offsetY,
+    radius,
+    azimuth: view.azimuth,
+    polar: view.polar,
+    lookX: target.lookAtX,
+    lookY: target.lookAtY,
     lookZ: target.lookAtZ,
   };
 
@@ -69,20 +83,33 @@ export function CameraRig({ reducedMotion }: { reducedMotion: boolean }) {
   useFrame((_, delta) => {
     const now = current.current;
     // Frame-rate independent damping: the same easing at 30 and at 144 fps.
-    const t = 1 - Math.exp(-DAMPING * delta);
+    const t = reducedMotion ? 1 : 1 - Math.exp(-DAMPING * delta);
 
-    now.x += (desired.x - now.x) * t;
-    now.y += (desired.y - now.y) * t;
-    now.z += (desired.z - now.z) * t;
+    // Spherical damping never cuts through the body on a large orbit gesture.
+    const angleGap = Math.atan2(
+      Math.sin(desired.azimuth - now.azimuth),
+      Math.cos(desired.azimuth - now.azimuth),
+    );
+    now.azimuth += angleGap * t;
+    now.polar += (desired.polar - now.polar) * t;
+    now.radius += (desired.radius - now.radius) * t;
     now.lookX += (desired.lookX - now.lookX) * t;
     now.lookY += (desired.lookY - now.lookY) * t;
     now.lookZ += (desired.lookZ - now.lookZ) * t;
 
-    camera.position.set(now.x, now.y, now.z);
+    camera.position.set(
+      now.lookX + now.radius * Math.sin(now.polar) * Math.sin(now.azimuth),
+      now.lookY + now.radius * Math.cos(now.polar),
+      now.lookZ + now.radius * Math.sin(now.polar) * Math.cos(now.azimuth),
+    );
     camera.lookAt(now.lookX, now.lookY, now.lookZ);
 
     if (isTransitioning) {
-      const gap = Math.hypot(desired.x - now.x, desired.y - now.y, desired.z - now.z);
+      const gap =
+        Math.abs(desired.radius - now.radius) +
+        Math.abs(angleGap) * now.radius +
+        Math.abs(desired.polar - now.polar) * now.radius +
+        Math.hypot(desired.lookX - now.lookX, desired.lookY - now.lookY, desired.lookZ - now.lookZ);
       if (gap < SETTLE_EPSILON) {
         // Once per navigation, not once per frame: this ends the transition and
         // resolves the promise the facade handed out. It is not a per-frame

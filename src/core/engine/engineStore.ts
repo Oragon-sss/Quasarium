@@ -18,6 +18,15 @@ import { coordinateMapper } from '@core/scale/CoordinateMapper';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { frameObject, NO_INSETS, type Insets, type Viewport } from '@core/camera/framing';
 import {
+  DEFAULT_VIEW,
+  rotateView,
+  wheelZoom,
+  ZOOM_IN_EDGE,
+  ZOOM_OUT_EDGE,
+  DETAIL_MIN_ZOOM,
+  type CameraView,
+} from '@core/camera/gestures';
+import {
   enter as enterScale,
   fromRoute,
   fromPath,
@@ -48,6 +57,7 @@ interface EngineStore {
   hoveredId: BodyId | null;
   isTransitioning: boolean;
   camera: CameraTarget;
+  view: CameraView;
   viewport: Viewport;
   insets: Insets;
   fovDeg: number;
@@ -64,7 +74,7 @@ interface EngineStore {
   setViewport(viewport: Viewport, insets?: Insets): void;
   setHovered(id: BodyId | null): void;
   setRendererAttached(attached: boolean): void;
-  navigate(next: ScaleState, focusedId: BodyId | null): void;
+  navigate(next: ScaleState, focusedId: BodyId | null, preserveOrientation?: boolean): void;
   /** Called by the scene once the camera has settled. */
   reportTransitionComplete(): void;
 }
@@ -168,6 +178,7 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
   hoveredId: null,
   isTransitioning: false,
   camera: computeCameraTarget('SOLAR_SYSTEM', null, initialViewport, NO_INSETS, DESKTOP_FOV),
+  view: DEFAULT_VIEW,
   viewport: initialViewport,
   insets: NO_INSETS,
   fovDeg: DESKTOP_FOV,
@@ -199,7 +210,7 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
     if (!attached) get().reportTransitionComplete();
   },
 
-  navigate(next, focusedId) {
+  navigate(next, focusedId, preserveOrientation = false) {
     const state = get();
 
     const sameLevel = next.level === state.scale.level;
@@ -207,16 +218,17 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
     if (sameLevel && sameFocus) return;
 
     const camera = computeCameraTarget(next.level, focusedId, state.viewport, state.insets, state.fovDeg);
+    const view = preserveOrientation ? { ...state.view, zoom: 1 } : DEFAULT_VIEW;
 
     // With no renderer there is no journey to animate, so the move is instant
     // and the promise resolves immediately rather than waiting on nothing.
     if (!state.hasRenderer) {
-      set({ scale: next, focusedId, isTransitioning: false, camera });
+      set({ scale: next, focusedId, isTransitioning: false, camera, view });
       resolvePending();
       return;
     }
 
-    set({ scale: next, focusedId, isTransitioning: true, camera });
+    set({ scale: next, focusedId, isTransitioning: true, camera, view });
     armWatchdog();
   },
 
@@ -251,9 +263,79 @@ function snapshot(state = useEngineStore.getState()): EngineState {
 
 /**
  * The engine as the UI sees it. Everything the interface is allowed to do to
- * the scene goes through these seven methods.
+ * the scene goes through this facade, including event-level camera intentions.
  */
 export const engine: EngineFacade = {
+  rotateCamera(dx, dy) {
+    const state = useEngineStore.getState();
+    useEngineStore.setState({ view: rotateView(state.view, dx, dy) });
+  },
+
+  resetCamera() {
+    useEngineStore.setState({ view: DEFAULT_VIEW });
+  },
+
+  zoomCamera(pixels, candidateId) {
+    const state = useEngineStore.getState();
+    // A wheel burst must not queue multiple scale changes while the camera travels.
+    if (state.isTransitioning || !Number.isFinite(pixels) || pixels === 0) return;
+    const zoom = wheelZoom(state.view, pixels);
+    const { level, path } = state.scale;
+    const focused = state.focusedId ? objectRegistry.get(state.focusedId)?.body : undefined;
+    const candidate = candidateId ? objectRegistry.get(candidateId)?.body : undefined;
+    let next: ScaleState | undefined;
+    let id: BodyId | null = state.focusedId;
+
+    if (pixels > 0 && zoom > ZOOM_OUT_EDGE) {
+      if (level === 'SOLAR_SYSTEM' && focused?.kind === 'star') {
+        next = INITIAL_SCALE_STATE;
+        id = null;
+      } else if (level !== 'SOLAR_SYSTEM') {
+        next = zoomOutScale(state.scale);
+        id = next.path.at(-1) ?? null;
+        if (
+          level === 'BODY_DETAIL' &&
+          focused?.kind === 'planet' &&
+          objectRegistry.featuredMoons(focused.id).length === 0
+        ) {
+          next = INITIAL_SCALE_STATE;
+          id = null;
+        }
+      }
+    } else if (pixels < 0 && zoom < ZOOM_IN_EDGE) {
+      if (level === 'SOLAR_SYSTEM' && focused?.kind !== 'star' && candidate) {
+        id = candidate.id;
+        if (candidate.kind === 'star') next = INITIAL_SCALE_STATE;
+        else if (candidate.kind === 'planet') {
+          next =
+            objectRegistry.featuredMoons(candidate.id).length > 0
+              ? fromPath([candidate.id])
+              : fromPath([candidate.id, candidate.id]);
+        }
+      } else if (level === 'PLANET_SYSTEM' && focused) {
+        const body =
+          candidate && (candidate.id === focused.id || candidate.parentId === focused.id)
+            ? candidate
+            : focused;
+        id = body.id;
+        next = body.kind === 'moon' ? fromPath([path[0]!, body.id]) : fromPath([body.id, body.id]);
+      }
+    }
+    if (next) {
+      state.navigate(next, id, true);
+      return;
+    }
+    useEngineStore.setState({
+      view: {
+        ...state.view,
+        zoom: Math.max(
+          level === 'BODY_DETAIL' ? DETAIL_MIN_ZOOM : ZOOM_IN_EDGE,
+          Math.min(ZOOM_OUT_EDGE, zoom),
+        ),
+      },
+    });
+  },
+
   async focusObject(id: BodyId) {
     if (!objectRegistry.has(id)) throw new Error(`cannot focus unknown body "${id}"`);
 

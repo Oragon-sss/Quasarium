@@ -46,7 +46,7 @@ export function BodyMarkers({
   const hoveredId = useEngineStore((state) => state.hoveredId);
   const viewportHeight = useEngineStore((state) => state.viewport.height);
   const fovDeg = useEngineStore((state) => state.fovDeg);
-  const cameraDistance = useEngineStore((state) => state.camera.distance);
+  const cameraDistance = useEngineStore((state) => state.camera.distance * state.view.zoom);
 
   const markers = useMemo<Marker[]>(() => {
     const visible =
@@ -176,7 +176,7 @@ function BodyMarker({
   const sunDirection = useMemo(() => new Vector3(-1, 0.3, 1), []);
   const level = useEngineStore((state) => state.scale.level);
   const viewport = useEngineStore((state) => state.viewport);
-  const cameraDistance = useEngineStore((state) => state.camera.distance);
+  const cameraDistance = useEngineStore((state) => state.camera.distance * state.view.zoom);
   const fov = useEngineStore((state) => state.fovDeg);
   const previousQuality = useRef<ReturnType<typeof surfaceQuality>>('low');
   const quality = surfaceQuality(
@@ -199,6 +199,7 @@ function BodyMarker({
 
   return (
     <group
+      userData={{ atlasBodyId: body.id }}
       ref={(group) => {
         groupRef.current = group;
         onRegister(group);

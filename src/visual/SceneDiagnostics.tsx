@@ -1,11 +1,14 @@
 import { useEffect, useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
+import { Vector3 } from 'three';
 
 /** Development-only diagnostics, never exposed in the published UI. */
 export function SceneDiagnostics() {
   const gl = useThree((state) => state.gl);
   const scene = useThree((state) => state.scene);
+  const camera = useThree((state) => state.camera);
   const timer = useRef({ seconds: 0, frames: 0 });
+  const point = useRef(new Vector3());
   useEffect(() => {
     if (!import.meta.env.DEV) return;
     const context = gl.getContext();
@@ -27,6 +30,10 @@ export function SceneDiagnostics() {
       textures: gl.info.memory.textures,
       lowQuality: gl.domElement.clientWidth < 768,
     });
+    gl.domElement.dataset.camera = JSON.stringify({
+      position: camera.position.toArray(),
+      quaternion: camera.quaternion.toArray(),
+    });
     const surfaces: Array<{
       mapped: boolean;
       width: number;
@@ -35,7 +42,16 @@ export function SceneDiagnostics() {
       inspectionLight: boolean;
     }> = [];
     const rings: Array<{ body: string; style: number; inspectionLight: boolean; sun: number[] }> = [];
+    const bodies: Array<{ id: string; x: number; y: number }> = [];
     scene.traverse((object) => {
+      if (typeof object.userData.atlasBodyId === 'string') {
+        object.getWorldPosition(point.current).project(camera);
+        bodies.push({
+          id: object.userData.atlasBodyId,
+          x: ((point.current.x + 1) * gl.domElement.clientWidth) / 2,
+          y: ((1 - point.current.y) * gl.domElement.clientHeight) / 2,
+        });
+      }
       const mesh = object as unknown as {
         material?: {
           uniforms?: {
@@ -78,6 +94,7 @@ export function SceneDiagnostics() {
     });
     gl.domElement.dataset.surfaces = JSON.stringify(surfaces);
     gl.domElement.dataset.rings = JSON.stringify(rings);
+    gl.domElement.dataset.bodies = JSON.stringify(bodies);
     timer.current = { seconds: 0, frames: 0 };
   });
   return null;

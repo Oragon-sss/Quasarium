@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-09",
+  "browserVersion": "154.0.4258.62",
+  "source": "local production preview :5174",
+  "physicalMobile": false,
+  "results": [
+    {
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "body": "earth",
+      "webglAlive": true,
+      "devBridgeAbsent": true,
+      "diagnosticsAbsent": true,
+      "beforeSha256": "fe145914c2b3099a4e3ec817a897075dfee6fe512a89d3f31213a1c9ad646d39",
+      "orbitSha256": "37f1209f34737ddad109f69999f3c0381bfb23e68b08ae2a8cb57ca732942b66",
+      "route": "/earth/detail",
+      "resetButtonFullyVisible": true
+    },
+    {
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "body": "sun",
+      "webglAlive": true,
+      "devBridgeAbsent": true,
+      "diagnosticsAbsent": true,
+      "beforeSha256": "f06ea4d1c76016827108a63e42863db7bdbd69c9b234656022651fe917d869cf",
+      "orbitSha256": "ad3543b957b85e1084a50ad9c1350994a67bad05c8af46dafd457c19ae1f4636",
+      "route": "/",
+      "resetButtonFullyVisible": true
+    },
+    {
+      "profile": "narrow",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "body": "earth",
+      "webglAlive": true,
+      "devBridgeAbsent": true,
+      "diagnosticsAbsent": true,
+      "beforeSha256": "3adb43e80feb7cad8f884fd188222ba03b261b603aa4fefd0c81e558e51498c4",
+      "orbitSha256": "7f31a0f79195de653069b7f006f6320663e70f9b66ceeaaf1f7a1d0e90f229a2",
+      "route": "/earth/detail",
+      "resetButtonFullyVisible": true
+    },
+    {
+      "profile": "narrow",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "body": "sun",
+      "webglAlive": true,
+      "devBridgeAbsent": true,
+      "diagnosticsAbsent": true,
+      "beforeSha256": "e6663e818131e678dad70d02e70f6f5786298c77175856543357734b5bf9f8a8",
+      "orbitSha256": "19881a4fadc8128b35ba85d9b080a4d57fd4a8b18ac66750e724f2489353a8fb",
+      "route": "/",
+      "resetButtonFullyVisible": true
+    }
+  ]
+}

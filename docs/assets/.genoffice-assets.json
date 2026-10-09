@@ -6,10 +6,10 @@
       "sha256": "782684c8e9a5bfa774ab75a84429ddbd681d6954810ef32d4c2f73935fa8112a"
     }
   ],
-  "documents": {},
-  "pending": {
+  "documents": {
     "Мои замечания — Quasarium.md": [
       "image.png"
     ]
-  }
+  },
+  "pending": {}
 }

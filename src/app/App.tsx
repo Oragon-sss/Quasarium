@@ -364,6 +364,16 @@ export function App() {
               </button>
             </div>
             <div className="app-scene-controls">
+              {webglAvailable && (
+                <button
+                  type="button"
+                  onClick={() => engine.resetCamera()}
+                  aria-label="Сбросить ракурс"
+                  title="Перетаскивайте сцену для вращения; колесо приближает и меняет план. На сенсорном экране: один палец — вращение, два — масштаб."
+                >
+                  ↺ Ракурс
+                </button>
+              )}
               <button type="button" onClick={() => void engine.zoomOut()} disabled={path.length === 0}>
                 Назад
               </button>
