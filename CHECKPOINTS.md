@@ -445,3 +445,17 @@ SHA-256 ZIP: `9D36624D48737065197818B09EBBE8AF407D1C85143191FBBB165B6AD17DE1FD`.
 Stage 5 iteration 5: six KTX2 codec probes, 27 browser-lab loads, measured BC7 mip payload and quality/transfer tradeoffs; published v9 unchanged. Owner feedback Markdown added; user acceptance and physical mobile remain open.
 
 SHA-256 ZIP: `079541F26E7B113CEC5E8B430BC884ECC560B1E97AE2CB8D5BF1B4F4B5596A40`. 416 файлов, полный архив: Git history (packed objects), скрипт/standalone lab/JSON/девять QA crops, рабочий MD владельца с имеющимся вложением и все шесть научных оригиналов. Хеш/обязательный состав повторно проверены; кандидаты, инструменты и raw heaps из .sites-runtime исключены. 178 тестов приложения + 2 diagnostics, verify прошёл; JS/CSS хеши совпадают с Sites v9, повторного deploy нет. Финальные main/32 cp/* тегов и Actions проверяются после отдельного коммита журнала. KTX2 не внедрён, user/physical-mobile/memory gates открыты; полного restore/rebuild нового ZIP не заявлено.
+
+## cp/20261009-1132-user-fixes-01-camera
+
+| | |
+|---|---|
+| Date | 2026-10-09 11:32 |
+| Branch | main |
+| Commit | cd4308c |
+| Committed now | yes |
+| Archive | quasarium_full_20261009-113207_user-fixes-01-camera.zip |
+
+User-approved camera UX: spherical drag, wheel scale transitions, gesture guards, production QA, 189 app tests and 49 e2e pass with one declared skip; owner-private Sites 10 succeeded; owner feedback preserved.
+
+SHA-256 ZIP: `578211E69A737BC5DD190E12AA21E7332E8F72C61A36F8D23C44F53B1694F36E`. Полный архив 488 файлов / 210042105 bytes: Git history, камера/тесты/отчёт/production PNG/JSON, неизменённый заполненный MD/скриншот владельца, все шесть научных оригиналов. Хеш и обязательный состав проверены повторно, runtime/raw heaps исключены. Промежуточная точка перед дополнительным прямым запросом владельца убрать ползунок карты; финальный checkpoint и GitHub CI всего блока следуют после этого изменения. Sites 10 succeeded, source 2c83778. Physical mobile/user acceptance/memory открыты, полный restore/rebuild не заявляется.
