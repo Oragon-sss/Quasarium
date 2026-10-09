@@ -7,6 +7,7 @@ import { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { useEngineStore } from '@core/engine/engineStore';
 import { PrototypeOrbits } from './PrototypeOrbits';
+import { SceneLabels } from './SceneLabels';
 
 /**
  * Everything inside the Canvas.
@@ -41,6 +42,7 @@ export function SceneRoot({
         inspectionLight={inspectionLight}
         clock={clock}
       />
+      {continuous && <SceneLabels />}
     </>
   );
 }

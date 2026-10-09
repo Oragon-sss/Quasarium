@@ -1,0 +1,194 @@
+[
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/",
+    "name": "overview",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "a4e64a42050d0ce9fd6f6ca2186eb7dfbbce3d17528600dc983ee0742e54c60b",
+    "labels": {
+      "ids": [
+        "sun",
+        "earth",
+        "moon"
+      ],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth/detail",
+    "name": "earth",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "3e9885fbca55ceffb3e4c1ebbc9d1045803c62f655863b631cd87f6d672725ab",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth/moon",
+    "name": "moon",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "312b144f0a8d03cd5fea08c1e70692e7e13edb6eea761d83aa5a7c839f80b8c1",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/sun",
+    "name": "sun",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "e74a753ca560f78739591d73e69ca403e76b4cbd8eda8f68aea554829fa0b3a8",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/",
+    "name": "overview",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "f82438707c2b3036391667f7df9c22f8fdc09b02a6ddde922384949416d194ff",
+    "labels": {
+      "ids": [
+        "sun",
+        "earth",
+        "moon"
+      ],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth/detail",
+    "name": "earth",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "ba0f790a6d4b56dc210e99c7a1d5be40e903afa4056a64849100219da1ade190",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth/moon",
+    "name": "moon",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "311321414efea560791b6521d77ada5e1f12a98fd61ddc0f56f5298885269944",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/sun",
+    "name": "sun",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "10f6846a91ee1a5aa29969f196a7a321b68535e7288eac5fb038778bbb05aebf",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  }
+]

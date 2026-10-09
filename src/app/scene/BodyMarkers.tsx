@@ -322,11 +322,13 @@ function BodyMarker({
           inspectionLight={inspectionLight}
         />
       )}
-      <Html position={[0, sceneRadius * 1.6, 0]} center style={{ pointerEvents: 'none' }}>
-        <span className="scene-body-label" aria-hidden="true">
-          {body.names.ru}
-        </span>
-      </Html>
+      {!continuous && (
+        <Html position={[0, sceneRadius * 1.6, 0]} center style={{ pointerEvents: 'none' }}>
+          <span className="scene-body-label" aria-hidden="true">
+            {body.names.ru}
+          </span>
+        </Html>
+      )}
 
       {/* Invisible collar so a body only a few pixels wide is still clickable. */}
       <mesh

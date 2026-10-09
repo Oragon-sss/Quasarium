@@ -67,6 +67,32 @@
   border-radius: var(--radius-pill);
 }
 
+.scene-label-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+.scene-label-layer .scene-body-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+}
+.scene-label-layer svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.scene-label-layer line {
+  stroke: var(--text-secondary);
+  stroke-width: 1;
+  opacity: 0.6;
+  visibility: hidden;
+}
+
 .app-topbar {
   display: flex;
   align-items: center;

@@ -3,6 +3,60 @@ import type { Page } from '@playwright/test';
 type Body = { id: string; uuid: string; world: number[]; radius: number; lod: string; x: number; y: number };
 test.describe.configure({ timeout: 90_000 });
 
+test('labels avoid each other and overlays without capturing canvas input', async ({ page }) => {
+  await ready(page, '/');
+  const first = identity(await bodies(page));
+  const check = async () => {
+    await expect.poll(() => page.locator('.scene-label-layer').count()).toBe(1);
+    const result = await page.evaluate(() => {
+      const labels = [...document.querySelectorAll<HTMLElement>('[data-body-label]')].filter(
+        (e) => getComputedStyle(e).visibility === 'visible',
+      );
+      const rects = labels.map((e) => e.getBoundingClientRect());
+      const status = document.querySelector('[role=status]')!.getBoundingClientRect();
+      const footer = document.querySelector('.app-scene-footer')!.getBoundingClientRect();
+      const canvas = document.querySelector('canvas')!.getBoundingClientRect();
+      const intersect = (a: DOMRect, b: DOMRect) =>
+        a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+      return {
+        count: labels.length,
+        overlap: rects.some((r, i) => rects.some((b, j) => i !== j && intersect(r, b))),
+        safe: rects.every(
+          (r) =>
+            !intersect(r, status) &&
+            !intersect(r, footer) &&
+            r.left >= canvas.left &&
+            r.right <= canvas.right &&
+            r.top >= canvas.top &&
+            r.bottom <= canvas.bottom,
+        ),
+        pointerFree: labels.every((e) => getComputedStyle(e).pointerEvents === 'none'),
+      };
+    });
+    expect(result.overlap).toBe(false);
+    expect(result.safe).toBe(true);
+    expect(result.pointerFree).toBe(true);
+    return result;
+  };
+  await expect.poll(async () => (await check()).count).toBe(3);
+  for (const [name, route, id] of [
+    ['Земля', '/earth', 'earth'],
+    ['Луна', '/earth/moon', 'moon'],
+    ['Солнце', '/sun', 'sun'],
+  ]) {
+    await choose(page, name!, route!);
+    await settled(page);
+    await check();
+    await expect(page.locator(`[data-body-label=${id}]`)).toBeHidden();
+    expect(identity(await bodies(page))).toEqual(first);
+  }
+  await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
+  await settled(page);
+  await page.setViewportSize({ width: 520, height: 900 });
+  await page.waitForTimeout(500);
+  await check();
+});
+
 test('touch drag and pinch operate on the same persistent world', async ({ page }) => {
   await ready(page, '/earth/detail');
   const first = identity(await bodies(page));

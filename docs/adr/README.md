@@ -32,5 +32,6 @@
 | [0004](0004-offline-ephemeris-sync.md) | Офлайн-синхронизация эфемерид вместо запросов из браузера | Accepted |
 | [0005](0005-sun-custom-shader.md) | Солнце как custom shader, а не PBR-материал | Accepted |
 | [0006](0006-backup-strategy.md) | Трёхуровневая стратегия защиты работы | Accepted |
+| [0007](0007-continuous-three-body-prototype.md) | Постоянный прототип Солнце–Земля–Луна | Accepted для прототипа |
 
 Шаблон: [ADR-TEMPLATE.md](ADR-TEMPLATE.md)
