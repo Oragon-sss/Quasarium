@@ -34,4 +34,8 @@
 
 Прежний owner-private проект переоткрыт source helper до редактирования, исходная Sites 9: один владелец / 0 внешних посетителей / 0 групп. Публикация в этот же проект, не второй сайт; итог native deployment фиксируется после succeeded.
 
+**Sites 10 опубликована, native succeeded**: https://quasarium.orionelz.chatgpt.site. Source `2c83778efe822d5ee269284784f562750648e65e`; saved version `appgprj_6ac26d04377081919cc30a6620316c9f~appgver_cd79a3fb18008191b1da63aad1369196`; deployment `appgdep_6ac8a61d3c7c8191859763fc8ae7281f`. После публикации get_site подтвердил owner/custom, один разрешённый владелец / 0 внешних посетителей. Архив helper .sites-runtime/camera-deploy.tar.gz, 8 962 410 bytes. Helper упаковки сначала выбрал WSL без дистрибутива, затем GNU tar принял D: за remote; исправлено только окружение дочернего процесса: установленная Git Bash в PATH и TAR_OPTIONS=--force-local. Без установки/registry/global PATH/изменения plugin scripts. Истёкший credential обновлён для того же Site, через stdin; секреты не сохранялись.
+
+MD владельца SHA-256 `E1F72F36B8981F0A266EED8915EC378B9DA9E3B4605A84B2577E16DB15C86CCB`; его скриншот `782684C8E9A5BFA774AB75A84429DDBD681D6954810EF32D4C2F73935FA8112A` — без изменений в ходе блока.
+
 Перед сдачей: полный checkpoint (Git/tag/ZIP/SHA-256), отдельный CHECKPOINTS-коммит, sync-github main и всех cp/* тегов, Actions точного итогового SHA. Заполненный MD владельца и metadata вложения сохраняются без правок. Архивы не публикуются в Git/Sites. Полный restore/rebuild нового ZIP не заявляется; D: не независимый носитель.

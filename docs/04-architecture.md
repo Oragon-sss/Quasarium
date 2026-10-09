@@ -125,6 +125,8 @@ interface EngineFacade {
 
 **Все методы навигации асинхронны и идемпотентны:** повторный вызов во время анимации не ставит вторую анимацию в очередь, а перенацеливает текущую.
 
+Уточнение реализации Codex, 2026-10-09: текущий контракт `src/core/engine/EngineFacade.ts` объединяет read-only сведения в `getState()`. Добавлены синхронные намерения `rotateCamera(dx, dy)`, `zoomCamera(pixels, candidateId?)`, `resetCamera()`. Drag/delta нормализует Canvas input; facade обновляет целевой view только на событиях, CameraRig сглаживает spherical refs в кадре. Это не прямой доступ UI к Three.js и не четвёртый масштаб. Insets смещают frustum, pivot остаётся центром тела; колесо следует той же route state machine, с защитой burst на границах. Ракурс не сериализуется в URL, scale/focus маршрутизации сохраняются.
+
 ---
 
 ## 5. CoordinateMapper
