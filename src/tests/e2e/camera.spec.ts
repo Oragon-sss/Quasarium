@@ -18,7 +18,7 @@ async function ready(page: Page, route: string) {
     .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().isTransitioning))
     .toBe(false);
 }
-async function wheelAtCentre(page: Page, delta: number, times: number) {
+async function wheelAtCentre(page: Page, delta: number, times: number, stopRoute?: string) {
   const rect = await page.locator('canvas').boundingBox();
   const footer = await page.locator('.app-scene-footer').boundingBox();
   const status = await page.getByRole('status').boundingBox();
@@ -26,6 +26,7 @@ async function wheelAtCentre(page: Page, delta: number, times: number) {
   const top = status!.y + status!.height;
   await page.mouse.move(rect!.x + rect!.width / 2, (top + footer!.y) / 2);
   for (let i = 0; i < times; i++) {
+    if (stopRoute && new URL(page.url()).pathname === stopRoute) return;
     await page.mouse.wheel(0, delta);
     await page.waitForTimeout(40);
   }
@@ -33,10 +34,8 @@ async function wheelAtCentre(page: Page, delta: number, times: number) {
 
 async function wheelToRoute(page: Page, delta: number, route: string) {
   // Mobile emulation can scale wheel deltas; assert the result, not a device's notch count.
-  for (let i = 0; i < 30; i++) {
-    if (new URL(page.url()).pathname === route) return;
-    await wheelAtCentre(page, delta, 1);
-  }
+  // Resolve layout once per burst, not three remote layout queries per wheel event.
+  await wheelAtCentre(page, delta, 30, route);
   await expect(page).toHaveURL(new RegExp(`${route.replaceAll('/', '\\/')}$`));
 }
 
@@ -127,6 +126,9 @@ test('touch drag and pinch drive the camera through canvas pointer events', asyn
 });
 
 test('wheel moves from detail to its group and overview without skipping a plan', async ({ page }) => {
+  // CI SwiftShader runs this multi-plan mobile interaction much slower than a GPU.
+  // Keep every route assertion and event limit; only allow the full scenario to finish.
+  test.setTimeout(90_000);
   await ready(page, '/earth/moon');
   await wheelToRoute(page, 120, '/earth');
   await expect(page).toHaveURL(/\/earth$/);
@@ -137,6 +139,7 @@ test('wheel moves from detail to its group and overview without skipping a plan'
 });
 
 test('wheel enters the focused planet and respects the safe close-up limit', async ({ page }) => {
+  test.setTimeout(90_000);
   await ready(page, '/earth');
   await wheelToRoute(page, -120, '/earth/detail');
   await expect(page).toHaveURL(/\/earth\/detail$/);
