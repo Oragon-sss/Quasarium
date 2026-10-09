@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>KTX2 pilot — local only</title>
+  </head>
+  <body style="margin: 0; background: #100818; color: white">
+    <p id="status">Loading local comparison</p>
+    <script type="module">
+      import * as THREE from '/node_modules/three/build/three.module.js';
+      import { KTX2Loader } from '/node_modules/three/examples/jsm/loaders/KTX2Loader.js';
+      const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+      renderer.setSize(1024, 512);
+      renderer.setPixelRatio(1);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      document.body.append(renderer.domElement);
+      const scene = new THREE.Scene();
+      const camera = new THREE.OrthographicCamera(-1, 1, 0.5, -0.5, 0.1, 10);
+      camera.position.z = 2;
+      const material = new THREE.MeshBasicMaterial({ toneMapped: false });
+      const geometry = new THREE.PlaneGeometry(2, 1);
+      const plane = new THREE.Mesh(geometry, material);
+      scene.add(plane);
+      const loader = new KTX2Loader()
+        .setTranscoderPath('/node_modules/three/examples/jsm/libs/basis/')
+        .setWorkerLimit(1)
+        .detectSupport(renderer);
+      let current = null;
+      window.pilot = async (body, tier, mode) => {
+        const start = performance.now();
+        const url =
+          mode === 'webp'
+            ? `/assets/surfaces/${body}-${tier}.webp`
+            : `/.sites-runtime/ktx-pilot/${body}-${tier}-${mode}.ktx2`;
+        const texture = await (mode === 'webp' ? new THREE.TextureLoader() : loader).loadAsync(url);
+        texture.colorSpace = THREE.SRGBColorSpace;
+        texture.wrapS = THREE.RepeatWrapping;
+        texture.repeat.set(1024 / texture.image.width, 512 / texture.image.height);
+        texture.offset.set((1 - texture.repeat.x) / 2, (1 - texture.repeat.y) / 2);
+        material.map = texture;
+        material.needsUpdate = true;
+        renderer.render(scene, camera);
+        current?.dispose();
+        current = texture;
+        const pixels = new Uint8Array(1024 * 512 * 4);
+        renderer
+          .getContext()
+          .readPixels(
+            0,
+            0,
+            1024,
+            512,
+            renderer.getContext().RGBA,
+            renderer.getContext().UNSIGNED_BYTE,
+            pixels,
+          );
+        window.pilotPixels = Array.from(pixels);
+        const result = {
+          body,
+          tier,
+          mode,
+          width: texture.image.width,
+          height: texture.image.height,
+          format: texture.format,
+          colorSpace: texture.colorSpace,
+          flipY: texture.flipY,
+          mipLevels: texture.mipmaps.length,
+          mipBytes: texture.mipmaps.reduce((n, m) => n + (m.data?.byteLength ?? 0), 0),
+          loadAndRenderMs: performance.now() - start,
+          liveTextures: renderer.info.memory.textures,
+          support: loader.workerConfig,
+        };
+        document.getElementById('status').textContent = JSON.stringify(result);
+        return result;
+      };
+      window.pilotReady = true;
+    </script>
+  </body>
+</html>

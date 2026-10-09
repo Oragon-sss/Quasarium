@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "name": "image.png",
+      "sha256": "782684c8e9a5bfa774ab75a84429ddbd681d6954810ef32d4c2f73935fa8112a"
+    }
+  ],
+  "documents": {},
+  "pending": {
+    "Мои замечания — Quasarium.md": [
+      "image.png"
+    ]
+  }
+}
