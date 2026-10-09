@@ -8,8 +8,9 @@ test('inspects a planet and returns through the system on desktop and mobile', a
   await expect(page.getByRole('status')).toContainText('Изучение тела');
   await expect(page.getByRole('button', { name: 'Крупный план', exact: true })).toBeVisible();
   await page.reload();
-  await page.getByRole('slider', { name: 'Поворот карты' }).fill('180');
-  await expect(page.getByText('Поворот карты · 180°', { exact: true })).toBeVisible();
+  await expect(page.getByRole('slider', { name: 'Поворот карты' })).toHaveCount(0);
+  // Orbit changes the viewpoint, not the scientific map's longitude offset.
+  await page.evaluate(() => window.__quasariumQA.engine.rotateCamera(0.15, 0));
   await expect(page.getByRole('checkbox', { name: 'Учебный свет' })).toBeChecked();
   await expect(page.getByRole('status')).toContainText('Изучение тела');
   await expect
@@ -26,7 +27,7 @@ test('inspects a planet and returns through the system on desktop and mobile', a
             data.length === 1 &&
             data[0]?.mapped &&
             data[0].width >= 2048 &&
-            data[0].rotation === 0.5 &&
+            data[0].rotation === 0 &&
             data[0].inspectionLight
           );
         }),

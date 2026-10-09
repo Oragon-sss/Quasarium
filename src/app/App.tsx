@@ -38,11 +38,7 @@ export function App() {
   const [mobilePanel, setMobilePanel] = useState<'objects' | 'facts' | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const searchRef = useRef<HTMLInputElement>(null);
-  const [surfaceRotation, setSurfaceRotation] = useState(0);
   const [inspectionLight, setInspectionLight] = useState(true);
-  useEffect(() => {
-    setSurfaceRotation(0);
-  }, [focusedId, level]);
   useEffect(() => {
     if (!mobilePanel) return;
     const closeOnEscape = (event: KeyboardEvent) => {
@@ -296,7 +292,7 @@ export function App() {
               >
                 <SceneRoot
                   reducedMotion={reducedMotion}
-                  surfaceRotation={surfaceRotation}
+                  surfaceRotation={0}
                   inspectionLight={inspectionLight}
                 />
               </Canvas>
@@ -322,20 +318,6 @@ export function App() {
                   onChange={(event) => setInspectionLight(event.target.checked)}
                 />{' '}
                 Учебный свет
-              </label>
-            )}
-            {level === 'BODY_DETAIL' && (
-              <label className="app-map-control">
-                <span>Поворот карты · {surfaceRotation}°</span>
-                <input
-                  aria-label="Поворот карты"
-                  type="range"
-                  min="0"
-                  max="360"
-                  step="5"
-                  value={surfaceRotation}
-                  onChange={(event) => setSurfaceRotation(Number(event.target.value))}
-                />
               </label>
             )}
             {focused?.kind === 'planet' && level === 'PLANET_SYSTEM' && (

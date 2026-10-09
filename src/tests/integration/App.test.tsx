@@ -16,6 +16,12 @@ beforeEach(async () => {
  * render the scene (docs/08-accessibility.md).
  */
 describe('application shell', () => {
+  it('has no legacy map rotation slider in body detail', () => {
+    window.history.replaceState(null, '', '/earth/detail');
+    render(<App />);
+    expect(screen.queryByRole('slider', { name: 'Поворот карты' })).not.toBeInTheDocument();
+    expect(screen.getByRole('checkbox', { name: 'Учебный свет' })).toBeInTheDocument();
+  });
   it('renders the three-panel layout', () => {
     render(<App />);
 

@@ -14,10 +14,11 @@
       "webglAlive": true,
       "devBridgeAbsent": true,
       "diagnosticsAbsent": true,
-      "beforeSha256": "fe145914c2b3099a4e3ec817a897075dfee6fe512a89d3f31213a1c9ad646d39",
-      "orbitSha256": "37f1209f34737ddad109f69999f3c0381bfb23e68b08ae2a8cb57ca732942b66",
+      "beforeSha256": "69381674c02cf8e221afbadca03e48bc6fbd261ef291cd8c7678171c23b15e5e",
+      "orbitSha256": "de808a5d699e7c490f1dd3ef6cefee4c3c9815c92cc7104cd52f222e52e1ff10",
       "route": "/earth/detail",
-      "resetButtonFullyVisible": true
+      "resetButtonFullyVisible": true,
+      "legacyMapSliderAbsent": true
     },
     {
       "profile": "desktop",
@@ -29,10 +30,11 @@
       "webglAlive": true,
       "devBridgeAbsent": true,
       "diagnosticsAbsent": true,
-      "beforeSha256": "f06ea4d1c76016827108a63e42863db7bdbd69c9b234656022651fe917d869cf",
-      "orbitSha256": "ad3543b957b85e1084a50ad9c1350994a67bad05c8af46dafd457c19ae1f4636",
+      "beforeSha256": "f2365b48e58edd6d360e3f828160f7673b055e4714a2b539a05ca3bf8ee26e41",
+      "orbitSha256": "d4e6fec0a6d88f8ee034b1fba4fc133673e4ada7a099684c4518f7f671b1692d",
       "route": "/",
-      "resetButtonFullyVisible": true
+      "resetButtonFullyVisible": true,
+      "legacyMapSliderAbsent": true
     },
     {
       "profile": "narrow",
@@ -44,10 +46,11 @@
       "webglAlive": true,
       "devBridgeAbsent": true,
       "diagnosticsAbsent": true,
-      "beforeSha256": "3adb43e80feb7cad8f884fd188222ba03b261b603aa4fefd0c81e558e51498c4",
-      "orbitSha256": "7f31a0f79195de653069b7f006f6320663e70f9b66ceeaaf1f7a1d0e90f229a2",
+      "beforeSha256": "9145c0e8db18fe193d951e84b0b0173f812e70a6ca7ff20cfc1f14104e4cfb64",
+      "orbitSha256": "84b7b52a2ad4361ccf67cf57ac35e621a44b897b09f84622448187b5b5cd5ade",
       "route": "/earth/detail",
-      "resetButtonFullyVisible": true
+      "resetButtonFullyVisible": true,
+      "legacyMapSliderAbsent": true
     },
     {
       "profile": "narrow",
@@ -60,9 +63,10 @@
       "devBridgeAbsent": true,
       "diagnosticsAbsent": true,
       "beforeSha256": "e6663e818131e678dad70d02e70f6f5786298c77175856543357734b5bf9f8a8",
-      "orbitSha256": "19881a4fadc8128b35ba85d9b080a4d57fd4a8b18ac66750e724f2489353a8fb",
+      "orbitSha256": "bc1fbf5b5d1811c7807d12bf0836b9d4d248f117e8d976ffa6bdefa52788ea44",
       "route": "/",
-      "resetButtonFullyVisible": true
+      "resetButtonFullyVisible": true,
+      "legacyMapSliderAbsent": true
     }
   ]
 }

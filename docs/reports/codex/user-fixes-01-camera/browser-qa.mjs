@@ -26,6 +26,7 @@ try {
           await page.getByRole('status').filter({ hasText: 'Солнце · изучение' }).waitFor();
         }
         await page.waitForTimeout(1700);
+        assert.equal(await page.getByRole('slider', { name: 'Поворот карты' }).count(), 0);
         const canvas = page.locator('canvas');
         const rect = await canvas.boundingBox();
         const footer = await page.locator('.app-scene-footer').boundingBox();
@@ -64,6 +65,7 @@ try {
           orbitSha256: hash(after),
           route: new URL(page.url()).pathname,
           resetButtonFullyVisible: true,
+          legacyMapSliderAbsent: true,
         });
       }
       assert.deepEqual(errors, []);

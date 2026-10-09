@@ -96,12 +96,13 @@ for (const body of [
     await expect(page.getByText(body.limitation)).toBeVisible();
     if (test.info().project.name === 'mobile')
       await page.getByRole('button', { name: 'Закрыть карточку', exact: true }).click();
-    await page.getByRole('slider', { name: 'Поворот карты' }).fill('180');
+    await expect(page.getByRole('slider', { name: 'Поворот карты' })).toHaveCount(0);
+    await page.evaluate(() => window.__quasariumQA.engine.rotateCamera(0.15, 0));
     await expect
       .poll(async () =>
         page.locator('canvas').evaluate((canvas) => {
           const map = JSON.parse((canvas as HTMLCanvasElement).dataset.surfaces ?? '[]')[0];
-          return map?.rotation === 0.5 && map?.mapOffset === 0.25;
+          return map?.rotation === 0 && map?.mapOffset === 0.25;
         }),
       )
       .toBe(true);
@@ -131,12 +132,13 @@ test('loads the Moon map and discloses its source processing', async ({ page }) 
   await expect(page.getByText(/полюса дополнены/)).toBeVisible();
   if (test.info().project.name === 'mobile')
     await page.getByRole('button', { name: 'Закрыть карточку', exact: true }).click();
-  await page.getByRole('slider', { name: 'Поворот карты' }).fill('180');
+  await expect(page.getByRole('slider', { name: 'Поворот карты' })).toHaveCount(0);
+  await page.evaluate(() => window.__quasariumQA.engine.rotateCamera(0.15, 0));
   await expect
     .poll(async () =>
       page.locator('canvas').evaluate((canvas) => {
         const map = JSON.parse((canvas as HTMLCanvasElement).dataset.surfaces ?? '[]')[0];
-        return map?.rotation === 0.5 && map?.mapOffset === 0.25;
+        return map?.rotation === 0 && map?.mapOffset === 0.25;
       }),
     )
     .toBe(true);

@@ -35,7 +35,7 @@ pnpm dev
 |---|---|
 | `pnpm typecheck` | ✅ чисто, `strict` без исключений |
 | `pnpm lint` | ✅ чисто |
-| `pnpm test` | ✅ 189 тестов (143 unit + 46 integration) |
+| `pnpm test` | ✅ 190 тестов (143 unit + 47 integration) |
 | `pnpm test:diagnostics` · `pnpm lint:diagnostics` | ✅ 2 теста heap-анализатора и отдельный lint скриптов, включая минимальный CDP; verify/CI |
 | `pnpm test:e2e` | ✅ финальный локальный прогон 49 passed / 1 прежний объявленный mobile-skip, без retries; 12 новых camera сценариев. Точный GitHub CI проверяется перед сдачей |
 | `pnpm build` | ✅ ~299 КБ gzip суммарно при бюджете 4 МБ; предупреждение о крупном Three.js chunk сохраняется |
