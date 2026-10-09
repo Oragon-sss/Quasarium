@@ -509,3 +509,15 @@ Camera block: retain wheel target on slow input, wait for camera readiness in e2
 | Archive | quasarium_full_20261009-152108_continuous-01-sun-earth-moon.zip |
 
 Continuous Sun Earth Moon prototype verified and published privately as Sites 13
+
+## cp/20261009-1556-continuous-02-labels
+
+| | |
+|---|---|
+| Date | 2026-10-09 15:56 |
+| Branch | main |
+| Commit | c4fa20a |
+| Committed now | yes |
+| Archive | quasarium_full_20261009-155636_continuous-02-labels.zip |
+
+Screen-space labels verified without world rescaling; privately published as Sites 14
