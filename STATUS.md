@@ -8,6 +8,8 @@
 
 ## Сейчас
 
+Публикация continuous-02: **Sites 14 succeeded**, source `fac1021afd0dcdaafddaa9217e390d02a61b9044`, https://quasarium.orionelz.chatgpt.site; доступ закрытый, 0 внешних посетителей. Контрольная точка и точный GitHub CI проверяются перед сдачей.
+
 **Актуальный блок:** [continuous-02: подписи](docs/reports/codex/continuous-02-labels/report.md). Общий мир из Солнца, Земли и Луны сохранён; названия разнесены, обходят тела/статус/footer, focused-имя не дублируется. Владелец положительно оценил continuous-01 и разрешил продолжение. 209 app + 2 diagnostic, 22 e2e passed, 8 production экранов проверены. Публикация/checkpoint и точный GitHub gate финализируются. Далее: единый выбор/иерархия меню и адресный контроль памяти, не расширение числа тел.
 
 Предыдущий блок continuous-01: **Sites 13 succeeded**, source `26f45d7e6833a0bd00a4a870c0979bce47719c97`; checkpoint cp/20261009-1521-continuous-01-sun-earth-moon, main `4dd5a26214266b34ead56cc20c99575269f4e27f`, все 37 тегов сверены. Actions 37929518973 completed/success для этого SHA, 20 e2e passed. Прежние строки о выполняющейся проверке ниже исторические и уточнены этим итогом.
