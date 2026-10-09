@@ -473,3 +473,15 @@ SHA-256 ZIP: `578211E69A737BC5DD190E12AA21E7332E8F72C61A36F8D23C44F53B1694F36E`.
 Final owner camera UX: drag/wheel/reset, legacy map slider removed by direct request, scientific UV unchanged; verify 190 app + 2 diagnostic, final local 49 e2e / one declared skip; owner-private Sites 11 succeeded.
 
 SHA-256 ZIP: `402B1805C7C8204E022898C4E78EBBE8245CA65CBC9DDFDA59AF5C8A40A67EDF`. 532 файла / 212282817 bytes. Git history, final camera/тесты/отчёт/production PNG/JSON без slider, MD владельца и снимок, все шесть научных оригиналов включены; runtime исключён. Хеш/состав проверяются перед отдельным коммитом этого журнала. Sites 11 native succeeded, source 048981b. 190 app tests + 2 diagnostic, финальный локальный e2e 49 pass / 1 прежний skip. main/34 cp/* тегов и Actions точного итогового SHA сверяются после журнала. Physical mobile/user acceptance/memory открыты; полный restore/rebuild нового ZIP не заявляется.
+
+## cp/20261009-1156-user-fixes-01-camera-ci
+
+| | |
+|---|---|
+| Date | 2026-10-09 11:56 |
+| Branch | main |
+| Commit | f4497d9 |
+| Committed now | yes |
+| Archive | quasarium_full_20261009-115609_user-fixes-01-camera-ci.zip |
+
+Camera block: optimize CI wheel layout queries and allow software-rendered scenarios to finish; assertions retained
