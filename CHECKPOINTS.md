@@ -497,3 +497,15 @@ Camera block: optimize CI wheel layout queries and allow software-rendered scena
 | Archive | quasarium_full_20261009-121937_user-fixes-01-camera-stable-target.zip |
 
 Camera block: retain wheel target on slow input, wait for camera readiness in e2e; Sites 12 and full local regression verified
+
+## cp/20261009-1521-continuous-01-sun-earth-moon
+
+| | |
+|---|---|
+| Date | 2026-10-09 15:21 |
+| Branch | main |
+| Commit | 061ccdf |
+| Committed now | yes |
+| Archive | quasarium_full_20261009-152108_continuous-01-sun-earth-moon.zip |
+
+Continuous Sun Earth Moon prototype verified and published privately as Sites 13
