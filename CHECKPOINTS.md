@@ -485,3 +485,15 @@ SHA-256 ZIP: `402B1805C7C8204E022898C4E78EBBE8245CA65CBC9DDFDA59AF5C8A40A67EDF`.
 | Archive | quasarium_full_20261009-115609_user-fixes-01-camera-ci.zip |
 
 Camera block: optimize CI wheel layout queries and allow software-rendered scenarios to finish; assertions retained
+
+## cp/20261009-1219-user-fixes-01-camera-stable-target
+
+| | |
+|---|---|
+| Date | 2026-10-09 12:19 |
+| Branch | main |
+| Commit | 9700c8d |
+| Committed now | yes |
+| Archive | quasarium_full_20261009-121937_user-fixes-01-camera-stable-target.zip |
+
+Camera block: retain wheel target on slow input, wait for camera readiness in e2e; Sites 12 and full local regression verified
