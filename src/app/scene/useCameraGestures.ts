@@ -13,8 +13,8 @@ export function useCameraGestures() {
     let dragged = false;
     let pinchDistance = 0;
     let blockUntil = 0;
-    let lastWheel = 0;
     let wheelCandidate: string | null = null;
+    let wheelOrigin: { x: number; y: number; direction: number } | null = null;
     const world = new Vector3();
 
     const pick = (x: number, y: number) => {
@@ -45,10 +45,12 @@ export function useCameraGestures() {
       if (after.scale !== before.scale || after.focusedId !== before.focusedId) {
         blockUntil = now + 450;
         wheelCandidate = null;
+        wheelOrigin = null;
       }
     };
     const down = (event: PointerEvent) => {
       if (event.button !== 0) return;
+      wheelOrigin = null;
       if (pointers.size === 0) dragged = false;
       pointers.set(event.pointerId, {
         x: event.clientX,
@@ -98,11 +100,18 @@ export function useCameraGestures() {
     const wheel = (event: WheelEvent) => {
       if (event.ctrlKey || event.metaKey || event.deltaY === 0) return;
       event.preventDefault();
-      const now = performance.now();
-      if (now - lastWheel > 350 || !wheelCandidate) {
+      const direction = Math.sign(event.deltaY);
+      // Zoom moves projected bodies under a stationary pointer. Keep the user's
+      // original target even on slow frames; elapsed time must not select the Sun
+      // instead. Reacquire only after pointer movement, reversal or navigation.
+      if (
+        !wheelOrigin ||
+        direction !== wheelOrigin.direction ||
+        Math.hypot(event.clientX - wheelOrigin.x, event.clientY - wheelOrigin.y) > 5
+      ) {
         wheelCandidate = pick(event.clientX, event.clientY);
+        wheelOrigin = { x: event.clientX, y: event.clientY, direction };
       }
-      lastWheel = now;
       zoom(wheelPixels(event.deltaY, event.deltaMode, canvas.clientHeight), wheelCandidate);
     };
     const previousTouchAction = canvas.style.touchAction;
@@ -114,7 +123,15 @@ export function useCameraGestures() {
     canvas.addEventListener('lostpointercapture', up);
     canvas.addEventListener('click', click, true);
     canvas.addEventListener('wheel', wheel, { passive: false });
+    const unsubscribe = useEngineStore.subscribe((next, previous) => {
+      if (
+        next.scale !== previous.scale ||
+        next.focusedId !== previous.focusedId ||
+        (next.view.zoom === 1 && previous.view.zoom !== 1)
+      ) wheelOrigin = null;
+    });
     return () => {
+      unsubscribe();
       canvas.removeEventListener('pointerdown', down);
       canvas.removeEventListener('pointermove', move);
       canvas.removeEventListener('pointerup', up);

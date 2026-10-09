@@ -76,6 +76,7 @@ test('drags without selecting a body and resets the view without navigating', as
 });
 
 test('wheel picks a planet in the overview rather than entering a random body', async ({ page }) => {
+  test.setTimeout(90_000);
   await ready(page, '/');
   await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /earth/);
   const rect = await page.locator('canvas').boundingBox();
@@ -90,7 +91,8 @@ test('wheel picks a planet in the overview rather than entering a random body', 
   await page.mouse.move(rect!.x + earth.x, rect!.y + earth.y);
   for (let i = 0; i < 30 && new URL(page.url()).pathname === '/'; i++) {
     await page.mouse.wheel(0, -120);
-    await page.waitForTimeout(40);
+    // A slow user/renderer must not reacquire another body as its projection moves.
+    await page.waitForTimeout(450);
   }
   await expect(page).toHaveURL(/\/earth$/);
 });
