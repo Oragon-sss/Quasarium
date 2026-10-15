@@ -521,3 +521,15 @@ Continuous Sun Earth Moon prototype verified and published privately as Sites 13
 | Archive | quasarium_full_20261009-155636_continuous-02-labels.zip |
 
 Screen-space labels verified without world rescaling; privately published as Sites 14
+
+## cp/20261015-1600-continuous-03-navigation
+
+| | |
+|---|---|
+| Date | 2026-10-15 16:01 |
+| Branch | main |
+| Commit | 84dc8e7 |
+| Committed now | yes |
+| Archive | quasarium_full_20261015-160056_continuous-03-navigation.zip |
+
+Unified body selection and nested Moon navigation verified; privately published as Sites 15
