@@ -8,6 +8,8 @@
 
 ## Сейчас
 
+Дополнение continuous-03: CI 38739290364 на f841c77 завершился failure (23 pass/1 failed mobile wheel): hover wrap мог повторно менять auto-frame. Исправление приложения — одно измерение в layout effect после явного выбора, без последующего пересчёта расстояния от hover/RO; повторные выборы также синхронизированы. Новый verify **219 app + 2 diagnostic**, полный локальный e2e **24 passed без retries**. Production QA/повторная публикация и новый checkpoint завершаются; прежние Sites 15 и первый checkpoint сохранены, не финальная успешная точка.
+
 Публикация **Sites 15 succeeded**, source `676e929fce29a4b5d1d2410c3343fbf91da2c90a`, прежний закрытый https://quasarium.orionelz.chatgpt.site. Финальный e2e **24 passed**, без skips/retries; production QA 10 экранов + мобильное меню (11 PNG). Checkpoint и точный CI проверяются перед сдачей.
 
 **Актуально:** [continuous-03: навигация](docs/reports/codex/continuous-03-navigation/report.md). Меню/поиск/canvas/keyboard/tools используют прямой выбор тела; обзор Земля—Луна — отдельная кнопка. Луна вложена под Землю, breadcrumbs/selected-state согласованы. Исправлена разница первого/повторного кадрирования по footer; ручная камера сохраняется. Verify 218 app + 2 diagnostic; финальная браузерная проверка/публикация/checkpoint выполняются. Следующий блок: плавность и память постоянной сцены, не новые тела.

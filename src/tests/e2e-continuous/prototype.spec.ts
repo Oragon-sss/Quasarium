@@ -201,6 +201,9 @@ async function ready(page: Page, route = '/') {
 }
 async function settled(page: Page) {
   await expect
+    .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().autoFrame))
+    .toBe(false);
+  await expect
     .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().isTransitioning))
     .toBe(false);
   await expect

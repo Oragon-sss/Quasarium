@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { ErrorBoundary } from '@app/providers/ErrorBoundary';
 import { WebGLFallback } from '@app/providers/WebGLFallback';
@@ -28,6 +28,7 @@ export function App() {
   const statusRef = useRef<HTMLParagraphElement>(null);
   const level = useEngineStore((state) => state.scale.level);
   const continuous = useEngineStore((s) => s.continuous);
+  const autoFrame = useEngineStore((s) => s.autoFrame);
   const paused = useEngineStore((s) => s.paused);
   const path = useEngineStore((state) => state.scale.path);
   const focusedId = useEngineStore((state) => state.focusedId);
@@ -77,7 +78,7 @@ export function App() {
 
   // Canvas occupies the grid's centre cell. Side panels are already excluded;
   // only measured overlays inside that cell count as camera insets.
-  useEffect(() => {
+  useLayoutEffect(() => {
     const report = () => {
       const rect = sceneRef.current?.getBoundingClientRect();
       if (!rect || rect.width <= 0 || rect.height <= 0) return;
@@ -103,7 +104,7 @@ export function App() {
       observer?.disconnect();
       window.removeEventListener('resize', report);
     };
-  }, []);
+  }, [focusedId, level, autoFrame]);
 
   const focused = focusedId ? objectRegistry.get(focusedId)?.body : undefined;
   const distortion = coordinateMapper.getDistortion(level);

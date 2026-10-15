@@ -28,6 +28,14 @@ Production QA: **10 экранов** (пять маршрутов ×1440×960/39
 
 ## Публикация и сохранение
 
+### Дополнение после первого CI
+
+GitHub run **38739290364** для `f841c77a2cdb3a4e6456d7ad5a93b1b022bb09ce` завершился failure: 23 e2e passed / 1 failed (mobile wheel), одинаковое расхождение на всех трёх попытках. Перенос hover-статуса менял top inset и повторно пересчитывал auto-frame перед колесом: start 9,3336, после wheel 9,6010 вместо уменьшения. Это дефект приложения, не повод ослаблять тест или увеличивать timeout.
+
+Исправление: auto-frame потребляется ровно одним измерением после явной навигации, в layout effect до кадра; повторный выбор тоже запускает это измерение. Последующие RO/hover updates только уточняют frustum/безопасную область, не расстояние. Reset camera использует уже измеренные insets. Добавлен engine regression на перенос статуса; e2e helper отдельно подтверждает потребление auto-frame, прежние distance/URL/identity assertions сохранены. Начальные insets engine-тестов теперь явно обнуляются, чтобы новый тест не влиял на следующий.
+
+Повторный verify: **219 app (152 unit + 67 integration) + 2 diagnostic**, типы/lint/build/assets/data/encoding успешно. После окончательной синхронизации layout полный e2e снова **24 passed / 1,7 min без skips/retries**; сравнение distance сохранено. Production QA переснят перед повторной публикацией. Предыдущие Sites 15/тег/архив сохраняются как промежуточная история, не успешный финальный CI.
+
 **Sites 15 native succeeded**, тот же owner-private проект, 0 внешних посетителей: https://quasarium.orionelz.chatgpt.site. Source `676e929fce29a4b5d1d2410c3343fbf91da2c90a`; version `appgprj_6ac26d04377081919cc30a6620316c9f~appgver_9030a8da02b0819180b30595c46d68e1`; deployment `appgdep_6ad0ce5468388191abbea8d43527c419`. Приложение после упаковки не менялось.
 
 Полный checkpoint создаётся после этого отчёта, затем отдельный коммит CHECKPOINTS.md и sync-github. Тег/ZIP/коммит — в CHECKPOINTS.md; SHA-256 проверяется повторно, успешный GitHub Actions именно для итогового SHA обязателен перед сдачей. Полное restore/rebuild нового ZIP и независимый носитель не заявляются. Авторский файл замечаний/скриншот не изменены (SHA-256 совпадают с прежними).

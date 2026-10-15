@@ -5,13 +5,29 @@ import { coordinateMapper } from '@core/scale/CoordinateMapper';
 beforeEach(() => {
   useEngineStore.getState().setRendererAttached(false);
   useEngineStore.getState().setContinuousPrototype(true);
-  useEngineStore.getState().setViewport({ width: 1280, height: 800 });
+  useEngineStore
+    .getState()
+    .setViewport({ width: 1280, height: 800 }, { top: 0, bottom: 0, left: 0, right: 0 });
 });
 afterEach(() => {
   useEngineStore.getState().setContinuousPrototype(false);
 });
 
 describe('continuous camera intentions', () => {
+  it('consumes auto-frame once so wrapped hover status cannot move the camera before wheel', async () => {
+    await engine.selectBody('earth');
+    useEngineStore
+      .getState()
+      .setViewport({ width: 390, height: 844 }, { top: 56, bottom: 350, left: 0, right: 0 });
+    const framed = useEngineStore.getState().camera.distance;
+    useEngineStore
+      .getState()
+      .setViewport({ width: 390, height: 844 }, { top: 110, bottom: 350, left: 0, right: 0 });
+    expect(useEngineStore.getState().camera.distance).toBe(framed);
+    engine.zoomCamera(-120, 'earth');
+    expect(useEngineStore.getState().camera.distance).toBeCloseTo(framed * Math.exp(-0.216));
+    expect(useEngineStore.getState().camera.distance).toBeLessThan(framed);
+  });
   it('refines explicit body framing after controls are measured, but preserves manual zoom', async () => {
     await engine.selectBody('earth');
     const first = useEngineStore.getState().camera.distance;

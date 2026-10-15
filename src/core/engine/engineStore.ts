@@ -248,6 +248,7 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
     set({
       viewport,
       viewportReady: true,
+      autoFrame: false,
       insets: nextInsets,
       fovDeg,
       // Reframing on resize is not a transition: the object should stay put
@@ -350,7 +351,7 @@ export const engine: EngineFacade = {
     const s = useEngineStore.getState();
     useEngineStore.setState({
       view: defaultView(s.continuous),
-      autoFrame: true,
+      autoFrame: false,
       ...(s.continuous
         ? {
             camera: computeCameraTarget(s.scale.level, s.focusedId, s.viewport, s.insets, s.fovDeg, true),
