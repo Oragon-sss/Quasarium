@@ -8,6 +8,8 @@
 
 ## Сейчас
 
+**Финальная публикация исправления: Sites 16 succeeded**, source `93aa204421b8f6ba9dbdbfa57db1dd2260552236`, тот же закрытый https://quasarium.orionelz.chatgpt.site, 0 внешних посетителей. 219 app + 2 diagnostic, повторный e2e 24 passed без skips/retries; production QA переснят и проверен. Новый checkpoint и новый точный CI — перед сдачей; первый failed run сохранён ниже как история.
+
 Дополнение continuous-03: CI 38739290364 на f841c77 завершился failure (23 pass/1 failed mobile wheel): hover wrap мог повторно менять auto-frame. Исправление приложения — одно измерение в layout effect после явного выбора, без последующего пересчёта расстояния от hover/RO; повторные выборы также синхронизированы. Новый verify **219 app + 2 diagnostic**, полный локальный e2e **24 passed без retries**. Production QA/повторная публикация и новый checkpoint завершаются; прежние Sites 15 и первый checkpoint сохранены, не финальная успешная точка.
 
 Публикация **Sites 15 succeeded**, source `676e929fce29a4b5d1d2410c3343fbf91da2c90a`, прежний закрытый https://quasarium.orionelz.chatgpt.site. Финальный e2e **24 passed**, без skips/retries; production QA 10 экранов + мобильное меню (11 PNG). Checkpoint и точный CI проверяются перед сдачей.
