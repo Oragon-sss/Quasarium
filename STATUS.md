@@ -8,6 +8,8 @@
 
 ## Сейчас
 
+Публикация **Sites 15 succeeded**, source `676e929fce29a4b5d1d2410c3343fbf91da2c90a`, прежний закрытый https://quasarium.orionelz.chatgpt.site. Финальный e2e **24 passed**, без skips/retries; production QA 10 экранов + мобильное меню (11 PNG). Checkpoint и точный CI проверяются перед сдачей.
+
 **Актуально:** [continuous-03: навигация](docs/reports/codex/continuous-03-navigation/report.md). Меню/поиск/canvas/keyboard/tools используют прямой выбор тела; обзор Земля—Луна — отдельная кнопка. Луна вложена под Землю, breadcrumbs/selected-state согласованы. Исправлена разница первого/повторного кадрирования по footer; ручная камера сохраняется. Verify 218 app + 2 diagnostic; финальная браузерная проверка/публикация/checkpoint выполняются. Следующий блок: плавность и память постоянной сцены, не новые тела.
 
 Предыдущий continuous-02 полностью сохранён: main `9bd1aef089aa7c22f7c7a4cf1b9bbc05f6ccca59`, 38 тегов, checkpoint cp/20261009-1556-continuous-02-labels. Actions 37933457570 completed/success именно для этого SHA, 22 e2e passed. Старые формулировки «выполняется» ниже уточнены этим итогом.
