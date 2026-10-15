@@ -67,6 +67,18 @@
   border-radius: var(--radius-pill);
 }
 
+.app-object-list.app-moon-list {
+  margin: var(--space-1) 0 var(--space-2) var(--space-4);
+  padding-left: var(--space-2);
+  border-left: 1px solid var(--panel-border);
+}
+.app-moon-object {
+  font-size: var(--text-sm);
+}
+.app-object-group[data-active-group='true'] > .app-moon-list {
+  border-color: var(--control-border);
+}
+
 .scene-label-layer {
   position: absolute;
   inset: 0;

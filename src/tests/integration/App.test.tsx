@@ -1,4 +1,4 @@
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { App } from '@app/App';
 import { engine, useEngineStore } from '@core/engine/engineStore';
@@ -17,6 +17,48 @@ beforeEach(async () => {
  * render the scene (docs/08-accessibility.md).
  */
 describe('application shell', () => {
+  it('nests the Moon under Earth and marks only the selected body current', async () => {
+    useEngineStore.getState().setContinuousPrototype(true);
+    render(<App />);
+    const nested = screen.getByRole('list', { name: 'Спутники Земли' });
+    fireEvent.click(within(nested).getByRole('button', { name: 'Луна' }));
+    await waitFor(() => expect(window.location.pathname).toBe('/earth/moon'));
+    expect(within(nested).getByRole('button', { name: 'Луна' })).toHaveAttribute('aria-current', 'true');
+    const nav = screen.getByRole('navigation', { name: 'Навигация по объектам' });
+    expect(within(nav).getByRole('button', { name: 'Земля' })).not.toHaveAttribute('aria-current');
+    expect(screen.queryByRole('heading', { name: 'Основные спутники' })).not.toBeInTheDocument();
+  });
+  it('separates body selection from the Earth Moon system overview', async () => {
+    useEngineStore.getState().setContinuousPrototype(true);
+    render(<App />);
+    const nav = screen.getByRole('navigation', { name: 'Навигация по объектам' });
+    fireEvent.click(within(nav).getByRole('button', { name: 'Земля' }));
+    await waitFor(() => expect(window.location.pathname).toBe('/earth/detail'));
+    fireEvent.click(screen.getByRole('button', { name: 'Система Земля—Луна' }));
+    await waitFor(() => expect(window.location.pathname).toBe('/earth'));
+    expect(screen.getByRole('status')).toHaveTextContent('Земля и Луна');
+    fireEvent.click(screen.getByRole('button', { name: 'Рассмотреть Землю' }));
+    await waitFor(() => expect(window.location.pathname).toBe('/earth/detail'));
+  });
+  it('repeated menu selection closes the compact panel and matches search and keyboard', async () => {
+    useEngineStore.getState().setContinuousPrototype(true);
+    render(<App />);
+    for (let i = 0; i < 2; i++) {
+      fireEvent.click(screen.getByRole('button', { name: 'Объекты' }));
+      const nav = screen.getByRole('navigation', { name: 'Навигация по объектам' });
+      fireEvent.click(within(nav).getByRole('button', { name: 'Земля' }));
+      await waitFor(() => expect(window.location.pathname).toBe('/earth/detail'));
+      expect(nav).not.toHaveClass('mobile-panel-open');
+      expect(screen.getByRole('main')).toHaveFocus();
+    }
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'earth' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Земля Планета' }));
+    await waitFor(() => expect(window.location.pathname).toBe('/earth/detail'));
+    act(() => useEngineStore.getState().setHovered('sun'));
+    fireEvent.keyDown(screen.getByRole('main'), { key: 'Enter' });
+    await waitFor(() => expect(window.location.pathname).toBe('/sun'));
+    expect(screen.getByRole('status')).not.toHaveTextContent('наведено');
+  });
   it('restricts the continuous fallback, search and menu to three active bodies', () => {
     useEngineStore.getState().setContinuousPrototype(true);
     render(<App />);

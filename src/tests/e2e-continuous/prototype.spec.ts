@@ -3,6 +3,68 @@ import type { Page } from '@playwright/test';
 type Body = { id: string; uuid: string; world: number[]; radius: number; lod: string; x: number; y: number };
 test.describe.configure({ timeout: 90_000 });
 
+test('body selection is consistent across menu search keyboard and scene with explicit system overview', async ({
+  page,
+}) => {
+  await ready(page, '/');
+  const first = identity(await bodies(page));
+  await choose(page, 'Земля', '/earth/detail');
+  const near = await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance);
+  await page.getByRole('button', { name: 'Система Земля—Луна', exact: true }).click();
+  await expect(page).toHaveURL(/\/earth$/);
+  await settled(page);
+  expect(
+    await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance),
+  ).toBeGreaterThan(near);
+  await page.getByRole('button', { name: 'Рассмотреть Землю', exact: true }).click();
+  await expect(page).toHaveURL(/\/earth\/detail$/);
+  await settled(page);
+  await choose(page, 'Луна', '/earth/moon');
+  const open = page.getByRole('button', { name: 'Объекты', exact: true });
+  if (await open.isVisible()) await open.click();
+  const nested = page.getByRole('list', { name: 'Спутники Земли' });
+  await expect(nested.getByRole('button', { name: 'Луна', exact: true })).toHaveAttribute(
+    'aria-current',
+    'true',
+  );
+  const nav = page.getByRole('navigation', { name: 'Навигация по объектам' });
+  await expect(nav.getByRole('button', { name: 'Земля', exact: true })).not.toHaveAttribute(
+    'aria-current',
+    'true',
+  );
+  await page.getByRole('searchbox').fill('earth');
+  await page.getByRole('button', { name: 'Земля Планета', exact: true }).click();
+  await expect(page).toHaveURL(/\/earth\/detail$/);
+  await settled(page);
+  expect(await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance)).toBe(
+    near,
+  );
+  await choose(page, 'Земля', '/earth/detail');
+  if (await open.isVisible()) await expect(open).toHaveAttribute('aria-expanded', 'false');
+  await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
+  await settled(page);
+  await page.getByRole('main').focus();
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/earth\/detail$/);
+  await settled(page);
+  // Click the actual projected centre in the shared system, not a store shortcut.
+  await page.getByRole('button', { name: 'Система Земля—Луна', exact: true }).click();
+  await settled(page);
+  await page.waitForTimeout(1100);
+  const earth = (await bodies(page)).find((b) => b.id === 'earth')!;
+  const canvas = await page.locator('canvas').boundingBox();
+  await page.mouse.click(canvas!.x + earth.x, canvas!.y + earth.y);
+  await expect(page).toHaveURL(/\/earth\/detail$/);
+  await settled(page);
+  expect(identity(await bodies(page))).toEqual(first);
+  await page.goBack();
+  await expect(page).toHaveURL(/\/earth$/);
+  await page.reload();
+  await expect(page.getByRole('status')).toContainText('Земля и Луна');
+});
+
 test('labels avoid each other and overlays without capturing canvas input', async ({ page }) => {
   await ready(page, '/');
   const first = identity(await bodies(page));
@@ -40,7 +102,7 @@ test('labels avoid each other and overlays without capturing canvas input', asyn
   };
   await expect.poll(async () => (await check()).count).toBe(3);
   for (const [name, route, id] of [
-    ['Земля', '/earth', 'earth'],
+    ['Земля', '/earth/detail', 'earth'],
     ['Луна', '/earth/moon', 'moon'],
     ['Солнце', '/sun', 'sun'],
   ]) {
@@ -141,6 +203,19 @@ async function settled(page: Page) {
   await expect
     .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().isTransitioning))
     .toBe(false);
+  await expect
+    .poll(() =>
+      page.evaluate(() => {
+        const scene = document.querySelector('.app-scene')!.getBoundingClientRect();
+        const footer = document.querySelector('.app-scene-footer')!.getBoundingClientRect();
+        return (
+          Math.abs(
+            window.__quasariumQA.useEngineStore.getState().insets.bottom - (scene.bottom - footer.top),
+          ) < 1
+        );
+      }),
+    )
+    .toBe(true);
 }
 async function bodies(page: Page): Promise<Body[]> {
   return page
@@ -182,7 +257,7 @@ test('all world positions radii and instances persist through every view', async
   await ready(page);
   const first = identity(await bodies(page));
   for (const [name, route] of [
-    ['Земля', '/earth'],
+    ['Земля', '/earth/detail'],
     ['Луна', '/earth/moon'],
     ['Солнце', '/sun'],
   ] as const) {

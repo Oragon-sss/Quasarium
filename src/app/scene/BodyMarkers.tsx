@@ -140,6 +140,7 @@ function hitRadiusFor(
 
 /** Clicking a planet enters its system; clicking a moon opens it. */
 async function selectBody(body: CelestialBody): Promise<void> {
+  if (useEngineStore.getState().continuous) return engine.selectBody(body.id);
   if (body.kind === 'planet') {
     const level = useEngineStore.getState().scale.level;
     if (level === 'SOLAR_SYSTEM') {

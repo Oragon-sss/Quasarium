@@ -54,6 +54,7 @@ export interface CameraTarget {
 interface EngineStore {
   continuous: boolean;
   viewportReady: boolean;
+  autoFrame: boolean;
   paused: boolean;
   setContinuousPrototype(enabled: boolean): void;
   setPaused(paused: boolean): void;
@@ -207,12 +208,14 @@ function defaultView(continuous: boolean): CameraView {
 export const useEngineStore = create<EngineStore>((set, get) => ({
   continuous: false,
   viewportReady: false,
+  autoFrame: true,
   paused: false,
   setContinuousPrototype(continuous) {
     const s = get();
     set({
       continuous,
       viewportReady: false,
+      autoFrame: true,
       scale: INITIAL_SCALE_STATE,
       focusedId: null,
       hoveredId: null,
@@ -250,7 +253,7 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
       // Reframing on resize is not a transition: the object should stay put
       // relative to the panels rather than sliding across the screen.
       camera:
-        state.continuous && state.viewportReady
+        state.continuous && state.viewportReady && !state.autoFrame
           ? state.camera
           : computeCameraTarget(
               state.scale.level,
@@ -295,12 +298,12 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
     // With no renderer there is no journey to animate, so the move is instant
     // and the promise resolves immediately rather than waiting on nothing.
     if (!state.hasRenderer) {
-      set({ scale: next, focusedId, isTransitioning: false, camera, view });
+      set({ scale: next, focusedId, isTransitioning: false, camera, view, autoFrame: true });
       resolvePending();
       return;
     }
 
-    set({ scale: next, focusedId, isTransitioning: true, camera, view });
+    set({ scale: next, focusedId, isTransitioning: true, camera, view, autoFrame: true });
     armWatchdog();
   },
 
@@ -340,13 +343,14 @@ function snapshot(state = useEngineStore.getState()): EngineState {
 export const engine: EngineFacade = {
   rotateCamera(dx, dy) {
     const state = useEngineStore.getState();
-    useEngineStore.setState({ view: rotateView(state.view, dx, dy) });
+    useEngineStore.setState({ view: rotateView(state.view, dx, dy), autoFrame: false });
   },
 
   resetCamera() {
     const s = useEngineStore.getState();
     useEngineStore.setState({
       view: defaultView(s.continuous),
+      autoFrame: true,
       ...(s.continuous
         ? {
             camera: computeCameraTarget(s.scale.level, s.focusedId, s.viewport, s.insets, s.fovDeg, true),
@@ -381,6 +385,7 @@ export const engine: EngineFacade = {
       const p = id ? coordinateMapper.prototypePosition(id) : null;
       useEngineStore.setState({
         focusedId: id,
+        autoFrame: false,
         scale,
         view: { ...state.view, zoom: 1 },
         camera: { ...state.camera, distance, ...(p ? { lookAtX: p.x, lookAtY: p.y, lookAtZ: p.z } : {}) },
@@ -444,6 +449,24 @@ export const engine: EngineFacade = {
         ),
       },
     });
+  },
+
+  async selectBody(id: BodyId) {
+    const state = useEngineStore.getState();
+    const body = objectRegistry.require(id).body;
+    if (state.continuous && !isPrototypeBody(id))
+      throw new RangeError('Body is not active in this prototype');
+    state.setHovered(null);
+    if (body.kind === 'star') {
+      if (state.continuous) {
+        state.navigate(INITIAL_SCALE_STATE, id);
+        await whenSettled();
+      } else {
+        await engine.resetView();
+        await engine.focusObject(id);
+      }
+    } else if (state.continuous || body.kind === 'moon') await engine.enterBodyDetail(id);
+    else await engine.enterPlanetSystem(id);
   },
 
   async focusObject(id: BodyId) {

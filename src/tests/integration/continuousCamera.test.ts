@@ -12,6 +12,71 @@ afterEach(() => {
 });
 
 describe('continuous camera intentions', () => {
+  it('refines explicit body framing after controls are measured, but preserves manual zoom', async () => {
+    await engine.selectBody('earth');
+    const first = useEngineStore.getState().camera.distance;
+    useEngineStore
+      .getState()
+      .setViewport({ width: 1280, height: 800 }, { top: 60, bottom: 200, left: 0, right: 0 });
+    const framed = useEngineStore.getState().camera.distance;
+    expect(framed).toBeGreaterThan(first);
+    await engine.selectBody('earth');
+    expect(useEngineStore.getState().camera.distance).toBe(framed);
+    engine.zoomCamera(-120);
+    const manual = useEngineStore.getState().camera.distance;
+    useEngineStore
+      .getState()
+      .setViewport({ width: 1280, height: 800 }, { top: 60, bottom: 100, left: 0, right: 0 });
+    expect(useEngineStore.getState().camera.distance).toBe(manual);
+  });
+  it('selects each body identically from every previous route', async () => {
+    for (const start of ['/', '/sun', '/earth', '/earth/detail', '/earth/moon']) {
+      for (const [id, route] of [
+        ['sun', '/sun'],
+        ['earth', '/earth/detail'],
+        ['moon', '/earth/moon'],
+      ]) {
+        applyRoute(start);
+        await engine.selectBody(id!);
+        expect(currentRoute()).toBe(route);
+        expect(useEngineStore.getState().focusedId).toBe(id);
+      }
+    }
+  });
+  it('repeated body selection reframes rather than toggling to its system', async () => {
+    await engine.selectBody('earth');
+    const distance = useEngineStore.getState().camera.distance;
+    engine.zoomCamera(120);
+    await engine.selectBody('earth');
+    expect(currentRoute()).toBe('/earth/detail');
+    expect(useEngineStore.getState().camera.distance).toBe(distance);
+  });
+  it('keeps system overview explicit and back navigation hierarchical', async () => {
+    await engine.selectBody('moon');
+    await engine.zoomOut();
+    expect(currentRoute()).toBe('/earth');
+    await engine.selectBody('earth');
+    expect(currentRoute()).toBe('/earth/detail');
+    await engine.enterPlanetSystem('earth');
+    expect(currentRoute()).toBe('/earth');
+    await engine.zoomOut();
+    expect(currentRoute()).toBe('/');
+  });
+  it('does not reset through overview when selecting Sun from a moon', async () => {
+    await engine.selectBody('moon');
+    const changes: Array<string | null> = [];
+    const unsubscribe = useEngineStore.subscribe((s) => changes.push(s.focusedId));
+    await engine.selectBody('sun');
+    unsubscribe();
+    expect(changes).not.toContain(null);
+    expect(currentRoute()).toBe('/sun');
+  });
+  it('rejects inactive or unknown canonical selections without changing focus', async () => {
+    await engine.selectBody('earth');
+    await expect(engine.selectBody('europa')).rejects.toThrow('not active');
+    await expect(engine.selectBody('missing')).rejects.toThrow();
+    expect(currentRoute()).toBe('/earth/detail');
+  });
   it('retargets another active body without replacing the world or resetting distance', async () => {
     await engine.enterPlanetSystem('earth');
     const before = useEngineStore.getState().camera.distance;

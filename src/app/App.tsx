@@ -118,19 +118,22 @@ export function App() {
     .search(searchQuery)
     .filter((b) => !continuous || isPrototypeBody(b.id));
   const selectSearchResult = (id: string) => {
-    const body = objectRegistry.require(id).body;
     useEngineStore.getState().setHovered(null);
     setSearchQuery('');
     setMobilePanel(null);
     sceneRef.current?.focus({ preventScroll: true });
-    if (body.kind === 'planet') void engine.enterPlanetSystem(id);
-    else if (body.kind === 'moon') void engine.enterBodyDetail(id);
-    else
-      void (async () => {
-        if (!continuous) await engine.resetView();
-        await engine.focusObject(id);
-      })();
+    void engine.selectBody(id);
   };
+  const prototypeCrumbs = !focused
+    ? []
+    : focused.id === 'sun'
+      ? [{ id: 'sun', label: 'Солнце', system: false }]
+      : level === 'PLANET_SYSTEM'
+        ? [{ id: 'earth', label: 'Земля и Луна', system: true }]
+        : [
+            { id: 'earth', label: 'Земля', system: false },
+            ...(focused.id === 'moon' ? [{ id: 'moon', label: 'Луна', system: false }] : []),
+          ];
 
   return (
     <div className="app-shell">
@@ -140,25 +143,44 @@ export function App() {
           <button type="button" onClick={() => void engine.resetView()} className="app-crumb">
             Солнечная система
           </button>
-          {path.map((id, index) => (
-            <span key={`${index}:${id}`}>
-              <span className="app-crumb-sep" aria-hidden="true">
-                ›
-              </span>
-              <button
-                type="button"
-                className="app-crumb"
-                aria-current={index === path.length - 1 ? 'page' : undefined}
-                onClick={() => {
-                  void (index === 0 ? engine.enterPlanetSystem(id) : engine.enterBodyDetail(id));
-                }}
-              >
-                {index === 1 && id === path[0]
-                  ? 'Крупный план'
-                  : (objectRegistry.get(id)?.body.names.ru ?? id)}
-              </button>
-            </span>
-          ))}
+          {continuous
+            ? prototypeCrumbs.map((crumb, index) => (
+                <span key={crumb.id}>
+                  <span className="app-crumb-sep" aria-hidden="true">
+                    ›
+                  </span>
+                  <button
+                    type="button"
+                    className="app-crumb"
+                    aria-current={index === prototypeCrumbs.length - 1 ? 'page' : undefined}
+                    onClick={() => {
+                      if (crumb.system) void engine.enterPlanetSystem(crumb.id);
+                      else selectSearchResult(crumb.id);
+                    }}
+                  >
+                    {crumb.label}
+                  </button>
+                </span>
+              ))
+            : path.map((id, index) => (
+                <span key={`${index}:${id}`}>
+                  <span className="app-crumb-sep" aria-hidden="true">
+                    ›
+                  </span>
+                  <button
+                    type="button"
+                    className="app-crumb"
+                    aria-current={index === path.length - 1 ? 'page' : undefined}
+                    onClick={() => {
+                      void (index === 0 ? engine.enterPlanetSystem(id) : engine.enterBodyDetail(id));
+                    }}
+                  >
+                    {index === 1 && id === path[0]
+                      ? 'Крупный план'
+                      : (objectRegistry.get(id)?.body.names.ru ?? id)}
+                  </button>
+                </span>
+              ))}
         </nav>
       </header>
 
@@ -237,34 +259,59 @@ export function App() {
               <button
                 type="button"
                 className="app-object"
-                onClick={() =>
-                  void (async () => {
-                    if (!continuous) await engine.resetView();
-                    await engine.focusObject('sun');
-                  })()
-                }
+                aria-current={focusedId === 'sun' ? 'true' : undefined}
+                onClick={() => selectSearchResult('sun')}
               >
                 Солнце
               </button>
               <h2 className="app-sidebar-title">Планеты</h2>
               <ul className="app-object-list">
                 {planets.map((planet) => (
-                  <li key={planet.id}>
+                  <li
+                    key={planet.id}
+                    className="app-object-group"
+                    data-active-group={continuous && path[0] === planet.id}
+                  >
                     <button
                       type="button"
                       className="app-object"
-                      aria-current={path[0] === planet.id ? 'true' : undefined}
+                      aria-current={
+                        (continuous ? focusedId === planet.id : path[0] === planet.id) ? 'true' : undefined
+                      }
                       onMouseEnter={() => useEngineStore.getState().setHovered(planet.id)}
                       onMouseLeave={() => useEngineStore.getState().setHovered(null)}
-                      onClick={() => void engine.enterPlanetSystem(planet.id)}
+                      onClick={() => selectSearchResult(planet.id)}
                     >
                       {planet.names.ru}
                     </button>
+                    {continuous && (
+                      <ul
+                        className="app-object-list app-moon-list"
+                        aria-label={`Спутники ${planet.names.ru === 'Земля' ? 'Земли' : planet.names.ru}`}
+                      >
+                        {moons
+                          .filter((moon) => moon.parentId === planet.id)
+                          .map((moon) => (
+                            <li key={moon.id}>
+                              <button
+                                type="button"
+                                className="app-object app-moon-object"
+                                aria-current={focusedId === moon.id ? 'true' : undefined}
+                                onMouseEnter={() => useEngineStore.getState().setHovered(moon.id)}
+                                onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                                onClick={() => selectSearchResult(moon.id)}
+                              >
+                                {moon.names.ru}
+                              </button>
+                            </li>
+                          ))}
+                      </ul>
+                    )}
                   </li>
                 ))}
               </ul>
 
-              {moons.length > 0 && (
+              {!continuous && moons.length > 0 && (
                 <>
                   {/* "Major moons", never "moons": the catalogue is deliberately partial. */}
                   <h2 className="app-sidebar-title">Основные спутники</h2>
@@ -311,7 +358,7 @@ export function App() {
 
           <p className="app-scene-status" role="status" ref={statusRef}>
             {continuous
-              ? `Непрерывная сцена${focused ? ` · ${focused.names.ru}` : ''}`
+              ? `Непрерывная сцена${focused ? ` · ${level === 'PLANET_SYSTEM' ? 'Земля и Луна' : focused.names.ru}` : ''}`
               : focusedId === 'sun'
                 ? 'Солнце · изучение'
                 : LEVEL_LABELS[level]}
@@ -332,10 +379,17 @@ export function App() {
                 Учебный свет
               </label>
             )}
+            {continuous && (focusedId === 'earth' || focusedId === 'moon') && level !== 'PLANET_SYSTEM' && (
+              <div className="app-scene-controls">
+                <button type="button" onClick={() => void engine.enterPlanetSystem('earth')}>
+                  Система Земля—Луна
+                </button>
+              </div>
+            )}
             {focused?.kind === 'planet' && level === 'PLANET_SYSTEM' && (
               <div className="app-scene-controls">
                 <button type="button" onClick={() => void engine.enterBodyDetail(focused.id)}>
-                  Рассмотреть планету
+                  {continuous ? 'Рассмотреть Землю' : 'Рассмотреть планету'}
                 </button>
               </div>
             )}

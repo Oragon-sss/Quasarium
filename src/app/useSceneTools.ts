@@ -52,12 +52,7 @@ export function useSceneTools() {
             (useEngineStore.getState().continuous && !isPrototypeBody(input.id))
           )
             throw new Error('Unknown body or invalid input');
-          const body = objectRegistry.require(input.id).body;
-          if (body.kind === 'star') {
-            await engine.resetView();
-            await engine.focusObject(body.id);
-          } else if (body.kind === 'planet') await engine.enterPlanetSystem(body.id);
-          else await engine.enterBodyDetail(body.id);
+          await engine.selectBody(input.id);
           return engine.getState();
         },
       },

@@ -28,6 +28,8 @@ export interface EngineFacade {
   // Every method is async and idempotent: calling one again mid-flight
   // retargets the running transition instead of queueing a second one.
 
+  /** Canonical body selection; continuous prototype always frames the body itself. */
+  selectBody(id: BodyId): Promise<void>;
   focusObject(id: BodyId): Promise<void>;
   enterPlanetSystem(id: BodyId): Promise<void>;
   enterBodyDetail(id: BodyId): Promise<void>;
