@@ -533,3 +533,15 @@ Screen-space labels verified without world rescaling; privately published as Sit
 | Archive | quasarium_full_20261015-160056_continuous-03-navigation.zip |
 
 Unified body selection and nested Moon navigation verified; privately published as Sites 15
+
+## cp/20261015-1619-continuous-03-layout-stable
+
+| | |
+|---|---|
+| Date | 2026-10-15 16:19 |
+| Branch | main |
+| Commit | 4cd2718 |
+| Committed now | yes |
+| Archive | quasarium_full_20261015-161931_continuous-03-layout-stable.zip |
+
+One-shot measured framing prevents mobile hover wheel jump; Sites 16 verified locally
