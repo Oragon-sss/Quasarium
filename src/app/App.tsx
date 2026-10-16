@@ -31,7 +31,6 @@ export function App() {
   const continuous = useEngineStore((s) => s.continuous);
   const autoFrame = useEngineStore((s) => s.autoFrame);
   const paused = useEngineStore((s) => s.paused);
-  const surfaceStyle = useEngineStore((s) => s.surfaceStyle);
   const path = useEngineStore((state) => state.scale.path);
   const focusedId = useEngineStore((state) => state.focusedId);
   const hoveredId = useEngineStore((state) => state.hoveredId);
@@ -382,21 +381,6 @@ export function App() {
                   />{' '}
                   Учебный свет
                 </label>
-                {continuous && supportsIllustration(focusedId ?? '') && (
-                  <label className="app-style-select">
-                    Вид
-                    <select
-                      aria-label="Стиль поверхности"
-                      value={surfaceStyle}
-                      onChange={(e) =>
-                        useEngineStore.getState().setSurfaceStyle(e.target.value as 'map' | 'illustrated')
-                      }
-                    >
-                      <option value="illustrated">Иллюстрация</option>
-                      <option value="map">Исходная карта</option>
-                    </select>
-                  </label>
-                )}
               </div>
             )}
             {continuous && (focusedId === 'earth' || focusedId === 'moon') && level !== 'PLANET_SYSTEM' && (
@@ -471,11 +455,6 @@ export function App() {
             {(continuous || distortion.isDistorted) && (
               <p className="app-scene-honesty">
                 {continuous ? PROTOTYPE_DISCLOSURE : distortion.description}
-                {continuous && (
-                  <span className="app-style-note">
-                    Вид Земли и Луны: {surfaceStyle === 'illustrated' ? 'иллюстрация' : 'исходная карта'}.
-                  </span>
-                )}
               </p>
             )}
           </div>

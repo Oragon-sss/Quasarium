@@ -8,8 +8,11 @@ beforeEach(() => {
 });
 afterEach(() => useEngineStore.getState().setContinuousPrototype(false));
 describe('reversible illustrated pilot', () => {
-  it('defaults to illustrated only in the continuous prototype, not the historical atlas', () => {
-    expect(useEngineStore.getState().surfaceStyle).toBe('illustrated');
+  it('defaults to source maps in both the continuous prototype and historical atlas', () => {
+    expect(useEngineStore.getState().surfaceStyle).toBe('map');
+    useEngineStore.getState().setSurfaceStyle('illustrated');
+    useEngineStore.getState().setContinuousPrototype(true);
+    expect(useEngineStore.getState().surfaceStyle).toBe('map');
     useEngineStore.getState().setContinuousPrototype(false);
     expect(useEngineStore.getState().surfaceStyle).toBe('map');
   });

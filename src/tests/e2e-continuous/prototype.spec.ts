@@ -3,7 +3,7 @@ import type { Page } from '@playwright/test';
 type Body = { id: string; uuid: string; world: number[]; radius: number; lod: string; x: number; y: number };
 test.describe.configure({ timeout: 90_000 });
 
-test('illustrated and source views change pixels but retain body material texture camera and UV', async ({
+test('archived internal illustration changes pixels but keeps the default sourced view and identities', async ({
   page,
 }) => {
   const errors: string[] = [];
@@ -30,6 +30,10 @@ test('illustrated and source views change pixels but retain body material textur
     ['moon', '/earth/moon'],
   ] as const) {
     await ready(page, route);
+    await expect(page.getByLabel('Стиль поверхности', { exact: true })).toHaveCount(0);
+    expect(await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().surfaceStyle)).toBe(
+      'map',
+    );
     const lod = (await bodies(page)).find((b) => b.id === id)!.lod;
     expect(lod).toMatch(/^(low|medium|high)$/);
     const expectedWidth = ({ low: 1024, medium: 2048, high: 4096 } as Record<string, number>)[lod];
@@ -37,15 +41,17 @@ test('illustrated and source views change pixels but retain body material textur
     const before = await surface(id),
       world = identity(await bodies(page)),
       camera = await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera);
-    expect(before.illustrated).toBe(true);
+    expect(before.illustrated).toBe(false);
     const body = (await bodies(page)).find((b) => b.id === id)!,
       canvas = (await page.locator('canvas').boundingBox())!;
     const clip = { x: canvas.x + body.x - 30, y: canvas.y + body.y - 30, width: 60, height: 60 };
-    const art = await page.screenshot({ clip });
-    await page.getByLabel('Стиль поверхности', { exact: true }).selectOption('map');
-    await expect.poll(async () => (await surface(id)).illustrated).toBe(false);
     const original = await page.screenshot({ clip });
+    await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().setSurfaceStyle('illustrated'));
+    await expect.poll(async () => (await surface(id)).illustrated).toBe(true);
+    const art = await page.screenshot({ clip });
     expect(art.equals(original)).toBe(false);
+    await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().setSurfaceStyle('map'));
+    await expect.poll(async () => (await surface(id)).illustrated).toBe(false);
     const after = await surface(id);
     expect(after.mapped).toBe(true);
     expect(after.textureUuid).toBe(before.textureUuid);
@@ -55,21 +61,25 @@ test('illustrated and source views change pixels but retain body material textur
     expect(await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera)).toEqual(camera);
     await expect(page).toHaveURL(new RegExp(route + '$'));
     for (let i = 0; i < 4; i++)
-      await page
-        .getByLabel('Стиль поверхности', { exact: true })
-        .selectOption(i % 2 === 0 ? 'illustrated' : 'map');
+      await page.evaluate(
+        (index) =>
+          window.__quasariumQA.useEngineStore
+            .getState()
+            .setSurfaceStyle(index % 2 === 0 ? 'illustrated' : 'map'),
+        i,
+      );
     await expect.poll(async () => (await surface(id)).illustrated).toBe(false);
     expect((await surface(id)).materialUuid).toBe(before.materialUuid);
   }
   expect(errors).toEqual([]);
 });
 
-test('the illustrated pilot remains usable if all Earth map tiers fail', async ({ page }) => {
+test('sourced view keeps the disclosed fallback if all Earth map tiers fail', async ({ page }) => {
   await page.route('**/assets/surfaces/earth-*.webp', (route) =>
     route.fulfill({ status: 404, body: 'missing map' }),
   );
   await ready(page, '/earth/detail');
-  await expect(page.locator('canvas')).toHaveAttribute('data-surfaces', /"illustrated":true/);
+  await expect(page.locator('canvas')).toHaveAttribute('data-surfaces', /"illustrated":false/);
   const mapped = () =>
     page
       .locator('canvas')
@@ -80,7 +90,7 @@ test('the illustrated pilot remains usable if all Earth map tiers fail', async (
           ).find((s) => s.id === 'earth')?.mapped,
       );
   expect(await mapped()).toBe(false);
-  await page.getByLabel('Стиль поверхности', { exact: true }).selectOption('map');
+  await expect(page.getByLabel('Стиль поверхности', { exact: true })).toHaveCount(0);
   await expect
     .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().surfaceStyle))
     .toBe('map');

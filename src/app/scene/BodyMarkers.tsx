@@ -318,8 +318,8 @@ function BodyMarker({
           />
         </mesh>
       )}
-      {continuous && body.id === 'earth' && (
-        <IllustratedAtmosphere radius={sceneRadius} active={surfaceStyle === 'illustrated'} />
+      {continuous && body.id === 'earth' && surfaceStyle === 'illustrated' && (
+        <IllustratedAtmosphere radius={sceneRadius} active />
       )}
       {(body.id === 'saturn' || body.id === 'uranus') && (
         <PlanetRings

@@ -17,20 +17,15 @@ beforeEach(async () => {
  * render the scene (docs/08-accessibility.md).
  */
 describe('application shell', () => {
-  it('offers a reversible illustrated surface with source attribution in the continuous fallback', () => {
+  it('uses source maps without the rejected style selector and retains source attribution', () => {
     useEngineStore.getState().setContinuousPrototype(true);
     window.history.replaceState(null, '', '/earth/detail');
     render(<App />);
-    const selector = screen.getByRole('combobox', { name: 'Стиль поверхности' });
-    expect(selector).toHaveValue('illustrated');
-    expect(screen.getByText(/Пробный иллюстративный вид/)).toBeInTheDocument();
-    fireEvent.change(selector, { target: { value: 'map' } });
-    expect(selector).toHaveValue('map');
+    expect(screen.queryByRole('combobox', { name: 'Стиль поверхности' })).not.toBeInTheDocument();
+    expect(useEngineStore.getState().surfaceStyle).toBe('map');
     expect(screen.queryByText(/Пробный иллюстративный вид/)).not.toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Blue Marble Next Generation' })).toBeInTheDocument();
     expect(window.location.pathname).toBe('/earth/detail');
-    fireEvent.change(selector, { target: { value: 'illustrated' } });
-    expect(screen.getByText(/Пробный иллюстративный вид/)).toBeInTheDocument();
   });
   it('nests the Moon under Earth and marks only the selected body current', async () => {
     useEngineStore.getState().setContinuousPrototype(true);

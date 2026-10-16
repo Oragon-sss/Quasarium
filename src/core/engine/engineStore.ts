@@ -222,7 +222,7 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
     const s = get();
     set({
       continuous,
-      surfaceStyle: continuous ? 'illustrated' : 'map',
+      surfaceStyle: 'map',
       viewportReady: false,
       autoFrame: true,
       scale: INITIAL_SCALE_STATE,
