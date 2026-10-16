@@ -175,6 +175,15 @@ try {
     if (profile.name === 'desktop') {
       await page.goto(baseURL + '/earth');
       await page.waitForTimeout(4500);
+      // The persistent world lazily uploads a LOD's GPU buffers on first draw.
+      // Keep the cold value, then warm the exact round trip before comparing.
+      result.coldCycleStart = await resources(page, client);
+      await page.getByRole('button', { name: 'Луна', exact: true }).last().click();
+      await page.waitForURL('**/earth/moon');
+      await page.waitForTimeout(4500);
+      await page.getByRole('button', { name: 'Назад', exact: true }).click();
+      await page.waitForURL('**/earth');
+      await page.waitForTimeout(4500);
       result.cycles.push({ count: 0, ...await resources(page, client) });
       for (let count = 1; count <= 20; count++) {
         await page.getByRole('button', { name: 'Луна', exact: true }).last().click();
