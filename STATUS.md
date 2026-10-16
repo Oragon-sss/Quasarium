@@ -10,7 +10,7 @@
 
 **По новому запросу владельца:** исправлена читаемость океана Земли при учебном свете, подключена круговая карта NASA STEREO/SDO 2011 (УФ 304 Å, условный цвет) и объёмные учебные корона/протуберанцы Солнца. Это не видимая фотосфера или текущая активность. Исходная Земля, научные данные, фон 01+08+10 и три тела прежние; новый запрос уточняет прежний солнечный A+C+J. [Актуальный отчёт](docs/reports/codex/visual-02-earth-sun/report.md).
 
-Verify **228 app + 2 diagnostic**, полный локальный e2e **34 passed / 2,6 min** без skips/retries; production QA 10 PNG просмотрены без ошибок. Финальный короткий resource-контроль/публикация/checkpoint/точный GitHub CI завершаются. Долгая память/physical mobile/приёмка владельца не закрываются этим визуальным этапом.
+**Sites 19 succeeded**, тот же закрытый https://quasarium.orionelz.chatgpt.site/sun; source `901d5ad1c44fcabbc152d19784fdcd866ec57a77`. Verify **228 app + 2 diagnostic**, полный локальный e2e **34 passed / 2,6 min** без skips/retries; production QA 12 итоговых PNG просмотрены без ошибок. 20 прогревшихся GPU-циклов Sun/Earth/Moon: 50 buffers / 7 textures / 6 programs постоянно; на RTX около 60 FPS, p95 ≤16,9 ms, не физический телефон. Контрольная точка — в CHECKPOINTS.md, exact-SHA GitHub CI проверяется перед сдачей. Долгая память/physical mobile/приёмка владельца не закрываются этим визуальным этапом.
 
 ### История continuous-04
 
