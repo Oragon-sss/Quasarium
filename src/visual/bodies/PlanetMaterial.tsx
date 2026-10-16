@@ -6,6 +6,7 @@ import type { SurfaceQuality } from '@core/assets/AssetManager';
 import { useSurfaceTexture } from './useSurfaceTexture';
 import { surfaceMaps } from './surfaceMaps';
 import { illustratedGLSL, supportsIllustration } from './illustratedStyle';
+import { oceanReadabilityGLSL } from './oceanReadability';
 
 const colors: Record<string, [string, string]> = {
   earth: ['#315c7c', '#a6b596'],
@@ -38,6 +39,7 @@ varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView;
 ${noiseGLSL}
 ${illustratedGLSL}
+${oceanReadabilityGLSL}
 ${ringShadowGLSL}
 void main(){
   float a=uRotation*6.28318530718;
@@ -49,6 +51,7 @@ void main(){
   // RepeatWrapping handles longitude; fract() would break implicit texture
   // derivatives at the antimeridian and select a blurred mip as a seam.
   if(uHasMap) color=texture2D(uMap,vec2(vUv.x+uRotation+uMapOffset,vUv.y)).rgb;
+  if(uEarth && uHasMap && !uIllustrated) color=readableOcean(color);
   float light=max(0.0,dot(vPosition,normalize(uSun)));
   if(uRingStyle>0.0) light*=ringTransmission(vPosition,normalize(uSun),uRingNormal,uRingBounds,uRingStyle);
   if(uIllustrated) {

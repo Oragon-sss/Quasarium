@@ -1,12 +1,17 @@
-import { useMemo, useRef } from 'react';
+import { useLayoutEffect, useMemo, useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
-import type { Mesh, ShaderMaterial } from 'three';
+import type { Group, Texture } from 'three';
 import { noiseGLSL, sphereVertex } from '@visual/shaders/noise';
 import preset from './approved-preset.json';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
+import { useSurfaceTexture } from '@visual/bodies/useSurfaceTexture';
+import { SolarActivity } from './SolarActivity';
 
 const surfaceFragment = `
 uniform float uTime, uScale, uActivity, uLimb, uLow;
+uniform sampler2D uMap;
+uniform bool uHasMap;
+varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView;
 ${noiseGLSL}
 void main() {
@@ -22,30 +27,12 @@ void main() {
   vec3 color=mix(vec3(.52,.055,.009),vec3(1.0,.53,.12),.36+.52*cells);
   color+=vec3(.17,.095,.027)*(fine+faculae);
   color*=1.0-.88*clamp(spots,0.0,1.0);
+  if(uHasMap) color=texture2D(uMap,vUv).rgb*1.25*(.985+.03*grain);
   float mu=max(0.0,dot(normalize(vNormal),normalize(vView)));
   color*=1.0-uLimb*(1.0-pow(mu,.6));
   color+=vec3(.55,.10,.008)*pow(1.0-mu,14.0)*(.35+.65*grain);
   gl_FragColor=vec4(color,1.0);
   #include <tonemapping_fragment>
-  #include <colorspace_fragment>
-}`;
-const coronaVertex = `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }`;
-const coronaFragment = `
-uniform float uStrength;
-varying vec2 vUv;
-void main() {
-  vec2 p=(vUv-.5)*2.0; float r=length(p); float a=atan(p.y,p.x);
-  float disk=.455;
-  float angle=sin(a*3.0+.4)*.5+sin(a*7.0)*.2;
-  float halo=exp(-max(0.0,r-disk)*18.0)*(.65+.35*angle);
-  halo*=smoothstep(disk-.02,disk+.025,r)*(1.0-smoothstep(.82,1.0,r));
-  float arc=exp(-pow((r-(.495+.052*sin(a*12.0)))*90.0,2.0));
-  float local=pow(max(0.0,cos(a-.6)),100.0)+pow(max(0.0,cos(a-3.6)),130.0);
-  vec3 warm=vec3(1.0,.38,.055);
-  float outer=smoothstep(.59,.85,r)*max(0.0,sin(a+.8));
-  vec3 color=mix(warm,vec3(.42,.12,.67),outer*.45);
-  float alpha=clamp(halo*uStrength+arc*local*.72,0.0,.7);
-  gl_FragColor=vec4(color,alpha);
   #include <colorspace_fragment>
 }`;
 
@@ -59,50 +46,38 @@ export function Sun({
   quality?: SurfaceQuality;
 }) {
   const low = useThree((state) => state.size.width < 768) || quality === 'low';
-  const sphere = useRef<Mesh>(null);
-  const corona = useRef<Mesh>(null);
-  const surface = useRef<ShaderMaterial>(null);
+  const sphere = useRef<Group>(null);
+  const texture = useSurfaceTexture('sun', quality ?? (low ? 'medium' : 'high'));
   const uniforms = useMemo(
     () => ({
       uTime: { value: 0 },
-      uScale: { value: low ? preset.mobile.granulationScale : preset.granulationScale },
+      uScale: { value: preset.granulationScale },
       uActivity: { value: preset.activityStrength },
       uLimb: { value: preset.limbDarkening },
-      uLow: { value: low ? 1 : 0 },
+      uLow: { value: 0 },
+      uMap: { value: null as Texture | null },
+      uHasMap: { value: false },
     }),
-    [low],
+    [],
   );
-  const haloUniforms = useMemo(
-    () => ({ uStrength: { value: low ? preset.mobile.coronaStrength : preset.coronaStrength } }),
-    [low],
-  );
-  useFrame(({ camera }, delta) => {
-    if (corona.current) corona.current.quaternion.copy(camera.quaternion);
+  useLayoutEffect(() => {
+    uniforms.uMap.value = texture;
+    uniforms.uHasMap.value = texture !== null;
+    uniforms.uLow.value = low ? 1 : 0;
+    uniforms.uScale.value = low ? preset.mobile.granulationScale : preset.granulationScale;
+  }, [texture, low, uniforms]);
+  useFrame((_, delta) => {
     if (!reducedMotion && sphere.current)
       sphere.current.rotation.y += delta * preset.rotationRadiansPerSecond;
-    if (surface.current && !reducedMotion) uniforms.uTime.value += delta * 0.015;
+    if (!reducedMotion) uniforms.uTime.value += delta * 0.015;
   });
   return (
-    <>
-      <mesh ref={sphere}>
+    <group ref={sphere}>
+      <mesh userData={{ surfaceBodyId: 'sun' }}>
         <sphereGeometry args={[radius, low ? 40 : 64, low ? 28 : 48]} />
-        <shaderMaterial
-          ref={surface}
-          vertexShader={sphereVertex}
-          fragmentShader={surfaceFragment}
-          uniforms={uniforms}
-        />
+        <shaderMaterial vertexShader={sphereVertex} fragmentShader={surfaceFragment} uniforms={uniforms} />
       </mesh>
-      <mesh ref={corona} raycast={() => null}>
-        <planeGeometry args={[radius * 4.4, radius * 4.4]} />
-        <shaderMaterial
-          vertexShader={coronaVertex}
-          fragmentShader={coronaFragment}
-          uniforms={haloUniforms}
-          transparent
-          depthWrite={false}
-        />
-      </mesh>
-    </>
+      <SolarActivity radius={radius} low={low} time={uniforms} />
+    </group>
   );
 }

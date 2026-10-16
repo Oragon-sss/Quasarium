@@ -322,5 +322,50 @@
       "mirrored": false,
       "color": "8-bit monochrome expanded to equal RGB channels"
     }
+  },
+  {
+    "body": "sun",
+    "tier": "low",
+    "file": "public/assets/surfaces/sun-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 136360,
+    "sha256": "276d7ff3d36c77229f43991bc58c9141c9a8f1a2be027d010a07987eaa955d26",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003851/solarSphere304A.0200.jpg",
+    "source_sha256": "c3a2cd626d445b19312c9a92840093b5b64c8da97884c2d00b39162dd2048bb2",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "sun",
+    "tier": "medium",
+    "file": "public/assets/surfaces/sun-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 380948,
+    "sha256": "ef5ff035ff47565a3205c59fa721d778c860d78a24f07f6290964c18c39de72e",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003851/solarSphere304A.0200.jpg",
+    "source_sha256": "c3a2cd626d445b19312c9a92840093b5b64c8da97884c2d00b39162dd2048bb2",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "sun",
+    "tier": "high",
+    "file": "public/assets/surfaces/sun-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1041620,
+    "sha256": "0fc58b8fd4c72a4ef1973cb40a979d5cf7174c03a3ab08bbce26dfb451cd3ba7",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003851/solarSphere304A.0200.jpg",
+    "source_sha256": "c3a2cd626d445b19312c9a92840093b5b64c8da97884c2d00b39162dd2048bb2",
+    "source_size": [
+      4096,
+      2048
+    ]
   }
 ]

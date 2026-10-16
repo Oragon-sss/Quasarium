@@ -16,6 +16,15 @@ const opal = {
   licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
 };
 export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
+  sun: {
+    name: 'STEREO / SDO · УФ 304 Å',
+    source: 'https://svs.gsfc.nasa.gov/3851/',
+    credit: 'NASA/GSFC Scientific Visualization Studio · Tom Bridgman · STEREO / SDO',
+    license: 'NASA Media Guidelines',
+    licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
+    description:
+      'Историческая круговая мозаика 2011 года, 304 Å: хромосфера в крайнем ультрафиолете, условные цвета — не видимая фотосфера и не текущая активность. Полярные пробелы дополнены источником из предыдущего момента. Для визуализации, не измерений. Корона, протуберанцы и движение — учебная модель.',
+  },
   europa: {
     name: 'Voyager–Galileo · USGS 500 м',
     source: 'https://astrogeology.usgs.gov/search/map/europa_voyager_galileo_ssi_global_mosaic_500m',
@@ -56,7 +65,8 @@ export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
     credit: 'NASA Earth Observatory · Reto Stöckli',
     license: 'NASA Media Guidelines',
     licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
-    description: 'MODIS, январь 2004. Мозаика без облаков, океан с условной заливкой. Не текущая погода.',
+    description:
+      'MODIS, январь 2004. Мозаика без облаков, океан с условной заливкой. Не текущая погода. Очень тёмная синяя заливка океана осветлена при отображении; исходная карта не изменена. Это учебная цветокоррекция, не цвет воды для измерений.',
   },
   jupiter: {
     ...opal,
