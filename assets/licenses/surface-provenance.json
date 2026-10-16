@@ -367,5 +367,50 @@
       4096,
       2048
     ]
+  },
+  {
+    "body": "earth-clouds",
+    "tier": "low",
+    "file": "public/assets/surfaces/earth-clouds-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 183946,
+    "sha256": "b17ee8c298d70a60c83e35cec9e240f610770bc4bd3dd87d0b8c12ebb8873e94",
+    "source_url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg",
+    "source_sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793",
+    "source_size": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "body": "earth-clouds",
+    "tier": "medium",
+    "file": "public/assets/surfaces/earth-clouds-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 649108,
+    "sha256": "5e0187e67ecf5bd32f4cd3a593e7d67c4956d9259330f16c3751ea0e17a7efac",
+    "source_url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg",
+    "source_sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793",
+    "source_size": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "body": "earth-clouds",
+    "tier": "high",
+    "file": "public/assets/surfaces/earth-clouds-high.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 649108,
+    "sha256": "5e0187e67ecf5bd32f4cd3a593e7d67c4956d9259330f16c3751ea0e17a7efac",
+    "source_url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg",
+    "source_sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793",
+    "source_size": [
+      2048,
+      1024
+    ]
   }
 ]

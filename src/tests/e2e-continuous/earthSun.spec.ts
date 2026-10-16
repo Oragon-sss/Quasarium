@@ -8,10 +8,12 @@ async function surface(page: Page, id: string) {
   );
 }
 
-test('the Pacific remains blue with educational lighting and without the rejected style', async ({
-  page,
-}) => {
+test('ocean-only fallback remains blue with educational lighting, not a black disc', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
+  // Isolate the water material: a white cloud is not a failed blue ocean pixel.
+  await page.route('**/assets/surfaces/earth-clouds-*.webp', (route) =>
+    route.fulfill({ status: 404, body: 'missing cloud layer' }),
+  );
   await page.goto('/earth/detail');
   await expect.poll(async () => (await surface(page, 'earth'))?.mapped).toBe(true);
   await page.evaluate(() => window.__quasariumQA.engine.rotateCamera(2.4, 0));
@@ -37,13 +39,39 @@ test('the Pacific remains blue with educational lighting and without the rejecte
     context.drawImage(image, 0, 0);
     const { data } = context.getImageData(0, 0, canvas.width, canvas.height);
     let count = 0;
-    for (let i = 0; i < data.length; i += 4)
+    const mean = [0, 0, 0];
+    for (let i = 0; i < data.length; i += 4) {
+      for (let c = 0; c < 3; c++) mean[c]! += data[i + c]! / (data.length / 4);
       if (data[i + 2]! >= 40 && data[i + 2]! > data[i + 1]! * 1.3 && data[i + 1]! > data[i]! * 1.5) count++;
-    return count / (data.length / 4);
+    }
+    return { fraction: count / (data.length / 4), mean };
   }, pixels.toString('base64'));
-  expect(blue).toBeGreaterThan(0.5);
+  expect(blue.fraction, JSON.stringify(blue)).toBeGreaterThan(0.5);
   await expect(page.getByLabel('Учебный свет', { exact: true })).toBeChecked();
   await expect(page.getByLabel('Стиль поверхности', { exact: true })).toHaveCount(0);
+  expect((await surface(page, 'earth-clouds'))?.mapped).toBe(false);
+});
+
+test('clouds are a separate leased layer and educational light preserves the permanent Earth', async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/earth/detail');
+  await expect.poll(async () => (await surface(page, 'earth-clouds'))?.mapped).toBe(true);
+  const ground = (await surface(page, 'earth'))!,
+    clouds = (await surface(page, 'earth-clouds'))!;
+  const before = await page.locator('canvas').screenshot();
+  await page.getByLabel('Учебный свет', { exact: true }).uncheck();
+  await page.waitForTimeout(1100);
+  expect((await surface(page, 'earth'))?.materialUuid).toBe(ground.materialUuid);
+  expect((await surface(page, 'earth-clouds'))?.materialUuid).toBe(clouds.materialUuid);
+  expect(await page.locator('canvas').screenshot()).not.toEqual(before);
+  await page.getByLabel('Учебный свет', { exact: true }).check();
+  await page.waitForTimeout(1100);
+  await page.evaluate(() => window.__quasariumQA.engine.rotateCamera(0.6, 0));
+  await page.waitForTimeout(1100);
+  expect((await surface(page, 'earth-clouds'))?.materialUuid).toBe(clouds.materialUuid);
+  expect(clouds.width).toBeLessThanOrEqual(2048);
 });
 
 test('the Sun loads a sourced spherical texture and declares the UV wavelength', async ({ page }) => {

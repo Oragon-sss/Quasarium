@@ -1,12 +1,12 @@
 import { useLayoutEffect, useMemo } from 'react';
 import { Color, Vector2, type Vector3, type Texture } from 'three';
 import { ringModels, ringNormal, ringShadowGLSL } from './rings';
-import { noiseGLSL, sphereVertex } from '@visual/shaders/noise';
+import { noiseGLSL } from '@visual/shaders/noise';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
 import { useSurfaceTexture } from './useSurfaceTexture';
 import { surfaceMaps } from './surfaceMaps';
 import { illustratedGLSL, supportsIllustration } from './illustratedStyle';
-import { oceanReadabilityGLSL } from './oceanReadability';
+import { earthOpticsGLSL, earthVertex } from './earthOptics';
 
 const colors: Record<string, [string, string]> = {
   earth: ['#315c7c', '#a6b596'],
@@ -39,7 +39,7 @@ varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView;
 ${noiseGLSL}
 ${illustratedGLSL}
-${oceanReadabilityGLSL}
+${earthOpticsGLSL}
 ${ringShadowGLSL}
 void main(){
   float a=uRotation*6.28318530718;
@@ -51,7 +51,6 @@ void main(){
   // RepeatWrapping handles longitude; fract() would break implicit texture
   // derivatives at the antimeridian and select a blurred mip as a seam.
   if(uHasMap) color=texture2D(uMap,vec2(vUv.x+uRotation+uMapOffset,vUv.y)).rgb;
-  if(uEarth && uHasMap && !uIllustrated) color=readableOcean(color);
   float light=max(0.0,dot(vPosition,normalize(uSun)));
   if(uRingStyle>0.0) light*=ringTransmission(vPosition,normalize(uSun),uRingNormal,uRingBounds,uRingStyle);
   if(uIllustrated) {
@@ -59,10 +58,11 @@ void main(){
     float studio=max(0.0,dot(normalize(vNormal),normalize(vec3(-.6,.75,1.0))));
     float facing=max(0.0,dot(normalize(vNormal),normalize(vView)));
     color*=uInspectionLight ? (.42+.58*pow(max(light,studio*.85),.8))*(.68+.32*pow(facing,.65)) : .18+.82*pow(light,.68);
-  } else color*=uInspectionLight ? .55+.45*pow(light,.68) : .085+.915*pow(light,.68);
+  } else if(uEarth) color=earthSurface(color,vec2(vUv.x+uRotation+uMapOffset,vUv.y));
+  else color*=uInspectionLight ? .55+.45*pow(light,.68) : .085+.915*pow(light,.68);
   float rim=pow(1.0-max(0.0,dot(normalize(vNormal),normalize(vView))),4.0);
   vec3 rimColor=uHasMap && uMapMonochrome ? vec3(.65) : uColorA;
-  color+=uIllustrated ? (uEarth ? vec3(.025,.16,.40) : vec3(.12))*rim*.65 : rimColor*rim*light*.16;
+  color+=uIllustrated ? (uEarth ? vec3(.025,.16,.40) : vec3(.12))*rim*.65 : (uEarth ? vec3(0.) : rimColor*rim*light*.16);
   gl_FragColor=vec4(color,1.0);
   #include <tonemapping_fragment>
   #include <colorspace_fragment>
@@ -83,6 +83,7 @@ export function PlanetMaterial({
   illustrated?: boolean;
 }) {
   const texture = useSurfaceTexture(id, quality);
+  const clouds = useSurfaceTexture(id === 'earth' ? 'earth-clouds' : '', quality);
   const uniforms = useMemo(() => {
     const pair = colors[id] ?? ['#b1aca3', '#79736b'];
     const ring = id === 'saturn' || id === 'uranus' ? ringModels[id] : null;
@@ -93,6 +94,8 @@ export function PlanetMaterial({
       uGas: { value: ['jupiter', 'saturn', 'uranus', 'neptune', 'venus', 'titan'].includes(id) ? 1 : 0 },
       uMap: { value: null as Texture | null },
       uHasMap: { value: false },
+      uCloudMap: { value: null as Texture | null },
+      uHasClouds: { value: false },
       uMapMonochrome: { value: surfaceMaps[id]?.monochrome ?? false },
       uRotation: { value: 0 },
       uMapOffset: { value: surfaceMaps[id]?.uvOffset ?? 0 },
@@ -109,9 +112,12 @@ export function PlanetMaterial({
     // stable and change values, otherwise an async map is never uploaded.
     uniforms.uMap.value = texture;
     uniforms.uHasMap.value = texture !== null;
+    uniforms.uCloudMap.value = clouds;
+    uniforms.uHasClouds.value = clouds !== null;
     uniforms.uRotation.value = rotation / 360;
     uniforms.uInspectionLight.value = inspectionLight;
     uniforms.uIllustrated.value = illustrated && supportsIllustration(id);
-  }, [texture, uniforms, rotation, inspectionLight, illustrated, id]);
-  return <shaderMaterial vertexShader={sphereVertex} fragmentShader={fragment} uniforms={uniforms} />;
+  }, [texture, clouds, uniforms, rotation, inspectionLight, illustrated, id]);
+  // The common fragment declares world varyings even for non-Earth branches.
+  return <shaderMaterial vertexShader={earthVertex} fragmentShader={fragment} uniforms={uniforms} />;
 }

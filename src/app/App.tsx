@@ -541,6 +541,13 @@ function BodyCard({ id }: { id: string }) {
             {map.name}
           </a>
           <p>{map.description}</p>
+          {id === 'earth' && (
+            <p>
+              <a href={surfaceMaps['earth-clouds']!.source} target="_blank" rel="noreferrer">
+                Источник облаков · NASA Blue Marble 2002
+              </a>
+            </p>
+          )}
           <p>
             {map.credit} ·{' '}
             <a href={map.licenseUrl} target="_blank" rel="noreferrer">

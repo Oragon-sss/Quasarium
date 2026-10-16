@@ -6,6 +6,7 @@ import { PlanetRings } from '@visual/bodies/PlanetRings';
 import { Sun } from '@visual/sun/Sun';
 import { PlanetMaterial } from '@visual/bodies/PlanetMaterial';
 import { IllustratedAtmosphere } from '@visual/bodies/IllustratedAtmosphere';
+import { EarthLayers } from '@visual/bodies/EarthLayers';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper, PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
@@ -320,6 +321,16 @@ function BodyMarker({
       )}
       {continuous && body.id === 'earth' && surfaceStyle === 'illustrated' && (
         <IllustratedAtmosphere radius={sceneRadius} active />
+      )}
+      {body.id === 'earth' && (
+        <EarthLayers
+          radius={sceneRadius}
+          quality={quality}
+          sunDirection={sunDirection}
+          inspectionLight={inspectionLight}
+          rotation={surfaceRotation}
+          visible={surfaceStyle !== 'illustrated'}
+        />
       )}
       {(body.id === 'saturn' || body.id === 'uranus') && (
         <PlanetRings

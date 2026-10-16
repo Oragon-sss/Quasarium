@@ -1,23 +1,34 @@
 import { describe, expect, it } from 'vitest';
-import { readableOcean, OCEAN_FLOOR } from '@visual/bodies/oceanReadability';
+import { waterFresnel, WATER_F0, earthOpticsGLSL } from '@visual/bodies/earthOptics';
 import { prominencePoints } from '@visual/sun/SolarActivity';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 describe('ocean readability and sourced solar rendering', () => {
-  it('lifts the near-black blue fill before lighting, not neutral black or green land', () => {
-    expect(readableOcean([0.0009, 0.0015, 0.006])).toEqual([...OCEAN_FLOOR]);
-    for (const color of [
-      [0, 0, 0],
-      [0.004, 0.012, 0.003],
-      [0.2, 0.3, 0.4],
-      [0.9, 0.9, 0.9],
-    ])
-      expect(readableOcean(color)).toEqual(color);
-    const lit = readableOcean([0.0009, 0.0015, 0.006]).map((v) => v * 0.55);
-    expect(lit[2]).toBeGreaterThan(0.08);
-    expect(lit[2]).toBeGreaterThan(lit[1]!);
+  it('replaces the rejected RGB floor with bounded view-dependent water reflection', () => {
+    expect(waterFresnel(1)).toBe(WATER_F0);
+    expect(waterFresnel(0)).toBe(1);
+    expect(waterFresnel(0.1)).toBeGreaterThan(waterFresnel(0.8));
+    expect(waterFresnel(-1)).toBe(1);
+    expect(waterFresnel(2)).toBe(WATER_F0);
+    expect(earthOpticsGLSL).not.toContain('max(color,vec3');
+    expect(earthOpticsGLSL).toContain('normalize(vWorldView)');
+    expect(earthOpticsGLSL).toContain('vec3 H=normalize(L+V)');
+  });
+  it('pins historical cloud tiers without invented higher resolution', () => {
+    const maps = JSON.parse(readFileSync('assets/licenses/surface-provenance.json', 'utf8')) as Array<{
+      body: string;
+      width: number;
+      file: string;
+      sha256: string;
+    }>;
+    const clouds = maps.filter((m) => m.body === 'earth-clouds');
+    expect(clouds.map((m) => m.width)).toEqual([1024, 2048, 2048]);
+    for (const m of clouds)
+      expect(createHash('sha256').update(readFileSync(m.file)).digest('hex')).toBe(m.sha256);
+    expect(surfaceMaps.earth!.description).toContain('приближённая визуальная модель');
+    expect(surfaceMaps['earth-clouds']!.description).toContain('не текущая погода');
   });
   it('declares the solar wavelength, historical date, source fill and model effects', () => {
     const map = surfaceMaps.sun!;

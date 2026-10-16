@@ -66,7 +66,17 @@ export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
     license: 'NASA Media Guidelines',
     licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
     description:
-      'MODIS, январь 2004. Мозаика без облаков, океан с условной заливкой. Не текущая погода. Очень тёмная синяя заливка океана осветлена при отображении; исходная карта не изменена. Это учебная цветокоррекция, не цвет воды для измерений.',
+      'MODIS, январь 2004. Мозаика без облаков, океан с условной заливкой. Исходная карта не изменена. Блик воды, дымка, освещение и тени облаков — приближённая визуальная модель, не измерения. Отдельные облака NASA Blue Marble 2002 (Reto Stöckli / Robert Simmon): историческая мозаика, не текущая погода; высота слоёв визуально увеличена.',
+  },
+  'earth-clouds': {
+    name: 'Blue Marble 2002 · облака',
+    source:
+      'https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/',
+    credit: 'NASA/GSFC · Reto Stöckli · Robert Simmon · MODIS teams',
+    license: 'NASA Media Guidelines',
+    licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
+    description:
+      'Историческая мозаика облаков: два дня видимых наблюдений и ИК-заполнение полюсов. Яркость используется как условная прозрачность, не измеренная высота; не текущая погода.',
   },
   jupiter: {
     ...opal,
