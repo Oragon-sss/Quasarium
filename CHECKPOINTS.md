@@ -585,3 +585,17 @@ SHA-256 повторно проверен: `10B57D100C32B19EEE328B7590937507FDD7
 Ocean display correction and NASA STEREO/SDO 304A solar map with 3D corona/prominence effects; private Sites 19; 228 app + 2 diagnostic, 34 e2e, 20 stable GPU cycles; memory acceptance remains open.
 
 SHA-256 повторно проверен: `2BCD252706A01B6434A51E2D090535198683A71C9516B65E8276C0DE8207FC42`. 753 файла / 255,93 MB; Git HEAD, новый отчёт и все семь научных/наблюдательных оригиналов (включая NASA Sun) присутствуют. Runtime/raw heaps исключены, полный restore/rebuild и независимый носитель не заявляются. Sites 19 source `901d5ad1c44fcabbc152d19784fdcd866ec57a77`; после упаковки приложение не менялось. Карточка явно различает УФ-мозаику и учебные эффекты, память/physical mobile/визуальная приёмка остаются открыты.
+
+## cp/20261016-1745-visual-03-earth-depth
+
+| | |
+|---|---|
+| Date | 2026-10-16 17:45 |
+| Branch | main |
+| Commit | 0155021 |
+| Committed now | yes |
+| Archive | quasarium_full_20261016-174522_visual-03-earth-depth.zip |
+
+Earth-first water reflection, separate NASA clouds and light-aware atmosphere; private Sites 20; 229 app + 2 diagnostic, 36 e2e passed, 20 stable GPU cycles; visual acceptance remains open.
+
+SHA-256 повторно проверен: `607B71020276F72E529A8A032D0FD8C730D520ED10CC9D96DBB6D3F380E66725`. 841 файл / 269,56 MB. Git HEAD, актуальный отчёт и все восемь наблюдательных/научных оригиналов (включая новые облака) присутствуют; runtime/raw heaps исключены. Полный restore/rebuild и независимый носитель не заявляются. Sites 20 source `700be896d053c8627d540bfed74fae78a0b42857`, native succeeded; владелец один, внешних посетителей 0. После упаковки приложения менялись только отчёты/журнал. Визуальная приёмка Земли, отдельная переделка Солнца, общая память и физический телефон остаются открыты.
