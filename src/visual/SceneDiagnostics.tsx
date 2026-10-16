@@ -41,6 +41,9 @@ export function SceneDiagnostics() {
       rotation: number;
       mapOffset: number;
       inspectionLight: boolean;
+      illustrated: boolean;
+      materialUuid: string;
+      textureUuid: string;
     }> = [];
     const rings: Array<{ body: string; style: number; inspectionLight: boolean; sun: number[] }> = [];
     const bodies: Array<{
@@ -69,12 +72,14 @@ export function SceneDiagnostics() {
       }
       const mesh = object as unknown as {
         material?: {
+          uuid?: string;
           uniforms?: {
             uHasMap?: { value: boolean };
             uRotation?: { value: number };
             uMapOffset?: { value: number };
             uInspectionLight?: { value: boolean };
-            uMap?: { value: { image?: { width?: number } } | null };
+            uIllustrated?: { value: boolean };
+            uMap?: { value: { uuid?: string; image?: { width?: number } } | null };
           };
         };
       };
@@ -106,6 +111,9 @@ export function SceneDiagnostics() {
           rotation: uniforms.uRotation?.value ?? 0,
           mapOffset: uniforms.uMapOffset?.value ?? 0,
           inspectionLight: uniforms.uInspectionLight?.value ?? false,
+          illustrated: uniforms.uIllustrated?.value ?? false,
+          materialUuid: mesh.material?.uuid ?? '',
+          textureUuid: uniforms.uMap?.value?.uuid ?? '',
         });
     });
     gl.domElement.dataset.surfaces = JSON.stringify(surfaces);

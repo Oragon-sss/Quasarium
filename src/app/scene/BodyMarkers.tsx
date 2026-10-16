@@ -5,6 +5,7 @@ import { SphereGeometry, Vector3, type Group, type Mesh } from 'three';
 import { PlanetRings } from '@visual/bodies/PlanetRings';
 import { Sun } from '@visual/sun/Sun';
 import { PlanetMaterial } from '@visual/bodies/PlanetMaterial';
+import { IllustratedAtmosphere } from '@visual/bodies/IllustratedAtmosphere';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper, PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
@@ -187,6 +188,7 @@ function BodyMarker({
   continuous,
 }: BodyMarkerProps) {
   const groupRef = useRef<Group | null>(null);
+  const surfaceStyle = useEngineStore((s) => s.surfaceStyle);
   const hitRef = useRef<Mesh>(null);
   const surfaceRef = useRef<Mesh>(null);
   const { body, sceneRadius } = marker;
@@ -312,8 +314,12 @@ function BodyMarker({
             quality={quality}
             rotation={surfaceRotation}
             inspectionLight={inspectionLight}
+            illustrated={continuous && surfaceStyle === 'illustrated'}
           />
         </mesh>
+      )}
+      {continuous && body.id === 'earth' && (
+        <IllustratedAtmosphere radius={sceneRadius} active={surfaceStyle === 'illustrated'} />
       )}
       {(body.id === 'saturn' || body.id === 'uranus') && (
         <PlanetRings

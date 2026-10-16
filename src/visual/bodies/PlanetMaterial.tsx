@@ -5,6 +5,7 @@ import { noiseGLSL, sphereVertex } from '@visual/shaders/noise';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
 import { useSurfaceTexture } from './useSurfaceTexture';
 import { surfaceMaps } from './surfaceMaps';
+import { illustratedGLSL, supportsIllustration } from './illustratedStyle';
 
 const colors: Record<string, [string, string]> = {
   earth: ['#315c7c', '#a6b596'],
@@ -29,12 +30,14 @@ uniform sampler2D uMap;
 uniform bool uHasMap;
 uniform bool uMapMonochrome;
 uniform bool uInspectionLight;
+uniform bool uIllustrated, uEarth;
 uniform vec3 uRingNormal;
 uniform vec2 uRingBounds;
 uniform float uRingStyle;
 varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView;
 ${noiseGLSL}
+${illustratedGLSL}
 ${ringShadowGLSL}
 void main(){
   float a=uRotation*6.28318530718;
@@ -48,10 +51,15 @@ void main(){
   if(uHasMap) color=texture2D(uMap,vec2(vUv.x+uRotation+uMapOffset,vUv.y)).rgb;
   float light=max(0.0,dot(vPosition,normalize(uSun)));
   if(uRingStyle>0.0) light*=ringTransmission(vPosition,normalize(uSun),uRingNormal,uRingBounds,uRingStyle);
-  color*=uInspectionLight ? .55+.45*pow(light,.68) : .085+.915*pow(light,.68);
+  if(uIllustrated) {
+    color=illustratedSurface(color,p);
+    float studio=max(0.0,dot(normalize(vNormal),normalize(vec3(-.6,.75,1.0))));
+    float facing=max(0.0,dot(normalize(vNormal),normalize(vView)));
+    color*=uInspectionLight ? (.42+.58*pow(max(light,studio*.85),.8))*(.68+.32*pow(facing,.65)) : .18+.82*pow(light,.68);
+  } else color*=uInspectionLight ? .55+.45*pow(light,.68) : .085+.915*pow(light,.68);
   float rim=pow(1.0-max(0.0,dot(normalize(vNormal),normalize(vView))),4.0);
   vec3 rimColor=uHasMap && uMapMonochrome ? vec3(.65) : uColorA;
-  color+=rimColor*rim*light*.16;
+  color+=uIllustrated ? (uEarth ? vec3(.025,.16,.40) : vec3(.12))*rim*.65 : rimColor*rim*light*.16;
   gl_FragColor=vec4(color,1.0);
   #include <tonemapping_fragment>
   #include <colorspace_fragment>
@@ -62,12 +70,14 @@ export function PlanetMaterial({
   quality,
   rotation,
   inspectionLight,
+  illustrated = false,
 }: {
   id: string;
   sunDirection: Vector3;
   quality: SurfaceQuality;
   rotation: number;
   inspectionLight: boolean;
+  illustrated?: boolean;
 }) {
   const texture = useSurfaceTexture(id, quality);
   const uniforms = useMemo(() => {
@@ -84,6 +94,8 @@ export function PlanetMaterial({
       uRotation: { value: 0 },
       uMapOffset: { value: surfaceMaps[id]?.uvOffset ?? 0 },
       uInspectionLight: { value: false },
+      uIllustrated: { value: false },
+      uEarth: { value: id === 'earth' },
       uRingNormal: { value: ringNormal },
       uRingBounds: { value: new Vector2(ring?.inner ?? 0, ring?.outer ?? 0) },
       uRingStyle: { value: ring?.style ?? 0 },
@@ -96,6 +108,7 @@ export function PlanetMaterial({
     uniforms.uHasMap.value = texture !== null;
     uniforms.uRotation.value = rotation / 360;
     uniforms.uInspectionLight.value = inspectionLight;
-  }, [texture, uniforms, rotation, inspectionLight]);
+    uniforms.uIllustrated.value = illustrated && supportsIllustration(id);
+  }, [texture, uniforms, rotation, inspectionLight, illustrated, id]);
   return <shaderMaterial vertexShader={sphereVertex} fragmentShader={fragment} uniforms={uniforms} />;
 }

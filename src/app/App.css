@@ -16,6 +16,37 @@
 .app-map-light input {
   accent-color: var(--accent-primary);
 }
+.app-surface-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-2);
+}
+.app-style-select {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  background: var(--panel-bg-strong);
+  border-radius: var(--radius-pill);
+  padding-inline: var(--space-2);
+}
+.app-style-select select {
+  color: var(--text-primary);
+  background: var(--panel-bg-strong);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-pill);
+  min-height: 32px;
+  padding: 4px 8px;
+}
+.app-style-note {
+  display: block;
+}
+.app-art-disclosure {
+  border-left: 2px solid var(--solar-gold);
+  padding-left: var(--space-3);
+}
 
 .app-mobile-controls,
 .mobile-panel-close {

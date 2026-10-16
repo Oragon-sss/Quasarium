@@ -56,6 +56,8 @@ interface EngineStore {
   viewportReady: boolean;
   autoFrame: boolean;
   paused: boolean;
+  surfaceStyle: 'map' | 'illustrated';
+  setSurfaceStyle(style: 'map' | 'illustrated'): void;
   setContinuousPrototype(enabled: boolean): void;
   setPaused(paused: boolean): void;
   scale: ScaleState;
@@ -210,10 +212,17 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
   viewportReady: false,
   autoFrame: true,
   paused: false,
+  surfaceStyle: 'map',
+  setSurfaceStyle(surfaceStyle) {
+    if (surfaceStyle !== 'map' && surfaceStyle !== 'illustrated')
+      throw new RangeError('Unknown surface style');
+    set({ surfaceStyle });
+  },
   setContinuousPrototype(continuous) {
     const s = get();
     set({
       continuous,
+      surfaceStyle: continuous ? 'illustrated' : 'map',
       viewportReady: false,
       autoFrame: true,
       scale: INITIAL_SCALE_STATE,

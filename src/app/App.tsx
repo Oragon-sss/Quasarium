@@ -12,6 +12,7 @@ import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper, isPrototypeBody, PROTOTYPE_DISCLOSURE } from '@core/scale/CoordinateMapper';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
+import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
 import './App.css';
 
 /**
@@ -30,6 +31,7 @@ export function App() {
   const continuous = useEngineStore((s) => s.continuous);
   const autoFrame = useEngineStore((s) => s.autoFrame);
   const paused = useEngineStore((s) => s.paused);
+  const surfaceStyle = useEngineStore((s) => s.surfaceStyle);
   const path = useEngineStore((state) => state.scale.path);
   const focusedId = useEngineStore((state) => state.focusedId);
   const hoveredId = useEngineStore((state) => state.hoveredId);
@@ -368,17 +370,34 @@ export function App() {
 
           <div className="app-scene-footer" ref={footerRef}>
             {level === 'BODY_DETAIL' && (
-              <label
-                className="app-map-light"
-                title="Подсветка ночной стороны для изучения карты — не физическое освещение"
-              >
-                <input
-                  type="checkbox"
-                  checked={inspectionLight}
-                  onChange={(event) => setInspectionLight(event.target.checked)}
-                />{' '}
-                Учебный свет
-              </label>
+              <div className="app-surface-toolbar">
+                <label
+                  className="app-map-light"
+                  title="Подсветка ночной стороны для изучения карты — не физическое освещение"
+                >
+                  <input
+                    type="checkbox"
+                    checked={inspectionLight}
+                    onChange={(event) => setInspectionLight(event.target.checked)}
+                  />{' '}
+                  Учебный свет
+                </label>
+                {continuous && supportsIllustration(focusedId ?? '') && (
+                  <label className="app-style-select">
+                    Вид
+                    <select
+                      aria-label="Стиль поверхности"
+                      value={surfaceStyle}
+                      onChange={(e) =>
+                        useEngineStore.getState().setSurfaceStyle(e.target.value as 'map' | 'illustrated')
+                      }
+                    >
+                      <option value="illustrated">Иллюстрация</option>
+                      <option value="map">Исходная карта</option>
+                    </select>
+                  </label>
+                )}
+              </div>
             )}
             {continuous && (focusedId === 'earth' || focusedId === 'moon') && level !== 'PLANET_SYSTEM' && (
               <div className="app-scene-controls">
@@ -452,6 +471,11 @@ export function App() {
             {(continuous || distortion.isDistorted) && (
               <p className="app-scene-honesty">
                 {continuous ? PROTOTYPE_DISCLOSURE : distortion.description}
+                {continuous && (
+                  <span className="app-style-note">
+                    Вид Земли и Луны: {surfaceStyle === 'illustrated' ? 'иллюстрация' : 'исходная карта'}.
+                  </span>
+                )}
               </p>
             )}
           </div>
@@ -495,6 +519,8 @@ const LEVEL_LABELS: Record<string, string> = {
  * gap in the data shows up as a missing row, not as an invented number.
  */
 function BodyCard({ id }: { id: string }) {
+  const surfaceStyle = useEngineStore((s) => s.surfaceStyle);
+  const continuous = useEngineStore((s) => s.continuous);
   const body = objectRegistry.require(id).body;
   const map = surfaceMaps[id];
 
@@ -520,6 +546,9 @@ function BodyCard({ id }: { id: string }) {
       <h2 className="app-card-title">{body.names.ru}</h2>
       <p className="app-card-subtitle">{body.names.en}</p>
       <h3 className="app-card-section">Визуальные материалы</h3>
+      {continuous && surfaceStyle === 'illustrated' && supportsIllustration(id) && (
+        <p className="app-card-note app-art-disclosure">{ILLUSTRATED_DISCLOSURE}</p>
+      )}
       {(id === 'saturn' || id === 'uranus') && (
         <p className="app-card-note">
           Кольца: художественный профиль, не измеренная карта. Полосы, прозрачность и наклон условные.
