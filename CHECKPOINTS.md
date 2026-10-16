@@ -571,3 +571,17 @@ Reversible illustrated Earth Moon pilot from owner references; privately publish
 Realistic sourced Earth/Moon restored; Sites 18; 224 app + 2 diagnostic and 28 e2e passed; production GPU baseline and 300 native CDP cycles, memory gate remains open.
 
 SHA-256 повторно проверен: `10B57D100C32B19EEE328B7590937507FDD7AA15A797F76DAB8C1C22C64D15BB`. 661 файл, 242,35 MB. Проверены Git HEAD, актуальный отчёт, все шесть научных оригиналов и перенесённая техническая история Obsidian; raw heaps/runtime отсутствуют. Полный restore/rebuild и независимый носитель не заявлены. Sites 18 source `b70fdc781424e37494150e9a8774d0a44afd0757`; приложение после упаковки не менялось. Подробные ограничения памяти — в отчёте continuous-04, не закрыты автоматически.
+
+## cp/20261016-1706-visual-02-earth-sun
+
+| | |
+|---|---|
+| Date | 2026-10-16 17:06 |
+| Branch | main |
+| Commit | 69d3ab0 |
+| Committed now | yes |
+| Archive | quasarium_full_20261016-170617_visual-02-earth-sun.zip |
+
+Ocean display correction and NASA STEREO/SDO 304A solar map with 3D corona/prominence effects; private Sites 19; 228 app + 2 diagnostic, 34 e2e, 20 stable GPU cycles; memory acceptance remains open.
+
+SHA-256 повторно проверен: `2BCD252706A01B6434A51E2D090535198683A71C9516B65E8276C0DE8207FC42`. 753 файла / 255,93 MB; Git HEAD, новый отчёт и все семь научных/наблюдательных оригиналов (включая NASA Sun) присутствуют. Runtime/raw heaps исключены, полный restore/rebuild и независимый носитель не заявляются. Sites 19 source `901d5ad1c44fcabbc152d19784fdcd866ec57a77`; после упаковки приложение не менялось. Карточка явно различает УФ-мозаику и учебные эффекты, память/physical mobile/визуальная приёмка остаются открыты.
