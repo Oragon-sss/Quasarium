@@ -557,3 +557,17 @@ One-shot measured framing prevents mobile hover wheel jump; Sites 16 verified lo
 | Archive | quasarium_full_20261016-082217_style-01-illustrated.zip |
 
 Reversible illustrated Earth Moon pilot from owner references; privately published as Sites 17
+
+## cp/20261016-1634-continuous-04-realistic-memory
+
+| | |
+|---|---|
+| Date | 2026-10-16 16:34 |
+| Branch | main |
+| Commit | e429d61 |
+| Committed now | yes |
+| Archive | quasarium_full_20261016-163408_continuous-04-realistic-memory.zip |
+
+Realistic sourced Earth/Moon restored; Sites 18; 224 app + 2 diagnostic and 28 e2e passed; production GPU baseline and 300 native CDP cycles, memory gate remains open.
+
+SHA-256 повторно проверен: `10B57D100C32B19EEE328B7590937507FDD7AA15A797F76DAB8C1C22C64D15BB`. 661 файл, 242,35 MB. Проверены Git HEAD, актуальный отчёт, все шесть научных оригиналов и перенесённая техническая история Obsidian; raw heaps/runtime отсутствуют. Полный restore/rebuild и независимый носитель не заявлены. Sites 18 source `b70fdc781424e37494150e9a8774d0a44afd0757`; приложение после упаковки не менялось. Подробные ограничения памяти — в отчёте continuous-04, не закрыты автоматически.
