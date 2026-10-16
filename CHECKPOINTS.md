@@ -545,3 +545,15 @@ Unified body selection and nested Moon navigation verified; privately published 
 | Archive | quasarium_full_20261015-161931_continuous-03-layout-stable.zip |
 
 One-shot measured framing prevents mobile hover wheel jump; Sites 16 verified locally
+
+## cp/20261016-0822-style-01-illustrated
+
+| | |
+|---|---|
+| Date | 2026-10-16 08:22 |
+| Branch | main |
+| Commit | 21c85e5 |
+| Committed now | yes |
+| Archive | quasarium_full_20261016-082217_style-01-illustrated.zip |
+
+Reversible illustrated Earth Moon pilot from owner references; privately published as Sites 17
