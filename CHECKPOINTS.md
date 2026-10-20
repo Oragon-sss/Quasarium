@@ -599,3 +599,17 @@ SHA-256 повторно проверен: `2BCD252706A01B6434A51E2D090535198683
 Earth-first water reflection, separate NASA clouds and light-aware atmosphere; private Sites 20; 229 app + 2 diagnostic, 36 e2e passed, 20 stable GPU cycles; visual acceptance remains open.
 
 SHA-256 повторно проверен: `607B71020276F72E529A8A032D0FD8C730D520ED10CC9D96DBB6D3F380E66725`. 841 файл / 269,56 MB. Git HEAD, актуальный отчёт и все восемь наблюдательных/научных оригиналов (включая новые облака) присутствуют; runtime/raw heaps исключены. Полный restore/rebuild и независимый носитель не заявляются. Sites 20 source `700be896d053c8627d540bfed74fae78a0b42857`, native succeeded; владелец один, внешних посетителей 0. После упаковки приложения менялись только отчёты/журнал. Визуальная приёмка Земли, отдельная переделка Солнца, общая память и физический телефон остаются открыты.
+
+## cp/20261020-0946-visual-04-water-poles
+
+| | |
+|---|---|
+| Date | 2026-10-20 09:46 |
+| Branch | main |
+| Commit | bb678b2 |
+| Committed now | yes |
+| Archive | quasarium_full_20261020-094605_visual-04-water-poles.zip |
+
+Geographic water mask and disclosed polar cloud reconstruction; private Sites 21; 232 app + 2 diagnostic, 36 clean local e2e, stable 20 GPU cycles; owner repeat acceptance remains open.
+
+SHA-256 повторно проверен: `81AA4B51CCF30C95CA94EF6CD4EA07E78986ED48ECEC92BA985D878C1AFCC07B`. 953 файла / 293,95 MB. Архив содержит Git HEAD/main, текущий отчёт, восемь оригиналов поверхностей/облаков и два ZIP Natural Earth land/lakes; runtime/raw heaps исключены. Полный restore/rebuild и независимый носитель не заявлены. Sites21 source `5dbc1f667931cde604dfd7c40511c5b771237e92`, private deployment succeeded; один владелец, 0 внешних посетителей. После упаковки приложения менялись только отчёт и журнал. Отзыв о новых исправлениях, длительная память и физический телефон остаются открыты; Солнце и движение облаков в этот блок не включались.
