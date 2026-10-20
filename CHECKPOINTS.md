@@ -627,3 +627,17 @@ SHA-256 повторно проверен: `81AA4B51CCF30C95CA94EF6CD4EA07E78986
 Sites22: disclosed sharp procedural photosphere, feathered corona, off-limb continuous prominence strands; 233 app + 2 diagnostic, 38 e2e passed. Production QA and warm GPU resources checked; manual/phone/long-memory gates remain open.
 
 SHA-256 независимо повторно проверен: `194012474AB3A33895F0454155A3FAFA47B1AF78074705D06BA64156A5EFF6AE`. 1036 файлов / 307,06 MB; архив содержит main `07e78c03ecf627033c5d3e903ce25d214a176506`, новый shader/отчёт, восемь оригиналов поверхностей/облаков и два ZIP Natural Earth, без .sites-runtime. Полный restore/rebuild и независимый носитель не заявлены. Sites22 source `e3ce30e8d990dc77d0c09508db5cea973a282d97`, native private succeeded; один владелец / 0 внешних посетителей. После упаковки приложение не менялось, только отчёт и журнал. Визуальная приёмка Земли/Солнца, физический телефон и длительная память открыты.
+
+## cp/20261020-1218-continuous-05-placeholders
+
+| | |
+|---|---|
+| Date | 2026-10-20 12:19 |
+| Branch | main |
+| Commit | 07faea2 |
+| Committed now | yes |
+| Archive | quasarium_full_20261020-121845_continuous-05-placeholders.zip |
+
+Sites23: persistent catalogue of Sun, eight planets and seventeen featured moons; new bodies are disclosed lightweight placeholders. 235 app + 2 diagnostic, 40 e2e passed, 30 production PNG, stable warmed GPU resources. Manual/phone/long-memory gates remain open.
+
+SHA-256 независимо перепроверен: `03C2EE078910A0DC7E6FAE57C8675060127DF93676FC1FC4385CDE6325B19ACC`. 1159 файлов / 324,02 MB. Архив содержит main `07faea2c0e151840a4dbee84f90ab30d4cbdabc7`, новый placeholder shader, отчёт и актуальный план. Все 10 тяжёлых оригиналов поверхностей/облаков/Natural Earth совпали побайтно с диском; runtime/raw heaps исключены. Полный restore/rebuild и независимый носитель не заявлены. Sites23 source `2acf269005bc93fcd7260c74a1b3d1727a1d5de9`, native private succeeded, owner/1 account/0 external viewers. После упаковки приложение не менялось, только документация/журнал. Набор спутников неполный; болванки не закрывают UX материалов, физический телефон, длительную память и ручную приёмку.
