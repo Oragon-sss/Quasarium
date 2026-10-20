@@ -641,3 +641,17 @@ SHA-256 независимо повторно проверен: `194012474AB3A33
 Sites23: persistent catalogue of Sun, eight planets and seventeen featured moons; new bodies are disclosed lightweight placeholders. 235 app + 2 diagnostic, 40 e2e passed, 30 production PNG, stable warmed GPU resources. Manual/phone/long-memory gates remain open.
 
 SHA-256 независимо перепроверен: `03C2EE078910A0DC7E6FAE57C8675060127DF93676FC1FC4385CDE6325B19ACC`. 1159 файлов / 324,02 MB. Архив содержит main `07faea2c0e151840a4dbee84f90ab30d4cbdabc7`, новый placeholder shader, отчёт и актуальный план. Все 10 тяжёлых оригиналов поверхностей/облаков/Natural Earth совпали побайтно с диском; runtime/raw heaps исключены. Полный restore/rebuild и независимый носитель не заявлены. Sites23 source `2acf269005bc93fcd7260c74a1b3d1727a1d5de9`, native private succeeded, owner/1 account/0 external viewers. После упаковки приложение не менялось, только документация/журнал. Набор спутников неполный; болванки не закрывают UX материалов, физический телефон, длительную память и ручную приёмку.
+
+## cp/20261020-1241-roadmap-01-full-system
+
+| | |
+|---|---|
+| Date | 2026-10-20 12:41 |
+| Branch | main |
+| Commit | 7a6b4f5 |
+| Committed now | yes |
+| Archive | quasarium_full_20261020-124116_roadmap-01-full-system.zip |
+
+Replan the complete agreed planetary atlas through materials, effects, device qualification, owner acceptance and RC; runtime unchanged.
+
+SHA-256 независимо перепроверен: `98F294E0099CC0F471EF3CDF72B73677B99283CB890394FC485190BB2568F9E4`. ZIP: 677 файлов / 322,70 MB; присутствуют новый план, отчёт и `.git/HEAD` → main `7a6b4f50447c45dba7227b6334d77fc1d8d39104`. Runtime/node_modules/raw heap snapshots не включены; исторический JSON `minimal-300-no-snapshots.json` — обычный отчёт и сохранён. Полный restore/rebuild не выполнялся. Изменены только документы; Sites23 и его аудитория прежние. Для исходного runtime main `a76a450` Actions 39400014122 success, 40 e2e passed / 13,4 min; новый итоговый SHA документации требует отдельного CI, не приписывается прежнему run. Материалы всех тел, дополнительные спутники/малые тела, физический телефон и приёмка владельца остаются открытыми.
