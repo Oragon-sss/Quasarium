@@ -24,6 +24,8 @@ Production QA: 16 снимков desktop/narrow, включая оба свет�
 
 ## Продолжение 2026-10-20
 
+Завершение сохранения проверено: final main `02e55fe6c775ce264e67b5c6693b88c4be155ae0`, checkpoint `cp/20261020-0946-visual-04-water-poles`, ZIP SHA-256 `81AA4B51CCF30C95CA94EF6CD4EA07E78986ED48ECEC92BA985D878C1AFCC07B`. [GitHub Actions 39382453463](https://github.com/Oragon-sss/Quasarium/actions/runs/39382453463) **completed/success для этого SHA**, 36 e2e passed / 11,4 min без retries. Владелец сейчас не за компьютером; визуальная приёмка остаётся открытой, продолжение работы разрешено.
+
 После паузы все локальные изменения обнаружены и сохранены, приложение не переписывалось. Повторный verify: 232 app + 2 diagnostic, все проверки успешны. SHA-256 всех четырёх текущих JS/CSS production-файлов совпал с buildFiles в измерениях 2026-10-16: сохранённые production QA/измерения относятся именно к этой сборке, а не другой версии. Повторный полный e2e: **36 passed / 2,9 min без skips/retries**, Edge155.0.4283.62/CDP workers=1. Исходные заметки владельца и научные карты не изменены.
 
 Все 20 итоговых production PNG (16 UI + 4 performance) просмотрены, пользовательские оригиналы отдельно. Измерения 2026-10-16: 6 окон ≈59,95 FPS, p95 ≤16,9 ms на desktop GPU. Земля: логическая RGBA8+mip оценка 96 MiB desktop / 32 MiB narrow — **не фактическая driver VRAM**. После прогрева 20 циклов сохраняются 58 buffers / 9 textures / 8 programs, 915628 buffer bytes и 22369632 texture-estimate bytes. Ошибок нет; heap 21194196 → 21768240 bytes (+0,55 MiB). Рост heap/память в целом не объявляются закрытыми, телефон не проверен. Измерения не выдаются за повторно выполненные 2026-10-20.

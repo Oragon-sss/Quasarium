@@ -1,7 +1,15 @@
 import { test, expect } from '../e2e/fixtures';
 import type { Page } from '@playwright/test';
 
-type Surface = { id: string; mapped: boolean; waterMapped: boolean; width: number; materialUuid: string };
+type Surface = {
+  id: string;
+  mapped: boolean;
+  waterMapped: boolean;
+  width: number;
+  materialUuid: string;
+  model: string;
+  modelTime: number;
+};
 async function surface(page: Page, id: string) {
   return (JSON.parse((await page.locator('canvas').getAttribute('data-surfaces')) ?? '[]') as Surface[]).find(
     (s) => s.id === id,
@@ -142,29 +150,41 @@ test('clouds are a separate leased layer and educational light preserves the per
   expect(coverage).toEqual([true, true, true, true, false, false]);
 });
 
-test('the Sun loads a sourced spherical texture and declares the UV wavelength', async ({ page }) => {
+test('the Sun renders the disclosed photosphere and retains the historical UV source', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/sun');
-  await expect.poll(async () => (await surface(page, 'sun'))?.mapped).toBe(true);
+  await expect.poll(async () => (await surface(page, 'sun'))?.model).toBe('photosphere-v1');
   const before = (await surface(page, 'sun'))!;
-  expect(before.width).toBeGreaterThanOrEqual(1024);
+  expect(before.mapped).toBe(false);
+  expect(before.width).toBe(0);
   await page.getByRole('button', { name: 'Сбросить ракурс', exact: true }).click();
   expect((await surface(page, 'sun'))?.materialUuid).toBe(before.materialUuid);
   const card = page.getByRole('button', { name: 'Карточка', exact: true });
   if (await card.isVisible()) await card.click();
+  await expect(page.getByRole('link', { name: 'Грануляция и пятна · NSO / Inouye' })).toBeVisible();
+  await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText('не фотография');
+  await page.getByText('Прежняя УФ-карта · архив', { exact: true }).click();
   await expect(page.getByRole('link', { name: 'STEREO / SDO · УФ 304 Å' })).toBeVisible();
   await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText(
     'не видимая фотосфера',
   );
+  expect((await surface(page, 'sun'))?.modelTime).toBe(before.modelTime);
 });
 
-test('missing solar tiers retain a visible procedural fallback and navigation', async ({ page }) => {
+test('the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable', async ({
+  page,
+}) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
+  const requests: string[] = [];
+  page.on('request', (request) => {
+    if (/\/surfaces\/sun-/.test(request.url())) requests.push(request.url());
+  });
   await page.route('**/assets/surfaces/sun-*.webp', (route) =>
     route.fulfill({ status: 404, body: 'missing test map' }),
   );
   await page.goto('/sun');
+  await expect.poll(async () => (await surface(page, 'sun'))?.model).toBe('photosphere-v1');
   await expect.poll(async () => (await surface(page, 'sun'))?.mapped).toBe(false);
   expect(
     await page.locator('canvas').evaluate((c) => {
@@ -175,4 +195,60 @@ test('missing solar tiers retain a visible procedural fallback and navigation', 
   await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
   await expect(page).toHaveURL(/\/$/);
   expect(errors).toEqual([]);
+  expect(requests).toEqual([]);
+});
+
+test('solar granulation has visible contrast and animation retains the material', async ({ page }) => {
+  test.setTimeout(60_000);
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/sun');
+  await expect.poll(async () => (await surface(page, 'sun'))?.model).toBe('photosphere-v1');
+  await expect
+    .poll(
+      () =>
+        page.evaluate(() => {
+          const s = window.__quasariumQA.useEngineStore.getState();
+          return s.autoFrame || s.isTransitioning;
+        }),
+      { timeout: 15000 },
+    )
+    .toBe(false);
+  const before = (await surface(page, 'sun'))!;
+  await expect
+    .poll(async () => (await surface(page, 'sun'))?.modelTime, { timeout: 15000 })
+    .toBeGreaterThan(before.modelTime);
+  const bodies = JSON.parse((await page.locator('canvas').getAttribute('data-bodies'))!) as Array<{
+    id: string;
+    x: number;
+    y: number;
+  }>;
+  const sun = bodies.find((b) => b.id === 'sun')!,
+    box = (await page.locator('canvas').boundingBox())!;
+  const pixels = await page.screenshot({
+    clip: { x: box.x + sun.x - 40, y: box.y + sun.y - 40, width: 80, height: 80 },
+  });
+  const stats = await page.evaluate(async (base64) => {
+    const image = new Image();
+    image.src = 'data:image/png;base64,' + base64;
+    await image.decode();
+    const c = document.createElement('canvas');
+    c.width = c.height = 80;
+    const ctx = c.getContext('2d')!;
+    ctx.drawImage(image, 0, 0);
+    const data = ctx.getImageData(0, 0, 80, 80).data;
+    let warm = 0;
+    const red: number[] = [];
+    for (let i = 0; i < data.length; i += 4) {
+      red.push(data[i]!);
+      if (data[i]! > data[i + 1]! && data[i + 1]! > data[i + 2]! && data[i]! > 100) warm++;
+    }
+    const mean = red.reduce((sum, n) => sum + n, 0) / red.length;
+    return {
+      warm: warm / red.length,
+      deviation: Math.sqrt(red.reduce((sum, n) => sum + (n - mean) ** 2, 0) / red.length),
+    };
+  }, pixels.toString('base64'));
+  expect(stats.warm, JSON.stringify(stats)).toBeGreaterThan(0.85);
+  expect(stats.deviation, JSON.stringify(stats)).toBeGreaterThan(2.5);
+  expect((await surface(page, 'sun'))?.materialUuid).toBe(before.materialUuid);
 });

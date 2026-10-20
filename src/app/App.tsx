@@ -12,6 +12,7 @@ import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper, isPrototypeBody, PROTOTYPE_DISCLOSURE } from '@core/scale/CoordinateMapper';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
+import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
 import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
 import './App.css';
 
@@ -535,7 +536,28 @@ function BodyCard({ id }: { id: string }) {
           оптическая толщина и актуальная ориентация оси не моделируются.
         </p>
       )}
-      {map ? (
+      {id === 'sun' ? (
+        <div className="app-card-note">
+          <p>{SOLAR_DISCLOSURE}</p>
+          <p>
+            <a href={SOLAR_REFERENCES.granulation} target="_blank" rel="noreferrer">
+              Грануляция и пятна · NSO / Inouye
+            </a>
+            {' · '}
+            <a href={SOLAR_REFERENCES.layers} target="_blank" rel="noreferrer">
+              Слои Солнца · NASA
+            </a>
+          </p>
+          <details>
+            <summary>Прежняя УФ-карта · архив</summary>
+            <a href={map!.source} target="_blank" rel="noreferrer">
+              {map!.name}
+            </a>
+            <p>{map!.description}</p>
+            <p>{map!.credit} · карта сохранена в проекте, сейчас не используется для диска.</p>
+          </details>
+        </div>
+      ) : map ? (
         <div className="app-card-note">
           <a href={map.source} target="_blank" rel="noreferrer">
             {map.name}

@@ -4,7 +4,7 @@ import { noiseGLSL, sphereVertex } from '@visual/shaders/noise';
 
 // Decorative magnetic-loop shapes, anchored to the rotating Sun, not a billboard
 // or a reconstruction of the historical map's magnetic field.
-export function prominencePoints(radius: number, longitude: number, latitude: number) {
+export function prominencePoints(radius: number, longitude: number, latitude: number, strand = 0) {
   const n = new Vector3(
     Math.cos(latitude) * Math.sin(longitude),
     Math.sin(latitude),
@@ -15,19 +15,38 @@ export function prominencePoints(radius: number, longitude: number, latitude: nu
     const a = (Math.PI * i) / 40;
     return n
       .clone()
-      .multiplyScalar(radius * (0.985 + 0.19 * Math.sin(a)))
-      .addScaledVector(tangent, radius * 0.12 * Math.cos(a));
+      .multiplyScalar(radius * (0.985 + (0.16 + strand * 0.012) * Math.sin(a)))
+      .addScaledVector(tangent, radius * (0.12 + strand * 0.008) * Math.cos(a))
+      .addScaledVector(new Vector3(0, 1, 0), radius * strand * 0.003 * Math.sin(a * 2));
   });
 }
+const loopVertex = `
+varying vec2 vUv;
+varying vec3 vNormal,vView;
+varying float vImpact;
+uniform float uRadius;
+void main() {
+  vUv=uv;
+  vec4 mv=modelViewMatrix*vec4(position,1.);
+  vec3 centre=(modelViewMatrix*vec4(0.,0.,0.,1.)).xyz;
+  vImpact=length(cross(centre,normalize(mv.xyz)))/uRadius;
+  vNormal=normalize(normalMatrix*normal); vView=normalize(-mv.xyz);
+  gl_Position=projectionMatrix*mv;
+}`;
 const loopFragment = `
 uniform float uTime;
 varying vec2 vUv;
+varying vec3 vNormal,vView;
+varying float vImpact;
 ${noiseGLSL}
 void main(){
-  float filament=.65+.35*sin(vUv.x*100.-uTime*.4);
-  float fine=.75+.25*noise3(vec3(vUv*38.,uTime*.02));
-  float edge=pow(abs(sin(vUv.y*6.283185)),.4);
-  gl_FragColor=vec4(vec3(1.,.24,.035)*(1.+edge*.5),(.3+.5*edge)*filament*fine);
+  // Visible-light prominences are not bright stickers against the photosphere.
+  // Hide strands projected onto the much brighter disc, at every camera angle.
+  if(vImpact<1.002) discard;
+  float fine=.72+.28*noise3(vec3(vUv.x*17.,vUv.y*3.,uTime*.08));
+  float core=abs(dot(normalize(vNormal),normalize(vView)));
+  // Continuous strands, not a high-frequency dashed/beaded ring.
+  gl_FragColor=vec4(mix(vec3(1.,.13,.025),vec3(1.,.48,.12),core),(.32+.35*core)*fine);
   #include <colorspace_fragment>
 }`;
 const coronaFragment = `
@@ -35,9 +54,14 @@ varying vec3 vNormal,vView,vPosition;
 ${noiseGLSL}
 void main(){
   float facing=abs(dot(normalize(vNormal),normalize(vView)));
-  float streamer=.55+.45*pow(noise3(normalize(vPosition)*18.),2.);
-  float alpha=pow(facing,2.2)*.13*streamer;
-  gl_FragColor=vec4(vec3(1.,.65,.28),alpha);
+  float impact=1.30*sqrt(max(0.,1.-facing*facing));
+  float height=max(0.,impact-1.);
+  vec3 direction=normalize(vPosition);
+  float streamer=.55+.45*noise3(direction*11.);
+  float fine=.83+.17*noise3(direction*65.);
+  float fade=1.-smoothstep(.16,.30,height);
+  float alpha=.26*exp(-height*19.)*streamer*fine*fade;
+  gl_FragColor=vec4(vec3(1.,.56,.24),alpha);
   #include <colorspace_fragment>
 }`;
 export function SolarActivity({
@@ -49,6 +73,7 @@ export function SolarActivity({
   low: boolean;
   time: { uTime: { value: number } };
 }) {
+  const loopUniforms = useMemo(() => ({ uTime: time.uTime, uRadius: { value: radius } }), [time, radius]);
   const loops = useMemo(
     () =>
       [
@@ -57,15 +82,18 @@ export function SolarActivity({
         [2.6, 0.15],
       ]
         .slice(0, low ? 2 : 3)
-        .map(
-          ([longitude, latitude]) =>
-            new TubeGeometry(
-              new CatmullRomCurve3(prominencePoints(radius, longitude!, latitude!)),
-              low ? 24 : 40,
-              radius * 0.006,
-              5,
-              false,
-            ),
+        .flatMap(([longitude, latitude]) =>
+          Array.from(
+            { length: low ? 2 : 3 },
+            (_, strand) =>
+              new TubeGeometry(
+                new CatmullRomCurve3(prominencePoints(radius, longitude!, latitude!, strand)),
+                low ? 24 : 40,
+                radius * 0.0025,
+                5,
+                false,
+              ),
+          ),
         ),
     [radius, low],
   );
@@ -73,7 +101,7 @@ export function SolarActivity({
   return (
     <>
       <mesh raycast={() => null}>
-        <sphereGeometry args={[radius * 1.17, low ? 32 : 48, low ? 24 : 32]} />
+        <sphereGeometry args={[radius * 1.3, low ? 40 : 64, low ? 32 : 48]} />
         <shaderMaterial
           vertexShader={sphereVertex}
           fragmentShader={coronaFragment}
@@ -86,9 +114,9 @@ export function SolarActivity({
       {loops.map((geometry, index) => (
         <mesh key={index} geometry={geometry} raycast={() => null}>
           <shaderMaterial
-            vertexShader={sphereVertex}
+            vertexShader={loopVertex}
             fragmentShader={loopFragment}
-            uniforms={time}
+            uniforms={loopUniforms}
             transparent
             depthWrite={false}
             blending={AdditiveBlending}

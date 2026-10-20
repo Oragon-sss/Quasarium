@@ -1,6 +1,20 @@
 # Approved Sun: A + C + J
 
-## Update 2026-10-16: owner requested a real texture and more realistic effects
+## Update 2026-10-20: visual-05, sharp modelled photosphere
+
+The owner rejected the blurred visual-02 EUV disc. The default is now a **procedural educational photosphere**, not a photograph, live observation or reconstructed full-Sun map. No external image is sampled by the solar shader. Historical NASA files/provenance remain untouched and linked under an archive disclosure in the card.
+
+`photosphere.ts` samples smoothly warped 3D nearest-cell gaps: bright granular interiors, dark intergranular lanes, fixed model sunspot groups with umbra/penumbra, linear limb darkening. Object-space sampling avoids UV seams and polar pinching. Derivatives smooth unresolved detail. Granules are deliberately oversized; the warm display colour is artistic, not calibrated white-light photometry. The historical preset is retained; this iteration uses 0.65 of its granulation frequency (61.75 / 35.75).
+
+References (read 2026-10-20; no NSO image files copied):
+- [NSO / Inouye, 2023](https://nso.edu/press-release/new-images-released-by-nsfs-inouye-solar-telescope/): bright convective granules, darker lanes, umbra and penumbra. Local telescope images are NOT stretched into a claimed observed full sphere.
+- [NASA Sun facts](https://science.nasa.gov/sun/facts/): photosphere and atmospheric layers. Simultaneous visible disc, corona and prominences use deliberately boosted visibility, not one physically accurate exposure.
+
+The corona is a depth-tested 3D back shell, with radial falloff and a feathered outer edge (no billboard/postprocessing). Prominences have 3 groups × 3 thin continuous strands, or 2 × 2 in low quality; they rotate with the surface. Their projected strands disappear against the much brighter disc, removing the old foreground smile/sticker. They are model magnetic-loop shapes, not simulated MHD, observed magnetic topology or CMEs. The large legacy hover ring is suppressed for an already selected Sun; hover text and picking remain.
+
+Uniform objects stay stable. Quality switches only update frequency/geometry; tube geometries are memoized and disposed. Animation and rotation stop under reduced motion. DEV-only diagnostics expose model/time for tests, not in the published bundle. Memory/physical-phone/user-acceptance gates remain open.
+
+## Historical update 2026-10-16 (not visually accepted)
 
 The surface now uses the NASA/GSFC SVS STEREO+SDO global frame from https://svs.gsfc.nasa.gov/3851/.
 It is historical **304 Å EUV chromosphere**, false colour, **not visible-light photosphere** or live solar activity.

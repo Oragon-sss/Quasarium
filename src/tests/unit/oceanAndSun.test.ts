@@ -10,8 +10,20 @@ import { prominencePoints } from '@visual/sun/SolarActivity';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { solarLimb, photosphereFragment, SOLAR_DISCLOSURE } from '@visual/sun/photosphere';
 
 describe('ocean readability and sourced solar rendering', () => {
+  it('keeps the photosphere seam-free, antialiased and explicitly modelled', () => {
+    expect(photosphereFragment).not.toContain('texture2D');
+    expect(photosphereFragment).toContain('normalize(vPosition)');
+    expect(photosphereFragment).toContain('fwidth');
+    expect(SOLAR_DISCLOSURE).toContain('не фотография');
+    expect(SOLAR_DISCLOSURE).toContain('не единая реальная экспозиция');
+    expect(solarLimb(1)).toBe(1);
+    expect(solarLimb(0)).toBe(0.5);
+    expect(solarLimb(-1)).toBe(0.5);
+    expect(solarLimb(2)).toBe(1);
+  });
   it('uses geographic water coverage, retaining a fallback and matte ice', () => {
     expect(earthOpticsGLSL).toContain('uHasWater ? texture2D(uWaterMap,uv).r');
     expect(surfaceMaps['earth-water']!.license).toBe('Public domain');

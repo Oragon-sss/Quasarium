@@ -112,7 +112,9 @@ export function BodyMarkers({
           surfaceRotation={level === 'BODY_DETAIL' ? surfaceRotation : 0}
           inspectionLight={level === 'BODY_DETAIL' && inspectionLight}
           continuous={continuous}
-          isHovered={hoveredId === marker.body.id}
+          isHovered={
+            hoveredId === marker.body.id && !(marker.body.kind === 'star' && focusedId === marker.body.id)
+          }
           hitRadius={hitRadiusFor(marker.sceneRadius, cameraDistance, fovDeg, viewportHeight)}
           onRegister={(group) => {
             if (group) groups.current.set(marker.body.id, group);

@@ -45,6 +45,8 @@ export function SceneDiagnostics() {
       materialUuid: string;
       textureUuid: string;
       waterMapped: boolean;
+      model: unknown;
+      modelTime: number;
     }> = [];
     const rings: Array<{ body: string; style: number; inspectionLight: boolean; sun: number[] }> = [];
     const bodies: Array<{
@@ -76,6 +78,7 @@ export function SceneDiagnostics() {
           uuid?: string;
           uniforms?: {
             uHasMap?: { value: boolean };
+            uTime?: { value: number };
             uHasWater?: { value: boolean };
             uRotation?: { value: number };
             uMapOffset?: { value: number };
@@ -105,10 +108,12 @@ export function SceneDiagnostics() {
           sun: data.uSun.value.toArray(),
         });
       }
-      if (uniforms?.uHasMap)
+      if (uniforms && (uniforms.uHasMap || object.userData.surfaceModel))
         surfaces.push({
           id: typeof object.userData.surfaceBodyId === 'string' ? object.userData.surfaceBodyId : null,
-          mapped: uniforms.uHasMap.value,
+          mapped: uniforms.uHasMap?.value ?? false,
+          model: object.userData.surfaceModel ?? null,
+          modelTime: uniforms.uTime?.value ?? 0,
           width: uniforms.uMap?.value?.image?.width ?? 0,
           rotation: uniforms.uRotation?.value ?? 0,
           mapOffset: uniforms.uMapOffset?.value ?? 0,
