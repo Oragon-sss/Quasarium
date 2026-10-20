@@ -613,3 +613,17 @@ SHA-256 повторно проверен: `607B71020276F72E529A8A032D0FD8C730D5
 Geographic water mask and disclosed polar cloud reconstruction; private Sites 21; 232 app + 2 diagnostic, 36 clean local e2e, stable 20 GPU cycles; owner repeat acceptance remains open.
 
 SHA-256 повторно проверен: `81AA4B51CCF30C95CA94EF6CD4EA07E78986ED48ECEC92BA985D878C1AFCC07B`. 953 файла / 293,95 MB. Архив содержит Git HEAD/main, текущий отчёт, восемь оригиналов поверхностей/облаков и два ZIP Natural Earth land/lakes; runtime/raw heaps исключены. Полный restore/rebuild и независимый носитель не заявлены. Sites21 source `5dbc1f667931cde604dfd7c40511c5b771237e92`, private deployment succeeded; один владелец, 0 внешних посетителей. После упаковки приложения менялись только отчёт и журнал. Отзыв о новых исправлениях, длительная память и физический телефон остаются открыты; Солнце и движение облаков в этот блок не включались.
+
+## cp/20261020-1127-visual-05-sun-photosphere
+
+| | |
+|---|---|
+| Date | 2026-10-20 11:27 |
+| Branch | main |
+| Commit | 07e78c0 |
+| Committed now | yes |
+| Archive | quasarium_full_20261020-112739_visual-05-sun-photosphere.zip |
+
+Sites22: disclosed sharp procedural photosphere, feathered corona, off-limb continuous prominence strands; 233 app + 2 diagnostic, 38 e2e passed. Production QA and warm GPU resources checked; manual/phone/long-memory gates remain open.
+
+SHA-256 независимо повторно проверен: `194012474AB3A33895F0454155A3FAFA47B1AF78074705D06BA64156A5EFF6AE`. 1036 файлов / 307,06 MB; архив содержит main `07e78c03ecf627033c5d3e903ce25d214a176506`, новый shader/отчёт, восемь оригиналов поверхностей/облаков и два ZIP Natural Earth, без .sites-runtime. Полный restore/rebuild и независимый носитель не заявлены. Sites22 source `e3ce30e8d990dc77d0c09508db5cea973a282d97`, native private succeeded; один владелец / 0 внешних посетителей. После упаковки приложение не менялось, только отчёт и журнал. Визуальная приёмка Земли/Солнца, физический телефон и длительная память открыты.
