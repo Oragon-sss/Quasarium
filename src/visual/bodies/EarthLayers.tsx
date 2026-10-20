@@ -1,8 +1,9 @@
 import { useLayoutEffect, useMemo } from 'react';
 import { AdditiveBlending, type Texture, type Vector3 } from 'three';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
-import { earthVertex } from './earthOptics';
+import { cloudSamplingGLSL, earthVertex } from './earthOptics';
 import { useSurfaceTexture } from './useSurfaceTexture';
+import { noiseGLSL } from '@visual/shaders/noise';
 
 const cloudFragment = `
 uniform sampler2D uMap;
@@ -11,9 +12,12 @@ uniform vec3 uSun;
 uniform float uRotation;
 varying vec2 vUv;
 varying vec3 vWorldNormal, vWorldView;
+varying vec3 vPosition;
+${noiseGLSL}
+${cloudSamplingGLSL}
 void main(){
   if(!uHasMap) discard;
-  float density=texture2D(uMap,vec2(vUv.x+uRotation,vUv.y)).r;
+  float density=cloudDensity(uMap,vec2(vUv.x+uRotation,vUv.y),vPosition);
   float alpha=smoothstep(.008,.8,pow(density,.65))*.88;
   if(alpha<.003) discard;
   vec3 N=normalize(vWorldNormal), V=normalize(vWorldView);

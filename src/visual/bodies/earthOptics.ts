@@ -3,6 +3,25 @@ export const WATER_F0 = 0.0204;
 export function waterFresnel(cosine: number): number {
   return WATER_F0 + (1 - WATER_F0) * (1 - Math.max(0, Math.min(1, cosine))) ** 5;
 }
+export function polarCloudBlend(latitudeUv: number): number {
+  const distance = Math.abs(latitudeUv - 0.5) * 2;
+  const t = Math.max(0, Math.min(1, (distance - 0.76) / 0.16));
+  return t * t * (3 - 2 * t);
+}
+export const cloudSamplingGLSL = `
+float cloudDensity(sampler2D tex, vec2 uv, vec3 position){
+  float value=texture2D(tex,uv).r;
+  float blend=smoothstep(.76,.92,abs(uv.y-.5)*2.);
+  if(blend>0.) {
+    // The source's polar IR fill has spokes and latitude bands. Its appearance
+    // cannot be recovered by averaging (that creates a bullseye). Replace ONLY
+    // the polar cloud appearance with disclosed object-space illustrative wisps.
+    // This is NOT measured weather and never changes geometry or the ground map.
+    float cap=smoothstep(.30,.64,fbm(position*24.+vec3(1.,7.,3.)))*.5;
+    value=mix(value,cap,blend);
+  }
+  return value;
+}`;
 export const earthVertex = `
 varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView, vWorldNormal, vWorldView;
@@ -19,6 +38,9 @@ export const earthOpticsGLSL = `
 varying vec3 vWorldNormal, vWorldView;
 uniform sampler2D uCloudMap;
 uniform bool uHasClouds;
+uniform sampler2D uWaterMap;
+uniform bool uHasWater;
+${cloudSamplingGLSL}
 // A colour classifier of this specific BMNG fill, NOT geographic water data.
 float oceanWeight(vec3 c){
   float blue=(c.b-max(c.r,c.g))/max(c.b,.0001);
@@ -33,10 +55,12 @@ vec3 earthSurface(vec3 albedo, vec2 uv){
   // A camera-side soft fill for teaching, rather than a uniform blue floor.
   float fill=uInspectionLight ? .16+.32*pow(nv,.8) : .012;
   float irradiance=fill+.85*diffuse;
-  float water=oceanWeight(albedo);
+  float water=uHasWater ? texture2D(uWaterMap,uv).r : oceanWeight(albedo);
+  // Geography is not a live ice mask. Keep bright snow/ice matte.
+  water*=1.-smoothstep(.12,.38,max(albedo.r,max(albedo.g,albedo.b)));
   // Multiplicative exposure retains texture variation; never clamp RGB to blue.
   vec3 base=albedo*mix(1.,3.,water);
-  float shadow=uHasClouds ? texture2D(uCloudMap,uv+vec2(L.x,L.y)*.004).r : 0.;
+  float shadow=uHasClouds ? cloudDensity(uCloudMap,uv+vec2(L.x,L.y)*.004,vPosition) : 0.;
   vec3 result=base*irradiance*(1.-shadow*.22*day);
   float fresnel=waterFresnel(nv);
   // Broad rough-water sun glint; no arbitrary white spot attached to the map.

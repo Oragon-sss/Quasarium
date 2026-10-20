@@ -66,7 +66,7 @@ export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
     license: 'NASA Media Guidelines',
     licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
     description:
-      'MODIS, январь 2004. Мозаика без облаков, океан с условной заливкой. Исходная карта не изменена. Блик воды, дымка, освещение и тени облаков — приближённая визуальная модель, не измерения. Отдельные облака NASA Blue Marble 2002 (Reto Stöckli / Robert Simmon): историческая мозаика, не текущая погода; высота слоёв визуально увеличена.',
+      'MODIS, январь 2004. Мозаика без облаков, океан с условной заливкой. Исходная карта не изменена. Блик воды, дымка, освещение и тени облаков — приближённая визуальная модель, не измерения. Водоёмы определены картографической маской Natural Earth, а не цветом фотографии; берег обобщён, не текущий уровень воды. Облака NASA Blue Marble 2002 (Reto Stöckli / Robert Simmon) — историческая мозаика, не текущая погода. В высоких полярных широтах полосатое заполнение источника заменено плавной художественной моделью облаков; высота слоёв визуально увеличена.',
   },
   'earth-clouds': {
     name: 'Blue Marble 2002 · облака',
@@ -77,6 +77,15 @@ export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
     licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
     description:
       'Историческая мозаика облаков: два дня видимых наблюдений и ИК-заполнение полюсов. Яркость используется как условная прозрачность, не измеренная высота; не текущая погода.',
+  },
+  'earth-water': {
+    name: 'Natural Earth · маска водоёмов',
+    source: 'https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/',
+    credit: 'Made with Natural Earth · NACIS · Natural Earth contributors',
+    license: 'Public domain',
+    licenseUrl: 'https://www.naturalearthdata.com/about/terms-of-use/',
+    description:
+      'Обобщённые контуры суши и озёр масштаба 1:10 млн, WGS84. Маска отражения воды, не цвет воды, батиметрия, текущий берег или карта льда.',
   },
   jupiter: {
     ...opal,

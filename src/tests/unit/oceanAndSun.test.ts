@@ -1,11 +1,30 @@
 import { describe, expect, it } from 'vitest';
-import { waterFresnel, WATER_F0, earthOpticsGLSL } from '@visual/bodies/earthOptics';
+import {
+  waterFresnel,
+  WATER_F0,
+  earthOpticsGLSL,
+  polarCloudBlend,
+  earthVertex,
+} from '@visual/bodies/earthOptics';
 import { prominencePoints } from '@visual/sun/SolarActivity';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 describe('ocean readability and sourced solar rendering', () => {
+  it('uses geographic water coverage, retaining a fallback and matte ice', () => {
+    expect(earthOpticsGLSL).toContain('uHasWater ? texture2D(uWaterMap,uv).r');
+    expect(surfaceMaps['earth-water']!.license).toBe('Public domain');
+  });
+  it('filters polar cloud spokes without modifying the spherical vertices', () => {
+    expect(polarCloudBlend(0.5)).toBe(0);
+    expect(polarCloudBlend(0.85)).toBe(0);
+    expect(polarCloudBlend(1)).toBe(1);
+    expect(polarCloudBlend(0)).toBe(1);
+    expect(polarCloudBlend(0.96)).toBeCloseTo(polarCloudBlend(0.04));
+    expect(earthVertex).toContain('modelMatrix*vec4(position,1.0)');
+    expect(earthVertex).not.toContain('displace');
+  });
   it('replaces the rejected RGB floor with bounded view-dependent water reflection', () => {
     expect(waterFresnel(1)).toBe(WATER_F0);
     expect(waterFresnel(0)).toBe(1);

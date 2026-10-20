@@ -44,6 +44,7 @@ export function SceneDiagnostics() {
       illustrated: boolean;
       materialUuid: string;
       textureUuid: string;
+      waterMapped: boolean;
     }> = [];
     const rings: Array<{ body: string; style: number; inspectionLight: boolean; sun: number[] }> = [];
     const bodies: Array<{
@@ -75,6 +76,7 @@ export function SceneDiagnostics() {
           uuid?: string;
           uniforms?: {
             uHasMap?: { value: boolean };
+            uHasWater?: { value: boolean };
             uRotation?: { value: number };
             uMapOffset?: { value: number };
             uInspectionLight?: { value: boolean };
@@ -114,6 +116,7 @@ export function SceneDiagnostics() {
           illustrated: uniforms.uIllustrated?.value ?? false,
           materialUuid: mesh.material?.uuid ?? '',
           textureUuid: uniforms.uMap?.value?.uuid ?? '',
+          waterMapped: uniforms.uHasWater?.value ?? false,
         });
     });
     gl.domElement.dataset.surfaces = JSON.stringify(surfaces);

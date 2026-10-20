@@ -546,6 +546,10 @@ function BodyCard({ id }: { id: string }) {
               <a href={surfaceMaps['earth-clouds']!.source} target="_blank" rel="noreferrer">
                 Источник облаков · NASA Blue Marble 2002
               </a>
+              {' · '}
+              <a href={surfaceMaps['earth-water']!.source} target="_blank" rel="noreferrer">
+                Маска воды · Natural Earth (public domain)
+              </a>
             </p>
           )}
           <p>

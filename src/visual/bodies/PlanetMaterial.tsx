@@ -84,6 +84,7 @@ export function PlanetMaterial({
 }) {
   const texture = useSurfaceTexture(id, quality);
   const clouds = useSurfaceTexture(id === 'earth' ? 'earth-clouds' : '', quality);
+  const water = useSurfaceTexture(id === 'earth' ? 'earth-water' : '', quality);
   const uniforms = useMemo(() => {
     const pair = colors[id] ?? ['#b1aca3', '#79736b'];
     const ring = id === 'saturn' || id === 'uranus' ? ringModels[id] : null;
@@ -96,6 +97,8 @@ export function PlanetMaterial({
       uHasMap: { value: false },
       uCloudMap: { value: null as Texture | null },
       uHasClouds: { value: false },
+      uWaterMap: { value: null as Texture | null },
+      uHasWater: { value: false },
       uMapMonochrome: { value: surfaceMaps[id]?.monochrome ?? false },
       uRotation: { value: 0 },
       uMapOffset: { value: surfaceMaps[id]?.uvOffset ?? 0 },
@@ -114,10 +117,12 @@ export function PlanetMaterial({
     uniforms.uHasMap.value = texture !== null;
     uniforms.uCloudMap.value = clouds;
     uniforms.uHasClouds.value = clouds !== null;
+    uniforms.uWaterMap.value = water;
+    uniforms.uHasWater.value = water !== null;
     uniforms.uRotation.value = rotation / 360;
     uniforms.uInspectionLight.value = inspectionLight;
     uniforms.uIllustrated.value = illustrated && supportsIllustration(id);
-  }, [texture, clouds, uniforms, rotation, inspectionLight, illustrated, id]);
+  }, [texture, clouds, water, uniforms, rotation, inspectionLight, illustrated, id]);
   // The common fragment declares world varyings even for non-Earth branches.
   return <shaderMaterial vertexShader={earthVertex} fragmentShader={fragment} uniforms={uniforms} />;
 }

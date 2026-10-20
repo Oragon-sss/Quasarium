@@ -412,5 +412,104 @@
       2048,
       1024
     ]
+  },
+  {
+    "body": "earth-water",
+    "tier": "low",
+    "file": "public/assets/surfaces/earth-water-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 69734,
+    "sha256": "3eff9e687d346bb4c72e56cdb0ba9ff8b2fe0b08bf097aa5c4466f718c0035b6",
+    "source_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+    "source_sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "sources": [
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+        "rings": 6838
+      },
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+        "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "rings": 1597
+      }
+    ],
+    "processing": "WGS84 polygon rasterization: ocean minus land plus lakes; grayscale coverage, no sRGB transform",
+    "geography_probes": [
+      "Caspian",
+      "Persian Gulf",
+      "Baltic",
+      "Mediterranean",
+      "Pacific",
+      "Africa",
+      "Siberia"
+    ]
+  },
+  {
+    "body": "earth-water",
+    "tier": "medium",
+    "file": "public/assets/surfaces/earth-water-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 166342,
+    "sha256": "e2d520db612b8a62d1816b1ec61736a48c9ab1700df5f9f7b21b20d8e214db07",
+    "source_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+    "source_sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "sources": [
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+        "rings": 6838
+      },
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+        "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "rings": 1597
+      }
+    ],
+    "processing": "WGS84 polygon rasterization: ocean minus land plus lakes; grayscale coverage, no sRGB transform",
+    "geography_probes": [
+      "Caspian",
+      "Persian Gulf",
+      "Baltic",
+      "Mediterranean",
+      "Pacific",
+      "Africa",
+      "Siberia"
+    ]
+  },
+  {
+    "body": "earth-water",
+    "tier": "high",
+    "file": "public/assets/surfaces/earth-water-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 54238,
+    "sha256": "c23a15cf77dbcda71e46ce404afba5564ab8ed52928dce2aad458d635660c7e5",
+    "source_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+    "source_sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "sources": [
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+        "rings": 6838
+      },
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+        "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "rings": 1597
+      }
+    ],
+    "processing": "WGS84 polygon rasterization: ocean minus land plus lakes; grayscale coverage, no sRGB transform",
+    "geography_probes": [
+      "Caspian",
+      "Persian Gulf",
+      "Baltic",
+      "Mediterranean",
+      "Pacific",
+      "Africa",
+      "Siberia"
+    ]
   }
 ]

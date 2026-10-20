@@ -1,11 +1,24 @@
 import { describe, it, expect } from 'vitest';
-import { ClampToEdgeWrapping, RepeatWrapping, SRGBColorSpace, SphereGeometry, Texture } from 'three';
+import {
+  ClampToEdgeWrapping,
+  NoColorSpace,
+  RepeatWrapping,
+  SRGBColorSpace,
+  SphereGeometry,
+  Texture,
+} from 'three';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { configureSurfaceTexture } from '@visual/bodies/useSurfaceTexture';
 
 describe('Moon map registration and educational framing', () => {
+  it('loads coverage masks as linear data without sRGB decoding', () => {
+    const texture = configureSurfaceTexture(new Texture(), true);
+    expect(texture.colorSpace).toBe(NoColorSpace);
+    expect(texture.wrapS).toBe(RepeatWrapping);
+    texture.dispose();
+  });
   it('wraps longitude but not latitude, retaining sRGB and north-up loading', () => {
     const texture = configureSurfaceTexture(new Texture());
     try {
