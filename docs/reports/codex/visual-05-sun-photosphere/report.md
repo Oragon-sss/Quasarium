@@ -35,3 +35,7 @@
 6 окон: **56,72–57,00 FPS, p95 ≤18,3 ms**. Измерены browser/renderer frame intervals, не GPU timestamps; результаты этого запуска, не гарантия мобильных FPS. Земля logical RGBA8+mips estimate 96 MiB desktop / 32 MiB narrow, не фактическая driver VRAM. В солнечном ракурсе после grace нет солнечных surface textures.
 
 20 прогретых циклов Солнце → Земля/detail → Земля/system → Луна → Земля/system: **82 buffers / 8 textures / 8 programs**, 1 045 676 buffer bytes / 11 184 820 texture-estimate bytes постоянны. По сравнению с visual-04 число buffers выше из-за дополнительных нитей; солнечная texture больше не нужна. Heap 21 730 676 → 22 335 104 bytes (+0,58 MiB); это короткая проверка без роста живых GPU-ресурсов, не закрытие общей памяти. Физический телефон и пользовательская оценка не проведены.
+
+## Публикация и сохранение
+
+2026-10-20: **Sites22, native private deployment succeeded**, [прежний закрытый сайт / Солнце](https://quasarium.orionelz.chatgpt.site/sun). Source `e3ce30e8d990dc77d0c09508db5cea973a282d97`; saved version `appgprj_6ac26d04377081919cc30a6620316c9f~appgver_bb5eb00174c8819187aa069fb6ed0ccf`; deployment `appgdep_6ad725bc47cc8191956a90ba9cc1ab49`. Проверены owner/custom/1 account/0 external viewers, аудитория не менялась. После упаковки приложение не менялось, дополняются только отчёт/журнал. Полный checkpoint, ZIP SHA-256 и exact-SHA GitHub Actions проверяются перед сдачей; итоговая ссылка на CI — в ответе, архив — CHECKPOINTS.md. Второй мозг содержит краткое состояние/открытую визуальную оценку, не эти технические логи.
