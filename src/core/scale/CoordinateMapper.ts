@@ -15,12 +15,22 @@
 import type { ScaleLevel } from './scaleLevel';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
-export const PROTOTYPE_IDS = ['sun', 'earth', 'moon'] as const;
+export const PROTOTYPE_IDS: readonly string[] = [
+  objectRegistry.root.id,
+  ...objectRegistry.planets.flatMap((body) => [
+    body.id,
+    ...objectRegistry.featuredMoons(body.id).map((m) => m.id),
+  ]),
+];
 export function isPrototypeBody(id: string): boolean {
   return (PROTOTYPE_IDS as readonly string[]).includes(id);
 }
 export const PROTOTYPE_DISCLOSURE =
-  'Непрерывный прототип: Солнце, Земля и Луна. Размеры и расстояния адаптированы независимо, не в реальном масштабе. Орбиты — учебная модель, не положение на сегодня.';
+  'Непрерывная сцена: 8 планет и 17 основных спутников, список спутников неполный. Новые тела — болванки. Размеры и расстояния адаптированы независимо, не в реальном масштабе. Орбиты — учебная модель, не положение на сегодня.';
+
+export function isPlaceholderBody(id: string): boolean {
+  return isPrototypeBody(id) && !['sun', 'earth', 'moon'].includes(id);
+}
 
 export interface ScientificPosition {
   /** Kilometres from the origin of the current level (the Sun, or the parent planet). */
@@ -148,9 +158,43 @@ export class CoordinateMapper {
     if (!isPrototypeBody(id)) throw new RangeError(`inactive prototype body: ${id}`);
     if (id === 'sun') return 6;
     if (id === 'earth') return 1;
+    const body = objectRegistry.require(id).body;
+    const ratio = body.physical.radiusKm! / objectRegistry.require('earth').body.physical.radiusKm!;
+    return body.kind === 'planet' ? Math.sqrt(ratio) : Math.max(0.08, ratio);
+  }
+
+  prototypeVisualRadius(id: string): number {
+    return this.prototypeRadius(id) * (id === 'saturn' || id === 'uranus' ? 2.4 : 1);
+  }
+
+  prototypeOrbitRadius(id: string): number {
+    const body = objectRegistry.require(id).body;
+    if (id === 'sun') return 0;
+    if (id === 'moon') return 6;
+    if (body.kind === 'planet')
+      return (
+        60 *
+        Math.sqrt(body.orbit!.semiMajorAxisKm! / objectRegistry.require('earth').body.orbit!.semiMajorAxisKm!)
+      );
+    const parent = objectRegistry.require(body.parentId!).body;
+    const first = Math.min(...objectRegistry.featuredMoons(parent.id).map((m) => m.orbit!.semiMajorAxisKm!));
+    const radius = this.prototypeRadius(parent.id);
+    return radius * (3.2 + 1.5 * Math.pow(body.orbit!.semiMajorAxisKm! / first, 0.55));
+  }
+
+  prototypeSystemRadius(id: string): number {
+    if (id === 'earth') return 7.8;
     return (
-      objectRegistry.require('moon').body.physical.radiusKm! /
-      objectRegistry.require('earth').body.physical.radiusKm!
+      Math.max(
+        this.prototypeVisualRadius(id),
+        ...objectRegistry
+          .featuredMoons(id)
+          .map(
+            (m) =>
+              this.prototypeOrbitRadius(m.id) * (1 + (m.orbit!.eccentricity ?? 0)) +
+              this.prototypeRadius(m.id),
+          ),
+      ) * 1.15
     );
   }
 
@@ -159,21 +203,22 @@ export class CoordinateMapper {
     if (id === 'sun') return { x: 0, y: 0, z: 0 };
     const body = objectRegistry.require(id).body;
     const p = objectRegistry.positionOf(id, days).position;
-    const factor = (id === 'earth' ? 60 : 6) / body.orbit!.semiMajorAxisKm!;
+    const factor = this.prototypeOrbitRadius(id) / body.orbit!.semiMajorAxisKm!;
     return { x: p.x * factor, y: p.z * factor, z: p.y * factor };
   }
 
   prototypePosition(id: string, days = 0): ScenePosition {
     const local = this.prototypeLocalPosition(id, days);
-    if (id !== 'moon') return local;
-    const earth = this.prototypeLocalPosition('earth', days);
-    return { x: local.x + earth.x, y: local.y + earth.y, z: local.z + earth.z };
+    const body = objectRegistry.require(id).body;
+    if (body.kind !== 'moon') return local;
+    const parent = this.prototypeLocalPosition(body.parentId!, days);
+    return { x: local.x + parent.x, y: local.y + parent.y, z: local.z + parent.z };
   }
 
   prototypeOverview(): { centre: ScenePosition; radius: number } {
     const points = PROTOTYPE_IDS.map((id) => ({
       p: this.prototypePosition(id),
-      r: this.prototypeRadius(id),
+      r: this.prototypeVisualRadius(id),
     }));
     const centre = { x: 0, y: 0, z: 0 };
     for (const axis of ['x', 'y', 'z'] as const) {
@@ -193,7 +238,7 @@ export class CoordinateMapper {
     const moon = objectRegistry.require('moon').body;
     const sun = objectRegistry.require('sun').body;
     const unit = earth.physical.radiusKm!;
-    return `Радиус Земли = 1, Луны = ${this.prototypeRadius('moon').toFixed(3)}, Солнца = 6 (реально ≈ ${(sun.physical.radiusKm! / unit).toFixed(0)} радиусов Земли). Полуось земной орбиты = 60 вместо ≈ ${(earth.orbit!.semiMajorAxisKm! / unit).toFixed(0)}, лунной = 6 вместо ≈ ${(moon.orbit!.semiMajorAxisKm! / unit).toFixed(0)} радиусов Земли. Научные значения и периоды не изменены; фаза орбит частично приближённая.`;
+    return `Радиус Земли = 1, Луны = ${this.prototypeRadius('moon').toFixed(3)}, Солнца = 6 (реально ≈ ${(sun.physical.radiusKm! / unit).toFixed(0)} радиусов Земли). Полуось земной орбиты = 60 вместо ≈ ${(earth.orbit!.semiMajorAxisKm! / unit).toFixed(0)}, лунной = 6 вместо ≈ ${(moon.orbit!.semiMajorAxisKm! / unit).toFixed(0)} радиусов Земли. У остальных планет радиус и полуось сжаты корнем; орбиты спутников увеличены отдельно, малые спутники имеют минимальный видимый радиус 0,08. Научные значения и периоды не изменены; фаза орбит частично приближённая.`;
   }
 
   /** Converts a distance in kilometres to scene units. */

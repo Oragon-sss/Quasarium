@@ -1,0 +1,2096 @@
+{
+  "measuredAt": "2026-10-20T09:11:24.583Z",
+  "sourceSHA": "5d3ce0f967018adb388ff0bcf58db6a9b7499da5",
+  "workingTreeDirty": true,
+  "buildFiles": [
+    {
+      "name": "index-C48CA4W0.js",
+      "sha256": "b0733a39769f9581b58a1e90e5ecf36618b8113105a55321f6c5836ce2e900bd"
+    },
+    {
+      "name": "index-CewLzlOG.css",
+      "sha256": "49008ea37544cb9aad748ccb71a3e2a03d1bef6d808897c98c4c1291ed1c6d52"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "browser": "155.0.4283.62",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "baseURL": "http://127.0.0.1:5174",
+  "limitations": [
+    "Local production HTTP, not hosted latency or field Web Vitals.",
+    "Narrow DPR=3 viewport on desktop GPU is NOT a physical phone.",
+    "WebGL wrappers add small unquantified overhead; no true GPU timing.",
+    "Texture bytes are logical RGBA8+mip allocation estimates, not driver VRAM.",
+    "CDP heap samples use forced GC for comparability, not normal visitor behavior."
+  ],
+  "samples": [
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/",
+      "repeat": false,
+      "transferBytes": 753313,
+      "mainThreadTaskMs": 1019.7070000000001,
+      "frames": 285,
+      "durationMs": 5012.200000017881,
+      "cadenceFPS": 56.90894568690096,
+      "frameMsP50": 17.5,
+      "frameMsP95": 18.200000000000728,
+      "over33ms": 0,
+      "callsP50": 61,
+      "callsP95": 61,
+      "trianglesP50": 26946,
+      "trianglesP95": 26946,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 6693336,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 169,
+      "bufferBytes": 717100,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 2,
+        "1768": 25,
+        "1800": 8,
+        "2064": 2,
+        "2112": 25,
+        "2304": 25,
+        "2652": 50,
+        "3096": 4,
+        "9512": 1,
+        "10824": 1,
+        "12960": 1,
+        "14268": 2,
+        "14880": 1,
+        "16236": 2,
+        "25480": 2,
+        "36096": 2,
+        "38220": 4
+      },
+      "programs": 10,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 159.89999997615814,
+      "lastMapUploadMs": 252.39999997615814,
+      "labVitals": {
+        "lcpMs": 112,
+        "cls": 0,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 18.5
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 16.30000001192093
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 17.900000005960464
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 30.099999994039536
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 6.200000017881393
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 4.799999982118607
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 5.899999976158142
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 8.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 8.5
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 4.799999982118607
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 5.899999976158142
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 8.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 8.5
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/jupiter",
+      "repeat": false,
+      "transferBytes": 753313,
+      "mainThreadTaskMs": 1024.9250000000002,
+      "frames": 286,
+      "durationMs": 5010.10000001192,
+      "cadenceFPS": 57.1052053591039,
+      "frameMsP50": 17.5,
+      "frameMsP95": 18.199999999999818,
+      "over33ms": 0,
+      "callsP50": 45,
+      "callsP95": 46,
+      "trianglesP50": 23170,
+      "trianglesP95": 23522,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 12585784,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 128,
+      "bufferBytes": 622316,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 1,
+        "1768": 17,
+        "1800": 8,
+        "2064": 1,
+        "2112": 17,
+        "2304": 20,
+        "2652": 34,
+        "3096": 2,
+        "9512": 1,
+        "10824": 1,
+        "12960": 1,
+        "14268": 2,
+        "14880": 1,
+        "16236": 2,
+        "25480": 2,
+        "36096": 2,
+        "38220": 4
+      },
+      "programs": 10,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 179,
+      "lastMapUploadMs": 264.09999999403954,
+      "labVitals": {
+        "lcpMs": 100,
+        "cls": 0.05254989110687633,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 22.900000005960464
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 20.30000001192093
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 32.69999998807907
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 18.19999998807907
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 3.5
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 6.799999982118607
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 7.299999982118607
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 11.099999994039536
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 12
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 6.799999982118607
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 7.299999982118607
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 11.099999994039536
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 12
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/saturn/detail",
+      "repeat": false,
+      "transferBytes": 753313,
+      "mainThreadTaskMs": 838.05,
+      "frames": 285,
+      "durationMs": 5013.799999999999,
+      "cadenceFPS": 56.93168198162206,
+      "frameMsP50": 17.5,
+      "frameMsP95": 18.199999999999818,
+      "over33ms": 0,
+      "callsP50": 19,
+      "callsP95": 19,
+      "trianglesP50": 2034,
+      "trianglesP95": 2034,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 17986520,
+      "textures": 4,
+      "textureRGBA8EstimateBytes": 4,
+      "textureSizes": [],
+      "buffers": 45,
+      "bufferBytes": 103724,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1536": 1,
+        "1768": 5,
+        "2064": 1,
+        "2112": 5,
+        "2304": 13,
+        "2652": 10,
+        "3096": 2,
+        "3400": 1,
+        "4320": 1,
+        "5100": 2
+      },
+      "programs": 4,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 167.90000000596046,
+      "lastMapUploadMs": null,
+      "labVitals": {
+        "lcpMs": 100,
+        "cls": 0.06488402222998349,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 24.900000005960464
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 22.600000023841858
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 19.799999982118607
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 34.5
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 3.0999999940395355
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 8.700000017881393
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 11.599999994039536
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 12.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 13.600000023841858
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 8.700000017881393
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 11.599999994039536
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 12.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 13.600000023841858
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/earth/detail",
+      "repeat": false,
+      "transferBytes": 3302527,
+      "mainThreadTaskMs": 470.81399999999996,
+      "frames": 284,
+      "durationMs": 5007.30000000596,
+      "cadenceFPS": 56.81022584065132,
+      "frameMsP50": 17.5,
+      "frameMsP95": 18.299999999999272,
+      "over33ms": 0,
+      "callsP50": 11,
+      "callsP95": 11,
+      "trianglesP50": 18050,
+      "trianglesP95": 18050,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 23726692,
+      "textures": 7,
+      "textureRGBA8EstimateBytes": 100663304,
+      "textureSizes": [
+        [
+          4096,
+          2048
+        ],
+        [
+          2048,
+          1024
+        ],
+        [
+          4096,
+          2048
+        ]
+      ],
+      "buffers": 27,
+      "bufferBytes": 439500,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1768": 1,
+        "2112": 1,
+        "2304": 7,
+        "2652": 2,
+        "25480": 3,
+        "36096": 3,
+        "38220": 6
+      },
+      "programs": 5,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 177.7000000178814,
+      "lastMapUploadMs": 575.3000000119209,
+      "labVitals": {
+        "lcpMs": 116,
+        "cls": 0.09956290346310462,
+        "longTasks": [
+          {
+            "start": 220.7000000178814,
+            "duration": 102
+          },
+          {
+            "start": 344.30000001192093,
+            "duration": 231
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 22.19999998807907
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 20.600000023841858
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 19
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 31.69999998807907
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 3.5999999940395355
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 7
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 10
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 9.099999994039536
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 11.099999994039536
+        },
+        {
+          "path": "/assets/surfaces/earth-medium.webp",
+          "bytes": 234944,
+          "transferBytes": 235244,
+          "decodedBytes": 234944,
+          "durationMs": 7.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-medium.webp",
+          "bytes": 649108,
+          "transferBytes": 649408,
+          "decodedBytes": 649108,
+          "durationMs": 9
+        },
+        {
+          "path": "/assets/surfaces/earth-water-medium.webp",
+          "bytes": 166342,
+          "transferBytes": 166642,
+          "decodedBytes": 166342,
+          "durationMs": 9.900000005960464
+        },
+        {
+          "path": "/assets/surfaces/earth-high.webp",
+          "bytes": 793748,
+          "transferBytes": 794048,
+          "decodedBytes": 793748,
+          "durationMs": 5.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-high.webp",
+          "bytes": 649108,
+          "transferBytes": 649408,
+          "decodedBytes": 649108,
+          "durationMs": 9.5
+        },
+        {
+          "path": "/assets/surfaces/earth-water-high.webp",
+          "bytes": 54238,
+          "transferBytes": 54538,
+          "decodedBytes": 54238,
+          "durationMs": 9.800000011920929
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 7
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 10
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 9.099999994039536
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 11.099999994039536
+        },
+        {
+          "path": "/assets/surfaces/earth-medium.webp",
+          "bytes": 234944,
+          "durationMs": 7.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-medium.webp",
+          "bytes": 649108,
+          "durationMs": 9
+        },
+        {
+          "path": "/assets/surfaces/earth-water-medium.webp",
+          "bytes": 166342,
+          "durationMs": 9.900000005960464
+        },
+        {
+          "path": "/assets/surfaces/earth-high.webp",
+          "bytes": 793748,
+          "durationMs": 5.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-high.webp",
+          "bytes": 649108,
+          "durationMs": 9.5
+        },
+        {
+          "path": "/assets/surfaces/earth-water-high.webp",
+          "bytes": 54238,
+          "durationMs": 9.800000011920929
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/sun",
+      "repeat": true,
+      "transferBytes": 753313,
+      "mainThreadTaskMs": 481.8829999999999,
+      "frames": 285,
+      "durationMs": 5012.699999982118,
+      "cadenceFPS": 56.98062658696043,
+      "frameMsP50": 17.400000000001455,
+      "frameMsP95": 18.199999999999818,
+      "over33ms": 0,
+      "callsP50": 20,
+      "callsP95": 20,
+      "trianglesP50": 15634,
+      "trianglesP95": 15634,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 29323380,
+      "textures": 4,
+      "textureRGBA8EstimateBytes": 4,
+      "textureSizes": [],
+      "buffers": 56,
+      "bufferBytes": 387052,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1968": 9,
+        "2304": 8,
+        "2400": 9,
+        "2952": 18,
+        "25480": 2,
+        "36096": 2,
+        "38220": 4
+      },
+      "programs": 5,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 163.09999999403954,
+      "lastMapUploadMs": null,
+      "labVitals": {
+        "lcpMs": 88,
+        "cls": 0,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 21.600000023841858
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 19.099999994039536
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 30.80000001192093
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 18.200000017881393
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 3
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 7
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 8.5
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 9
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 10.400000005960464
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 7
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 8.5
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 9
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 10.400000005960464
+        }
+      ]
+    },
+    {
+      "profile": "narrow",
+      "deviceScaleFactor": 3,
+      "route": "/",
+      "repeat": false,
+      "transferBytes": 753313,
+      "mainThreadTaskMs": 1001.3640000000001,
+      "frames": 285,
+      "durationMs": 5016.200000000001,
+      "cadenceFPS": 56.8487822392436,
+      "frameMsP50": 17.5,
+      "frameMsP95": 18.299999999999272,
+      "over33ms": 0,
+      "callsP50": 61,
+      "callsP95": 61,
+      "trianglesP50": 26946,
+      "trianglesP95": 26946,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 6710588,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 169,
+      "bufferBytes": 717100,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 2,
+        "1768": 25,
+        "1800": 8,
+        "2064": 2,
+        "2112": 25,
+        "2304": 25,
+        "2652": 50,
+        "3096": 4,
+        "9512": 1,
+        "10824": 1,
+        "12960": 1,
+        "14268": 2,
+        "14880": 1,
+        "16236": 2,
+        "25480": 2,
+        "36096": 2,
+        "38220": 4
+      },
+      "programs": 10,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 146.30000001192093,
+      "lastMapUploadMs": 228.5,
+      "labVitals": {
+        "lcpMs": 104,
+        "cls": 0,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 390,
+        "cssHeight": 788,
+        "width": 585,
+        "height": 1182
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 20.700000017881393
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 18.099999994039536
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 19.19999998807907
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 30.399999976158142
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 4.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 5.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 6.699999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 7.0999999940395355
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 7.9000000059604645
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 5.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 6.699999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 7.0999999940395355
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 7.9000000059604645
+        }
+      ]
+    },
+    {
+      "profile": "narrow",
+      "deviceScaleFactor": 3,
+      "route": "/jupiter",
+      "repeat": false,
+      "transferBytes": 753313,
+      "mainThreadTaskMs": 819.6289999999999,
+      "frames": 285,
+      "durationMs": 5009.200000011921,
+      "cadenceFPS": 56.95216018544423,
+      "frameMsP50": 17.5,
+      "frameMsP95": 18.100000000000364,
+      "over33ms": 0,
+      "callsP50": 39,
+      "callsP95": 39,
+      "trianglesP50": 21762,
+      "trianglesP95": 21762,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 12497056,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 106,
+      "bufferBytes": 571788,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 1,
+        "1768": 12,
+        "1800": 8,
+        "2064": 1,
+        "2112": 12,
+        "2304": 18,
+        "2652": 24,
+        "3096": 2,
+        "9512": 1,
+        "10824": 1,
+        "12960": 1,
+        "14268": 2,
+        "14880": 1,
+        "16236": 2,
+        "25480": 2,
+        "36096": 2,
+        "38220": 4
+      },
+      "programs": 10,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 177.40000000596046,
+      "lastMapUploadMs": 305.90000000596046,
+      "labVitals": {
+        "lcpMs": 92,
+        "cls": 0.031235080236552155,
+        "longTasks": [
+          {
+            "start": 161.90000000596046,
+            "duration": 59
+          },
+          {
+            "start": 250.2999999821186,
+            "duration": 56
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 390,
+        "cssHeight": 788,
+        "width": 585,
+        "height": 1182
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 19.799999982118607
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 16.80000001192093
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 30.099999994039536
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 14.200000017881393
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 3.600000023841858
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 8.800000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 11.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 13.599999994039536
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 15
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 8.800000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 11.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 13.599999994039536
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 15
+        }
+      ]
+    },
+    {
+      "profile": "narrow",
+      "deviceScaleFactor": 3,
+      "route": "/saturn/detail",
+      "repeat": false,
+      "transferBytes": 753313,
+      "mainThreadTaskMs": 732.945,
+      "frames": 285,
+      "durationMs": 5007.60000001192,
+      "cadenceFPS": 56.90780934885486,
+      "frameMsP50": 17.5,
+      "frameMsP95": 18.200000000000728,
+      "over33ms": 0,
+      "callsP50": 16,
+      "callsP95": 16,
+      "trianglesP50": 2034,
+      "trianglesP95": 2034,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 17898120,
+      "textures": 4,
+      "textureRGBA8EstimateBytes": 4,
+      "textureSizes": [],
+      "buffers": 38,
+      "bufferBytes": 87628,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1536": 1,
+        "1768": 4,
+        "2064": 1,
+        "2112": 4,
+        "2304": 10,
+        "2652": 8,
+        "3096": 2,
+        "3400": 1,
+        "4320": 1,
+        "5100": 2
+      },
+      "programs": 4,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 144.90000000596046,
+      "lastMapUploadMs": null,
+      "labVitals": {
+        "lcpMs": 80,
+        "cls": 0.031235080236552155,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 390,
+        "cssHeight": 788,
+        "width": 585,
+        "height": 1182
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 20.19999998807907
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 20.69999998807907
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 29.099999994039536
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 21.200000017881393
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 3.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 6.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 6.9000000059604645
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 7.4000000059604645
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 7.699999988079071
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 6.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 6.9000000059604645
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 7.4000000059604645
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 7.699999988079071
+        }
+      ]
+    },
+    {
+      "profile": "narrow",
+      "deviceScaleFactor": 3,
+      "route": "/earth/detail",
+      "repeat": false,
+      "transferBytes": 1804571,
+      "mainThreadTaskMs": 443.5460000000001,
+      "frames": 285,
+      "durationMs": 5012.300000017882,
+      "cadenceFPS": 56.90780934885485,
+      "frameMsP50": 17.400000000000546,
+      "frameMsP95": 18.200000000000728,
+      "over33ms": 0,
+      "callsP50": 11,
+      "callsP95": 11,
+      "trianglesP50": 14194,
+      "trianglesP95": 14194,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 23415720,
+      "textures": 7,
+      "textureRGBA8EstimateBytes": 33554440,
+      "textureSizes": [
+        [
+          2048,
+          1024
+        ],
+        [
+          2048,
+          1024
+        ],
+        [
+          2048,
+          1024
+        ]
+      ],
+      "buffers": 27,
+      "bufferBytes": 352492,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1768": 1,
+        "2112": 1,
+        "2304": 7,
+        "2652": 2,
+        "9512": 1,
+        "12960": 1,
+        "14268": 2,
+        "25480": 2,
+        "36096": 2,
+        "38220": 4
+      },
+      "programs": 5,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 159.59999999403954,
+      "lastMapUploadMs": 314.40000000596046,
+      "labVitals": {
+        "lcpMs": 104,
+        "cls": 0.054217995620332436,
+        "longTasks": [
+          {
+            "start": 220.7999999821186,
+            "duration": 93
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 390,
+        "cssHeight": 788,
+        "width": 585,
+        "height": 1182
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 18.19999998807907
+        },
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 20
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 17
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 30
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 3.7000000178813934
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 5.5
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 9.699999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 8.299999982118607
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 18.80000001192093
+        },
+        {
+          "path": "/assets/surfaces/earth-medium.webp",
+          "bytes": 234944,
+          "transferBytes": 235244,
+          "decodedBytes": 234944,
+          "durationMs": 9.599999994039536
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-medium.webp",
+          "bytes": 649108,
+          "transferBytes": 649408,
+          "decodedBytes": 649108,
+          "durationMs": 12.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-water-medium.webp",
+          "bytes": 166342,
+          "transferBytes": 166642,
+          "decodedBytes": 166342,
+          "durationMs": 11
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 5.5
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 9.699999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 8.299999982118607
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 18.80000001192093
+        },
+        {
+          "path": "/assets/surfaces/earth-medium.webp",
+          "bytes": 234944,
+          "durationMs": 9.599999994039536
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-medium.webp",
+          "bytes": 649108,
+          "durationMs": 12.300000011920929
+        },
+        {
+          "path": "/assets/surfaces/earth-water-medium.webp",
+          "bytes": 166342,
+          "durationMs": 11
+        }
+      ]
+    },
+    {
+      "profile": "narrow",
+      "deviceScaleFactor": 3,
+      "route": "/sun",
+      "repeat": true,
+      "transferBytes": 753313,
+      "mainThreadTaskMs": 412.244,
+      "frames": 285,
+      "durationMs": 5006.10000001192,
+      "cadenceFPS": 56.9259962049336,
+      "frameMsP50": 17.5,
+      "frameMsP95": 18.199999999999818,
+      "over33ms": 0,
+      "callsP50": 15,
+      "callsP95": 15,
+      "trianglesP50": 5602,
+      "trianglesP95": 5602,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 28805968,
+      "textures": 4,
+      "textureRGBA8EstimateBytes": 4,
+      "textureSizes": [],
+      "buffers": 36,
+      "bufferBytes": 152716,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1800": 8,
+        "2304": 8,
+        "9512": 1,
+        "10824": 1,
+        "12960": 1,
+        "14268": 2,
+        "14880": 1,
+        "16236": 2
+      },
+      "programs": 5,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 155,
+      "lastMapUploadMs": null,
+      "labVitals": {
+        "lcpMs": 100,
+        "cls": 0,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 390,
+        "cssHeight": 788,
+        "width": 585,
+        "height": 1182
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "resources": [
+        {
+          "path": "/assets/index-C48CA4W0.js",
+          "bytes": 85994,
+          "transferBytes": 86294,
+          "decodedBytes": 335140,
+          "durationMs": 20.899999976158142
+        },
+        {
+          "path": "/assets/react-DfHzj6yB.js",
+          "bytes": 45462,
+          "transferBytes": 45762,
+          "decodedBytes": 141316,
+          "durationMs": 18.099999994039536
+        },
+        {
+          "path": "/assets/index-CewLzlOG.css",
+          "bytes": 2975,
+          "transferBytes": 3275,
+          "decodedBytes": 11246,
+          "durationMs": 17
+        },
+        {
+          "path": "/assets/three-CsOoxFpC.js",
+          "bytes": 176926,
+          "transferBytes": 177226,
+          "decodedBytes": 688738,
+          "durationMs": 29.80000001192093
+        },
+        {
+          "path": "/favicon.svg",
+          "bytes": 282,
+          "transferBytes": 582,
+          "decodedBytes": 282,
+          "durationMs": 3.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "transferBytes": 73308,
+          "decodedBytes": 73008,
+          "durationMs": 7.799999982118607
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "transferBytes": 184246,
+          "decodedBytes": 183946,
+          "durationMs": 10.5
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "transferBytes": 70034,
+          "decodedBytes": 69734,
+          "durationMs": 11.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "transferBytes": 111312,
+          "decodedBytes": 111012,
+          "durationMs": 12.599999994039536
+        }
+      ],
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 7.799999982118607
+        },
+        {
+          "path": "/assets/surfaces/earth-clouds-low.webp",
+          "bytes": 183946,
+          "durationMs": 10.5
+        },
+        {
+          "path": "/assets/surfaces/earth-water-low.webp",
+          "bytes": 69734,
+          "durationMs": 11.199999988079071
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 12.599999994039536
+        }
+      ]
+    }
+  ],
+  "cycles": [
+    {
+      "count": 0,
+      "heapUsedBytes": 32003668,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 241,
+      "bufferBytes": 1451436,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 2,
+        "1768": 25,
+        "1800": 8,
+        "2064": 2,
+        "2112": 25,
+        "2304": 25,
+        "2652": 50,
+        "3096": 4,
+        "3400": 7,
+        "4320": 7,
+        "5100": 14,
+        "6600": 8,
+        "8832": 8,
+        "9512": 2,
+        "9900": 16,
+        "10824": 1,
+        "12960": 2,
+        "14268": 4,
+        "14880": 1,
+        "16236": 2,
+        "25480": 4,
+        "36096": 4,
+        "38220": 8
+      },
+      "programs": 10
+    },
+    {
+      "count": 5,
+      "heapUsedBytes": 32291544,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 241,
+      "bufferBytes": 1451436,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 2,
+        "1768": 25,
+        "1800": 8,
+        "2064": 2,
+        "2112": 25,
+        "2304": 25,
+        "2652": 50,
+        "3096": 4,
+        "3400": 7,
+        "4320": 7,
+        "5100": 14,
+        "6600": 8,
+        "8832": 8,
+        "9512": 2,
+        "9900": 16,
+        "10824": 1,
+        "12960": 2,
+        "14268": 4,
+        "14880": 1,
+        "16236": 2,
+        "25480": 4,
+        "36096": 4,
+        "38220": 8
+      },
+      "programs": 10
+    },
+    {
+      "count": 10,
+      "heapUsedBytes": 32518480,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 241,
+      "bufferBytes": 1451436,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 2,
+        "1768": 25,
+        "1800": 8,
+        "2064": 2,
+        "2112": 25,
+        "2304": 25,
+        "2652": 50,
+        "3096": 4,
+        "3400": 7,
+        "4320": 7,
+        "5100": 14,
+        "6600": 8,
+        "8832": 8,
+        "9512": 2,
+        "9900": 16,
+        "10824": 1,
+        "12960": 2,
+        "14268": 4,
+        "14880": 1,
+        "16236": 2,
+        "25480": 4,
+        "36096": 4,
+        "38220": 8
+      },
+      "programs": 10
+    },
+    {
+      "count": 15,
+      "heapUsedBytes": 32704792,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 241,
+      "bufferBytes": 1451436,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 2,
+        "1768": 25,
+        "1800": 8,
+        "2064": 2,
+        "2112": 25,
+        "2304": 25,
+        "2652": 50,
+        "3096": 4,
+        "3400": 7,
+        "4320": 7,
+        "5100": 14,
+        "6600": 8,
+        "8832": 8,
+        "9512": 2,
+        "9900": 16,
+        "10824": 1,
+        "12960": 2,
+        "14268": 4,
+        "14880": 1,
+        "16236": 2,
+        "25480": 4,
+        "36096": 4,
+        "38220": 8
+      },
+      "programs": 10
+    },
+    {
+      "count": 20,
+      "heapUsedBytes": 32791688,
+      "textures": 8,
+      "textureRGBA8EstimateBytes": 11184820,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 241,
+      "bufferBytes": 1451436,
+      "bufferSizeHistogram": {
+        "12": 1,
+        "32": 1,
+        "48": 2,
+        "1200": 4,
+        "1440": 4,
+        "1536": 2,
+        "1768": 25,
+        "1800": 8,
+        "2064": 2,
+        "2112": 25,
+        "2304": 25,
+        "2652": 50,
+        "3096": 4,
+        "3400": 7,
+        "4320": 7,
+        "5100": 14,
+        "6600": 8,
+        "8832": 8,
+        "9512": 2,
+        "9900": 16,
+        "10824": 1,
+        "12960": 2,
+        "14268": 4,
+        "14880": 1,
+        "16236": 2,
+        "25480": 4,
+        "36096": 4,
+        "38220": 8
+      },
+      "programs": 10
+    }
+  ],
+  "errors": [],
+  "coldCycleStart": {
+    "heapUsedBytes": 29820944,
+    "textures": 4,
+    "textureRGBA8EstimateBytes": 4,
+    "textureSizes": [],
+    "buffers": 56,
+    "bufferBytes": 387052,
+    "bufferSizeHistogram": {
+      "12": 1,
+      "32": 1,
+      "48": 2,
+      "1968": 9,
+      "2304": 8,
+      "2400": 9,
+      "2952": 18,
+      "25480": 2,
+      "36096": 2,
+      "38220": 4
+    },
+    "programs": 5
+  },
+  "slowWarmStart": {
+    "heapUsedBytes": 31607284,
+    "textures": 8,
+    "textureRGBA8EstimateBytes": 11184820,
+    "textureSizes": [
+      [
+        1024,
+        512
+      ],
+      [
+        1024,
+        512
+      ],
+      [
+        1024,
+        512
+      ],
+      [
+        1024,
+        512
+      ]
+    ],
+    "buffers": 237,
+    "bufferBytes": 1433516,
+    "bufferSizeHistogram": {
+      "12": 1,
+      "32": 1,
+      "48": 2,
+      "1200": 4,
+      "1440": 4,
+      "1536": 2,
+      "1768": 25,
+      "1800": 8,
+      "2064": 2,
+      "2112": 25,
+      "2304": 25,
+      "2652": 50,
+      "3096": 4,
+      "3400": 6,
+      "4320": 6,
+      "5100": 12,
+      "6600": 8,
+      "8832": 8,
+      "9512": 2,
+      "9900": 16,
+      "10824": 1,
+      "12960": 2,
+      "14268": 4,
+      "14880": 1,
+      "16236": 2,
+      "25480": 4,
+      "36096": 4,
+      "38220": 8
+    },
+    "programs": 10
+  },
+  "rapidWarmCycles": 5
+}

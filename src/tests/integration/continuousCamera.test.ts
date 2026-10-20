@@ -1,6 +1,7 @@
 import { beforeEach, afterEach, describe, expect, it } from 'vitest';
 import { engine, useEngineStore, applyRoute, currentRoute } from '@core/engine/engineStore';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 beforeEach(() => {
   useEngineStore.getState().setRendererAttached(false);
@@ -14,6 +15,20 @@ afterEach(() => {
 });
 
 describe('continuous camera intentions', () => {
+  it('selects and reloads every catalogue body on its canonical parent path', async () => {
+    for (const body of objectRegistry.all) {
+      await engine.selectBody(body.id);
+      const route = currentRoute();
+      applyRoute('/');
+      applyRoute(route);
+      expect(useEngineStore.getState().focusedId).toBe(body.id);
+      expect(currentRoute()).toBe(route);
+    }
+    applyRoute('/jupiter/phobos');
+    expect(currentRoute()).toBe('/');
+    applyRoute('/europa');
+    expect(currentRoute()).toBe('/jupiter/europa');
+  });
   it('consumes auto-frame once so wrapped hover status cannot move the camera before wheel', async () => {
     await engine.selectBody('earth');
     useEngineStore
@@ -87,11 +102,11 @@ describe('continuous camera intentions', () => {
     expect(changes).not.toContain(null);
     expect(currentRoute()).toBe('/sun');
   });
-  it('rejects inactive or unknown canonical selections without changing focus', async () => {
+  it('selects newly active moons but rejects unknown canonical selections without changing focus', async () => {
     await engine.selectBody('earth');
-    await expect(engine.selectBody('europa')).rejects.toThrow('not active');
+    await engine.selectBody('europa');
     await expect(engine.selectBody('missing')).rejects.toThrow();
-    expect(currentRoute()).toBe('/earth/detail');
+    expect(currentRoute()).toBe('/jupiter/europa');
   });
   it('retargets another active body without replacing the world or resetting distance', async () => {
     await engine.enterPlanetSystem('earth');
@@ -100,10 +115,12 @@ describe('continuous camera intentions', () => {
     expect(useEngineStore.getState().focusedId).toBe('moon');
     expect(useEngineStore.getState().camera.distance).toBeCloseTo(before * Math.exp(-0.216));
   });
-  it('rejects inactive bodies in public navigation intents', async () => {
-    await expect(engine.enterPlanetSystem('jupiter')).rejects.toThrow('not active');
-    await expect(engine.enterBodyDetail('europa')).rejects.toThrow('not active');
-    await expect(engine.focusObject('venus')).rejects.toThrow('not active');
+  it('supports planet systems and detail for the full active catalogue', async () => {
+    await engine.enterPlanetSystem('jupiter');
+    expect(currentRoute()).toBe('/jupiter');
+    await engine.enterBodyDetail('europa');
+    expect(currentRoute()).toBe('/jupiter/europa');
+    await expect(engine.enterBodyDetail('unknown')).rejects.toThrow();
   });
   it('zooms distance without resetting it at old plan thresholds', () => {
     const start = useEngineStore.getState().camera.distance;
@@ -129,12 +146,12 @@ describe('continuous camera intentions', () => {
     expect([c.lookAtX, c.lookAtY, c.lookAtZ]).toEqual([p.x, p.y, p.z]);
     expect(currentRoute()).toBe('/earth/moon');
   });
-  it('restores Sun and rejects inactive deep links without deleting data', () => {
+  it('restores Sun and newly active moon deep links without deleting data', () => {
     applyRoute('/sun');
     expect(currentRoute()).toBe('/sun');
     applyRoute('/jupiter/europa');
-    expect(currentRoute()).toBe('/');
-    expect(useEngineStore.getState().focusedId).toBeNull();
+    expect(currentRoute()).toBe('/jupiter/europa');
+    expect(useEngineStore.getState().focusedId).toBe('europa');
   });
   it('keeps manual distance and orientation on viewport resize', () => {
     engine.rotateCamera(0.1, 0.1);

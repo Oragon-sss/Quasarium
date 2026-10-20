@@ -1,7 +1,78 @@
 import { test, expect } from '../e2e/fixtures';
 import type { Page } from '@playwright/test';
 type Body = { id: string; uuid: string; world: number[]; radius: number; lod: string; x: number; y: number };
+const expectedIds = [
+  'sun',
+  'mercury',
+  'venus',
+  'earth',
+  'moon',
+  'mars',
+  'phobos',
+  'deimos',
+  'jupiter',
+  'io',
+  'europa',
+  'ganymede',
+  'callisto',
+  'saturn',
+  'titan',
+  'enceladus',
+  'rhea',
+  'dione',
+  'iapetus',
+  'uranus',
+  'miranda',
+  'ariel',
+  'titania',
+  'oberon',
+  'neptune',
+  'triton',
+].sort();
 test.describe.configure({ timeout: 90_000 });
+
+test('placeholder families are selectable without surface downloads or world replacement', async ({
+  page,
+}) => {
+  test.setTimeout(180_000);
+  const extraMaps: string[] = [],
+    errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('request', (r) => {
+    if (/\/surfaces\//.test(r.url()) && !/\/(earth|moon)(-|\.)/.test(r.url())) extraMaps.push(r.url());
+  });
+  await ready(page);
+  const first = identity(await bodies(page));
+  for (const [name, route] of [
+    ['Меркурий', '/mercury/detail'],
+    ['Венера', '/venus/detail'],
+    ['Марс', '/mars/detail'],
+    ['Фобос', '/mars/phobos'],
+    ['Юпитер', '/jupiter/detail'],
+    ['Европа', '/jupiter/europa'],
+    ['Сатурн', '/saturn/detail'],
+    ['Титан', '/saturn/titan'],
+    ['Уран', '/uranus/detail'],
+    ['Оберон', '/uranus/oberon'],
+    ['Нептун', '/neptune/detail'],
+    ['Тритон', '/neptune/triton'],
+  ]) {
+    await choose(page, name!, route!);
+    const card = page.getByRole('button', { name: 'Карточка', exact: true });
+    if (await card.isVisible()) await card.click();
+    await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText('Болванка:');
+    if (await card.isVisible())
+      await page.getByRole('button', { name: 'Закрыть карточку', exact: true }).click();
+  }
+  await choose(page, 'Европа', '/jupiter/europa');
+  await page.getByRole('button', { name: 'Система: Юпитер', exact: true }).click();
+  await expect(page).toHaveURL(/\/jupiter$/);
+  await settled(page);
+  await page.waitForTimeout(1100);
+  expect(identity(await bodies(page))).toEqual(first);
+  expect(extraMaps).toEqual([]);
+  expect(errors).toEqual([]);
+});
 
 test('archived internal illustration changes pixels but keeps the default sourced view and identities', async ({
   page,
@@ -95,7 +166,7 @@ test('sourced view keeps the disclosed fallback if all Earth map tiers fail', as
     .poll(() => page.evaluate(() => window.__quasariumQA.useEngineStore.getState().surfaceStyle))
     .toBe('map');
   expect(await mapped()).toBe(false);
-  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(['earth', 'moon', 'sun']);
+  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(expectedIds);
 });
 
 test('body selection is consistent across menu search keyboard and scene with explicit system overview', async ({
@@ -139,6 +210,8 @@ test('body selection is consistent across menu search keyboard and scene with ex
   await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
   await settled(page);
   await page.getByRole('main').focus();
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('ArrowRight');
   await page.keyboard.press('ArrowRight');
   await page.keyboard.press('ArrowRight');
   await page.keyboard.press('Enter');
@@ -195,7 +268,7 @@ test('labels avoid each other and overlays without capturing canvas input', asyn
     expect(result.pointerFree).toBe(true);
     return result;
   };
-  await expect.poll(async () => (await check()).count).toBe(3);
+  await expect.poll(async () => (await check()).count).toBeGreaterThanOrEqual(5);
   for (const [name, route, id] of [
     ['Земля', '/earth/detail', 'earth'],
     ['Луна', '/earth/moon', 'moon'],
@@ -285,7 +358,7 @@ test('a failed 4K upgrade retains a sourced Earth map and live scene', async ({ 
       { timeout: 15000 },
     )
     .toBe(2048);
-  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(['earth', 'moon', 'sun']);
+  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(expectedIds);
   expect(errors).toEqual([]);
 });
 async function ready(page: Page, route = '/') {
@@ -337,9 +410,11 @@ async function aim(page: Page) {
     bottom = await page.locator('.app-scene-footer').boundingBox();
   await page.mouse.move(c!.x + c!.width / 2, (top!.y + top!.height + bottom!.y) / 2);
 }
-test('only three bodies are active and adapted scale is disclosed', async ({ page }) => {
+test('all catalogue bodies are active and placeholder scope and adapted scale are disclosed', async ({
+  page,
+}) => {
   await ready(page);
-  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(['earth', 'moon', 'sun']);
+  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(expectedIds);
   await expect(page.locator('.app-scene-honesty')).toContainText('не в реальном масштабе');
   const open = page.getByRole('button', { name: 'Объекты', exact: true });
   if (await open.isVisible()) await open.click();
@@ -347,9 +422,9 @@ test('only three bodies are active and adapted scale is disclosed', async ({ pag
     page
       .getByRole('navigation', { name: 'Навигация по объектам' })
       .getByRole('button', { name: 'Юпитер', exact: true }),
-  ).toHaveCount(0);
+  ).toHaveCount(1);
   await page.getByRole('searchbox', { name: 'Найти объект' }).fill('Europa');
-  await expect(page.getByRole('list', { name: 'Результаты поиска' }).getByRole('button')).toHaveCount(0);
+  await expect(page.getByRole('list', { name: 'Результаты поиска' }).getByRole('button')).toHaveCount(1);
 });
 test('all world positions radii and instances persist through every view', async ({ page }) => {
   await ready(page);
@@ -422,7 +497,7 @@ test('drag reset and native Ctrl wheel preserve navigation', async ({ page }) =>
   await page.getByRole('button', { name: 'Сбросить ракурс', exact: true }).click();
   await expect(page).toHaveURL(/\/earth\/detail$/);
 });
-test('Back reload and inactive deep links retain only the prototype world', async ({ page }) => {
+test('Back reload and new moon deep links retain the permanent catalogue world', async ({ page }) => {
   await ready(page, '/earth/detail');
   await choose(page, 'Луна', '/earth/moon');
   await page.goBack();
@@ -430,9 +505,9 @@ test('Back reload and inactive deep links retain only the prototype world', asyn
   await page.reload();
   await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
   await page.goto('/jupiter/europa');
-  await expect(page).toHaveURL(/\/$/);
+  await expect(page).toHaveURL(/\/jupiter\/europa$/);
   await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
-  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(['earth', 'moon', 'sun']);
+  expect((await bodies(page)).map((b) => b.id).sort()).toEqual(expectedIds);
 });
 test('scientific cards keyboard and pause work for the three active bodies', async ({ page }) => {
   await ready(page, '/earth/moon');
@@ -450,8 +525,8 @@ test('scientific cards keyboard and pause work for the three active bodies', asy
   );
   await page.getByRole('main', { name: 'Сцена атласа' }).focus();
   await page.keyboard.press('ArrowRight');
-  expect(await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().hoveredId)).toMatch(
-    /^(sun|earth|moon)$/,
+  expect(expectedIds).toContain(
+    await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().hoveredId),
   );
   await page.keyboard.press('Home');
   await expect(page).toHaveURL(/\/$/);

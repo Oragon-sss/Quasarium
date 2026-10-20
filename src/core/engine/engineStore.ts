@@ -142,8 +142,8 @@ function computeCameraTarget(
     const radius = !focusedId
       ? overview.radius
       : level === 'PLANET_SYSTEM'
-        ? 7.8
-        : coordinateMapper.prototypeRadius(focusedId);
+        ? coordinateMapper.prototypeSystemRadius(focusedId)
+        : coordinateMapper.prototypeVisualRadius(focusedId);
     const framing = frameObject({ radius, fovDeg, viewport, insets, fill: 0.72 });
     return {
       lookAtX: p.x,
@@ -384,14 +384,15 @@ export const engine: EngineFacade = {
         1.8;
       const distance = Math.max(min, Math.min(max, state.camera.distance * wheelZoom(DEFAULT_VIEW, pixels)));
       // Routes describe the view only. They never recompose or resize the world.
+      const body = id ? objectRegistry.require(id).body : null;
       const scale =
         !id || id === 'sun'
           ? INITIAL_SCALE_STATE
-          : id === 'moon'
-            ? fromPath(['earth', 'moon'])
-            : distance < 8
-              ? fromPath(['earth', 'earth'])
-              : fromPath(['earth']);
+          : body?.kind === 'moon'
+            ? fromPath([body.parentId!, id])
+            : distance < coordinateMapper.prototypeSystemRadius(id) * 1.025
+              ? fromPath([id, id])
+              : fromPath([id]);
       const p = id ? coordinateMapper.prototypePosition(id) : null;
       useEngineStore.setState({
         focusedId: id,
@@ -560,6 +561,19 @@ export function applyRoute(route: string): void {
   const known = parsed.path.filter((id) => objectRegistry.has(id));
   if (s.continuous && known.some((id) => !isPrototypeBody(id))) {
     s.navigate(INITIAL_SCALE_STATE, null);
+    return;
+  }
+  if (
+    known.length === 2 &&
+    known[0] !== known[1] &&
+    objectRegistry.require(known[1]!).body.parentId !== known[0]
+  ) {
+    s.navigate(INITIAL_SCALE_STATE, null);
+    return;
+  }
+  if (known.length === 1 && objectRegistry.require(known[0]!).body.kind === 'moon') {
+    const entry = objectRegistry.require(known[0]!);
+    s.navigate(fromPath(entry.path), entry.body.id);
     return;
   }
   if (

@@ -5,6 +5,7 @@ import { useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { projectedDiameterPx } from '@core/camera/framing';
 import { layoutLabels, type LabelAnchor } from '@core/camera/labelLayout';
+import { PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
 
 type Entry = { label: HTMLSpanElement; line: SVGLineElement; width: number; height: number };
 
@@ -25,7 +26,7 @@ export function SceneLabels() {
         entry.height = entry.label.offsetHeight;
       }
     });
-    for (const id of ['sun', 'earth', 'moon']) {
+    for (const id of PROTOTYPE_IDS) {
       const label = document.createElement('span');
       label.className = 'scene-body-label';
       label.dataset.bodyLabel = id;
@@ -54,6 +55,10 @@ export function SceneLabels() {
       if (!id) return;
       const entry = entries.current.get(id);
       if (!entry) return;
+      const body = objectRegistry.require(id).body;
+      const focused = state.focusedId ? objectRegistry.require(state.focusedId).body : null;
+      const parent = focused?.kind === 'moon' ? focused.parentId : focused?.id;
+      if (body.kind === 'moon' && body.parentId !== parent && id !== state.hoveredId) return;
       object.getWorldPosition(point.current);
       const distance = camera.position.distanceTo(point.current);
       point.current.project(camera);

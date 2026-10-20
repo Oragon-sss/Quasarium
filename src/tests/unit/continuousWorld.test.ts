@@ -3,11 +3,28 @@ import { coordinateMapper, PROTOTYPE_IDS, isPrototypeBody } from '@core/scale/Co
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('fixed presentation world', () => {
-  it('exposes exactly three active bodies without deleting the full catalogue', () => {
-    expect(PROTOTYPE_IDS).toEqual(['sun', 'earth', 'moon']);
+  it('activates the eight planets and seventeen catalogue moons without inventing data', () => {
+    expect(new Set(PROTOTYPE_IDS)).toEqual(new Set(objectRegistry.all.map((b) => b.id)));
+    expect(PROTOTYPE_IDS).toHaveLength(26);
     expect(objectRegistry.all).toHaveLength(26);
-    expect(isPrototypeBody('jupiter')).toBe(false);
-    expect(() => coordinateMapper.prototypePosition('jupiter')).toThrow();
+    expect(isPrototypeBody('jupiter')).toBe(true);
+    expect(isPrototypeBody('unknown')).toBe(false);
+    expect(() => coordinateMapper.prototypePosition('unknown')).toThrow();
+  });
+  it('composes every moon with its own parent and keeps its orbit clear of the parent', () => {
+    for (const body of objectRegistry.all.filter((b) => b.kind === 'moon')) {
+      const near = coordinateMapper.prototypeOrbitRadius(body.id) * (1 - (body.orbit!.eccentricity ?? 0));
+      expect(near - coordinateMapper.prototypeRadius(body.id)).toBeGreaterThan(
+        coordinateMapper.prototypeVisualRadius(body.parentId!),
+      );
+      for (const days of [0, 3, 100]) {
+        const parent = coordinateMapper.prototypePosition(body.parentId!, days);
+        const local = coordinateMapper.prototypeLocalPosition(body.id, days);
+        const position = coordinateMapper.prototypePosition(body.id, days);
+        for (const axis of ['x', 'y', 'z'] as const)
+          expect(position[axis]).toBeCloseTo(parent[axis] + local[axis]);
+      }
+    }
   });
   it('composes the Moon position from Earth plus the local scientific orbit', () => {
     for (const days of [0, 1, 27, 200]) {

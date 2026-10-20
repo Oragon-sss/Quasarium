@@ -1,28 +1,30 @@
 import { useMemo, useRef, type MutableRefObject } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { type Group } from 'three';
-import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import { coordinateMapper, PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 /** Persistent orbit curves; the Moon's curve travels with Earth, not the camera. */
 export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) {
-  const moon = useRef<Group>(null);
+  const groups = useRef(new Map<string, Group>());
   const points = useMemo(
     () =>
-      ['earth', 'moon'].map((id) => {
+      PROTOTYPE_IDS.filter((id) => id !== 'sun').map((id) => {
         const period = objectRegistry.require(id).body.orbit!.orbitalPeriodDays!;
         const positions = new Float32Array(192 * 3);
         for (let i = 0; i < 192; i++) {
           const p = coordinateMapper.prototypeLocalPosition(id, (period * i) / 192);
           positions.set([p.x, p.y, p.z], i * 3);
         }
-        return positions;
+        return { id, parent: objectRegistry.require(id).body.parentId!, positions };
       }),
     [],
   );
   useFrame(() => {
-    const p = coordinateMapper.prototypePosition('earth', clock.current);
-    moon.current?.position.set(p.x, p.y, p.z);
+    for (const path of points) {
+      const p = coordinateMapper.prototypePosition(path.parent, clock.current);
+      groups.current.get(path.id)?.position.set(p.x, p.y, p.z);
+    }
   });
   const curve = (positions: Float32Array) => (
     <lineLoop raycast={() => null}>
@@ -34,8 +36,17 @@ export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) 
   );
   return (
     <group>
-      {curve(points[0]!)}
-      <group ref={moon}>{curve(points[1]!)}</group>
+      {points.map((path) => (
+        <group
+          key={path.id}
+          ref={(group) => {
+            if (group) groups.current.set(path.id, group);
+            else groups.current.delete(path.id);
+          }}
+        >
+          {curve(path.positions)}
+        </group>
+      ))}
     </group>
   );
 }

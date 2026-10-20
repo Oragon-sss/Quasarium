@@ -10,7 +10,13 @@ import { useSceneTools } from '@app/useSceneTools';
 import { isWebGLAvailable } from '@core/performance/webglSupport';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { coordinateMapper, isPrototypeBody, PROTOTYPE_DISCLOSURE } from '@core/scale/CoordinateMapper';
+import {
+  coordinateMapper,
+  isPrototypeBody,
+  isPlaceholderBody,
+  PROTOTYPE_DISCLOSURE,
+} from '@core/scale/CoordinateMapper';
+import { PLACEHOLDER_DISCLOSURE } from '@visual/bodies/PlaceholderMaterial';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
 import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
@@ -112,11 +118,18 @@ export function App() {
   const distortion = coordinateMapper.getDistortion(level);
   const planets = objectRegistry.planets.filter((body) => !continuous || isPrototypeBody(body.id));
   const moons = continuous
-    ? [objectRegistry.require('moon').body]
+    ? objectRegistry.planets.flatMap((planet) => objectRegistry.featuredMoons(planet.id))
     : focusedId && level !== 'SOLAR_SYSTEM'
       ? objectRegistry.featuredMoons(path[0] ?? focusedId)
       : [];
   const searching = searchQuery.trim().length > 0;
+  const systemPlanet =
+    focused?.kind === 'moon'
+      ? objectRegistry.require(focused.parentId!).body
+      : focused?.kind === 'planet'
+        ? focused
+        : null;
+  const systemTitle = systemPlanet?.id === 'earth' ? 'Земля и Луна' : `${systemPlanet?.names.ru} и спутники`;
   const searchResults = objectRegistry
     .search(searchQuery)
     .filter((b) => !continuous || isPrototypeBody(b.id));
@@ -132,11 +145,10 @@ export function App() {
     : focused.id === 'sun'
       ? [{ id: 'sun', label: 'Солнце', system: false }]
       : level === 'PLANET_SYSTEM'
-        ? [{ id: 'earth', label: 'Земля и Луна', system: true }]
-        : [
-            { id: 'earth', label: 'Земля', system: false },
-            ...(focused.id === 'moon' ? [{ id: 'moon', label: 'Луна', system: false }] : []),
-          ];
+        ? [{ id: focused.id, label: systemTitle, system: true }]
+        : objectRegistry
+            .require(focused.id)
+            .path.map((id) => ({ id, label: objectRegistry.require(id).body.names.ru, system: false }));
 
   return (
     <div className="app-shell">
@@ -205,7 +217,7 @@ export function App() {
                 type="search"
                 autoComplete="off"
                 spellCheck={false}
-                placeholder={continuous ? 'Солнце, Земля, Луна…' : 'Земля, Europa…'}
+                placeholder="Земля, Юпитер, Europa…"
                 aria-describedby="catalog-search-hint"
                 value={searchQuery}
                 onChange={(event) => setSearchQuery(event.target.value)}
@@ -225,7 +237,7 @@ export function App() {
             </div>
             <p id="catalog-search-hint" className="app-search-note">
               {continuous
-                ? 'В прототипе 3 объекта: Солнце, Земля и Луна. Остальной каталог сохранён, но пока не включён.'
+                ? '8 планет и 17 основных спутников. Новые тела — болванки; список спутников неполный. Поиск по русскому или английскому названию.'
                 : `Русское или английское название. В каталоге ${objectRegistry.all.length} объектов; список спутников неполный.`}
             </p>
           </div>
@@ -361,7 +373,7 @@ export function App() {
 
           <p className="app-scene-status" role="status" ref={statusRef}>
             {continuous
-              ? `Непрерывная сцена${focused ? ` · ${level === 'PLANET_SYSTEM' ? 'Земля и Луна' : focused.names.ru}` : ''}`
+              ? `Непрерывная сцена${focused ? ` · ${level === 'PLANET_SYSTEM' ? systemTitle : focused.names.ru}` : ''}`
               : focusedId === 'sun'
                 ? 'Солнце · изучение'
                 : LEVEL_LABELS[level]}
@@ -369,7 +381,7 @@ export function App() {
           </p>
 
           <div className="app-scene-footer" ref={footerRef}>
-            {level === 'BODY_DETAIL' && (
+            {level === 'BODY_DETAIL' && (!continuous || !isPlaceholderBody(focusedId ?? '')) && (
               <div className="app-surface-toolbar">
                 <label
                   className="app-map-light"
@@ -384,17 +396,24 @@ export function App() {
                 </label>
               </div>
             )}
-            {continuous && (focusedId === 'earth' || focusedId === 'moon') && level !== 'PLANET_SYSTEM' && (
-              <div className="app-scene-controls">
-                <button type="button" onClick={() => void engine.enterPlanetSystem('earth')}>
-                  Система Земля—Луна
-                </button>
-              </div>
-            )}
+            {continuous &&
+              systemPlanet &&
+              objectRegistry.featuredMoons(systemPlanet.id).length > 0 &&
+              level !== 'PLANET_SYSTEM' && (
+                <div className="app-scene-controls">
+                  <button type="button" onClick={() => void engine.enterPlanetSystem(systemPlanet.id)}>
+                    {systemPlanet.id === 'earth' ? 'Система Земля—Луна' : `Система: ${systemPlanet.names.ru}`}
+                  </button>
+                </div>
+              )}
             {focused?.kind === 'planet' && level === 'PLANET_SYSTEM' && (
               <div className="app-scene-controls">
                 <button type="button" onClick={() => void engine.enterBodyDetail(focused.id)}>
-                  {continuous ? 'Рассмотреть Землю' : 'Рассмотреть планету'}
+                  {continuous
+                    ? focused.id === 'earth'
+                      ? 'Рассмотреть Землю'
+                      : `Рассмотреть: ${focused.names.ru}`
+                    : 'Рассмотреть планету'}
                 </button>
               </div>
             )}
@@ -536,7 +555,9 @@ function BodyCard({ id }: { id: string }) {
           оптическая толщина и актуальная ориентация оси не моделируются.
         </p>
       )}
-      {id === 'sun' ? (
+      {continuous && isPlaceholderBody(id) ? (
+        <p className="app-card-note">{PLACEHOLDER_DISCLOSURE}</p>
+      ) : id === 'sun' ? (
         <div className="app-card-note">
           <p>{SOLAR_DISCLOSURE}</p>
           <p>

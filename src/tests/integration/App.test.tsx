@@ -69,14 +69,14 @@ describe('application shell', () => {
     await waitFor(() => expect(window.location.pathname).toBe('/sun'));
     expect(screen.getByRole('status')).not.toHaveTextContent('наведено');
   });
-  it('restricts the continuous fallback, search and menu to three active bodies', () => {
+  it('exposes planets and nested moons in fallback, search and menu', () => {
     useEngineStore.getState().setContinuousPrototype(true);
     render(<App />);
     expect(screen.getByRole('status')).toHaveTextContent('Непрерывная сцена');
     expect(screen.getByRole('button', { name: /^Луна$/ })).toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: /^Юпитер$/ })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^Юпитер$/ })).toBeInTheDocument();
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'europa' } });
-    expect(screen.queryByRole('button', { name: 'Европа Спутник · Юпитер' })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Европа Спутник · Юпитер' })).toBeInTheDocument();
     expect(screen.getByRole('alert')).toHaveTextContent('Атлас работает');
   });
   it('restores a continuous Sun deep link and keeps scientific presentation disclosure', () => {

@@ -9,7 +9,8 @@ import { IllustratedAtmosphere } from '@visual/bodies/IllustratedAtmosphere';
 import { EarthLayers } from '@visual/bodies/EarthLayers';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { coordinateMapper, PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
+import { coordinateMapper, PROTOTYPE_IDS, isPlaceholderBody } from '@core/scale/CoordinateMapper';
+import { PlaceholderMaterial } from '@visual/bodies/PlaceholderMaterial';
 import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
 import { surfaceQuality } from '@core/assets/AssetManager';
@@ -195,6 +196,7 @@ function BodyMarker({
   const hitRef = useRef<Mesh>(null);
   const surfaceRef = useRef<Mesh>(null);
   const { body, sceneRadius } = marker;
+  const placeholder = continuous && isPlaceholderBody(body.id);
   const sunDirection = useMemo(() => new Vector3(-1, 0.3, 1), []);
   const level = useEngineStore((state) => state.scale.level);
   const viewport = useEngineStore((state) => state.viewport);
@@ -208,11 +210,11 @@ function BodyMarker({
       continuous && body.kind !== 'star'
         ? [
             new SphereGeometry(sceneRadius, 16, 12),
-            new SphereGeometry(sceneRadius, 40, 28),
-            new SphereGeometry(sceneRadius, 64, 48),
+            new SphereGeometry(sceneRadius, placeholder ? 24 : 40, placeholder ? 16 : 28),
+            new SphereGeometry(sceneRadius, placeholder ? 32 : 64, placeholder ? 24 : 48),
           ]
         : [],
-    [continuous, body.kind, sceneRadius],
+    [continuous, body.kind, sceneRadius, placeholder],
   );
   useEffect(() => () => geometries.forEach((g) => g.dispose()), [geometries]);
   let textureDistance = cameraDistance;
@@ -279,7 +281,7 @@ function BodyMarker({
       ) : (
         <mesh
           ref={surfaceRef}
-          userData={{ surfaceBodyId: body.id }}
+          userData={{ surfaceBodyId: body.id, ...(placeholder ? { surfaceModel: 'placeholder-v1' } : {}) }}
           {...(continuous ? { geometry: geometries[0]! } : {})}
         >
           {!continuous && (
@@ -311,14 +313,18 @@ function BodyMarker({
               ]}
             />
           )}
-          <PlanetMaterial
-            id={body.id}
-            sunDirection={sunDirection}
-            quality={quality}
-            rotation={surfaceRotation}
-            inspectionLight={inspectionLight}
-            illustrated={continuous && surfaceStyle === 'illustrated'}
-          />
+          {placeholder ? (
+            <PlaceholderMaterial id={body.id} sunDirection={sunDirection} />
+          ) : (
+            <PlanetMaterial
+              id={body.id}
+              sunDirection={sunDirection}
+              quality={quality}
+              rotation={surfaceRotation}
+              inspectionLight={inspectionLight}
+              illustrated={continuous && surfaceStyle === 'illustrated'}
+            />
+          )}
         </mesh>
       )}
       {continuous && body.id === 'earth' && surfaceStyle === 'illustrated' && (
