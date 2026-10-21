@@ -655,3 +655,17 @@ SHA-256 независимо перепроверен: `03C2EE078910A0DC7E6FAE57
 Replan the complete agreed planetary atlas through materials, effects, device qualification, owner acceptance and RC; runtime unchanged.
 
 SHA-256 независимо перепроверен: `98F294E0099CC0F471EF3CDF72B73677B99283CB890394FC485190BB2568F9E4`. ZIP: 677 файлов / 322,70 MB; присутствуют новый план, отчёт и `.git/HEAD` → main `7a6b4f50447c45dba7227b6334d77fc1d8d39104`. Runtime/node_modules/raw heap snapshots не включены; исторический JSON `minimal-300-no-snapshots.json` — обычный отчёт и сохранён. Полный restore/rebuild не выполнялся. Изменены только документы; Sites23 и его аудитория прежние. Для исходного runtime main `a76a450` Actions 39400014122 success, 40 e2e passed / 13,4 min; новый итоговый SHA документации требует отдельного CI, не приписывается прежнему run. Материалы всех тел, дополнительные спутники/малые тела, физический телефон и приёмка владельца остаются открытыми.
+
+## cp/20261021-2125-p0-01-context-stability
+
+| | |
+|---|---|
+| Date | 2026-10-21 21:26 |
+| Branch | main |
+| Commit | d55837f |
+| Committed now | yes |
+| Archive | quasarium_full_20261021-212530_p0-01-context-stability.zip |
+
+Sites24: context-loss fallback and same-world recovery, 237 app plus 2 diagnostic and 46 e2e; 5400 long-run navigation samples retained, strict GPU memory gate remains open.
+
+SHA-256 независимо перепроверен: `54251880F2CCEF9F619D7E47E7D91431CF8A435D284BFB7B48C185CB1AC6D880`. Full ZIP: 770 файлов / 334,73 MB; `.git/refs/heads/main` содержит `d55837feb7bcf75d33dc4438c20c9e18f02eb5bb`, новый monitor/диагностический сценарий/длинные JSON/отчёт присутствуют. Все 10 тяжёлых оригиналов assets/source совпали побайтно SHA-256 с диском. В архиве 0 outputs/runtime/raw heap snapshots. Полный restore/rebuild и независимый носитель не заявлены. Sites24 source `604b244031347a847d1b26de2cac360551c30d8e`, native private succeeded, аудитория прежняя; четыре JS/CSS из tar совпали с final dist. После упаковки только документы/журнал. Первый GPU strict failure сохранён, P0-02/физический телефон/приёмка открыты. Итоговый GitHub SHA после отдельного коммита журнала требует собственного CI, не подменяется прежним success.
