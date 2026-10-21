@@ -57,3 +57,9 @@ CPU-объекты: SphereGeometry 105→105, BufferGeometry 86→86, RingGeomet
 Финальный полный локальный e2e: **46 passed / 3,3 min, без skips/retries**, Edge/CDP, desktop+narrow; 6 новых сценариев включены в стандартный набор. Прежние Earth/Sun/карта/LOD/drag/keyboard/идентичность постоянного мира сохранены. Final verify **237 app + 2 diagnostic** успешен после UI-правки; прежние предупреждения large Three chunk / multiple Three в jsdom не новые ошибки.
 
 Sites workflow 1.1 отклонил прежний archivePath под `.sites-runtime` до упаковки: теперь разрешён ignored `outputs/` внутри checkout. Добавлены `/outputs/` в gitignore и `outputs` в исключения full backup, чтобы tar не попадал в Git/ZIP. Повтор — с исправленным путём, тот же project_id/исходное opening result; новый Site/публикация-дубликат не создавались. Приложение после финальных проверок не менялось.
+
+## Публикация
+
+2026-10-21: **Sites24 private native succeeded**, https://quasarium.orionelz.chatgpt.site. Source `604b244031347a847d1b26de2cac360551c30d8e`, saved version `appgprj_6ac26d04377081919cc30a6620316c9f~appgver_3c9b38c553c48191abed5547c8386d3b`, deployment `appgdep_6ad902ada8b48191b6b4888080f6d444`. get_site подтвердил owner/custom/1 account/0 external/0 groups; аудитория прежняя. Нативный success — подтверждение, дополнительный deployment poll не делался. Открытие URL в существующем окне queued.
+
+Четыре JS/CSS entries tar сверены SHA-256 с final dist/final-build.json. После упаковки меняются только документация и CHECKPOINTS; приложение не меняется. Checkpoint/ZIP с независимым SHA-256, отдельный коммит журнала, sync-github и успешный CI **итогового** SHA — обязательны до сдачи; результат более раннего source не приписывается новому SHA. Подробности — CHECKPOINTS.md и финальная сдача. P0-01 сдан как исправление контекста/воспроизводимая диагностика с ограничениями, **не как закрытый этап всей памяти P0**.
