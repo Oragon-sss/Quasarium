@@ -1,0 +1,10 @@
+{
+  "measuredAt": "2026-10-21T18:14:28.837Z",
+  "buildFiles": [
+    { "name": "index-B0PLfIgg.js", "sha256": "b38d6394c8a041190a71e1130b80d8d2d5b13d4aade9c9105f0ce00dd02e8e1a" },
+    { "name": "index-DhBVQxgS.css", "sha256": "9ec3bb295634ba8804d99117d771e610226a85f4d36b75e5e438cb5c0f01060f" },
+    { "name": "react-DfHzj6yB.js", "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840" },
+    { "name": "three-CsOoxFpC.js", "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd" }
+  ],
+  "note": "After long soaks, only alert placement/button styling and the measured footer CSS variable changed. Long-soak build hashes remain in their own JSON; these are final QA/build hashes, not a claim of rerunning the long soak on this UI-only adjustment."
+}

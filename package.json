@@ -13,7 +13,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings 0",
-    "lint:diagnostics": "eslint scripts/heap-soak.mjs scripts/heap-native-soak.mjs scripts/heap-diff.mjs scripts/heap-diff.test.mjs --max-warnings 0",
+    "lint:diagnostics": "eslint scripts/heap-soak.mjs scripts/heap-native-soak.mjs scripts/heap-diff.mjs scripts/heap-diff.test.mjs scripts/p0-stability.mjs --max-warnings 0",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\"",
     "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\"",

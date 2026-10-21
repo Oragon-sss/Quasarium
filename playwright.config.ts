@@ -10,8 +10,8 @@ const reporter: ReporterDescription[] = process.env.CI
  * factor and animation handling are pinned here on purpose.
  */
 export default defineConfig({
-  // The shipped prototype contains only Sun/Earth/Moon. Historical atlas
-  // journeys remain in e2e/ for restoration, not silently reported as coverage.
+  // Continuous atlas: all eight planets and the current featured-moon catalogue.
+  // Historical scene-switching journeys are not silently reported as coverage.
   testDir: './src/tests/e2e-continuous',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,

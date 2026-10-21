@@ -2,7 +2,8 @@ export type FallbackReason = 'no-webgl' | 'context-lost' | 'scene-error';
 
 const MESSAGES: Record<FallbackReason, string> = {
   'no-webgl': 'Ваш браузер не поддерживает WebGL, поэтому 3D-сцена недоступна.',
-  'context-lost': 'Соединение с графическим контекстом потеряно.',
+  'context-lost':
+    'Графический контекст потерян. Ожидаем восстановления 3D; можно продолжать изучать карточки.',
   'scene-error': 'В 3D-сцене произошла ошибка.',
 };
 

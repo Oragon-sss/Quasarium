@@ -1,8 +1,9 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { ErrorBoundary } from '@app/providers/ErrorBoundary';
 import { WebGLFallback } from '@app/providers/WebGLFallback';
 import { SceneRoot } from '@app/scene/SceneRoot';
+import { GraphicsContextMonitor } from '@app/scene/GraphicsContextMonitor';
 import { useRouteSync } from '@app/routes/useRouteSync';
 import { useKeyboardNavigation } from '@app/useKeyboardNavigation';
 import { usePrefersReducedMotion } from '@app/usePrefersReducedMotion';
@@ -46,6 +47,13 @@ export function App() {
   // A probe creates a WebGL context: evaluating it on every render exhausts
   // the browser's context limit and evicts the live scene during navigation.
   const [webglAvailable] = useState(isWebGLAvailable);
+  const [contextLost, setContextLost] = useState(false);
+  const contextChanged = useCallback((lost: boolean) => {
+    setContextLost(lost);
+    // The 2D atlas must not wait for camera frames that cannot be rendered.
+    useEngineStore.getState().setRendererAttached(!lost);
+    useEngineStore.getState().reportTransitionComplete();
+  }, []);
   const [mobilePanel, setMobilePanel] = useState<'objects' | 'facts' | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const searchRef = useRef<HTMLInputElement>(null);
@@ -92,6 +100,10 @@ export function App() {
       if (!rect || rect.width <= 0 || rect.height <= 0) return;
       const footer = footerRef.current?.getBoundingClientRect();
       const status = statusRef.current?.getBoundingClientRect();
+      sceneRef.current?.style.setProperty(
+        '--scene-footer-space',
+        `${footer ? Math.max(0, rect.bottom - footer.top) : 0}px`,
+      );
       useEngineStore.getState().setViewport(
         { width: rect.width, height: rect.height },
         {
@@ -360,6 +372,7 @@ export function App() {
                 dpr={[1, 1.5]}
                 gl={{ antialias: true, powerPreference: 'high-performance' }}
               >
+                <GraphicsContextMonitor changed={contextChanged} />
                 <SceneRoot
                   reducedMotion={reducedMotion}
                   surfaceRotation={0}
@@ -370,6 +383,15 @@ export function App() {
               <WebGLFallback reason="no-webgl" />
             )}
           </ErrorBoundary>
+
+          {contextLost && (
+            <div className="app-context-fallback">
+              <WebGLFallback reason="context-lost" />
+              <button type="button" onClick={() => window.location.reload()}>
+                Перезагрузить страницу
+              </button>
+            </div>
+          )}
 
           <p className="app-scene-status" role="status" ref={statusRef}>
             {continuous

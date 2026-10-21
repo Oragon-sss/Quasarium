@@ -94,6 +94,7 @@ if ($Dest -eq '') { $Dest = Join-Path $projectRoot 'backups' }
 # keeps archives from nesting inside each other.
 $excludedDirs = @(
     '.sites-runtime',
+    'outputs',
     'node_modules',
     'dist',
     'build',

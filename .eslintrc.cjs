@@ -88,7 +88,7 @@ module.exports = {
     {
       // Tests, build scripts and ingestion tools are command-line programs:
       // printing to the console is their interface, not a stray debug statement.
-      files: ['src/tests/**/*.ts', 'src/tests/**/*.tsx', 'scripts/**/*.ts', 'scripts/heap-soak.mjs', 'scripts/heap-native-soak.mjs', 'scripts/heap-diff.mjs', 'scripts/heap-diff.test.mjs', 'src/data/ingestion/**/*.ts'],
+      files: ['src/tests/**/*.ts', 'src/tests/**/*.tsx', 'scripts/**/*.ts', 'scripts/heap-soak.mjs', 'scripts/heap-native-soak.mjs', 'scripts/heap-diff.mjs', 'scripts/heap-diff.test.mjs', 'scripts/p0-stability.mjs', 'src/data/ingestion/**/*.ts'],
       rules: {
         'no-console': 'off',
         '@typescript-eslint/no-explicit-any': 'warn',
