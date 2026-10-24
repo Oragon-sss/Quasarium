@@ -1,0 +1,398 @@
+{
+  "label": "late-200",
+  "count": 200,
+  "snapshots": true,
+  "snapshotCycles": [
+    100,
+    200
+  ],
+  "scope": "catalogue",
+  "journey": [
+    {
+      "name": "Солнце",
+      "path": "/sun"
+    },
+    {
+      "name": "Меркурий",
+      "path": "/mercury/detail"
+    },
+    {
+      "name": "Венера",
+      "path": "/venus/detail"
+    },
+    {
+      "name": "Земля",
+      "path": "/earth/detail"
+    },
+    {
+      "name": "Луна",
+      "path": "/earth/moon"
+    },
+    {
+      "name": "Марс",
+      "path": "/mars/detail"
+    },
+    {
+      "name": "Деймос",
+      "path": "/mars/deimos"
+    },
+    {
+      "name": "Фобос",
+      "path": "/mars/phobos"
+    },
+    {
+      "name": "Юпитер",
+      "path": "/jupiter/detail"
+    },
+    {
+      "name": "Каллисто",
+      "path": "/jupiter/callisto"
+    },
+    {
+      "name": "Европа",
+      "path": "/jupiter/europa"
+    },
+    {
+      "name": "Ганимед",
+      "path": "/jupiter/ganymede"
+    },
+    {
+      "name": "Ио",
+      "path": "/jupiter/io"
+    },
+    {
+      "name": "Сатурн",
+      "path": "/saturn/detail"
+    },
+    {
+      "name": "Диона",
+      "path": "/saturn/dione"
+    },
+    {
+      "name": "Энцелад",
+      "path": "/saturn/enceladus"
+    },
+    {
+      "name": "Япет",
+      "path": "/saturn/iapetus"
+    },
+    {
+      "name": "Рея",
+      "path": "/saturn/rhea"
+    },
+    {
+      "name": "Титан",
+      "path": "/saturn/titan"
+    },
+    {
+      "name": "Уран",
+      "path": "/uranus/detail"
+    },
+    {
+      "name": "Ариэль",
+      "path": "/uranus/ariel"
+    },
+    {
+      "name": "Миранда",
+      "path": "/uranus/miranda"
+    },
+    {
+      "name": "Оберон",
+      "path": "/uranus/oberon"
+    },
+    {
+      "name": "Титания",
+      "path": "/uranus/titania"
+    },
+    {
+      "name": "Нептун",
+      "path": "/neptune/detail"
+    },
+    {
+      "name": "Тритон",
+      "path": "/neptune/triton"
+    }
+  ],
+  "runnerSHA256": "cf0db597381b68c63c4d3ef1c97247f6c150e4cf9ec4298c03da8d57187a00c9",
+  "buildFiles": [
+    {
+      "name": "index-B0PLfIgg.js",
+      "sha256": "b38d6394c8a041190a71e1130b80d8d2d5b13d4aade9c9105f0ce00dd02e8e1a"
+    },
+    {
+      "name": "index-DhBVQxgS.css",
+      "sha256": "9ec3bb295634ba8804d99117d771e610226a85f4d36b75e5e438cb5c0f01060f"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "sourceSHA": "9773df6386be971e67dc547566c088efa190e901",
+  "browser": "Edg/156.0.4314.42",
+  "startedAt": "2026-10-24T06:06:22.516Z",
+  "method": {
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "cache": "normal HTTP cache",
+    "forcedGC": true,
+    "cleanupWaitMs": 4500,
+    "inputDelayMs": 100,
+    "reducedMotion": "no-preference",
+    "input": "Runtime DOM activation of normal navigation handlers; not manual UX",
+    "instrumentation": "No Playwright/UtilityScript, no Network domain, no PerformanceObserver/WebGL wrapper; CDP Runtime/Page/HeapProfiler remain attached"
+  },
+  "samples": [
+    {
+      "cycles": -1,
+      "usedSize": 6045312,
+      "totalSize": 7340032,
+      "embedderHeapUsedSize": 1493832,
+      "backingStorageSize": 3618226,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 2,
+      "resourceEntries": 9,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 0,
+      "usedSize": 8061924,
+      "totalSize": 8912896,
+      "embedderHeapUsedSize": 1753856,
+      "backingStorageSize": 3622101,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 193,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 10,
+      "usedSize": 8396148,
+      "totalSize": 9175040,
+      "embedderHeapUsedSize": 1828584,
+      "backingStorageSize": 3622100,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 20,
+      "usedSize": 8532884,
+      "totalSize": 10223616,
+      "embedderHeapUsedSize": 1805696,
+      "backingStorageSize": 3622093,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 40,
+      "usedSize": 8509116,
+      "totalSize": 9437184,
+      "embedderHeapUsedSize": 1811936,
+      "backingStorageSize": 3621870,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 60,
+      "usedSize": 8575188,
+      "totalSize": 9699328,
+      "embedderHeapUsedSize": 1773840,
+      "backingStorageSize": 3621857,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 80,
+      "usedSize": 8667332,
+      "totalSize": 10223616,
+      "embedderHeapUsedSize": 1791152,
+      "backingStorageSize": 3621846,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 100,
+      "usedSize": 8810160,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1861224,
+      "backingStorageSize": 3621845,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 120,
+      "usedSize": 8833836,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1839096,
+      "backingStorageSize": 3621844,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 140,
+      "usedSize": 8842920,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1841384,
+      "backingStorageSize": 3621860,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 160,
+      "usedSize": 8887028,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1917168,
+      "backingStorageSize": 3621866,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 180,
+      "usedSize": 8881656,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1771184,
+      "backingStorageSize": 3621856,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 200,
+      "usedSize": 8909668,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1846592,
+      "backingStorageSize": 3621886,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    }
+  ],
+  "idle": [
+    {
+      "seconds": 15,
+      "usedSize": 8916056,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1827672,
+      "backingStorageSize": 3621885,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200
+    },
+    {
+      "seconds": 30,
+      "usedSize": 8916928,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1833192,
+      "backingStorageSize": 3621876,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200
+    },
+    {
+      "seconds": 45,
+      "usedSize": 8916924,
+      "totalSize": 9961472,
+      "embedderHeapUsedSize": 1851272,
+      "backingStorageSize": 3621880,
+      "documents": 1,
+      "nodes": 275,
+      "jsEventListeners": 200
+    }
+  ],
+  "teardown": [
+    {
+      "seconds": 5,
+      "usedSize": 415856,
+      "totalSize": 786432,
+      "embedderHeapUsedSize": 303000,
+      "backingStorageSize": 6,
+      "documents": 1,
+      "nodes": 4,
+      "jsEventListeners": 0,
+      "url": "about:blank"
+    },
+    {
+      "seconds": 15,
+      "usedSize": 419424,
+      "totalSize": 786432,
+      "embedderHeapUsedSize": 303136,
+      "backingStorageSize": 6,
+      "documents": 1,
+      "nodes": 4,
+      "jsEventListeners": 0,
+      "url": "about:blank"
+    }
+  ],
+  "errors": [],
+  "enabledDomains": [
+    "Page",
+    "Runtime",
+    "HeapProfiler"
+  ],
+  "finishedAt": "2026-10-24T06:21:35.217Z"
+}

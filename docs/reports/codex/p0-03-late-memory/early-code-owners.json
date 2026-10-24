@@ -1,0 +1,478 @@
+{
+  "functionCounts": {
+    "before": 5444,
+    "after": 5364,
+    "added": 0,
+    "removed": 80
+  },
+  "totalComponentBytes": {
+    "before": 3528272,
+    "after": 4213020
+  },
+  "codeBlockSummary": {
+    "before": {
+      "codeBlocks": 1661,
+      "maxBlocksPerSharedFunction": 2
+    },
+    "after": {
+      "codeBlocks": 1909,
+      "maxBlocksPerSharedFunction": 2
+    }
+  },
+  "bySource": [
+    {
+      "source": "(anonymous)",
+      "beforeBytes": 0,
+      "afterBytes": 0,
+      "beforeFunctions": 1692,
+      "afterFunctions": 1692,
+      "addedFunctions": 0,
+      "removedFunctions": 0
+    },
+    {
+      "source": "(shared across sources)",
+      "beforeBytes": 8,
+      "afterBytes": 8,
+      "beforeFunctions": 0,
+      "afterFunctions": 0,
+      "addedFunctions": 0,
+      "removedFunctions": 0
+    },
+    {
+      "source": "(unattributed)",
+      "beforeBytes": 14200,
+      "afterBytes": 14200,
+      "beforeFunctions": 0,
+      "afterFunctions": 0,
+      "addedFunctions": 0,
+      "removedFunctions": 0
+    },
+    {
+      "source": "/assets/index-B0PLfIgg.js",
+      "beforeBytes": 1517960,
+      "afterBytes": 1888172,
+      "beforeFunctions": 976,
+      "afterFunctions": 933,
+      "addedFunctions": 0,
+      "removedFunctions": 43
+    },
+    {
+      "source": "/assets/react-DfHzj6yB.js",
+      "beforeBytes": 709356,
+      "afterBytes": 803128,
+      "beforeFunctions": 549,
+      "afterFunctions": 516,
+      "addedFunctions": 0,
+      "removedFunctions": 33
+    },
+    {
+      "source": "/assets/three-CsOoxFpC.js",
+      "beforeBytes": 1286748,
+      "afterBytes": 1507512,
+      "beforeFunctions": 2227,
+      "afterFunctions": 2223,
+      "addedFunctions": 0,
+      "removedFunctions": 4
+    }
+  ],
+  "newComponentSummary": {
+    "count": 2422,
+    "bytes": 1142380,
+    "existingFunctionsOnly": 2422,
+    "withNewFunctions": 0,
+    "unowned": 0
+  },
+  "newComponentOwners": [
+    {
+      "id": 425647,
+      "name": "system / InstructionStream",
+      "bytes": 25152,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112897
+      ],
+      "existingFunctionIds": [
+        112897
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426185,
+      "name": "system / InstructionStream",
+      "bytes": 21312,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        97841
+      ],
+      "existingFunctionIds": [
+        97841
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425435,
+      "name": "system / InstructionStream",
+      "bytes": 18624,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112623
+      ],
+      "existingFunctionIds": [
+        112623
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425869,
+      "name": "system / InstructionStream",
+      "bytes": 17216,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        97119
+      ],
+      "existingFunctionIds": [
+        97119
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426197,
+      "name": "system / InstructionStream",
+      "bytes": 16640,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        99799
+      ],
+      "existingFunctionIds": [
+        99799
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426241,
+      "name": "system / InstructionStream",
+      "bytes": 16000,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        99795
+      ],
+      "existingFunctionIds": [
+        99795
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425949,
+      "name": "system / InstructionStream",
+      "bytes": 13248,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        99801
+      ],
+      "existingFunctionIds": [
+        99801
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426201,
+      "name": "system / InstructionStream",
+      "bytes": 12224,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        100331
+      ],
+      "existingFunctionIds": [
+        100331
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425011,
+      "name": "system / InstructionStream",
+      "bytes": 11712,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112193
+      ],
+      "existingFunctionIds": [
+        112193
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426153,
+      "name": "system / InstructionStream",
+      "bytes": 11072,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        98201
+      ],
+      "existingFunctionIds": [
+        98201
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426193,
+      "name": "system / InstructionStream",
+      "bytes": 10624,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        96913
+      ],
+      "existingFunctionIds": [
+        96913
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425507,
+      "name": "system / InstructionStream",
+      "bytes": 10304,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112049
+      ],
+      "existingFunctionIds": [
+        112049
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425491,
+      "name": "system / InstructionStream",
+      "bytes": 10176,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112143
+      ],
+      "existingFunctionIds": [
+        112143
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426249,
+      "name": "system / InstructionStream",
+      "bytes": 9920,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112475
+      ],
+      "existingFunctionIds": [
+        112475
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425861,
+      "name": "system / InstructionStream",
+      "bytes": 9728,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        98223
+      ],
+      "existingFunctionIds": [
+        98223
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425627,
+      "name": "system / InstructionStream",
+      "bytes": 9472,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112691
+      ],
+      "existingFunctionIds": [
+        112691
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426289,
+      "name": "system / InstructionStream",
+      "bytes": 9216,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        97253
+      ],
+      "existingFunctionIds": [
+        97253
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426225,
+      "name": "system / InstructionStream",
+      "bytes": 8768,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        100327
+      ],
+      "existingFunctionIds": [
+        100327
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425113,
+      "name": "system / InstructionStream",
+      "bytes": 8640,
+      "source": "/assets/react-DfHzj6yB.js",
+      "functionIds": [
+        70443
+      ],
+      "existingFunctionIds": [
+        70443
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 430521,
+      "name": "system / TrustedByteArray",
+      "bytes": 8516,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        99795
+      ],
+      "existingFunctionIds": [
+        99795
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425651,
+      "name": "system / InstructionStream",
+      "bytes": 8512,
+      "source": "/assets/react-DfHzj6yB.js",
+      "functionIds": [
+        70807
+      ],
+      "existingFunctionIds": [
+        70807
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425707,
+      "name": "system / InstructionStream",
+      "bytes": 8512,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112541
+      ],
+      "existingFunctionIds": [
+        112541
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426229,
+      "name": "system / InstructionStream",
+      "bytes": 8320,
+      "source": "/assets/three-CsOoxFpC.js",
+      "functionIds": [
+        96249
+      ],
+      "existingFunctionIds": [
+        96249
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425639,
+      "name": "system / InstructionStream",
+      "bytes": 8000,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112589
+      ],
+      "existingFunctionIds": [
+        112589
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425201,
+      "name": "system / InstructionStream",
+      "bytes": 7424,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        89799
+      ],
+      "existingFunctionIds": [
+        89799
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425675,
+      "name": "system / InstructionStream",
+      "bytes": 6656,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        88925
+      ],
+      "existingFunctionIds": [
+        88925
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 425165,
+      "name": "system / InstructionStream",
+      "bytes": 6528,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112575
+      ],
+      "existingFunctionIds": [
+        112575
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 428275,
+      "name": "system / TrustedByteArray",
+      "bytes": 6308,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112897
+      ],
+      "existingFunctionIds": [
+        112897
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 427899,
+      "name": "system / TrustedByteArray",
+      "bytes": 6300,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112623
+      ],
+      "existingFunctionIds": [
+        112623
+      ],
+      "newFunctionIds": []
+    },
+    {
+      "id": 426205,
+      "name": "system / InstructionStream",
+      "bytes": 6144,
+      "source": "/assets/index-B0PLfIgg.js",
+      "functionIds": [
+        112567
+      ],
+      "existingFunctionIds": [
+        112567
+      ],
+      "newFunctionIds": []
+    }
+  ],
+  "limitations": "Only enumerated Code/InstructionStream/bytecode/relocation/deopt components are attributed through direct closure/shared-function links. Unique components counted once; ambiguous sources and unattributed bytes stay explicit. Shallow bytes, not retained sizes; this does not prove a plateau or classify every native cache."
+}

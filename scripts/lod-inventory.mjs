@@ -90,9 +90,24 @@ export function compareLOD(before, after, expectedBodies) {
       && state.geometryAttributeUpperBound > 0 && (state.native.WebGLBuffer ?? 0) <= state.geometryAttributeUpperBound) };
 }
 
+export function releasedLOD(state) {
+  return { noSceneObjects: Object.values(state.counts).every(count => count === 0),
+    noSurfacePools: state.pools.length === 0 && state.uniquePoolGeometries === 0,
+    noNativeWrappers: Object.values(state.native).every(count => count === 0),
+    noDiagnosticMarkers: state.markers.utilityScript === 0 && state.markers.networkRecords === 0 };
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [beforePath, afterPath, output] = process.argv.slice(2);
   if (!beforePath || !afterPath || !output) throw Error('Usage: lod-inventory.mjs BEFORE AFTER OUTPUT');
+  if (beforePath === '--released') {
+    const state = inspectLOD(JSON.parse(readFileSync(afterPath, 'utf8')));
+    const result = { state, gate: releasedLOD(state),
+      limitations: 'Checks only the inspected target/isolate after document exit. Not React unmount instrumentation, process-wide BFCache eviction, or driver VRAM accounting.' };
+    writeFileSync(output, JSON.stringify(result, null, 2) + '\n');
+    process.stdout.write(JSON.stringify(result) + '\n');
+    process.exit(Object.values(result.gate).every(Boolean) ? 0 : 1);
+  }
   const expectedBodies = readdirSync('src/data/bodies').filter(name => name.endsWith('.json'))
     .map(name => JSON.parse(readFileSync(`src/data/bodies/${name}`, 'utf8')))
     .filter(body => body.kind !== 'star').map(body => body.id);

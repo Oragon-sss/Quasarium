@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { compareLOD, inspectLOD } from './lod-inventory.mjs';
+import { compareLOD, inspectLOD, releasedLOD } from './lod-inventory.mjs';
 
 // Minimal V8 graph with minified constructors and real public Three fields.
 function fixture() {
@@ -61,4 +61,12 @@ test('does not interpret weak links as array elements', () => {
   const element = graph.edges.findIndex((_, i) => i % 3 === 0 && graph.edges[i] === 1);
   graph.edges[element] = 2;
   assert.equal(inspectLOD(graph).pools.length, 0);
+});
+
+test('release gate rejects leftover meshes or native wrappers independently of the surface pools', () => {
+  const empty = { counts: {}, native: {}, pools: [], uniquePoolGeometries: 0, markers: { utilityScript: 0, networkRecords: 0 } };
+  assert.ok(Object.values(releasedLOD(empty)).every(Boolean));
+  assert.equal(releasedLOD({ ...empty, counts: { Mesh: 1 } }).noSceneObjects, false);
+  assert.equal(releasedLOD({ ...empty, native: { WebGLTexture: 1 } }).noNativeWrappers, false);
+  assert.equal(releasedLOD(inspectLOD(fixture())).noSurfacePools, false);
 });

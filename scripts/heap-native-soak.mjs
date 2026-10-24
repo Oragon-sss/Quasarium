@@ -8,6 +8,9 @@ if (typeof WebSocket === 'undefined') throw new Error('This standalone diagnosti
 
 const label = process.env.HEAP_LABEL ?? 'native-300';
 const catalogue = process.env.HEAP_SCOPE === 'catalogue';
+const lateWindow = process.env.HEAP_PHASE === 'late';
+if (process.env.HEAP_PHASE && !['late', 'baseline'].includes(process.env.HEAP_PHASE)) throw new Error('Invalid HEAP_PHASE');
+if (lateWindow && !catalogue) throw new Error('Late window requires catalogue scope');
 if (process.env.HEAP_SCOPE && !['catalogue', 'earth-moon'].includes(process.env.HEAP_SCOPE)) throw new Error('Invalid HEAP_SCOPE');
 const count = Number(process.env.HEAP_CYCLES ?? 300);
 const inputDelayMs = Number(process.env.HEAP_INPUT_DELAY_MS ?? 350);
@@ -17,7 +20,7 @@ if (!/^[a-zA-Z0-9_-]+$/.test(label)) throw new Error('Invalid HEAP_LABEL');
 if (!Number.isInteger(count) || count < 20 || count > 1000 || count % 20 !== 0) throw new Error('Invalid HEAP_CYCLES');
 if (!Number.isInteger(inputDelayMs) || inputDelayMs < 0 || inputDelayMs > 2000) throw new Error('Invalid HEAP_INPUT_DELAY_MS');
 if (snapshots && snapshotCycles.some(value => !Number.isInteger(value) || value < 0 || value > count || (value !== 10 && value % 20 !== 0))) throw new Error('Invalid HEAP_SNAPSHOT_CYCLES');
-const directory = catalogue ? 'docs/reports/codex/p0-02-lod-bound' : 'docs/reports/codex/stage-05-native-heap';
+const directory = lateWindow ? 'docs/reports/codex/p0-03-late-memory' : catalogue ? 'docs/reports/codex/p0-02-lod-bound' : 'docs/reports/codex/stage-05-native-heap';
 const privateDirectory = '.sites-runtime/heap';
 const bodies = readdirSync('src/data/bodies').filter(name => name.endsWith('.json'))
   .map(name => JSON.parse(readFileSync(`src/data/bodies/${name}`, 'utf8')));
@@ -43,7 +46,7 @@ const result = { label, count, snapshots, snapshotCycles: snapshots ? snapshotCy
     cleanupWaitMs: 4500, inputDelayMs, reducedMotion: 'no-preference',
     input: catalogue ? 'Runtime DOM activation of normal navigation handlers; not manual UX' : 'CDP Input mouse events at measured button coordinates',
     instrumentation: 'No Playwright/UtilityScript, no Network domain, no PerformanceObserver/WebGL wrapper; CDP Runtime/Page/HeapProfiler remain attached' },
-  samples: [], idle: [], errors: [] };
+  samples: [], idle: [], teardown: [], errors: [] };
 socket.addEventListener('message', ({ data }) => {
   const message = JSON.parse(data);
   if (message.id) {
@@ -108,12 +111,13 @@ async function sample(cycles) {
   const value = { cycles, ...await send('Runtime.getHeapUsage'), ...await send('Memory.getDOMCounters'),
     ...await evaluate(`({ historyEntries: history.length, resourceEntries: performance.getEntriesByType('resource').length, probePresent: !!window.__perfProbe, devDiagnosticsPresent: !!document.querySelector('canvas')?.dataset.diagnostics })`) };
   result.samples.push(value); console.log(JSON.stringify(value));
-  if (snapshots && snapshotCycles.includes(cycles)) {
-    snapshotStream = createWriteStream(`${privateDirectory}/${label}-${cycles}.heapsnapshot`);
+  if (snapshots && snapshotCycles.includes(cycles)) await snapshot(cycles);
+}
+async function snapshot(labelSuffix) {
+    snapshotStream = createWriteStream(`${privateDirectory}/${label}-${labelSuffix}.heapsnapshot`);
     const stream = snapshotStream;
     try { await send('HeapProfiler.takeHeapSnapshot', { reportProgress: false }); }
     finally { snapshotStream = undefined; await new Promise(resolve => stream.end(resolve)); }
-  }
 }
 async function catalogueTour(waitMs = inputDelayMs) {
   for (const { name, path } of [...journey, { name: 'Ко всей системе', path: '/' }]) {
@@ -154,6 +158,20 @@ try {
   for (let seconds = 15; seconds <= 45; seconds += 15) {
     await delay(15000); await send('HeapProfiler.collectGarbage');
     result.idle.push({ seconds, ...await send('Runtime.getHeapUsage'), ...await send('Memory.getDOMCounters') });
+  }
+  if (lateWindow) {
+    // A full document exit, not a pretend React unmount. No renderer references
+    // or remote object handles are retained by this diagnostic.
+    await send('Page.navigate', { url: 'about:blank' });
+    for (const seconds of [5, 15]) {
+      await delay(seconds === 5 ? 5000 : 10000);
+      await send('HeapProfiler.collectGarbage');
+      const value = { seconds, ...await send('Runtime.getHeapUsage'), ...await send('Memory.getDOMCounters'),
+        url: await evaluate('location.href') };
+      if (value.url !== 'about:blank') throw new Error('Document exit failed');
+      result.teardown.push(value); console.log(JSON.stringify({ teardown: value }));
+    }
+    if (snapshots) await snapshot('blank');
   }
   if (result.errors.length) throw new Error(result.errors.join('\n'));
 } catch (error) { result.failure = error.message; throw error; }

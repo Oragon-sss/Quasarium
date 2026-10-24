@@ -1,0 +1,25 @@
+{
+  "browser": "Edg/156.0.4314.42",
+  "node": "v24.18.0",
+  "os": {
+    "platform": "win32",
+    "release": "10.0.26200",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12400F"
+  },
+  "gpu": {
+    "devices": [
+      {
+        "vendor": "",
+        "device": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "32.0.16.1088"
+      },
+      {
+        "vendor": "",
+        "device": "Microsoft Basic Render Driver",
+        "driver": "10.0.26100.9711"
+      }
+    ],
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)"
+  },
+  "limits": "Browser-level identity only; no driver VRAM, FPS or physical phone claim."
+}
