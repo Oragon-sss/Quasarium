@@ -48,4 +48,4 @@ Backing storage около 3,62 MB постоянно. History entries огра�
 
 ## Сохранение
 
-Полный checkpoint с ZIP/SHA-256, отдельный коммит CHECKPOINTS и exact-SHA GitHub CI выполняются перед сдачей. Новые файлы находятся вне runtime bundle; приложение Sites24, project_id и закрытая аудитория не менялись. История первого strict failure сохранена в P0-01.
+Полный checkpoint `cp/20261024-0836-p0-02-lod-bound` создан на `9a21a034ba63fa4858ce0e094714626d37f38c68`. ZIP 801 файл / 334,86 MB, независимый SHA-256 `39AEEF4E01DDC7685A995395845CFA74DF35801E1A47E9023E0D9F7CDF88774F`; 10 оригиналов сверены, runtime/raw heaps не включены. Подробный audit — CHECKPOINTS.md. После архива меняются только документы/журнал. Отдельный итоговый коммит и exact-SHA GitHub CI проверяются при сдаче, прежний CI не выдаётся за новый. Новые файлы находятся вне runtime bundle; приложение Sites24, project_id и закрытая аудитория не менялись. История первого strict failure сохранена в P0-01.

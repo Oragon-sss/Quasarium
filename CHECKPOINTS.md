@@ -669,3 +669,17 @@ SHA-256 независимо перепроверен: `98F294E0099CC0F471EF3CDF
 Sites24: context-loss fallback and same-world recovery, 237 app plus 2 diagnostic and 46 e2e; 5400 long-run navigation samples retained, strict GPU memory gate remains open.
 
 SHA-256 независимо перепроверен: `54251880F2CCEF9F619D7E47E7D91431CF8A435D284BFB7B48C185CB1AC6D880`. Full ZIP: 770 файлов / 334,73 MB; `.git/refs/heads/main` содержит `d55837feb7bcf75d33dc4438c20c9e18f02eb5bb`, новый monitor/диагностический сценарий/длинные JSON/отчёт присутствуют. Все 10 тяжёлых оригиналов assets/source совпали побайтно SHA-256 с диском. В архиве 0 outputs/runtime/raw heap snapshots. Полный restore/rebuild и независимый носитель не заявлены. Sites24 source `604b244031347a847d1b26de2cac360551c30d8e`, native private succeeded, аудитория прежняя; четыре JS/CSS из tar совпали с final dist. После упаковки только документы/журнал. Первый GPU strict failure сохранён, P0-02/физический телефон/приёмка открыты. Итоговый GitHub SHA после отдельного коммита журнала требует собственного CI, не подменяется прежним success.
+
+## cp/20261024-0836-p0-02-lod-bound
+
+| | |
+|---|---|
+| Date | 2026-10-24 08:36 |
+| Branch | main |
+| Commit | 9a21a03 |
+| Committed now | yes |
+| Archive | quasarium_full_20261024-083622_p0-02-lod-bound.zip |
+
+Prove fixed 25-body LOD ownership and repeat 2700 transitions without Network or UtilityScript; runtime unchanged, late code/native memory gate remains open.
+
+SHA-256 независимо перепроверен: `39AEEF4E01DDC7685A995395845CFA74DF35801E1A47E9023E0D9F7CDF88774F`. Full ZIP: 801 файл / 334,86 MB; `.git/refs/heads/main` содержит `9a21a034ba63fa4858ce0e094714626d37f38c68`. Новый анализатор/тесты, компактные результаты чистого CDP и отчёт присутствуют. Все 10 тяжёлых оригиналов assets/source совпали SHA-256 с диском; runtime/outputs/raw heaps/node_modules отсутствуют. Полное восстановление/rebuild из этого ZIP не заявляется. Verify 237 app + 5 diagnostic PASS; четыре production JS/CSS совпадают с Sites24. Публикация не менялась, доступ прежний. P0 целиком не закрыт: следующий шаг — поздний code/native retained-growth. После ZIP меняются только документы/журнал; отдельный итоговый SHA требует собственного GitHub CI, не подменяется прежним run.
