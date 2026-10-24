@@ -70,4 +70,6 @@
 
 ## Проверки и сохранение
 
-Полный verify **237 app +11 diagnostic PASS**, typecheck/lint/build/licences/data/encoding PASS. Large Three chunk/multiple Three — прежние предупреждения. Четыре JS/CSS совпадают с Sites24, карты/аудитория прежние; повторная публикация идентичного runtime не требуется. Полный checkpoint/ZIP/SHA-256, отдельный коммит журнала и CI точного итогового SHA проверяются перед сдачей.
+Полный verify **237 app +11 diagnostic PASS**, typecheck/lint/build/licences/data/encoding PASS. Large Three chunk/multiple Three — прежние предупреждения. Четыре JS/CSS совпадают с Sites24, карты/аудитория прежние; повторная публикация идентичного runtime не требуется.
+
+Checkpoint `cp/20261024-0925-p0-03-late-memory` на `5fe9ffda395257834c0612bfe0827ef63a651351`:825 файлов /335,02 MB, независимый SHA-256 `F0D6AA732F96E7B71ED4BECD21ECB321E9F1E68FD7A44FD1F065EC499D5D3B56`. Десять оригиналов сверены, raw heaps/runtime исключены. Подробный audit — CHECKPOINTS.md. После ZIP только документы/журнал; итоговый коммит и CI точного SHA проверяются при сдаче, прежний success не приписывается новому SHA.

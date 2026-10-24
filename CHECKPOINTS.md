@@ -683,3 +683,17 @@ SHA-256 независимо перепроверен: `54251880F2CCEF9F619D7E47
 Prove fixed 25-body LOD ownership and repeat 2700 transitions without Network or UtilityScript; runtime unchanged, late code/native memory gate remains open.
 
 SHA-256 независимо перепроверен: `39AEEF4E01DDC7685A995395845CFA74DF35801E1A47E9023E0D9F7CDF88774F`. Full ZIP: 801 файл / 334,86 MB; `.git/refs/heads/main` содержит `9a21a034ba63fa4858ce0e094714626d37f38c68`. Новый анализатор/тесты, компактные результаты чистого CDP и отчёт присутствуют. Все 10 тяжёлых оригиналов assets/source совпали SHA-256 с диском; runtime/outputs/raw heaps/node_modules отсутствуют. Полное восстановление/rebuild из этого ZIP не заявляется. Verify 237 app + 5 diagnostic PASS; четыре production JS/CSS совпадают с Sites24. Публикация не менялась, доступ прежний. P0 целиком не закрыт: следующий шаг — поздний code/native retained-growth. После ZIP меняются только документы/журнал; отдельный итоговый SHA требует собственного GitHub CI, не подменяется прежним run.
+
+## cp/20261024-0925-p0-03-late-memory
+
+| | |
+|---|---|
+| Date | 2026-10-24 09:25 |
+| Branch | main |
+| Commit | 5fe9ffd |
+| Committed now | yes |
+| Archive | quasarium_full_20261024-092511_p0-03-late-memory.zip |
+
+Qualify the current desktop scaffold: 5400 transitions, stable late live objects and GPU wrappers, existing-function code ownership and clean document exit; next P1, runtime unchanged.
+
+SHA-256 независимо перепроверен: `F0D6AA732F96E7B71ED4BECD21ECB321E9F1E68FD7A44FD1F065EC499D5D3B56`. Full ZIP:825 файлов /335,02 MB; `.git/refs/heads/main`=`5fe9ffda395257834c0612bfe0827ef63a651351`. Анализатор/тесты code ownership, результаты позднего прогона/exit/окружения и отчёт присутствуют. Все10 тяжёлых originals assets/source совпали SHA-256; runtime/outputs/raw heaps/node_modules отсутствуют. Полный restore/rebuild из ZIP не заявлен. Verify237 app +11 diagnostic PASS; production JS/CSS прежнего Sites24 неизменны. P0 принят для текущего desktop-каркаса, далееP1; P7/телефон и владелец не приняты автоматически. После ZIP только документы/журнал; итоговый отдельный SHA требует своего успешного GitHub CI.
