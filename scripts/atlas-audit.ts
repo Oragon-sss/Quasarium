@@ -7,7 +7,7 @@ const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 export const atlasPlanSchema = z
   .object({
     reviewedAt: date,
-    scopeDecision: z.enum(['pending-owner', 'current-17-approved', 'expanded-21-approved']),
+    scopeDecision: z.enum(['pending-owner', 'expanded-21-approved']),
     evidence: z.record(text),
     sources: z.array(z.object({ id: text, url: z.string().url(), scope: text, reviewedAt: date }).strict()),
     proposed: z.array(z.object({ id: text, name: text, parentId: text, sourceId: text }).strict()),
@@ -28,6 +28,8 @@ export type AtlasPlan = z.infer<typeof atlasPlanSchema>;
 
 export function validatePlan(plan: AtlasPlan, bodies: CelestialBody[]): string[] {
   const errors: string[] = [];
+  if (plan.scopeDecision !== 'pending-owner' && !plan.evidence['scopeDecision'])
+    errors.push('approved scope requires owner decision evidence');
   const unique = (ids: string[], group: string): Set<string> => {
     const seen = new Set<string>();
     for (const id of ids) {
@@ -180,6 +182,7 @@ export function auditBody(body: CelestialBody) {
 }
 
 export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
+  const expanded = plan.scopeDecision === 'expanded-21-approved';
   const audits = plan.bodies.map((row) => auditBody(bodies.find((body) => body.id === row.id)!));
   const total = audits.reduce((n, body) => n + body.declared.length, 0);
   const nulls = audits.reduce((n, body) => n + body.missing.length, 0);
@@ -191,7 +194,7 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
     '',
     `**${bodies.length} тел; ${total} объявленных TODO; ${nulls} пустых полей/редакционных блоков, из них ${silent} не перечислены в старых TODO.** Это разные счётчики, не число научно несуществующих величин.`,
     '',
-    `Состав: **${plan.scopeDecision}**. Четыре предложения ниже не добавлены в приложение. Источники просмотрены по назначению; ${bodies.reduce((n, body) => n + body.provenance.length, 0)} старых field-provenance НЕ пересверены этим фактом и retrievedAt НЕ обновлён.`,
+    `Состав: **${plan.scopeDecision}**. ${expanded ? 'Владелец утвердил 30 тел /21 спутник; четыре добавления ещё не реализованы, активных тел пока26.' : 'Четыре предложения ниже не добавлены в приложение.'} Источники просмотрены по назначению; ${bodies.reduce((n, body) => n + body.provenance.length, 0)} старых field-provenance НЕ пересверены этим фактом и retrievedAt НЕ обновлён.`,
     '',
     '## Матрица каждого активного тела',
     '',
@@ -256,15 +259,19 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
     );
   lines.push(
     '',
-    '## Предложение состава · требуется ответ владельца',
+    expanded
+      ? '## Утверждённый состав · четыре добавления ещё не реализованы'
+      : '## Предложение состава · требуется ответ владельца',
     '',
-    'Текущее ядро: Солнце + 8 планет + 17 выбранных спутников. Рекомендация — 21 спутник; это всё ещё не все известные спутники. Карликовые планеты/малые тела — отдельное расширение.',
+    expanded
+      ? 'Первый выпуск: Солнце + 8 планет + 21 выбранный спутник — утверждено владельцем 2026-10-24. Активная сцена пока содержит17 спутников. Состав и матрица четырёх запланированных добавлений: [решение владельца](scope-2026-10-24.md). Карликовые планеты/малые тела — отдельное расширение.'
+      : 'Текущее ядро: Солнце + 8 планет + 17 выбранных спутников. Рекомендация — 21 спутник; это всё ещё не все известные спутники. Карликовые планеты/малые тела — отдельное расширение.',
     '',
   );
   for (const candidate of plan.proposed) {
     const source = plan.sources.find((entry) => entry.id === candidate.sourceId)!;
     lines.push(
-      `- ${candidate.name} (${candidate.id}), родитель ${candidate.parentId}: [основание отбора](${source.url}). Только предложение, модели/JSON ещё нет.`,
+      `- ${candidate.name} (${candidate.id}), родитель ${candidate.parentId}: [основание отбора](${source.url}). ${expanded ? 'Утверждён для первого выпуска; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.' : 'Только предложение, модели/JSON ещё нет.'}`,
     );
   }
   lines.push('', '## Доказательства и ограничения', '');

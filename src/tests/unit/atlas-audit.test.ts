@@ -104,7 +104,22 @@ describe('body readiness registry', () => {
     expect(jupiter).toContain('Сохранена, НЕ активна');
     expect(jupiter).toContain('Болванка');
     expect(matrixRows.filter((line) => line.includes('Ждёт владельца'))).toHaveLength(3);
-    expect(result.markdown).toContain('pending-owner');
+    expect(result.markdown).toContain(plan.scopeDecision);
     expect(result.markdown).toContain('Ни одно тело пока не принято целиком');
+  });
+
+  it('requires evidence for owner approval and does not confuse it with implementation', () => {
+    const approved = structuredClone(plan);
+    approved.scopeDecision = 'expanded-21-approved';
+    delete approved.evidence['scopeDecision'];
+    expect(validatePlan(approved, bodies)).toContain('approved scope requires owner decision evidence');
+    approved.evidence['scopeDecision'] = 'docs/atlas/scope-2026-10-24.md';
+    const markdown = renderAtlas(approved, bodies).markdown;
+    expect(markdown).toContain('Утверждённый состав');
+    expect(markdown).toContain('четыре добавления ещё не реализованы');
+    expect(markdown).not.toContain('требуется ответ владельца');
+    const pending = structuredClone(plan);
+    pending.scopeDecision = 'pending-owner';
+    expect(renderAtlas(pending, bodies).markdown).toContain('требуется ответ владельца');
   });
 });

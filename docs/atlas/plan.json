@@ -1,7 +1,8 @@
 {
   "reviewedAt": "2026-10-24",
-  "scopeDecision": "pending-owner",
+  "scopeDecision": "expanded-21-approved",
   "evidence": {
+    "scopeDecision": "docs/atlas/scope-2026-10-24.md",
     "scene": "src/app/scene/BodyMarkers.tsx",
     "placeholder": "src/visual/bodies/PlaceholderMaterial.tsx",
     "maps": "src/visual/bodies/surfaceMaps.ts",
