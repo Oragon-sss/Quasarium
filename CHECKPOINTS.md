@@ -711,3 +711,17 @@ SHA-256 независимо перепроверен: `F0D6AA732F96E7B71ED4BECD
 P1-01: per-body readiness/source registry, audit of 168 TODOs and 104 additional empty fields; no runtime changes; satellite selection pending owner.
 
 SHA-256 независимо перепроверен: `01D22782B12783ED0E72460654BBBCF76D13F000BDA9A1A42E4C20B8C861FBF2`. Full ZIP:870 файлов /335,18 MB; `.git/refs/heads/main`=`53d08af298e8b3ca7627a99173b9efe20e26f782`. Все10 originals assets/source совпали побайтовым SHA-256; runtime/outputs/raw heaps/node_modules отсутствуют, failedEntries=0. Матрица26 тел, аудит168 TODO /307 пустых полей-блоков, 104 дополнительных, план/источники/тесты включены. Verify244 app +11 diagnostic PASS, 37 локальных ссылок проверены; encoding309 файлов PASS. Четыре production JS/CSS совпали с Sites24, научные JSON и ассеты прежние. Во втором мозге проверены краткое состояние/ссылки и дневной итог без технических логов. Состав21 спутник не утверждён, P1-02 впереди; безопасный доступ для будущей публикации Sites открыт. Полный restore/rebuild из ZIP не заявлен. После ZIP только журнал; отдельный итоговый коммит требует успешного GitHub CI своего SHA перед сдачей.
+
+## cp/20261024-1436-p1-scope-approved
+
+| | |
+|---|---|
+| Date | 2026-10-24 14:36 |
+| Branch | main |
+| Commit | 6e64b8a |
+| Committed now | yes |
+| Archive | quasarium_full_20261024-143620_p1-scope-approved.zip |
+
+Owner approved release scope: Sun, 8 planets and 21 selected moons. Four additions planned, not implemented; data and runtime unchanged; P1 scientific review remains open.
+
+SHA-256 независимо проверен: `3825053959F5FA1B0D1DDF62525D01430EF5C58769E2066BE697EDF17DCA6FFB`. Full ZIP:896 файлов /335,29 MB; manifest failedEntries=0, 659 tracked files (кроме дополненного после ZIP журнала) совпали SHA-256; runtime/outputs/raw heaps/dependencies исключены. Архив содержит коммит `6e64b8a0fba3350b08cb411ad2d90ac5e55446ea`. Локальный verify245 app +11 diagnostic PASS; encoding310 файлов PASS; четыре production JS/CSS прежние. Решение владельца и краткая память проверены; научные записи/карты/сцена четырёх новых спутников ещё не реализованы. P1 не закрыт, далее P1-02. Итоговый отдельный SHA журнала синхронизируется с GitHub; его новый CI остаётся отдельной проверкой, прежний run40083263406 не засчитывается этому SHA. Это фиксация решения о составе, не сдача завершённого P1.
