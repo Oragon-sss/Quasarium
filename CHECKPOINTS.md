@@ -697,3 +697,17 @@ SHA-256 независимо перепроверен: `39AEEF4E01DDC7685A995395
 Qualify the current desktop scaffold: 5400 transitions, stable late live objects and GPU wrappers, existing-function code ownership and clean document exit; next P1, runtime unchanged.
 
 SHA-256 независимо перепроверен: `F0D6AA732F96E7B71ED4BECD21ECB321E9F1E68FD7A44FD1F065EC499D5D3B56`. Full ZIP:825 файлов /335,02 MB; `.git/refs/heads/main`=`5fe9ffda395257834c0612bfe0827ef63a651351`. Анализатор/тесты code ownership, результаты позднего прогона/exit/окружения и отчёт присутствуют. Все10 тяжёлых originals assets/source совпали SHA-256; runtime/outputs/raw heaps/node_modules отсутствуют. Полный restore/rebuild из ZIP не заявлен. Verify237 app +11 diagnostic PASS; production JS/CSS прежнего Sites24 неизменны. P0 принят для текущего desktop-каркаса, далееP1; P7/телефон и владелец не приняты автоматически. После ZIP только документы/журнал; итоговый отдельный SHA требует своего успешного GitHub CI.
+
+## cp/20261024-1244-p1-01-readiness
+
+| | |
+|---|---|
+| Date | 2026-10-24 12:45 |
+| Branch | main |
+| Commit | 53d08af |
+| Committed now | yes |
+| Archive | quasarium_full_20261024-124439_p1-01-readiness.zip |
+
+P1-01: per-body readiness/source registry, audit of 168 TODOs and 104 additional empty fields; no runtime changes; satellite selection pending owner.
+
+SHA-256 независимо перепроверен: `01D22782B12783ED0E72460654BBBCF76D13F000BDA9A1A42E4C20B8C861FBF2`. Full ZIP:870 файлов /335,18 MB; `.git/refs/heads/main`=`53d08af298e8b3ca7627a99173b9efe20e26f782`. Все10 originals assets/source совпали побайтовым SHA-256; runtime/outputs/raw heaps/node_modules отсутствуют, failedEntries=0. Матрица26 тел, аудит168 TODO /307 пустых полей-блоков, 104 дополнительных, план/источники/тесты включены. Verify244 app +11 diagnostic PASS, 37 локальных ссылок проверены; encoding309 файлов PASS. Четыре production JS/CSS совпали с Sites24, научные JSON и ассеты прежние. Во втором мозге проверены краткое состояние/ссылки и дневной итог без технических логов. Состав21 спутник не утверждён, P1-02 впереди; безопасный доступ для будущей публикации Sites открыт. Полный restore/rebuild из ZIP не заявлен. После ZIP только журнал; отдельный итоговый коммит требует успешного GitHub CI своего SHA перед сдачей.
