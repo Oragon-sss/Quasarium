@@ -150,4 +150,4 @@ if (problems.length > 0) {
   process.exit(1);
 }
 
-console.log('  OK    every value carries provenance and every gap is declared');
+console.log('  OK    catalogue schema and recorded provenance passed; check:atlas audits null coverage separately');

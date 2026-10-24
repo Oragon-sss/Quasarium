@@ -40,6 +40,7 @@
 
 | Раздел | Содержимое |
 |---|---|
+| [atlas/README.md](atlas/README.md) | актуальная матрица каждого тела, источники, пакеты и полный аудит пропусков P1 |
 | [adr/](adr/) | Architecture Decision Records — почему приняты ключевые решения |
 | [tasks/kimi/](tasks/kimi/) | задания для Kimi K3 |
 | [tasks/opus/](tasks/opus/) | задания для Opus 5 |

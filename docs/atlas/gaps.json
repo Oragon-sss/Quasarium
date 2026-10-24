@@ -1,0 +1,4151 @@
+{
+  "reviewedAt": "2026-10-24",
+  "totals": {
+    "bodies": 26,
+    "declaredTodos": 168,
+    "missingFields": 307,
+    "undeclaredMissingFields": 104
+  },
+  "policies": {
+    "editorial": {
+      "package": "P6",
+      "action": "Написать краткие факты после сверки; ссылки на каждое утверждение, не копировать статью.",
+      "sources": []
+    },
+    "orbit": {
+      "package": "P1-02 → P2",
+      "action": "Перепроверить нынешнюю таблицу JPL: угловые колонки уже есть; сверить набор/эпоху/плоскость целиком. Не превращать средние элементы в обещание точных эфемерид.",
+      "sources": [
+        "moon-elements",
+        "planet-elements"
+      ]
+    },
+    "count": {
+      "package": "P1-02 → P6",
+      "action": "Подтверждённый count с датой и прямым источником, отдельно от выбранных featured. Если проверенного счёта нет — оставить null.",
+      "sources": [
+        "moon-index"
+      ]
+    },
+    "environment": {
+      "package": "P1-02 → пакет тела",
+      "action": "Найти первичный источник именно для тела/поля; различать поверхность, атмосферный уровень, диапазон и эпоху. Не предполагать ноль/синхронность. Для Титана есть проверенная страница-кандидат.",
+      "sources": [
+        "sun-facts",
+        "titan-facts"
+      ]
+    },
+    "physical": {
+      "package": "P1-02 → пакет тела",
+      "action": "Сверить определение радиуса/GM/массы/гравитации и неопределённости. Производные — только с формулой, G и provenance; null допустим при объяснённом отсутствии.",
+      "sources": [
+        "planet-physical",
+        "moon-physical"
+      ]
+    }
+  },
+  "bodies": [
+    {
+      "id": "sun",
+      "declared": [
+        {
+          "id": "sun/todo-1",
+          "note": "TODO(data): physical.massKg — NASA Science states mass only as a comparison to Earth, not as a figure",
+          "fields": [
+            "physical.massKg"
+          ],
+          "routes": [
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "sun/todo-2",
+          "note": "TODO(data): physical.densityGCm3, surfaceGravityMs2 — not stated on the page consulted",
+          "fields": [
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "sun/todo-3",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "mercury",
+      "declared": [
+        {
+          "id": "mercury/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mercury/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mercury/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mercury/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "mercury/todo-5",
+          "note": "TODO(data): environment.hasRings — needs a citable source, not assumed",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "venus",
+      "declared": [
+        {
+          "id": "venus/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "venus/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "venus/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "venus/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "venus/todo-5",
+          "note": "TODO(data): environment.hasRings — needs a citable source, not assumed",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "earth",
+      "declared": [
+        {
+          "id": "earth/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "earth/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "earth/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "earth/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "earth/todo-5",
+          "note": "TODO(data): environment.hasRings — needs a citable source, not assumed",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "earth/todo-6",
+          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
+          "fields": [
+            "satellites.knownCount"
+          ],
+          "routes": [
+            {
+              "field": "satellites.knownCount",
+              "policy": "count"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites.knownCount",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "satellites.knownCountAsOf",
+          "declared": false,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "moon",
+      "declared": [
+        {
+          "id": "moon/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "moon/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "moon/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "moon/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "moon/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "moon/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "moon/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "mars",
+      "declared": [
+        {
+          "id": "mars/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mars/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mars/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mars/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "mars/todo-5",
+          "note": "TODO(data): environment.hasRings — needs a citable source, not assumed",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mars/todo-6",
+          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
+          "fields": [
+            "satellites.knownCount"
+          ],
+          "routes": [
+            {
+              "field": "satellites.knownCount",
+              "policy": "count"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites.knownCount",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "satellites.knownCountAsOf",
+          "declared": false,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "phobos",
+      "declared": [
+        {
+          "id": "phobos/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "phobos/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "phobos/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "phobos/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "phobos/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "phobos/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "phobos/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "deimos",
+      "declared": [
+        {
+          "id": "deimos/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "deimos/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "deimos/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "deimos/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "deimos/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "deimos/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "deimos/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "jupiter",
+      "declared": [
+        {
+          "id": "jupiter/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "jupiter/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "jupiter/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "jupiter/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "jupiter/todo-5",
+          "note": "TODO(data): environment.hasRings — needs a citable source, not assumed",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "jupiter/todo-6",
+          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
+          "fields": [
+            "satellites.knownCount"
+          ],
+          "routes": [
+            {
+              "field": "satellites.knownCount",
+              "policy": "count"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites.knownCount",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "satellites.knownCountAsOf",
+          "declared": false,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "io",
+      "declared": [
+        {
+          "id": "io/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "io/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "io/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "io/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "io/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "io/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "io/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "europa",
+      "declared": [
+        {
+          "id": "europa/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "europa/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "europa/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "europa/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "europa/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "europa/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "europa/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "ganymede",
+      "declared": [
+        {
+          "id": "ganymede/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ganymede/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ganymede/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ganymede/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "ganymede/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "ganymede/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ganymede/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "callisto",
+      "declared": [
+        {
+          "id": "callisto/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "callisto/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "callisto/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "callisto/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "callisto/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "callisto/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "callisto/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "saturn",
+      "declared": [
+        {
+          "id": "saturn/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "saturn/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "saturn/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "saturn/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "saturn/todo-5",
+          "note": "TODO(data): environment.hasRings — needs a citable source, not assumed",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "saturn/todo-6",
+          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
+          "fields": [
+            "satellites.knownCount"
+          ],
+          "routes": [
+            {
+              "field": "satellites.knownCount",
+              "policy": "count"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites.knownCount",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "satellites.knownCountAsOf",
+          "declared": false,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "enceladus",
+      "declared": [
+        {
+          "id": "enceladus/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "enceladus/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "enceladus/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "enceladus/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "enceladus/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "enceladus/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "enceladus/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "titan",
+      "declared": [
+        {
+          "id": "titan/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "titan/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "titan/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "titan/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "titan/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "titan/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "titan/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "rhea",
+      "declared": [
+        {
+          "id": "rhea/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "rhea/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "rhea/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "rhea/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "rhea/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "rhea/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "rhea/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "dione",
+      "declared": [
+        {
+          "id": "dione/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "dione/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "dione/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "dione/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "dione/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "dione/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "dione/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "iapetus",
+      "declared": [
+        {
+          "id": "iapetus/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "iapetus/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "iapetus/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "iapetus/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "iapetus/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "iapetus/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "iapetus/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "uranus",
+      "declared": [
+        {
+          "id": "uranus/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "uranus/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "uranus/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "uranus/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "uranus/todo-5",
+          "note": "TODO(data): environment.hasRings — needs a citable source, not assumed",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "uranus/todo-6",
+          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
+          "fields": [
+            "satellites.knownCount"
+          ],
+          "routes": [
+            {
+              "field": "satellites.knownCount",
+              "policy": "count"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites.knownCount",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "satellites.knownCountAsOf",
+          "declared": false,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "miranda",
+      "declared": [
+        {
+          "id": "miranda/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "miranda/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "miranda/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "miranda/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "miranda/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "miranda/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "miranda/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "ariel",
+      "declared": [
+        {
+          "id": "ariel/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ariel/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ariel/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ariel/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "ariel/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "ariel/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ariel/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "titania",
+      "declared": [
+        {
+          "id": "titania/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "titania/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "titania/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "titania/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "titania/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "titania/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "titania/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "oberon",
+      "declared": [
+        {
+          "id": "oberon/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "oberon/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "oberon/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "oberon/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "oberon/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "oberon/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "oberon/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "neptune",
+      "declared": [
+        {
+          "id": "neptune/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "neptune/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "neptune/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "neptune/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "neptune/todo-5",
+          "note": "TODO(data): environment.hasRings — needs a citable source, not assumed",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "neptune/todo-6",
+          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
+          "fields": [
+            "satellites.knownCount"
+          ],
+          "routes": [
+            {
+              "field": "satellites.knownCount",
+              "policy": "count"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites.knownCount",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "satellites.knownCountAsOf",
+          "declared": false,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "triton",
+      "declared": [
+        {
+          "id": "triton/todo-1",
+          "note": "TODO(data): environment.meanTemperatureK — no source consulted published it",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "triton/todo-2",
+          "note": "TODO(data): environment.atmosphere — needs a citable source",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "triton/todo-3",
+          "note": "TODO(data): physical.axialTiltDeg — needs a citable source",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "triton/todo-4",
+          "note": "TODO(data): highlights — editorial text, needs review before release",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "triton/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "triton/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "triton/todo-7",
+          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
+          "fields": [
+            "orbit.longitudeOfAscendingNodeDeg",
+            "orbit.argumentOfPeriapsisDeg",
+            "orbit.meanAnomalyAtEpochDeg"
+          ],
+          "routes": [
+            {
+              "field": "orbit.longitudeOfAscendingNodeDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.argumentOfPeriapsisDeg",
+              "policy": "orbit"
+            },
+            {
+              "field": "orbit.meanAnomalyAtEpochDeg",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": false,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": false,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit.longitudeOfAscendingNodeDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.argumentOfPeriapsisDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "orbit.meanAnomalyAtEpochDeg",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    }
+  ]
+}

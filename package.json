@@ -26,7 +26,9 @@
     "test:visual": "playwright test --grep @visual",
     "check:assets": "tsx scripts/check-asset-licenses.ts",
     "check:data": "tsx scripts/validate-data.ts",
-    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:encoding",
+    "check:atlas": "tsx scripts/check-atlas.ts",
+    "atlas:update": "tsx scripts/check-atlas.ts --write",
+    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:encoding",
     "check:encoding": "tsx scripts/check-encoding.ts"
   },
   "dependencies": {
