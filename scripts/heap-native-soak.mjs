@@ -1,11 +1,14 @@
 // Minimal CDP control: no Playwright, UtilityScript, Network domain, or WebGL probe.
-import { mkdirSync, writeFileSync, createWriteStream } from 'node:fs';
+import { mkdirSync, writeFileSync, createWriteStream, readdirSync, readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { setTimeout as delay } from 'node:timers/promises';
 
 if (typeof WebSocket === 'undefined') throw new Error('This standalone diagnostic requires Node.js 22+ with native WebSocket');
 
 const label = process.env.HEAP_LABEL ?? 'native-300';
+const catalogue = process.env.HEAP_SCOPE === 'catalogue';
+if (process.env.HEAP_SCOPE && !['catalogue', 'earth-moon'].includes(process.env.HEAP_SCOPE)) throw new Error('Invalid HEAP_SCOPE');
 const count = Number(process.env.HEAP_CYCLES ?? 300);
 const inputDelayMs = Number(process.env.HEAP_INPUT_DELAY_MS ?? 350);
 const snapshots = process.env.HEAP_SNAPSHOTS !== '0';
@@ -14,7 +17,15 @@ if (!/^[a-zA-Z0-9_-]+$/.test(label)) throw new Error('Invalid HEAP_LABEL');
 if (!Number.isInteger(count) || count < 20 || count > 1000 || count % 20 !== 0) throw new Error('Invalid HEAP_CYCLES');
 if (!Number.isInteger(inputDelayMs) || inputDelayMs < 0 || inputDelayMs > 2000) throw new Error('Invalid HEAP_INPUT_DELAY_MS');
 if (snapshots && snapshotCycles.some(value => !Number.isInteger(value) || value < 0 || value > count || (value !== 10 && value % 20 !== 0))) throw new Error('Invalid HEAP_SNAPSHOT_CYCLES');
-const directory = 'docs/reports/codex/stage-05-native-heap', privateDirectory = '.sites-runtime/heap';
+const directory = catalogue ? 'docs/reports/codex/p0-02-lod-bound' : 'docs/reports/codex/stage-05-native-heap';
+const privateDirectory = '.sites-runtime/heap';
+const bodies = readdirSync('src/data/bodies').filter(name => name.endsWith('.json'))
+  .map(name => JSON.parse(readFileSync(`src/data/bodies/${name}`, 'utf8')));
+const planets = bodies.filter(body => body.kind === 'planet').sort((a, b) => a.orbit.semiMajorAxisKm - b.orbit.semiMajorAxisKm);
+const journey = [bodies.find(body => body.id === 'sun'), ...planets.flatMap(planet => [planet,
+  ...bodies.filter(body => body.parentId === planet.id)])].map(body => ({ name: body.names.ru,
+  path: body.id === 'sun' ? '/sun' : body.kind === 'planet' ? `/${body.id}/detail` : `/${body.parentId}/${body.id}` }));
+if (catalogue && journey.length !== 26) throw new Error('Review catalogue scope before running');
 mkdirSync(directory, { recursive: true }); mkdirSync(privateDirectory, { recursive: true });
 const version = await (await fetch('http://127.0.0.1:9339/json/version')).json();
 const socket = new WebSocket(version.webSocketDebuggerUrl);
@@ -22,11 +33,15 @@ await new Promise((resolve, reject) => { socket.addEventListener('open', resolve
 let nextId = 0, sessionId, browserContextId, snapshotStream;
 const pending = new Map(), enabledDomains = new Set();
 const result = { label, count, snapshots, snapshotCycles: snapshots ? snapshotCycles : [],
+  scope: catalogue ? 'catalogue' : 'earth-moon', journey: catalogue ? journey : undefined,
+  runnerSHA256: createHash('sha256').update(readFileSync(new URL(import.meta.url))).digest('hex'),
+  buildFiles: readdirSync('dist/assets').filter(name => /\.(js|css)$/.test(name)).map(name => ({ name,
+    sha256: createHash('sha256').update(readFileSync(`dist/assets/${name}`)).digest('hex') })),
   sourceSHA: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(),
   browser: version.Browser, startedAt: new Date().toISOString(),
   method: { viewport: { width: 1440, height: 960 }, cache: 'normal HTTP cache', forcedGC: true,
     cleanupWaitMs: 4500, inputDelayMs, reducedMotion: 'no-preference',
-    input: 'CDP Input mouse events at measured button coordinates',
+    input: catalogue ? 'Runtime DOM activation of normal navigation handlers; not manual UX' : 'CDP Input mouse events at measured button coordinates',
     instrumentation: 'No Playwright/UtilityScript, no Network domain, no PerformanceObserver/WebGL wrapper; CDP Runtime/Page/HeapProfiler remain attached' },
   samples: [], idle: [], errors: [] };
 socket.addEventListener('message', ({ data }) => {
@@ -100,6 +115,13 @@ async function sample(cycles) {
     finally { snapshotStream = undefined; await new Promise(resolve => stream.end(resolve)); }
   }
 }
+async function catalogueTour(waitMs = inputDelayMs) {
+  for (const { name, path } of [...journey, { name: 'Ко всей системе', path: '/' }]) {
+    await evaluate(`(() => { const name=${JSON.stringify(name)}; const scope=name==='Ко всей системе' ? document : document.querySelector('nav[aria-label="Навигация по объектам"]'); const button=[...scope.querySelectorAll('button')].find(b=>b.textContent.trim()===name); if(!button || button.disabled) throw Error('Missing navigation: '+name); button.click(); return true; })()`);
+    await waitRoute(path);
+    await delay(waitMs);
+  }
+}
 try {
   ({ browserContextId } = await send('Target.createBrowserContext'));
   const { targetId } = await send('Target.createTarget', { url: 'about:blank', browserContextId });
@@ -107,17 +129,27 @@ try {
   await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 960, deviceScaleFactor: 1, mobile: false });
   await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'no-preference' }] });
   for (const domain of ['Page', 'Runtime', 'HeapProfiler']) await send(`${domain}.enable`);
-  await send('Page.navigate', { url: 'http://127.0.0.1:4173/earth' });
-  await waitRoute('/earth'); await delay(1500);
+  await send('Page.navigate', { url: `http://127.0.0.1:4173/${catalogue ? '' : 'earth'}` });
+  await waitRoute(catalogue ? '/' : '/earth'); await delay(1500);
   if (!await evaluate(`!!document.querySelector('canvas')?.width`)) throw new Error('Canvas unavailable');
-  await sample(0);
-  const moon = await buttonPosition('Луна');
-  await click(moon, '/earth/moon');
-  const back = await buttonPosition('Назад');
-  await click(back, '/earth');
-  for (let cycles = 2; cycles <= count; cycles++) {
-    await click(moon, '/earth/moon'); await click(back, '/earth');
-    if (cycles === 10 || cycles % 20 === 0) await sample(cycles);
+  await sample(catalogue ? -1 : 0);
+  if (catalogue) {
+    await catalogueTour(4000);
+    for (let i = 0; i < 5; i++) await catalogueTour();
+    await sample(0);
+    for (let cycles = 1; cycles <= count; cycles++) {
+      await catalogueTour();
+      if (cycles === 10 || cycles % 20 === 0) await sample(cycles);
+    }
+  } else {
+    const moon = await buttonPosition('Луна');
+    await click(moon, '/earth/moon');
+    const back = await buttonPosition('Назад');
+    await click(back, '/earth');
+    for (let cycles = 2; cycles <= count; cycles++) {
+      await click(moon, '/earth/moon'); await click(back, '/earth');
+      if (cycles === 10 || cycles % 20 === 0) await sample(cycles);
+    }
   }
   for (let seconds = 15; seconds <= 45; seconds += 15) {
     await delay(15000); await send('HeapProfiler.collectGarbage');
