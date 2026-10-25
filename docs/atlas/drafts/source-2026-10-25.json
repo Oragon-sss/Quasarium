@@ -1,0 +1,113 @@
+{
+  "retrievedAt": "2026-10-25",
+  "physicalSource": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+  "orbitSource": "https://ssd.jpl.nasa.gov/sats/elem/",
+  "gSource": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+  "g": { "value": 6.6743e-11, "sigma": 0.00015e-11, "unit": "m^3 kg^-1 s^-2", "adjustment": "CODATA 2022" },
+  "bodies": [
+    {
+      "id": "mimas",
+      "parentId": "saturn",
+      "ru": "Мимас",
+      "en": "Mimas",
+      "gmKm3S2": 2.50349,
+      "gmSigmaKm3S2": 0.00014,
+      "gmModel": "SAT441",
+      "radiusKm": 198.2,
+      "radiusSigmaKm": 0.4,
+      "densityGCm3": 1.1501,
+      "densitySigmaGCm3": 0.007,
+      "orbit": {
+        "model": "SAT441",
+        "frame": "Laplace plane",
+        "epoch": "2000-01-01.5",
+        "aKm": 186000,
+        "e": 0.02,
+        "omegaDeg": 160.4,
+        "meanAnomalyDeg": 275.3,
+        "inclinationDeg": 1.6,
+        "nodeDeg": 66.2,
+        "periodDays": 0.942422,
+        "laplacePole": { "raDeg": 40.6, "decDeg": 83.5, "tiltDeg": 0.0 }
+      }
+    },
+    {
+      "id": "tethys",
+      "parentId": "saturn",
+      "ru": "Тефия",
+      "en": "Tethys",
+      "gmKm3S2": 41.21353,
+      "gmSigmaKm3S2": 0.00031,
+      "gmModel": "SAT441",
+      "radiusKm": 531.1,
+      "radiusSigmaKm": 0.6,
+      "densityGCm3": 0.984,
+      "densitySigmaGCm3": 0.0033,
+      "orbit": {
+        "model": "SAT441",
+        "frame": "Laplace plane",
+        "epoch": "2000-01-01.5",
+        "aKm": 295000,
+        "e": 0.001,
+        "omegaDeg": 335.3,
+        "meanAnomalyDeg": 0.0,
+        "inclinationDeg": 1.1,
+        "nodeDeg": 273.0,
+        "periodDays": 1.887802,
+        "laplacePole": { "raDeg": 40.6, "decDeg": 83.5, "tiltDeg": 0.0 }
+      }
+    },
+    {
+      "id": "hyperion",
+      "parentId": "saturn",
+      "ru": "Гиперион",
+      "en": "Hyperion",
+      "gmKm3S2": 0.37049,
+      "gmSigmaKm3S2": 0.00005,
+      "gmModel": "SAT441",
+      "radiusKm": 135.0,
+      "radiusSigmaKm": 4.0,
+      "densityGCm3": 0.5386,
+      "densitySigmaGCm3": 0.0479,
+      "orbit": {
+        "model": "SAT441",
+        "frame": "Laplace plane",
+        "epoch": "2000-01-01.5",
+        "aKm": 1481500,
+        "e": 0.105,
+        "omegaDeg": 214.0,
+        "meanAnomalyDeg": 122.9,
+        "inclinationDeg": 0.6,
+        "nodeDeg": 87.1,
+        "periodDays": 21.276658,
+        "laplacePole": { "raDeg": 40.2, "decDeg": 83.6, "tiltDeg": 0.1 }
+      }
+    },
+    {
+      "id": "umbriel",
+      "parentId": "uranus",
+      "ru": "Умбриэль",
+      "en": "Umbriel",
+      "gmKm3S2": 85.1,
+      "gmSigmaKm3S2": 1.9,
+      "gmModel": "URA111",
+      "radiusKm": 584.7,
+      "radiusSigmaKm": 2.8,
+      "densityGCm3": 1.523,
+      "densitySigmaGCm3": 0.041,
+      "orbit": {
+        "model": "URA182",
+        "frame": "Equatorial plane",
+        "epoch": "2000-01-01.5",
+        "aKm": 265986,
+        "e": 0.004,
+        "omegaDeg": 183.4,
+        "meanAnomalyDeg": 253.0,
+        "inclinationDeg": 0.1,
+        "nodeDeg": 174.8,
+        "periodDays": 4.144177,
+        "laplacePole": null
+      }
+    }
+  ]
+}

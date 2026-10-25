@@ -1,6 +1,6 @@
 # Готовность тел · P1
 
-Срез 2026-10-24; автоматически из plan.json и каталога. Обновить: pnpm atlas:update; проверить: pnpm check:atlas.
+Срез 2026-10-25; автоматически из plan.json и каталога. Обновить: pnpm atlas:update; проверить: pnpm check:atlas.
 
 **26 тел; 168 объявленных TODO; 307 пустых полей/редакционных блоков, из них 104 не перечислены в старых TODO.** Это разные счётчики, не число научно несуществующих величин.
 
@@ -86,6 +86,7 @@
 
 Проверка страницы не является разрешением нового ассета, подтверждением каждого числа или обещанием полного покрытия. Названия миссий в плане выше — направления поиска, а не уже выбранные/проверенные файлы.
 
+- **codata-g**, просмотр 2026-10-25: [источник](https://physics.nist.gov/cuu/Constants/Table/allascii.txt). CODATA 2022 G и его опубликованная неопределённость; для производной GM/G в новых черновиках, не причина менять старые массы и даты источников.
 - **planet-physical**, просмотр 2026-10-24: [источник](https://ssd.jpl.nasa.gov/planets/phys_par.html). Физические параметры планет; определения радиусов, единиц и производных величин. Не источник всех температур и атмосфер.
 - **planet-elements**, просмотр 2026-10-24: [источник](https://ssd.jpl.nasa.gov/planets/approx_pos.html). Приближённые элементы с интервалами применимости; Земля представлена барицентром Земля–Луна. Не текущие точные эфемериды.
 - **moon-physical**, просмотр 2026-10-24: [источник](https://ssd.jpl.nasa.gov/sats/phys_par/). GM, средний радиус, плотность и неопределённости спутников. Масса из GM/G должна сохранять формулу и источник G.
@@ -101,14 +102,15 @@
 
 Первый выпуск: Солнце + 8 планет + 21 выбранный спутник — утверждено владельцем 2026-10-24. Активная сцена пока содержит17 спутников. Состав и матрица четырёх запланированных добавлений: [решение владельца](scope-2026-10-24.md). Карликовые планеты/малые тела — отдельное расширение.
 
-- Мимас (mimas), родитель saturn: [основание отбора](https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html). Утверждён для первого выпуска; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.
-- Тефия (tethys), родитель saturn: [основание отбора](https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html). Утверждён для первого выпуска; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.
-- Гиперион (hyperion), родитель saturn: [основание отбора](https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html). Утверждён для первого выпуска; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.
-- Умбриэль (umbriel), родитель uranus: [основание отбора](https://science.nasa.gov/uranus/moons/). Утверждён для первого выпуска; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.
+- Мимас (mimas), родитель saturn: [основание отбора](https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html). Утверждён; [научная запись](../../docs/atlas/drafts/mimas.json) подготовлена отдельно от сцены. Модель/карта/эффекты/LOD/UX/приёмка не готовы.
+- Тефия (tethys), родитель saturn: [основание отбора](https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html). Утверждён; [научная запись](../../docs/atlas/drafts/tethys.json) подготовлена отдельно от сцены. Модель/карта/эффекты/LOD/UX/приёмка не готовы.
+- Гиперион (hyperion), родитель saturn: [основание отбора](https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html). Утверждён; [научная запись](../../docs/atlas/drafts/hyperion.json) подготовлена отдельно от сцены. Модель/карта/эффекты/LOD/UX/приёмка не готовы.
+- Умбриэль (umbriel), родитель uranus: [основание отбора](https://science.nasa.gov/uranus/moons/). Утверждён; [научная запись](../../docs/atlas/drafts/umbriel.json) подготовлена отдельно от сцены. Модель/карта/эффекты/LOD/UX/приёмка не готовы.
 
 ## Доказательства и ограничения
 
 - scopeDecision: [файл](../../docs/atlas/scope-2026-10-24.md).
+- preparedMoons: [файл](../../docs/atlas/drafts/README.md).
 - scene: [файл](../../src/app/scene/BodyMarkers.tsx).
 - placeholder: [файл](../../src/visual/bodies/PlaceholderMaterial.tsx).
 - maps: [файл](../../src/visual/bodies/surfaceMaps.ts).

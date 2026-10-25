@@ -10,7 +10,20 @@ export const atlasPlanSchema = z
     scopeDecision: z.enum(['pending-owner', 'expanded-21-approved']),
     evidence: z.record(text),
     sources: z.array(z.object({ id: text, url: z.string().url(), scope: text, reviewedAt: date }).strict()),
-    proposed: z.array(z.object({ id: text, name: text, parentId: text, sourceId: text }).strict()),
+    proposed: z.array(
+      z
+        .object({
+          id: text,
+          name: text,
+          parentId: text,
+          sourceId: text,
+          dataFile: z
+            .string()
+            .regex(/^docs\/atlas\/drafts\/[a-z]+\.json$/)
+            .optional(),
+        })
+        .strict(),
+    ),
     bodies: z.array(
       z
         .object({
@@ -71,6 +84,8 @@ export function validatePlan(plan: AtlasPlan, bodies: CelestialBody[]): string[]
       errors.push(`${body.id}: mapped without map metadata`);
   }
   for (const candidate of plan.proposed) {
+    if (candidate.dataFile && candidate.dataFile !== `docs/atlas/drafts/${candidate.id}.json`)
+      errors.push(`${candidate.id}: draft path does not match ID`);
     if (ids.has(candidate.id)) errors.push(`proposal already active: ${candidate.id}`);
     if (!bodies.some((body) => body.id === candidate.parentId && body.kind === 'planet'))
       errors.push(`${candidate.id}: invalid parent`);
@@ -271,7 +286,7 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
   for (const candidate of plan.proposed) {
     const source = plan.sources.find((entry) => entry.id === candidate.sourceId)!;
     lines.push(
-      `- ${candidate.name} (${candidate.id}), родитель ${candidate.parentId}: [основание отбора](${source.url}). ${expanded ? 'Утверждён для первого выпуска; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.' : 'Только предложение, модели/JSON ещё нет.'}`,
+      `- ${candidate.name} (${candidate.id}), родитель ${candidate.parentId}: [основание отбора](${source.url}). ${expanded ? (candidate.dataFile ? `Утверждён; [научная запись](../../${candidate.dataFile}) подготовлена отдельно от сцены. Модель/карта/эффекты/LOD/UX/приёмка не готовы.` : 'Утверждён для первого выпуска; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.') : 'Только предложение, модели/JSON ещё нет.'}`,
     );
   }
   lines.push('', '## Доказательства и ограничения', '');

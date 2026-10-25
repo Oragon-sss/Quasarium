@@ -1,8 +1,9 @@
 {
-  "reviewedAt": "2026-10-24",
+  "reviewedAt": "2026-10-25",
   "scopeDecision": "expanded-21-approved",
   "evidence": {
     "scopeDecision": "docs/atlas/scope-2026-10-24.md",
+    "preparedMoons": "docs/atlas/drafts/README.md",
     "scene": "src/app/scene/BodyMarkers.tsx",
     "placeholder": "src/visual/bodies/PlaceholderMaterial.tsx",
     "maps": "src/visual/bodies/surfaceMaps.ts",
@@ -12,6 +13,12 @@
     "sun": "docs/reports/codex/visual-05-sun-photosphere/report.md"
   },
   "sources": [
+    {
+      "id": "codata-g",
+      "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "scope": "CODATA 2022 G и его опубликованная неопределённость; для производной GM/G в новых черновиках, не причина менять старые массы и даты источников.",
+      "reviewedAt": "2026-10-25"
+    },
     {
       "id": "planet-physical",
       "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
@@ -74,10 +81,34 @@
     }
   ],
   "proposed": [
-    { "id": "mimas", "name": "Мимас", "parentId": "saturn", "sourceId": "saturn-selection" },
-    { "id": "tethys", "name": "Тефия", "parentId": "saturn", "sourceId": "saturn-selection" },
-    { "id": "hyperion", "name": "Гиперион", "parentId": "saturn", "sourceId": "saturn-selection" },
-    { "id": "umbriel", "name": "Умбриэль", "parentId": "uranus", "sourceId": "uranus-selection" }
+    {
+      "id": "mimas",
+      "name": "Мимас",
+      "parentId": "saturn",
+      "sourceId": "saturn-selection",
+      "dataFile": "docs/atlas/drafts/mimas.json"
+    },
+    {
+      "id": "tethys",
+      "name": "Тефия",
+      "parentId": "saturn",
+      "sourceId": "saturn-selection",
+      "dataFile": "docs/atlas/drafts/tethys.json"
+    },
+    {
+      "id": "hyperion",
+      "name": "Гиперион",
+      "parentId": "saturn",
+      "sourceId": "saturn-selection",
+      "dataFile": "docs/atlas/drafts/hyperion.json"
+    },
+    {
+      "id": "umbriel",
+      "name": "Умбриэль",
+      "parentId": "uranus",
+      "sourceId": "uranus-selection",
+      "dataFile": "docs/atlas/drafts/umbriel.json"
+    }
   ],
   "bodies": [
     {
