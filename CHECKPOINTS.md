@@ -725,3 +725,17 @@ SHA-256 независимо перепроверен: `01D22782B12783ED0E724606
 Owner approved release scope: Sun, 8 planets and 21 selected moons. Four additions planned, not implemented; data and runtime unchanged; P1 scientific review remains open.
 
 SHA-256 независимо проверен: `3825053959F5FA1B0D1DDF62525D01430EF5C58769E2066BE697EDF17DCA6FFB`. Full ZIP:896 файлов /335,29 MB; manifest failedEntries=0, 659 tracked files (кроме дополненного после ZIP журнала) совпали SHA-256; runtime/outputs/raw heaps/dependencies исключены. Архив содержит коммит `6e64b8a0fba3350b08cb411ad2d90ac5e55446ea`. Локальный verify245 app +11 diagnostic PASS; encoding310 файлов PASS; четыре production JS/CSS прежние. Решение владельца и краткая память проверены; научные записи/карты/сцена четырёх новых спутников ещё не реализованы. P1 не закрыт, далее P1-02. Итоговый отдельный SHA журнала синхронизируется с GitHub; его новый CI остаётся отдельной проверкой, прежний run40083263406 не засчитывается этому SHA. Это фиксация решения о составе, не сдача завершённого P1.
+
+## cp/20261025-1600-p1-02a-moon-data
+
+| | |
+|---|---|
+| Date | 2026-10-25 16:01 |
+| Branch | main |
+| Commit | 03120d3 |
+| Committed now | yes |
+| Archive | quasarium_full_20261025-160049_p1-02a-moon-data.zip |
+
+Prepare four approved moons outside the active scene: reviewed JPL/CODATA source rows, reproducible provenance and complete epoch/frame orbital sets, explicit gaps and CI guards; runtime unchanged, P1 remains open.
+
+SHA-256 независимо перепроверен: `1EFE498800987FF0BC082AC2B1E05A3BC0BE7CA41C7AE453B7392386A6DD993B`. Full ZIP:947 файлов /335,44 MB; archived HEAD=`03120d3d57442ea7b029ae3a7cb2f1ac2022af9b`, failedEntries=0. Все670 tracked files (кроме дополненного после ZIP журнала) и10 originals assets/source совпали SHA-256; runtime/outputs/raw heaps/dependencies исключены. Включены source-выписка, четыре нормализованных JSON и аудит, генератор/проверка/тесты и отчёт. Полное восстановление/rebuild из ZIP не заявляется. Verify252 app +11 diagnostic PASS; encoding321 файлов PASS;49 локальных ссылок проверены. Активные26 тел/296 provenance/168 TODO и29 лицензированных файлов прежние; четыре JS/CSS совпали с Sites24. Новые48 sourced fields и32 TODO /44 null — только заготовки, не активная сцена. Краткая память проверена. После ZIP только журнал; отдельный конечный SHA синхронизируется и требует успешного CI до сдачи P1-02A. P1 целиком открыт, далее P1-02B и отдельная проверенная интеграция/безопасный доступ Sites.
