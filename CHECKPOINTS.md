@@ -739,3 +739,17 @@ SHA-256 независимо проверен: `3825053959F5FA1B0D1DDF62525D0143
 Prepare four approved moons outside the active scene: reviewed JPL/CODATA source rows, reproducible provenance and complete epoch/frame orbital sets, explicit gaps and CI guards; runtime unchanged, P1 remains open.
 
 SHA-256 независимо перепроверен: `1EFE498800987FF0BC082AC2B1E05A3BC0BE7CA41C7AE453B7392386A6DD993B`. Full ZIP:947 файлов /335,44 MB; archived HEAD=`03120d3d57442ea7b029ae3a7cb2f1ac2022af9b`, failedEntries=0. Все670 tracked files (кроме дополненного после ZIP журнала) и10 originals assets/source совпали SHA-256; runtime/outputs/raw heaps/dependencies исключены. Включены source-выписка, четыре нормализованных JSON и аудит, генератор/проверка/тесты и отчёт. Полное восстановление/rebuild из ZIP не заявляется. Verify252 app +11 diagnostic PASS; encoding321 файлов PASS;49 локальных ссылок проверены. Активные26 тел/296 provenance/168 TODO и29 лицензированных файлов прежние; четыре JS/CSS совпали с Sites24. Новые48 sourced fields и32 TODO /44 null — только заготовки, не активная сцена. Краткая память проверена. После ZIP только журнал; отдельный конечный SHA синхронизируется и требует успешного CI до сдачи P1-02A. P1 целиком открыт, далее P1-02B и отдельная проверенная интеграция/безопасный доступ Sites.
+
+## cp/20261025-1609-p1-02a-local-only
+
+| | |
+|---|---|
+| Date | 2026-10-25 16:10 |
+| Branch | main |
+| Commit | 0195953 |
+| Committed now | yes |
+| Archive | quasarium_full_20261025-160954_p1-02a-local-only.zip |
+
+Record owner instruction to continue local preparation only: no Sites publication or credential transfer. Prepared moon records and runtime remain unchanged; preserve private GitHub checkpoints.
+
+SHA-256 независимо проверен: `7F74C249DB8C8C122651C829BF125924447C56A0C990245C354B426C01BBF542`. Full ZIP:966 файлов /335,52 MB; failedEntries=0, 670 tracked files (кроме нового дополнения журнала) и10 originals совпали SHA-256; runtime/outputs/raw heaps/dependencies исключены. Архив включает уточнённые AGENTS/STATUS/решения/отчёт и весь подготовленный P1-02A; archived HEAD=`01959536c883b19bf6bf809d8b5eb2d5b9825abe`. Правило владельца: пока только локальная подготовка без Sites/передачи credentials; закрытый GitHub/checkpoints сохраняются. Внешний вид/данные активного приложения прежние. После ZIP только журнал; предыдущий CI P1-02A относится к предыдущему SHA, новый конечный коммит требует отдельного successful CI перед сдачей. Полный restore/rebuild из ZIP не заявлен.
