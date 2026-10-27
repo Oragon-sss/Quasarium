@@ -3,6 +3,7 @@ import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
 import { SphereGeometry, Vector3, type Group, type Mesh } from 'three';
 import { PlanetRings } from '@visual/bodies/PlanetRings';
+import { hasRingModel } from '@core/scale/ringLayout';
 import { Sun } from '@visual/sun/Sun';
 import { PlanetMaterial } from '@visual/bodies/PlanetMaterial';
 import { IllustratedAtmosphere } from '@visual/bodies/IllustratedAtmosphere';
@@ -40,11 +41,13 @@ export function BodyMarkers({
   surfaceRotation,
   inspectionLight,
   clock,
+  ringsVisible = true,
 }: {
   reducedMotion: boolean;
   surfaceRotation: number;
   inspectionLight: boolean;
   clock: MutableRefObject<number>;
+  ringsVisible?: boolean;
 }) {
   const continuous = useEngineStore((s) => s.continuous);
   const level = useEngineStore((state) => state.scale.level);
@@ -113,6 +116,7 @@ export function BodyMarkers({
           surfaceRotation={level === 'BODY_DETAIL' ? surfaceRotation : 0}
           inspectionLight={level === 'BODY_DETAIL' && inspectionLight}
           continuous={continuous}
+          ringsVisible={ringsVisible}
           isHovered={
             hoveredId === marker.body.id && !(marker.body.kind === 'star' && focusedId === marker.body.id)
           }
@@ -168,6 +172,7 @@ async function selectBody(body: CelestialBody): Promise<void> {
 
 interface BodyMarkerProps {
   continuous: boolean;
+  ringsVisible: boolean;
   elapsedDays: MutableRefObject<number>;
   inspectionLight: boolean;
   surfaceRotation: number;
@@ -190,6 +195,7 @@ function BodyMarker({
   surfaceRotation,
   inspectionLight,
   continuous,
+  ringsVisible,
 }: BodyMarkerProps) {
   const groupRef = useRef<Group | null>(null);
   const surfaceStyle = useEngineStore((s) => s.surfaceStyle);
@@ -314,12 +320,18 @@ function BodyMarker({
             />
           )}
           {placeholder ? (
-            <PlaceholderMaterial id={body.id} sunDirection={sunDirection} />
+            <PlaceholderMaterial
+              id={body.id}
+              sunDirection={sunDirection}
+              ringsVisible={ringsVisible}
+              inspectionLight={inspectionLight}
+            />
           ) : (
             <PlanetMaterial
               id={body.id}
               sunDirection={sunDirection}
               quality={quality}
+              ringsVisible={ringsVisible}
               rotation={surfaceRotation}
               inspectionLight={inspectionLight}
               illustrated={continuous && surfaceStyle === 'illustrated'}
@@ -340,12 +352,13 @@ function BodyMarker({
           visible={surfaceStyle !== 'illustrated'}
         />
       )}
-      {(body.id === 'saturn' || body.id === 'uranus') && (
+      {hasRingModel(body.id) && (
         <PlanetRings
           id={body.id}
           radius={sceneRadius}
           sunDirection={sunDirection}
           inspectionLight={inspectionLight}
+          visible={ringsVisible}
         />
       )}
       {!continuous && (

@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import type { CelestialBody } from '../src/data/schema/celestialBody';
 import { surfaceMaps } from '../src/visual/bodies/surfaceMaps';
+import { hasRingModel } from '../src/core/scale/ringLayout';
 
 const text = z.string().min(1);
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
@@ -25,7 +26,11 @@ export const atlasPlanSchema = z
             .object({
               id: text,
               name: text,
-              state: z.enum(['planned', 'deferred']),
+              state: z.enum(['planned', 'deferred', 'implemented-local']),
+              implementation: z
+                .string()
+                .regex(/^docs\/reports\/codex\/[a-z0-9-]+\/report\.md$/)
+                .optional(),
               package: text,
               deliverable: text,
             })
@@ -106,6 +111,9 @@ export function validatePlan(plan: AtlasPlan, bodies: CelestialBody[]): string[]
       plan.expansion.components.map((row) => row.id),
       'components',
     );
+    for (const row of plan.expansion.components)
+      if (row.state === 'implemented-local' && !row.implementation)
+        errors.push(`component implementation requires evidence: ${row.id}`);
     const dwarfs = unique(
       plan.expansion.dwarfs.map((row) => row.id),
       'dwarfs',
@@ -260,7 +268,7 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
     '',
     `**${bodies.length} тел; ${total} объявленных TODO; ${nulls} пустых полей/редакционных блоков, из них ${silent} не перечислены в старых TODO.** Это разные счётчики, не число научно несуществующих величин.`,
     '',
-    `Состав: **${plan.scopeDecision}**. ${expanded ? 'Утверждён расширенный состав с полным каталогом подтверждённых спутников и постепенной детализацией; предел 30 тел /21 спутник отменён. Новые категории пока запланированы, не реализованы.' : approved ? 'Владелец утвердил 30 тел /21 спутник; четыре добавления ещё не реализованы.' : 'Четыре предложения ниже не добавлены в приложение.'} Активных тел: ${bodies.length}. Источники просмотрены по назначению; ${bodies.reduce((n, body) => n + body.provenance.length, 0)} старых field-provenance НЕ пересверены этим фактом и retrievedAt НЕ обновлён.`,
+    `Состав: **${plan.scopeDecision}**. ${expanded ? 'Утверждён расширенный состав с полным каталогом подтверждённых спутников и постепенной детализацией; предел 30 тел /21 спутник отменён. Статусы новых компонентов приведены ниже; каталог не равен активации моделей.' : approved ? 'Владелец утвердил 30 тел /21 спутник; четыре добавления ещё не реализованы.' : 'Четыре предложения ниже не добавлены в приложение.'} Активных тел: ${bodies.length}. Источники просмотрены по назначению; ${bodies.reduce((n, body) => n + body.provenance.length, 0)} старых field-provenance НЕ пересверены этим фактом и retrievedAt НЕ обновлён.`,
     '',
     '## Матрица каждого активного тела',
     '',
@@ -283,7 +291,9 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
             : 'Не выбрана; права будущего файла открыты';
     const model =
       row.liveMaterial === 'placeholder'
-        ? 'Болванка; эффекты не начаты'
+        ? hasRingModel(row.id)
+          ? 'Болванка; учебные кольца реализованы локально, финальная оптика открыта'
+          : 'Болванка; эффекты не начаты'
         : row.id === 'sun'
           ? 'Реализованы учебные фотосфера/корона/нити'
           : row.id === 'earth'
@@ -356,7 +366,7 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
     );
     for (const row of plan.expansion.components)
       lines.push(
-        `| ${row.name} | ${row.state === 'planned' ? 'Запланирован; не реализован' : 'На будущее; вне текущей реализации'} | ${row.package} | ${row.deliverable} |`,
+        `| ${row.name} | ${row.state === 'planned' ? 'Запланирован; не реализован' : row.state === 'implemented-local' ? `Реализован локально; [отчёт](../../${row.implementation}); приёмка открыта` : 'На будущее; вне текущей реализации'} | ${row.package} | ${row.deliverable} |`,
       );
   }
   lines.push('', '## Доказательства и ограничения', '');

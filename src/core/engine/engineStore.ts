@@ -16,6 +16,7 @@
 import { create } from 'zustand';
 import { coordinateMapper, isPrototypeBody } from '@core/scale/CoordinateMapper';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
+import { ringCameraExtent } from '@core/scale/ringLayout';
 import { frameObject, NO_INSETS, type Insets, type Viewport } from '@core/camera/framing';
 import {
   DEFAULT_VIEW,
@@ -175,9 +176,7 @@ function computeCameraTarget(
           ) * 3;
   } else {
     const body = objectRegistry.require(focusedId).body;
-    radius =
-      coordinateMapper.toSceneRadius(body.physical.radiusKm ?? 1, level) *
-      (body.id === 'saturn' || body.id === 'uranus' ? 2.4 : 1);
+    radius = coordinateMapper.toSceneRadius(body.physical.radiusKm ?? 1, level) * ringCameraExtent(body.id);
   }
 
   const framing = frameObject({ radius, fovDeg, viewport, insets, fill: 0.62 });

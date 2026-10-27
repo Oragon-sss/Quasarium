@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo } from 'react';
 import { Color, Vector2, type Vector3, type Texture } from 'three';
-import { ringModels, ringNormal, ringShadowGLSL } from './rings';
+import { hasRingModel, ringModels, ringTransforms, ringProfileUniforms, ringShadowGLSL } from './rings';
 import { noiseGLSL } from '@visual/shaders/noise';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
 import { useSurfaceTexture } from './useSurfaceTexture';
@@ -74,6 +74,7 @@ export function PlanetMaterial({
   rotation,
   inspectionLight,
   illustrated = false,
+  ringsVisible = true,
 }: {
   id: string;
   sunDirection: Vector3;
@@ -81,13 +82,14 @@ export function PlanetMaterial({
   rotation: number;
   inspectionLight: boolean;
   illustrated?: boolean;
+  ringsVisible?: boolean;
 }) {
   const texture = useSurfaceTexture(id, quality);
   const clouds = useSurfaceTexture(id === 'earth' ? 'earth-clouds' : '', quality);
   const water = useSurfaceTexture(id === 'earth' ? 'earth-water' : '', quality);
   const uniforms = useMemo(() => {
     const pair = colors[id] ?? ['#b1aca3', '#79736b'];
-    const ring = id === 'saturn' || id === 'uranus' ? ringModels[id] : null;
+    const ring = hasRingModel(id) ? ringModels[id] : null;
     return {
       uColorA: { value: new Color(pair[0]) },
       uColorB: { value: new Color(pair[1]) },
@@ -105,7 +107,8 @@ export function PlanetMaterial({
       uInspectionLight: { value: false },
       uIllustrated: { value: false },
       uEarth: { value: id === 'earth' },
-      uRingNormal: { value: ringNormal },
+      uRingNormal: { value: ringTransforms[hasRingModel(id) ? id : 'saturn'].normal },
+      ...ringProfileUniforms(id),
       uRingBounds: { value: new Vector2(ring?.inner ?? 0, ring?.outer ?? 0) },
       uRingStyle: { value: ring?.style ?? 0 },
     };
@@ -122,7 +125,8 @@ export function PlanetMaterial({
     uniforms.uRotation.value = rotation / 360;
     uniforms.uInspectionLight.value = inspectionLight;
     uniforms.uIllustrated.value = illustrated && supportsIllustration(id);
-  }, [texture, clouds, water, uniforms, rotation, inspectionLight, illustrated, id]);
+    uniforms.uRingStyle.value = ringsVisible && hasRingModel(id) ? ringModels[id].style : 0;
+  }, [texture, clouds, water, uniforms, rotation, inspectionLight, illustrated, id, ringsVisible]);
   // The common fragment declares world varyings even for non-Earth branches.
   return <shaderMaterial vertexShader={earthVertex} fragmentShader={fragment} uniforms={uniforms} />;
 }

@@ -1,0 +1,29 @@
+{
+  "retrievedAt": "2026-10-28",
+  "sources": [
+    {
+      "url": "https://planetarynames.wr.usgs.gov/Page/Rings",
+      "sha256": "efd29bc6a2b76477fbf1b29e9f0b71bad1e41de571010d815f0d501d6005be17",
+      "id": "jupiter",
+      "file": "usgs-rings.html"
+    },
+    {
+      "url": "https://pds-rings.seti.org/neptune/neptune_rings_table.html",
+      "sha256": "1fa2775c625017da0732b527c86317c998e7de51f234710ae658ffbc55888dae",
+      "id": "neptune",
+      "file": "pds-neptune.html"
+    },
+    {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/nepringfact.html?level=1",
+      "sha256": "b79b93010089e65eb63aa8437bceca48da71afc9b47de1192040031f30a10b08",
+      "id": "neptune-comparison",
+      "file": "nasa-neptune-factsheet.html"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/dawn/faq/",
+      "sha256": "9e3ce6c14569c1661233129604a3ff56db890223a888e6f8d819e4a93ad1685e",
+      "id": "belt",
+      "file": "nasa-dawn-faq.html"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo } from 'react';
 import { Color, DoubleSide, Vector2, type Vector3 } from 'three';
-import { ringMatrix, ringModels, ringNormal, ringRotation, ringShadowGLSL } from './rings';
+import { ringModels, ringTransforms, ringProfileUniforms, ringShadowGLSL } from './rings';
 
 const vertex = `
 uniform mat3 uRingMatrix;
@@ -18,7 +18,7 @@ uniform bool uInspectionLight;
 varying vec3 vRingPosition;
 ${ringShadowGLSL}
 void main(){
-  float alpha=ringDensity(length(vRingPosition),uRingBounds,uRingStyle);
+  float alpha=ringDensity(vRingPosition,uRingBounds,uRingStyle);
   if(alpha<.005) discard;
   vec3 light=normalize(uSun);
   float incidence=abs(dot(uRingNormal,light));
@@ -33,31 +33,40 @@ export function PlanetRings({
   radius,
   sunDirection,
   inspectionLight,
+  visible = true,
 }: {
   id: keyof typeof ringModels;
   radius: number;
   sunDirection: Vector3;
   inspectionLight: boolean;
+  visible?: boolean;
 }) {
   const model = ringModels[id];
+  const transform = ringTransforms[id];
   const uniforms = useMemo(
     () => ({
       uColor: { value: new Color(model.color) },
       uSun: { value: sunDirection },
-      uRingMatrix: { value: ringMatrix },
-      uRingNormal: { value: ringNormal },
+      uRingMatrix: { value: transform.matrix },
+      uRingNormal: { value: transform.normal },
+      ...ringProfileUniforms(id),
       uRadius: { value: radius },
       uRingBounds: { value: new Vector2(model.inner, model.outer) },
       uRingStyle: { value: model.style },
       uInspectionLight: { value: false },
     }),
-    [model, radius, sunDirection],
+    [model, radius, sunDirection, id, transform],
   );
   useLayoutEffect(() => {
     uniforms.uInspectionLight.value = inspectionLight;
   }, [uniforms, inspectionLight]);
   return (
-    <mesh rotation={ringRotation} userData={{ ringModel: id }}>
+    <mesh
+      rotation={transform.rotation}
+      visible={visible}
+      raycast={() => undefined}
+      userData={{ ringModel: id }}
+    >
       <ringGeometry args={[radius * model.inner, radius * model.outer, 128]} />
       <shaderMaterial
         vertexShader={vertex}

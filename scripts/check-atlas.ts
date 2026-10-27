@@ -12,6 +12,9 @@ const catalogue = validateCatalogue(
 const errors = [...catalogue.errors, ...validatePlan(plan, catalogue.bodies)];
 for (const file of Object.values(plan.evidence))
   if (!existsSync(file)) errors.push(`missing evidence: ${file}`);
+for (const component of plan.expansion?.components ?? [])
+  if (component.implementation && !existsSync(component.implementation))
+    errors.push(`missing component implementation evidence: ${component.implementation}`);
 for (const candidate of plan.proposed)
   if (candidate.dataFile && !existsSync(candidate.dataFile))
     errors.push(`missing prepared data: ${candidate.dataFile}`);

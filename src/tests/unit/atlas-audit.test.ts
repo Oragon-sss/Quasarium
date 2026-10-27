@@ -141,7 +141,7 @@ describe('body readiness registry', () => {
     expect(markdown).not.toContain('Карликовые планеты/малые тела — отдельное расширение');
     expect(
       plan
-        .expansion!.components.filter((row) => row.state === 'planned')
+        .expansion!.components.filter((row) => row.state !== 'deferred')
         .map((row) => row.id)
         .sort(),
     ).toEqual(
@@ -175,6 +175,8 @@ describe('body readiness registry', () => {
     const errors = validatePlan(broken, bodies);
     expect(errors).toContain('expansion requires matching owner decision');
     expect(errors).toContain('components: duplicate main-belt');
+    delete broken.expansion!.components[0]!.implementation;
+    expect(validatePlan(broken, bodies)).toContain('component implementation requires evidence: main-belt');
     expect(errors).toContain('satellite scope: invalid host sun');
     expect(errors).toContain('satellite scope: missing planet mercury');
     expect(errors).toContain('satellite scope: missing dwarf pluto');

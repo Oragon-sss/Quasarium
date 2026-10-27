@@ -34,9 +34,10 @@
       {
         "id": "main-belt",
         "name": "Главный пояс астероидов",
-        "state": "planned",
+        "state": "implemented-local",
+        "implementation": "docs/reports/codex/e2-structures/report.md",
         "package": "E2",
-        "deliverable": "Разреженный популяционный слой между Марсом и Юпитером; отдельные выбранные объекты и Церера без дублирования. Не сплошная стена камней."
+        "deliverable": "Локальный статистический слой, выключатель и источник; точки/высота условны. Отдельные выбранные объекты и Церера ещё E3/E4, слой не полный каталог."
       },
       {
         "id": "dwarf-planets",
@@ -76,16 +77,18 @@
       {
         "id": "jupiter-rings",
         "name": "Кольца Юпитера",
-        "state": "planned",
+        "state": "implemented-local",
+        "implementation": "docs/reports/codex/e2-structures/report.md",
         "package": "E2 / P3B",
-        "deliverable": "Слабая пылевая система, проверенные размеры/плоскость и учебное усиление с пояснением; отдельные настройки видимости."
+        "deliverable": "Радиальные размеры из USGS, слабые учебные профили halo/main/gossamer, тени/видимость/кадрирование; ориентация и фотометрия условны, объёмная оптика/P3 открыты."
       },
       {
         "id": "neptune-rings",
         "name": "Кольца Нептуна",
-        "state": "planned",
+        "state": "implemented-local",
+        "implementation": "docs/reports/codex/e2-structures/report.md",
         "package": "E2 / P3C",
-        "deliverable": "Тонкие кольца и дуги с источниками и ограничениями эпохи; не копия ярких колец Сатурна."
+        "deliverable": "Шесть радиальных компонентов PDS и иллюстративные дуги, тени/выключатель/кадрирование; экранная ширина и полюс условны, не текущие долготы дуг. Финальная оптика/P3 открыты."
       },
       {
         "id": "kuiper-belt",

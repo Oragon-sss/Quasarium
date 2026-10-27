@@ -29,3 +29,5 @@
 data/raw-snapshots/satellites-2026-10-28/*.html -text -whitespace
 data/raw-snapshots/satellites-2026-10-28/jpl-small-body-page.js -text -whitespace
 data/raw-snapshots/satellites-2026-10-28/jpl-small-body-satellites.json -text -whitespace
+data/raw-snapshots/structures-2026-10-28/*.html -text -whitespace
+docs/reports/codex/e2-structures/*.log -text -whitespace

@@ -1,5 +1,6 @@
-import { useMemo } from 'react';
-import { Color, type Vector3 } from 'three';
+import { useMemo, useLayoutEffect } from 'react';
+import { Color, Vector2, type Vector3 } from 'three';
+import { hasRingModel, ringModels, ringTransforms, ringProfileUniforms, ringShadowGLSL } from './rings';
 import { sphereVertex } from '@visual/shaders/noise';
 
 export const PLACEHOLDER_DISCLOSURE =
@@ -19,19 +20,49 @@ const colors: Record<string, string> = {
 };
 const fragment = `
 uniform vec3 uColor,uSun;
+uniform vec3 uRingNormal;
+uniform vec2 uRingBounds;
+uniform float uRingStyle;
+uniform bool uInspectionLight;
 varying vec3 vPosition,vNormal,vView;
+${ringShadowGLSL}
 void main(){
   float light=max(0.,dot(normalize(vPosition),normalize(uSun)));
+  if(uRingStyle>0.0) light*=ringTransmission(normalize(vPosition),normalize(uSun),uRingNormal,uRingBounds,uRingStyle);
   float facing=max(0.,dot(normalize(vNormal),normalize(vView)));
-  vec3 color=uColor*(.38+.62*pow(light,.7))*(.75+.25*sqrt(facing));
+  float shade=uInspectionLight ? .38+.62*pow(light,.7) : .085+.915*pow(light,.7);
+  vec3 color=uColor*shade*(.75+.25*sqrt(facing));
   gl_FragColor=vec4(color,1.);
   #include <tonemapping_fragment>
   #include <colorspace_fragment>
 }`;
-export function PlaceholderMaterial({ id, sunDirection }: { id: string; sunDirection: Vector3 }) {
+export function PlaceholderMaterial({
+  id,
+  sunDirection,
+  ringsVisible = true,
+  inspectionLight = false,
+}: {
+  id: string;
+  sunDirection: Vector3;
+  ringsVisible?: boolean;
+  inspectionLight?: boolean;
+}) {
+  const model = hasRingModel(id) ? ringModels[id] : null;
   const uniforms = useMemo(
-    () => ({ uColor: { value: new Color(colors[id] ?? '#aba8a1') }, uSun: { value: sunDirection } }),
-    [id, sunDirection],
+    () => ({
+      uColor: { value: new Color(colors[id] ?? '#aba8a1') },
+      uSun: { value: sunDirection },
+      uRingNormal: { value: ringTransforms[hasRingModel(id) ? id : 'saturn'].normal },
+      uRingBounds: { value: new Vector2(model?.inner ?? 0, model?.outer ?? 0) },
+      uRingStyle: { value: model?.style ?? 0 },
+      uInspectionLight: { value: false },
+      ...ringProfileUniforms(id),
+    }),
+    [id, sunDirection, model],
   );
+  useLayoutEffect(() => {
+    uniforms.uRingStyle.value = ringsVisible ? (model?.style ?? 0) : 0;
+    uniforms.uInspectionLight.value = inspectionLight;
+  }, [ringsVisible, model, uniforms, inspectionLight]);
   return <shaderMaterial vertexShader={sphereVertex} fragmentShader={fragment} uniforms={uniforms} />;
 }

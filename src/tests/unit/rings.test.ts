@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { Vector3 } from 'three';
 import { planetOccludesRing, ringRayRadius, ringModels, ringNormal, ringMatrix } from '@visual/bodies/rings';
+import { ringLayouts, ringBands } from '@core/scale/ringLayout';
 
 describe('geometric ring lighting in planet-radius units', () => {
   it('blocks only sunlight travelling through the planet ahead of a ring point', () => {
@@ -33,10 +34,11 @@ describe('geometric ring lighting in planet-radius units', () => {
   });
   it('keeps separate artistic profiles safely outside the planet and inside the camera envelope', () => {
     expect(ringModels.saturn.style).not.toBe(ringModels.uranus.style);
-    for (const model of Object.values(ringModels)) {
+    for (const [id, model] of Object.entries(ringModels)) {
       expect(model.inner).toBeGreaterThan(1);
       expect(model.outer).toBeGreaterThan(model.inner);
-      expect(model.outer).toBeLessThan(2.4);
+      expect(model.outer).toBeLessThan(ringLayouts[id as keyof typeof ringLayouts].extent);
     }
+    expect(ringBands('neptune')[3]![1]).toBe(0); // Unpublished Arago width is not fabricated.
   });
 });

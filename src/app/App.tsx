@@ -22,6 +22,9 @@ import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
 import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
 import './App.css';
+import { BELT_DISCLOSURE } from '@core/scale/mainBelt';
+import { hasRingModel } from '@core/scale/ringLayout';
+import { STRUCTURE_SOURCES } from '@data/structures';
 
 /**
  * Application shell.
@@ -58,6 +61,18 @@ export function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const searchRef = useRef<HTMLInputElement>(null);
   const [inspectionLight, setInspectionLight] = useState(true);
+  const [showBelt, setShowBelt] = useState(true);
+  const [showRings, setShowRings] = useState(true);
+  const studyLightControl = (
+    <label className="app-map-light" title="Подсветка ночной стороны для изучения — не физическое освещение">
+      <input
+        type="checkbox"
+        checked={inspectionLight}
+        onChange={(event) => setInspectionLight(event.target.checked)}
+      />{' '}
+      Учебный свет
+    </label>
+  );
   useEffect(() => {
     if (!mobilePanel) return;
     const closeOnEscape = (event: KeyboardEvent) => {
@@ -377,6 +392,8 @@ export function App() {
                   reducedMotion={reducedMotion}
                   surfaceRotation={0}
                   inspectionLight={inspectionLight}
+                  showBelt={showBelt}
+                  showRings={showRings}
                 />
               </Canvas>
             ) : (
@@ -402,22 +419,44 @@ export function App() {
             {hoveredId && <> · наведено: {objectRegistry.get(hoveredId)?.body.names.ru}</>}
           </p>
 
-          <div className="app-scene-footer" ref={footerRef}>
-            {level === 'BODY_DETAIL' && (!continuous || !isPlaceholderBody(focusedId ?? '')) && (
-              <div className="app-surface-toolbar">
-                <label
-                  className="app-map-light"
-                  title="Подсветка ночной стороны для изучения карты — не физическое освещение"
-                >
+          {continuous && (
+            <details
+              className="app-layers"
+              onKeyDown={(event) => {
+                if (event.key !== 'Escape') return;
+                event.currentTarget.open = false;
+                event.stopPropagation();
+                event.currentTarget.querySelector('summary')?.focus();
+              }}
+            >
+              <summary>Слои</summary>
+              <div className="app-layer-panel">
+                <label className="app-map-light">
                   <input
                     type="checkbox"
-                    checked={inspectionLight}
-                    onChange={(event) => setInspectionLight(event.target.checked)}
+                    checked={showBelt}
+                    onChange={(event) => setShowBelt(event.target.checked)}
                   />{' '}
-                  Учебный свет
+                  Пояс астероидов
                 </label>
+                <label className="app-map-light">
+                  <input
+                    type="checkbox"
+                    checked={showRings}
+                    onChange={(event) => setShowRings(event.target.checked)}
+                  />{' '}
+                  Кольца
+                </label>
+                <p>{BELT_DISCLOSURE}</p>
+                <a href={STRUCTURE_SOURCES.belt} target="_blank" rel="noreferrer">
+                  О поясе · NASA
+                </a>
               </div>
-            )}
+            </details>
+          )}
+
+          <div className="app-scene-footer" ref={footerRef}>
+            {level === 'BODY_DETAIL' && <div className="app-surface-toolbar">{studyLightControl}</div>}
             {continuous &&
               systemPlanet &&
               objectRegistry.featuredMoons(systemPlanet.id).length > 0 &&
@@ -570,9 +609,26 @@ function BodyCard({ id }: { id: string }) {
       {continuous && surfaceStyle === 'illustrated' && supportsIllustration(id) && (
         <p className="app-card-note app-art-disclosure">{ILLUSTRATED_DISCLOSURE}</p>
       )}
-      {(id === 'saturn' || id === 'uranus') && (
+      {hasRingModel(id) && (
         <p className="app-card-note">
-          Кольца: художественный профиль, не измеренная карта. Полосы, прозрачность и наклон условные.
+          {id === 'saturn' || id === 'uranus' ? (
+            'Кольца: художественный профиль, не измеренная карта. Полосы, прозрачность и наклон условные.'
+          ) : (
+            <>
+              Кольца: радиальные размеры по{' '}
+              <a
+                href={id === 'jupiter' ? STRUCTURE_SOURCES.jupiter : STRUCTURE_SOURCES.neptune}
+                target="_blank"
+                rel="noreferrer"
+              >
+                источнику
+              </a>
+              . Яркость и тонкие линии усилены для изучения, ориентация условная;{' '}
+              {id === 'neptune'
+                ? 'дуги — иллюстрация, не положение на сегодня.'
+                : 'пылевые кольца показаны условно, без измеренной фотометрии.'}
+            </>
+          )}{' '}
           Геометрические тени планеты и колец рассчитаны для направленного света; рассеяние в частицах, точная
           оптическая толщина и актуальная ориентация оси не моделируются.
         </p>

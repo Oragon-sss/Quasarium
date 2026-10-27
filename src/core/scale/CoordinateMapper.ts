@@ -14,6 +14,7 @@
 
 import type { ScaleLevel } from './scaleLevel';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
+import { ringCameraExtent } from './ringLayout';
 
 export const PROTOTYPE_IDS: readonly string[] = [
   objectRegistry.root.id,
@@ -164,18 +165,20 @@ export class CoordinateMapper {
   }
 
   prototypeVisualRadius(id: string): number {
-    return this.prototypeRadius(id) * (id === 'saturn' || id === 'uranus' ? 2.4 : 1);
+    return this.prototypeRadius(id) * ringCameraExtent(id);
+  }
+
+  /** Fixed continuous-world adapter, also used by statistical populations. */
+  prototypeHeliocentricDistance(km: number): number {
+    if (!Number.isFinite(km) || km < 0) throw new RangeError('distance must be finite and non-negative');
+    return 60 * Math.sqrt(km / objectRegistry.require('earth').body.orbit!.semiMajorAxisKm!);
   }
 
   prototypeOrbitRadius(id: string): number {
     const body = objectRegistry.require(id).body;
     if (id === 'sun') return 0;
     if (id === 'moon') return 6;
-    if (body.kind === 'planet')
-      return (
-        60 *
-        Math.sqrt(body.orbit!.semiMajorAxisKm! / objectRegistry.require('earth').body.orbit!.semiMajorAxisKm!)
-      );
+    if (body.kind === 'planet') return this.prototypeHeliocentricDistance(body.orbit!.semiMajorAxisKm!);
     const parent = objectRegistry.require(body.parentId!).body;
     const first = Math.min(...objectRegistry.featuredMoons(parent.id).map((m) => m.orbit!.semiMajorAxisKm!));
     const radius = this.prototypeRadius(parent.id);

@@ -1,0 +1,223 @@
+{
+  "method": "Production build, actual browser rendering; automated input, not owner acceptance. Weak resource keys; counts are not driver VRAM. Desktop soak, mobile viewport only.",
+  "startedAt": "2026-10-27T23:12:21.329Z",
+  "browser": "156.0.4314.50",
+  "runnerSHA256": "e2aa45c4d65133b789cf5a04ec2a5fcf5285df01fb7bba0c6658e3c12ead43db",
+  "buildFiles": [
+    {
+      "name": "index-DVjWGzRl.css",
+      "sha256": "4ee36bbeb26aff3ace9e142040d4416bf1ab2590a28154e4992be65cb95514f6"
+    },
+    {
+      "name": "index-uN8O-U4L.js",
+      "sha256": "6cf84b181e2c9527a3b23def70df871059f2e62190c37a099b508409808305a5"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-overview.png",
+      "sha256": "0674876a5ae875580db8fe6548054ab925dee013ab6d20f20203d87512a3c07b"
+    },
+    {
+      "file": "desktop-belt-off.png",
+      "sha256": "6531eef6981adbc18543bfcf19c212118ee76058ba2868e6349c668b0786fe1c"
+    },
+    {
+      "file": "desktop-jupiter.png",
+      "sha256": "def627e6164b8170cce63dbcb886ec34ddac837a5dd676d40b8a05a5d35ccb44"
+    },
+    {
+      "file": "desktop-jupiter-sunlight.png",
+      "sha256": "df80a9c808134c00f15a8c7a09822655393c64885ccf55d752ecd6cda9446195"
+    },
+    {
+      "file": "desktop-neptune.png",
+      "sha256": "df301334e5689845459c28de1666e861983f963c5ed113b7aa2ca6eb8c11db7e"
+    },
+    {
+      "file": "desktop-neptune-sunlight.png",
+      "sha256": "20d3a15d73be23f240fc2a78e9309d4c9961857f5cc6a56c8dfd2477915d089d"
+    },
+    {
+      "file": "desktop-saturn.png",
+      "sha256": "a4a7e1ddd1462c798acd3a2520e4a1c7188ce480ec5b4037fbc3af00fa692570"
+    },
+    {
+      "file": "desktop-uranus.png",
+      "sha256": "e17944eaf7712a8f5140fd406987ac05bc9e0dc5e287e1c03c55c5987e01010b"
+    },
+    {
+      "file": "desktop-earth.png",
+      "sha256": "4328016c14e76ff27b2ba1473258343a11305e934807bf9cd4a2e99422c48a74"
+    },
+    {
+      "file": "desktop-moon.png",
+      "sha256": "93b8e44f9b9ffaed6dd946aa93699c759060b34a5e9c09fe6c9676bbf4382380"
+    },
+    {
+      "file": "desktop-sun.png",
+      "sha256": "0fcd32614fd0c67156c2e4ad8cfca1f91ed9e4f63e35ee676c18cc2e79b1a2c9"
+    },
+    {
+      "file": "mobile-overview.png",
+      "sha256": "086b96f15f5d202f2bc54b68fb04e72af741cb4edfb1f89fe35790cd9af0c538"
+    },
+    {
+      "file": "mobile-belt-off.png",
+      "sha256": "a18c91d74a188f261e661fa83c78598d0f7aabf7dc5e631c148d045b9656ac4b"
+    },
+    {
+      "file": "mobile-jupiter.png",
+      "sha256": "b63837090da9d5fba1ed55f8f4281cc1f6f32728a27fe7a6e2bedb7f869b6767"
+    },
+    {
+      "file": "mobile-jupiter-sunlight.png",
+      "sha256": "053a92ecb50ee73801b113cd3b18ecf9310ae8efd9b9783ab9a10dfc4e28753f"
+    },
+    {
+      "file": "mobile-neptune.png",
+      "sha256": "a55e99e9e02b4784a63afe1b62a052828db91818004305be62e33b35f7b18a5a"
+    },
+    {
+      "file": "mobile-neptune-sunlight.png",
+      "sha256": "b5f763c41e4f0138e99b777f3a878f68d53d59b60857e858fb4462a542132221"
+    },
+    {
+      "file": "mobile-saturn.png",
+      "sha256": "c0dd452366af5b11090b79499ecefd74973823c703ba2a5ecf4db238263a2bb3"
+    },
+    {
+      "file": "mobile-uranus.png",
+      "sha256": "82d358abc4297d8ca73139332f13a7b2fcb8027f66e34681ffe2238ede671bf4"
+    },
+    {
+      "file": "mobile-earth.png",
+      "sha256": "b5e4ddea9f60bbd0c21aa91c8ddf967e2a9d9a26d6210c9ca54c355d242d2c7c"
+    },
+    {
+      "file": "mobile-moon.png",
+      "sha256": "9f3d18c20a5a79d674a269636187b41be1452f56a4aec38367716f2234e7b542"
+    },
+    {
+      "file": "mobile-sun.png",
+      "sha256": "2ac19e6548a8e092d34a539a947d222fb3dc3f0398c84d9ec3d5657569401245"
+    }
+  ],
+  "fps": [
+    {
+      "name": "Юпитер",
+      "frames": 331,
+      "elapsedMs": 2006.1000000000058,
+      "fps": 164.99675988235833
+    },
+    {
+      "name": "Нептун",
+      "frames": 330,
+      "elapsedMs": 2000,
+      "fps": 165
+    },
+    {
+      "name": "Земля",
+      "frames": 331,
+      "elapsedMs": 2006,
+      "fps": 165.0049850448654
+    },
+    {
+      "name": "Солнце",
+      "frames": 330,
+      "elapsedMs": 2000,
+      "fps": 165
+    }
+  ],
+  "resources": [
+    {
+      "label": "cold",
+      "gpu": [
+        {
+          "buffers": 179,
+          "bytes": 761260,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-0",
+      "gpu": [
+        {
+          "buffers": 327,
+          "bytes": 2102220,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-10",
+      "gpu": [
+        {
+          "buffers": 327,
+          "bytes": 2102220,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-20",
+      "gpu": [
+        {
+          "buffers": 327,
+          "bytes": 2102220,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "hidden",
+      "gpu": [
+        {
+          "buffers": 371,
+          "bytes": 2470700,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "shown",
+      "gpu": [
+        {
+          "buffers": 371,
+          "bytes": 2470700,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failure": "Visibility toggles changed retained GPU resources",
+  "endedAt": "2026-10-27T23:15:42.548Z"
+}

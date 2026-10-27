@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
-import { Vector3 } from 'three';
+import { Vector3, type Mesh } from 'three';
 
 /** Development-only diagnostics, never exposed in the published UI. */
 export function SceneDiagnostics() {
@@ -48,7 +48,14 @@ export function SceneDiagnostics() {
       model: unknown;
       modelTime: number;
     }> = [];
-    const rings: Array<{ body: string; style: number; inspectionLight: boolean; sun: number[] }> = [];
+    const rings: Array<{
+      body: string;
+      style: number;
+      inspectionLight: boolean;
+      sun: number[];
+      visible: boolean;
+      bounds: number[];
+    }> = [];
     const bodies: Array<{
       id: string;
       x: number;
@@ -58,7 +65,21 @@ export function SceneDiagnostics() {
       lod: unknown;
       radius: unknown;
     }> = [];
+    delete gl.domElement.dataset.belt;
     scene.traverse((object) => {
+      if (object.userData.beltModel) {
+        const belt = object as unknown as {
+          geometry: { drawRange: { count: number }; uuid: string };
+          material: { uniforms: { uTime: { value: number } } };
+        };
+        gl.domElement.dataset.belt = JSON.stringify({
+          model: object.userData.beltModel,
+          visible: object.visible,
+          count: belt.geometry.drawRange.count,
+          geometry: belt.geometry.uuid,
+          time: belt.material.uniforms.uTime.value,
+        });
+      }
       if (typeof object.userData.atlasBodyId === 'string') {
         object.getWorldPosition(point.current);
         const world = point.current.toArray();
@@ -101,11 +122,24 @@ export function SceneDiagnostics() {
       };
       if (ring.userData.ringModel && ring.material?.uniforms) {
         const data = ring.material.uniforms;
+        const vertices = (object as Mesh).geometry.getAttribute('position');
+        const bounds = [Infinity, Infinity, -Infinity, -Infinity];
+        for (let i = 0; i < vertices.count; i++) {
+          point.current.fromBufferAttribute(vertices, i).applyMatrix4(object.matrixWorld).project(camera);
+          const x = ((point.current.x + 1) * gl.domElement.clientWidth) / 2;
+          const y = ((1 - point.current.y) * gl.domElement.clientHeight) / 2;
+          bounds[0] = Math.min(bounds[0]!, x);
+          bounds[1] = Math.min(bounds[1]!, y);
+          bounds[2] = Math.max(bounds[2]!, x);
+          bounds[3] = Math.max(bounds[3]!, y);
+        }
         rings.push({
           body: ring.userData.ringModel,
           style: data.uRingStyle.value,
           inspectionLight: data.uInspectionLight.value,
           sun: data.uSun.value.toArray(),
+          visible: object.visible,
+          bounds,
         });
       }
       if (uniforms && (uniforms.uHasMap || object.userData.surfaceModel))

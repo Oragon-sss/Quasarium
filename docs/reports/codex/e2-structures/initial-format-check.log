@@ -1,0 +1,13 @@
+$ prettier --check "src/**/*.{ts,tsx,css}"
+Checking formatting...
+[warn] src/core/camera/framing.ts
+[warn] src/core/engine/ObjectRegistry.ts
+[warn] src/data/ephemeris/kepler.ts
+[warn] src/data/ingestion/normalize.ts
+[warn] src/styles/tokens.css
+[warn] src/tests/unit/catalogue.test.ts
+[warn] src/tests/unit/coordinateMapper.test.ts
+[warn] src/tests/unit/framing.test.ts
+[warn] src/tests/unit/solarSystemLayout.test.ts
+[warn] Code style issues found in 9 files. Run Prettier with --write to fix.
+[ELIFECYCLE] Command failed with exit code 1.

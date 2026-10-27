@@ -1,0 +1,158 @@
+
+Running 56 tests using 1 worker
+
+(node:23620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (5.4s)
+  ok 2 [desktop] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (4.5s)
+  ok 3 [desktop] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (718ms)
+  ok 4 [desktop] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (2.8s)
+  ok 5 [desktop] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (6.2s)
+  ok 6 [desktop] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (2.6s)
+  ok 7 [desktop] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (2.6s)
+  ok 8 [desktop] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (2.9s)
+  ok 9 [desktop] › prototype.spec.ts:34:1 › placeholder families are selectable without surface downloads or world replacement (4.3s)
+  ok 10 [desktop] › prototype.spec.ts:77:1 › archived internal illustration changes pixels but keeps the default sourced view and identities (8.0s)
+  ok 11 [desktop] › prototype.spec.ts:148:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (2.6s)
+  ok 12 [desktop] › prototype.spec.ts:172:1 › body selection is consistent across menu search keyboard and scene with explicit system overview (4.4s)
+  ok 13 [desktop] › prototype.spec.ts:236:1 › labels avoid each other and overlays without capturing canvas input (3.4s)
+  ok 14 [desktop] › prototype.spec.ts:290:1 › touch drag and pinch operate on the same persistent world (2.7s)
+  ok 15 [desktop] › prototype.spec.ts:327:1 › normal-motion orbits advance and the pause freezes scientific positions (5.2s)
+  ok 16 [desktop] › prototype.spec.ts:341:1 › a failed 4K upgrade retains a sourced Earth map and live scene (2.6s)
+  ok 17 [desktop] › prototype.spec.ts:413:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (2.5s)
+  ok 18 [desktop] › prototype.spec.ts:429:1 › all world positions radii and instances persist through every view (6.1s)
+  ok 19 [desktop] › prototype.spec.ts:445:1 › wheel moves the camera continuously without rescaling bodies (5.5s)
+  ok 20 [desktop] › prototype.spec.ts:470:1 › LOD changes while the sourced Moon map and instance remain intact (2.7s)
+  ok 21 [desktop] › prototype.spec.ts:480:1 › drag reset and native Ctrl wheel preserve navigation (2.7s)
+  ok 22 [desktop] › prototype.spec.ts:500:1 › Back reload and new moon deep links retain the permanent catalogue world (6.8s)
+  ok 23 [desktop] › prototype.spec.ts:512:1 › scientific cards keyboard and pause work for the three active bodies (2.7s)
+  ok 24 [desktop] › structures.spec.ts:36:1 › main belt is persistent, bounded and switchable without replacing its geometry (8.5s)
+  ok 25 [desktop] › structures.spec.ts:69:3 › ring envelope and light remain usable for jupiter (2.7s)
+  ok 26 [desktop] › structures.spec.ts:69:3 › ring envelope and light remain usable for neptune (2.7s)
+  ok 27 [desktop] › structures.spec.ts:69:3 › ring envelope and light remain usable for saturn (2.7s)
+  ok 28 [desktop] › structures.spec.ts:69:3 › ring envelope and light remain usable for uranus (2.7s)
+(node:23980) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23980) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 29 [mobile] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (5.4s)
+  ok 30 [mobile] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (4.5s)
+  ok 31 [mobile] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (833ms)
+  x  32 [mobile] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (3.0s)
+(node:25256) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25256) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 33 [mobile] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (5.8s)
+  ok 34 [mobile] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (2.7s)
+  ok 35 [mobile] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (2.8s)
+  ok 36 [mobile] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (3.0s)
+  ok 37 [mobile] › prototype.spec.ts:34:1 › placeholder families are selectable without surface downloads or world replacement (5.2s)
+  ok 38 [mobile] › prototype.spec.ts:77:1 › archived internal illustration changes pixels but keeps the default sourced view and identities (6.9s)
+  ok 39 [mobile] › prototype.spec.ts:148:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (2.6s)
+  ok 40 [mobile] › prototype.spec.ts:172:1 › body selection is consistent across menu search keyboard and scene with explicit system overview (4.6s)
+  ok 41 [mobile] › prototype.spec.ts:236:1 › labels avoid each other and overlays without capturing canvas input (3.5s)
+  ok 42 [mobile] › prototype.spec.ts:290:1 › touch drag and pinch operate on the same persistent world (2.8s)
+  ok 43 [mobile] › prototype.spec.ts:327:1 › normal-motion orbits advance and the pause freezes scientific positions (5.1s)
+  x  44 [mobile] › prototype.spec.ts:341:1 › a failed 4K upgrade retains a sourced Earth map and live scene (16.6s)
+(node:24868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 45 [mobile] › prototype.spec.ts:413:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (2.3s)
+  ok 46 [mobile] › prototype.spec.ts:429:1 › all world positions radii and instances persist through every view (6.2s)
+  ok 47 [mobile] › prototype.spec.ts:445:1 › wheel moves the camera continuously without rescaling bodies (5.7s)
+  x  48 [mobile] › prototype.spec.ts:470:1 › LOD changes while the sourced Moon map and instance remain intact (7.5s)
+(node:12300) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:12300) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 49 [mobile] › prototype.spec.ts:480:1 › drag reset and native Ctrl wheel preserve navigation (3.1s)
+  ok 50 [mobile] › prototype.spec.ts:500:1 › Back reload and new moon deep links retain the permanent catalogue world (6.0s)
+  ok 51 [mobile] › prototype.spec.ts:512:1 › scientific cards keyboard and pause work for the three active bodies (2.9s)
+  ok 52 [mobile] › structures.spec.ts:36:1 › main belt is persistent, bounded and switchable without replacing its geometry (7.6s)
+  ok 53 [mobile] › structures.spec.ts:69:3 › ring envelope and light remain usable for jupiter (2.8s)
+  ok 54 [mobile] › structures.spec.ts:69:3 › ring envelope and light remain usable for neptune (2.6s)
+  ok 55 [mobile] › structures.spec.ts:69:3 › ring envelope and light remain usable for saturn (4.6s)
+  ok 56 [mobile] › structures.spec.ts:69:3 › ring envelope and light remain usable for uranus (2.7s)
+
+
+  1) [mobile] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc 
+
+    Error: {"fraction":0.45421130014702793,"mean":[17.432682209620246,30.074406637274294,51.04316320100593]}
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBeGreaterThan[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected: > [32m0.5[39m
+    Received:   [31m0.45421130014702793[39m
+
+      91 |     return { fraction: count / (data.length / 4), mean };
+      92 |   }, pixels.toString('base64'));
+    > 93 |   expect(blue.fraction, JSON.stringify(blue)).toBeGreaterThan(0.5);
+         |                                               ^
+      94 |   await expect(page.getByLabel('Учебный свет', { exact: true })).toBeChecked();
+      95 |   await expect(page.getByLabel('Стиль поверхности', { exact: true })).toHaveCount(0);
+      96 |   expect((await surface(page, 'earth-clouds'))?.mapped).toBe(false);
+        at D:\Quasarium\src\tests\e2e-continuous\earthSun.spec.ts:93:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\earthSun-ocean-only-fallba-98f8a-l-lighting-not-a-black-disc-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › prototype.spec.ts:341:1 › a failed 4K upgrade retains a sourced Earth map and live scene 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m2048[39m
+    Received: [31m1024[39m
+
+    Call Log:
+    - Timeout 15000ms exceeded while waiting on the predicate
+
+      344 |   await page.route('**/earth-high.webp', (route) => route.fulfill({ status: 404, body: 'Missing upgrade' }));
+      345 |   await ready(page, '/earth/detail');
+    > 346 |   await expect
+          |   ^
+      347 |     .poll(
+      348 |       () =>
+      349 |         page.locator('canvas').evaluate((c) => {
+        at D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:346:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\prototype-a-failed-4K-upgr-370b8-ed-Earth-map-and-live-scene-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [mobile] › prototype.spec.ts:470:1 › LOD changes while the sourced Moon map and instance remain intact 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mnot[2m.[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: not [32m"low"[39m
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      471 |   await ready(page, '/earth/moon');
+      472 |   await expect(page.locator('canvas')).toHaveAttribute('data-surfaces', /"mapOffset":0.25/);
+    > 473 |   await expect.poll(async () => (await bodies(page)).find((b) => b.id === 'moon')?.lod).not.toBe('low');
+          |   ^
+      474 |   await expect(page.getByRole('slider', { name: 'Поворот карты' })).toHaveCount(0);
+      475 |   const uuid = (await bodies(page)).find((b) => b.id === 'moon')!.uuid;
+      476 |   await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
+        at D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:473:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\prototype-LOD-changes-whil-e7cc8--and-instance-remain-intact-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Slow test file: [desktop] › prototype.spec.ts (1.0m)
+  Slow test file: [mobile] › structures.spec.ts (20.3s)
+  Slow test file: [desktop] › structures.spec.ts (19.4s)
+  Slow test file: [desktop] › earthSun.spec.ts (17.0s)
+  Consider splitting slow test files to speed up parallel execution
+  3 failed
+    [mobile] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc 
+    [mobile] › prototype.spec.ts:341:1 › a failed 4K upgrade retains a sourced Earth map and live scene 
+    [mobile] › prototype.spec.ts:470:1 › LOD changes while the sourced Moon map and instance remain intact 
+  53 passed (4.1m)

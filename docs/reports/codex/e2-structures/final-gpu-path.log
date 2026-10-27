@@ -1,0 +1,11 @@
+{"label":"cold","gpu":[{"buffers":179,"bytes":761260,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"before-slow-path-warmup","gpu":[{"buffers":327,"bytes":2102220,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"sun-baseline-1","gpu":[{"buffers":371,"bytes":2470700,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"sun-baseline-2","gpu":[{"buffers":371,"bytes":2470700,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"warm-0","gpu":[{"buffers":327,"bytes":2102220,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"warm-10","gpu":[{"buffers":327,"bytes":2102220,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"warm-20","gpu":[{"buffers":327,"bytes":2102220,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"post-fps","gpu":[{"buffers":371,"bytes":2470700,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"hidden","gpu":[{"buffers":371,"bytes":2470700,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"shown","gpu":[{"buffers":371,"bytes":2470700,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"return-to-warm","gpu":[{"buffers":327,"bytes":2102220,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
