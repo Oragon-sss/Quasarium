@@ -12,7 +12,7 @@ const active = validateCatalogue(
     .map((file) => JSON.parse(readFileSync(`src/data/bodies/${file}`, 'utf8')) as unknown),
 );
 const errors = [...active.errors, ...validateDrafts(active.bodies, drafts, plan.proposed)];
-if (plan.scopeDecision !== 'expanded-21-approved') errors.push('drafts require approved scope');
+if (plan.scopeDecision === 'pending-owner') errors.push('drafts require approved scope');
 const expected = new Set([
   'source-2026-10-25.json',
   'audit.json',

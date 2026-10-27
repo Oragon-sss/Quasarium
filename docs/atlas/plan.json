@@ -1,8 +1,138 @@
 {
-  "reviewedAt": "2026-10-25",
-  "scopeDecision": "expanded-21-approved",
+  "reviewedAt": "2026-10-28",
+  "scopeDecision": "solar-system-expansion-approved",
+  "expansion": {
+    "approvedAt": "2026-10-28",
+    "dwarfs": [
+      { "id": "ceres", "name": "Церера" },
+      { "id": "pluto", "name": "Плутон" },
+      { "id": "eris", "name": "Эрида" },
+      { "id": "haumea", "name": "Хаумеа" },
+      { "id": "makemake", "name": "Макемаке" }
+    ],
+    "satellites": {
+      "coverage": "all-confirmed",
+      "detailing": "staged",
+      "hosts": [
+        "mercury",
+        "venus",
+        "earth",
+        "mars",
+        "jupiter",
+        "saturn",
+        "uranus",
+        "neptune",
+        "ceres",
+        "pluto",
+        "eris",
+        "haumea",
+        "makemake"
+      ],
+      "census": "dated-source-snapshot-required"
+    },
+    "components": [
+      {
+        "id": "main-belt",
+        "name": "Главный пояс астероидов",
+        "state": "planned",
+        "package": "E2",
+        "deliverable": "Разреженный популяционный слой между Марсом и Юпитером; отдельные выбранные объекты и Церера без дублирования. Не сплошная стена камней."
+      },
+      {
+        "id": "dwarf-planets",
+        "name": "Пять карликовых планет",
+        "state": "planned",
+        "package": "E3",
+        "deliverable": "Научные записи, навигация и условные модели пяти тел, затем карты по имеющимся данным; Церера остаётся карликовой планетой в главном поясе."
+      },
+      {
+        "id": "confirmed-moons",
+        "name": "Полный каталог подтверждённых спутников",
+        "state": "planned",
+        "package": "E1 → E5 / P4",
+        "deliverable": "Проверенный датированный состав всех планет и выбранных карликовых планет, включая временные обозначения; неизвестные параметры null. Каталог полный, модели детализируются постепенно."
+      },
+      {
+        "id": "trojans",
+        "name": "Троянские группы",
+        "state": "planned",
+        "package": "E4",
+        "deliverable": "Популяции и выбранные представители с источниками принадлежности; начать с Юпитера. Не рисовать сплошные кольца вокруг планеты."
+      },
+      {
+        "id": "near-earth",
+        "name": "Околоземные астероиды",
+        "state": "planned",
+        "package": "E4",
+        "deliverable": "Фильтруемая группа с отдельными проверенными представителями; не пояс вокруг Земли и не обещание всех малых тел."
+      },
+      {
+        "id": "centaurs",
+        "name": "Кентавры",
+        "state": "planned",
+        "package": "E4",
+        "deliverable": "Группа малых тел и выбранные представители; классификация и орбиты из источника, не произвольная геометрическая полоса."
+      },
+      {
+        "id": "jupiter-rings",
+        "name": "Кольца Юпитера",
+        "state": "planned",
+        "package": "E2 / P3B",
+        "deliverable": "Слабая пылевая система, проверенные размеры/плоскость и учебное усиление с пояснением; отдельные настройки видимости."
+      },
+      {
+        "id": "neptune-rings",
+        "name": "Кольца Нептуна",
+        "state": "planned",
+        "package": "E2 / P3C",
+        "deliverable": "Тонкие кольца и дуги с источниками и ограничениями эпохи; не копия ярких колец Сатурна."
+      },
+      {
+        "id": "kuiper-belt",
+        "name": "Пояс Койпера как регион",
+        "state": "deferred",
+        "package": "F1",
+        "deliverable": "Будущий региональный слой. Наличие Плутона и других отдельных тел не означает готовность региона."
+      },
+      {
+        "id": "scattered-disk",
+        "name": "Рассеянный диск",
+        "state": "deferred",
+        "package": "F1",
+        "deliverable": "Будущая популяция с отдельным определением и раскрытием научной неопределённости."
+      },
+      {
+        "id": "comets",
+        "name": "Кометы",
+        "state": "deferred",
+        "package": "F2",
+        "deliverable": "Кома и хвосты в зависимости от Солнца, источники формы/орбиты; не включены автоматически через группы малых тел."
+      },
+      {
+        "id": "heliosphere",
+        "name": "Гелиосфера и солнечный ветер",
+        "state": "deferred",
+        "package": "F3",
+        "deliverable": "Поясняющий слой, не постоянно видимый туман; масштаб и границы из источников."
+      },
+      {
+        "id": "dust",
+        "name": "Межпланетная пыль",
+        "state": "deferred",
+        "package": "F3",
+        "deliverable": "Отдельная учебная визуализация с регулируемой заметностью."
+      },
+      {
+        "id": "oort-cloud",
+        "name": "Облако Оорта",
+        "state": "deferred",
+        "package": "F4",
+        "deliverable": "Подписанная научная модель предполагаемой области; не выдавать за наблюдённую карту."
+      }
+    ]
+  },
   "evidence": {
-    "scopeDecision": "docs/atlas/scope-2026-10-24.md",
+    "scopeDecision": "docs/atlas/scope-2026-10-28.md",
     "preparedMoons": "docs/atlas/drafts/README.md",
     "scene": "src/app/scene/BodyMarkers.tsx",
     "placeholder": "src/visual/bodies/PlaceholderMaterial.tsx",

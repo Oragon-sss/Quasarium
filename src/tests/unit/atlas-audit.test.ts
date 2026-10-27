@@ -111,6 +111,7 @@ describe('body readiness registry', () => {
   it('requires evidence for owner approval and does not confuse it with implementation', () => {
     const approved = structuredClone(plan);
     approved.scopeDecision = 'expanded-21-approved';
+    delete approved.expansion;
     delete approved.evidence['scopeDecision'];
     expect(validatePlan(approved, bodies)).toContain('approved scope requires owner decision evidence');
     approved.evidence['scopeDecision'] = 'docs/atlas/scope-2026-10-24.md';
@@ -120,6 +121,65 @@ describe('body readiness registry', () => {
     expect(markdown).not.toContain('требуется ответ владельца');
     const pending = structuredClone(plan);
     pending.scopeDecision = 'pending-owner';
+    delete pending.expansion;
     expect(renderAtlas(pending, bodies).markdown).toContain('требуется ответ владельца');
+  });
+
+  it('keeps the new full-catalogue scope separate from active bodies and prepared drafts', () => {
+    expect(plan.scopeDecision).toBe('solar-system-expansion-approved');
+    expect(plan.expansion!.satellites.coverage).toBe('all-confirmed');
+    expect(plan.expansion!.satellites.detailing).toBe('staged');
+    expect(plan.expansion!.dwarfs.map((row) => row.id).sort()).toEqual(
+      ['ceres', 'pluto', 'eris', 'haumea', 'makemake'].sort(),
+    );
+    expect(plan.proposed).toHaveLength(4);
+    expect(bodies).toHaveLength(26);
+    const markdown = renderAtlas(plan, bodies).markdown;
+    expect(markdown).toContain('предел 30 тел /21 спутник отменён');
+    expect(markdown).toContain('Число объектов до сверки не зафиксировано');
+    expect(markdown).not.toContain('Владелец утвердил 30 тел /21 спутник');
+    expect(markdown).not.toContain('Карликовые планеты/малые тела — отдельное расширение');
+    expect(
+      plan
+        .expansion!.components.filter((row) => row.state === 'planned')
+        .map((row) => row.id)
+        .sort(),
+    ).toEqual(
+      [
+        'main-belt',
+        'dwarf-planets',
+        'confirmed-moons',
+        'trojans',
+        'near-earth',
+        'centaurs',
+        'jupiter-rings',
+        'neptune-rings',
+      ].sort(),
+    );
+    expect(
+      plan
+        .expansion!.components.filter((row) => row.state === 'deferred')
+        .map((row) => row.id)
+        .sort(),
+    ).toEqual(['kuiper-belt', 'scattered-disk', 'comets', 'heliosphere', 'dust', 'oort-cloud'].sort());
+  });
+
+  it('rejects missing expansion, contradictory approval, duplicate groups and incomplete hosts', () => {
+    const missing = structuredClone(plan);
+    delete missing.expansion;
+    expect(validatePlan(missing, bodies)).toContain('expanded Solar System requires explicit scope');
+    const broken = structuredClone(plan);
+    broken.scopeDecision = 'pending-owner';
+    broken.expansion!.components.push(broken.expansion!.components[0]!);
+    broken.expansion!.satellites.hosts = ['sun'];
+    const errors = validatePlan(broken, bodies);
+    expect(errors).toContain('expansion requires matching owner decision');
+    expect(errors).toContain('components: duplicate main-belt');
+    expect(errors).toContain('satellite scope: invalid host sun');
+    expect(errors).toContain('satellite scope: missing planet mercury');
+    expect(errors).toContain('satellite scope: missing dwarf pluto');
+    const unsupported = structuredClone(plan);
+    Object.assign(unsupported.expansion!.components[0]!, { state: 'implemented' });
+    expect(atlasPlanSchema.safeParse(unsupported).success).toBe(false);
   });
 });

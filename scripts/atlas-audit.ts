@@ -7,7 +7,33 @@ const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 export const atlasPlanSchema = z
   .object({
     reviewedAt: date,
-    scopeDecision: z.enum(['pending-owner', 'expanded-21-approved']),
+    scopeDecision: z.enum(['pending-owner', 'expanded-21-approved', 'solar-system-expansion-approved']),
+    expansion: z
+      .object({
+        approvedAt: date,
+        dwarfs: z.array(z.object({ id: text, name: text }).strict()).min(1),
+        satellites: z
+          .object({
+            coverage: z.literal('all-confirmed'),
+            detailing: z.literal('staged'),
+            hosts: z.array(text).min(1),
+            census: z.literal('dated-source-snapshot-required'),
+          })
+          .strict(),
+        components: z.array(
+          z
+            .object({
+              id: text,
+              name: text,
+              state: z.enum(['planned', 'deferred']),
+              package: text,
+              deliverable: text,
+            })
+            .strict(),
+        ),
+      })
+      .strict()
+      .optional(),
     evidence: z.record(text),
     sources: z.array(z.object({ id: text, url: z.string().url(), scope: text, reviewedAt: date }).strict()),
     proposed: z.array(
@@ -71,6 +97,30 @@ export function validatePlan(plan: AtlasPlan, bodies: CelestialBody[]): string[]
     plan.proposed.map((body) => body.id),
     'proposed',
   );
+  if (plan.scopeDecision === 'solar-system-expansion-approved' && !plan.expansion)
+    errors.push('expanded Solar System requires explicit scope');
+  if (plan.expansion) {
+    if (plan.scopeDecision !== 'solar-system-expansion-approved')
+      errors.push('expansion requires matching owner decision');
+    unique(
+      plan.expansion.components.map((row) => row.id),
+      'components',
+    );
+    const dwarfs = unique(
+      plan.expansion.dwarfs.map((row) => row.id),
+      'dwarfs',
+    );
+    unique(plan.expansion.satellites.hosts, 'satellite hosts');
+    for (const id of dwarfs) if (ids.has(id)) errors.push(`planned dwarf already active: ${id}`);
+    for (const id of plan.expansion.satellites.hosts)
+      if (!dwarfs.has(id) && !bodies.some((body) => body.id === id && body.kind === 'planet'))
+        errors.push(`satellite scope: invalid host ${id}`);
+    for (const body of bodies.filter((entry) => entry.kind === 'planet'))
+      if (!plan.expansion.satellites.hosts.includes(body.id))
+        errors.push(`satellite scope: missing planet ${body.id}`);
+    for (const id of dwarfs)
+      if (!plan.expansion.satellites.hosts.includes(id)) errors.push(`satellite scope: missing dwarf ${id}`);
+  }
   const urls = new Set(plan.sources.map((source) => source.url));
   for (const id of ids) if (!planned.has(id)) errors.push(`missing plan: ${id}`);
   for (const id of planned) if (!ids.has(id)) errors.push(`orphan plan: ${id}`);
@@ -197,7 +247,8 @@ export function auditBody(body: CelestialBody) {
 }
 
 export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
-  const expanded = plan.scopeDecision === 'expanded-21-approved';
+  const approved = plan.scopeDecision !== 'pending-owner';
+  const expanded = plan.scopeDecision === 'solar-system-expansion-approved';
   const audits = plan.bodies.map((row) => auditBody(bodies.find((body) => body.id === row.id)!));
   const total = audits.reduce((n, body) => n + body.declared.length, 0);
   const nulls = audits.reduce((n, body) => n + body.missing.length, 0);
@@ -209,7 +260,7 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
     '',
     `**${bodies.length} тел; ${total} объявленных TODO; ${nulls} пустых полей/редакционных блоков, из них ${silent} не перечислены в старых TODO.** Это разные счётчики, не число научно несуществующих величин.`,
     '',
-    `Состав: **${plan.scopeDecision}**. ${expanded ? 'Владелец утвердил 30 тел /21 спутник; четыре добавления ещё не реализованы, активных тел пока26.' : 'Четыре предложения ниже не добавлены в приложение.'} Источники просмотрены по назначению; ${bodies.reduce((n, body) => n + body.provenance.length, 0)} старых field-provenance НЕ пересверены этим фактом и retrievedAt НЕ обновлён.`,
+    `Состав: **${plan.scopeDecision}**. ${expanded ? 'Утверждён расширенный состав с полным каталогом подтверждённых спутников и постепенной детализацией; предел 30 тел /21 спутник отменён. Новые категории пока запланированы, не реализованы.' : approved ? 'Владелец утвердил 30 тел /21 спутник; четыре добавления ещё не реализованы.' : 'Четыре предложения ниже не добавлены в приложение.'} Активных тел: ${bodies.length}. Источники просмотрены по назначению; ${bodies.reduce((n, body) => n + body.provenance.length, 0)} старых field-provenance НЕ пересверены этим фактом и retrievedAt НЕ обновлён.`,
     '',
     '## Матрица каждого активного тела',
     '',
@@ -274,20 +325,39 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
     );
   lines.push(
     '',
-    expanded
-      ? '## Утверждённый состав · четыре добавления ещё не реализованы'
+    approved
+      ? '## Утверждённый состав · подготовленные добавления ещё не реализованы'
       : '## Предложение состава · требуется ответ владельца',
     '',
     expanded
-      ? 'Первый выпуск: Солнце + 8 планет + 21 выбранный спутник — утверждено владельцем 2026-10-24. Активная сцена пока содержит17 спутников. Состав и матрица четырёх запланированных добавлений: [решение владельца](scope-2026-10-24.md). Карликовые планеты/малые тела — отдельное расширение.'
-      : 'Текущее ядро: Солнце + 8 планет + 17 выбранных спутников. Рекомендация — 21 спутник; это всё ещё не все известные спутники. Карликовые планеты/малые тела — отдельное расширение.',
+      ? 'Решение 2026-10-28 расширяет прежнюю выборку: [актуальный состав, пакеты и будущая очередь](scope-2026-10-28.md). Четыре записи ниже — только уже подготовленная часть полного каталога спутников, не его окончательный перечень. Ни одна новая категория этим реестром не активируется в сцене.'
+      : approved
+        ? 'Первый выпуск: Солнце + 8 планет + 21 выбранный спутник — утверждено владельцем 2026-10-24. Активная сцена пока содержит17 спутников. Состав и матрица четырёх запланированных добавлений: [решение владельца](scope-2026-10-24.md). Карликовые планеты/малые тела — отдельное расширение.'
+        : 'Текущее ядро: Солнце + 8 планет + 17 выбранных спутников. Рекомендация — 21 спутник; это всё ещё не все известные спутники. Карликовые планеты/малые тела — отдельное расширение.',
     '',
   );
   for (const candidate of plan.proposed) {
     const source = plan.sources.find((entry) => entry.id === candidate.sourceId)!;
     lines.push(
-      `- ${candidate.name} (${candidate.id}), родитель ${candidate.parentId}: [основание отбора](${source.url}). ${expanded ? (candidate.dataFile ? `Утверждён; [научная запись](../../${candidate.dataFile}) подготовлена отдельно от сцены. Модель/карта/эффекты/LOD/UX/приёмка не готовы.` : 'Утверждён для первого выпуска; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.') : 'Только предложение, модели/JSON ещё нет.'}`,
+      `- ${candidate.name} (${candidate.id}), родитель ${candidate.parentId}: [основание отбора](${source.url}). ${approved ? (candidate.dataFile ? `Утверждён; [научная запись](../../${candidate.dataFile}) подготовлена отдельно от сцены. Модель/карта/эффекты/LOD/UX/приёмка не готовы.` : 'Утверждён; данные/модель/карта/эффекты/LOD/UX/приёмка ещё не готовы.') : 'Только предложение, модели/JSON ещё нет.'}`,
     );
+  }
+  if (plan.expansion) {
+    lines.push(
+      '',
+      '## Расширение · утверждено, реализация открыта',
+      '',
+      `Карликовые планеты: ${plan.expansion.dwarfs.map((body) => `${body.name} (${body.id})`).join(', ')}.`,
+      '',
+      'Спутники: все подтверждённые у восьми планет и перечисленных карликовых планет; датированный снимок источника обязателен. Число объектов до сверки не зафиксировано. Детализация постепенная; запись каталога, условная геометрия и готовая научная модель — разные состояния.',
+      '',
+      '| Компонент | Статус | Пакет | Результат / ограничение |',
+      '|---|---|---|---|',
+    );
+    for (const row of plan.expansion.components)
+      lines.push(
+        `| ${row.name} | ${row.state === 'planned' ? 'Запланирован; не реализован' : 'На будущее; вне текущей реализации'} | ${row.package} | ${row.deliverable} |`,
+      );
   }
   lines.push('', '## Доказательства и ограничения', '');
   for (const [name, path] of Object.entries(plan.evidence)) lines.push(`- ${name}: [файл](../../${path}).`);
