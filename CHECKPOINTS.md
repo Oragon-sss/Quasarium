@@ -753,3 +753,17 @@ SHA-256 независимо перепроверен: `1EFE498800987FF0BC082AC2
 Record owner instruction to continue local preparation only: no Sites publication or credential transfer. Prepared moon records and runtime remain unchanged; preserve private GitHub checkpoints.
 
 SHA-256 независимо проверен: `7F74C249DB8C8C122651C829BF125924447C56A0C990245C354B426C01BBF542`. Full ZIP:966 файлов /335,52 MB; failedEntries=0, 670 tracked files (кроме нового дополнения журнала) и10 originals совпали SHA-256; runtime/outputs/raw heaps/dependencies исключены. Архив включает уточнённые AGENTS/STATUS/решения/отчёт и весь подготовленный P1-02A; archived HEAD=`01959536c883b19bf6bf809d8b5eb2d5b9825abe`. Правило владельца: пока только локальная подготовка без Sites/передачи credentials; закрытый GitHub/checkpoints сохраняются. Внешний вид/данные активного приложения прежние. После ZIP только журнал; предыдущий CI P1-02A относится к предыдущему SHA, новый конечный коммит требует отдельного successful CI перед сдачей. Полный restore/rebuild из ZIP не заявлен.
+
+## cp/20261028-0042-e0-expanded-scope
+
+| | |
+|---|---|
+| Date | 2026-10-28 00:43 |
+| Branch | main |
+| Commit | 4c57c1a |
+| Committed now | yes |
+| Archive | quasarium_full_20261028-004255_e0-expanded-scope.zip |
+
+E0: approve expanded Solar System scope and full confirmed moon catalogue; retain local-only workflow
+
+SHA-256 независимо проверен: `7152DE608DF034AB6DAED097B01E212310A87F8AB19A3D5CC634D29B2DD2FFD3`. Full ZIP:997 файлов /335,67 MB; failedEntries=0. Все672 tracked files (кроме дополненного после ZIP журнала) и10 originals assets/source совпали SHA-256; archived HEAD=`4c57c1a66e32be7e892edfa70d19a56839b48f1f`. Исключены runtime/outputs/raw heaps/dependencies; полный restore/rebuild не заявлен. Verify254 app +11 diagnostic PASS, encoding323 файлов PASS;5 локальных ссылок новых документов проверены. Новый состав/полный охват спутников/будущая очередь сохранены в проверяемом плане и краткой памяти; активные26 тел/четыре заготовки/296 provenance/168 TODO/29 ассетов прежние. Четыре JS/CSS совпали с Sites24; публикации/credentials не было. После архива только журнал; следующий отдельный итоговый SHA синхронизируется и требует собственного успешного CI до сдачи, прежний CI не засчитывается. E0 завершает решение/план, не реализацию новых тел; следующий E1 — снимок каталога/схема, затем E2–E5 и общие P2–P9.
