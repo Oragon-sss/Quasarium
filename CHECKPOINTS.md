@@ -767,3 +767,17 @@ SHA-256 независимо проверен: `7F74C249DB8C8C122651C829BF125924
 E0: approve expanded Solar System scope and full confirmed moon catalogue; retain local-only workflow
 
 SHA-256 независимо проверен: `7152DE608DF034AB6DAED097B01E212310A87F8AB19A3D5CC634D29B2DD2FFD3`. Full ZIP:997 файлов /335,67 MB; failedEntries=0. Все672 tracked files (кроме дополненного после ZIP журнала) и10 originals assets/source совпали SHA-256; archived HEAD=`4c57c1a66e32be7e892edfa70d19a56839b48f1f`. Исключены runtime/outputs/raw heaps/dependencies; полный restore/rebuild не заявлен. Verify254 app +11 diagnostic PASS, encoding323 файлов PASS;5 локальных ссылок новых документов проверены. Новый состав/полный охват спутников/будущая очередь сохранены в проверяемом плане и краткой памяти; активные26 тел/четыре заготовки/296 provenance/168 TODO/29 ассетов прежние. Четыре JS/CSS совпали с Sites24; публикации/credentials не было. После архива только журнал; следующий отдельный итоговый SHA синхронизируется и требует собственного успешного CI до сдачи, прежний CI не засчитывается. E0 завершает решение/план, не реализацию новых тел; следующий E1 — снимок каталога/схема, затем E2–E5 и общие P2–P9.
+
+## cp/20261028-0116-e1-satellite-catalogue
+
+| | |
+|---|---|
+| Date | 2026-10-28 01:16 |
+| Branch | main |
+| Commit | 7d98b6e |
+| Committed now | yes |
+| Archive | quasarium_full_20261028-011605_e1-satellite-catalogue.zip |
+
+E1: import dated full confirmed satellite identities with exact source snapshots, stable IDs and small-body schema; local only
+
+SHA-256 независимо проверен: `B20CF823915041C0C28202B17F18982FA860FBA8BB5052AB171E1DFFB2414F06`. Full ZIP:1073 файлов /336,37 MB; failedEntries=0. Все690 tracked files (кроме дополненного после ZIP журнала) и10 originals assets/source совпали SHA-256; archived HEAD=`7d98b6ee4e9cec35cf9c7631bbb92376a6af80d1`. Исключены runtime/outputs/raw heaps/dependencies; полный restore/rebuild не заявлен. Verify266 app (193unit+73integration) +11 diagnostic PASS, encoding340 файлов PASS,29 локальных ссылок проверены.465 подтверждённых идентичностей/13родителей/293 без официального имени;21 прежний ID связан,5 Плутона сверены в двух источниках. Восемь raw-файлов совпали с Git-индексом без фильтров и сохранены с SHA/датой; генератор/схемы/12 адресных тестов и CI guard включены. Научная схема small_body/groups отделена от dwarf_planet; активные26 тел/17 спутников/296 provenance/168 TODO/29 ассетов прежние, четыре production JS/CSS совпали с Sites24. Краткая память проверена; публикации/credentials не было. После ZIP только журнал; отдельный итоговый SHA синхронизируется и требует собственного successful CI до сдачи. E1 — каталог/основа схемы, не465 моделей/числовых наборов; P1-02B и общие gates открыты, далее E2 пояс/кольца.
