@@ -134,6 +134,7 @@
   "evidence": {
     "scopeDecision": "docs/atlas/scope-2026-10-28.md",
     "preparedMoons": "docs/atlas/drafts/README.md",
+    "satelliteCatalogue": "docs/atlas/satellites/README.md",
     "scene": "src/app/scene/BodyMarkers.tsx",
     "placeholder": "src/visual/bodies/PlaceholderMaterial.tsx",
     "maps": "src/visual/bodies/surfaceMaps.ts",

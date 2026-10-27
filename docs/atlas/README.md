@@ -134,6 +134,7 @@
 
 - scopeDecision: [файл](../../docs/atlas/scope-2026-10-28.md).
 - preparedMoons: [файл](../../docs/atlas/drafts/README.md).
+- satelliteCatalogue: [файл](../../docs/atlas/satellites/README.md).
 - scene: [файл](../../src/app/scene/BodyMarkers.tsx).
 - placeholder: [файл](../../src/visual/bodies/PlaceholderMaterial.tsx).
 - maps: [файл](../../src/visual/bodies/surfaceMaps.ts).

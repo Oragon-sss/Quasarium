@@ -11,7 +11,7 @@ import { z } from 'zod';
  * that is the CoordinateMapper's job (docs/adr/0001).
  */
 
-export const bodyKindSchema = z.enum(['star', 'planet', 'moon', 'dwarf_planet']);
+export const bodyKindSchema = z.enum(['star', 'planet', 'moon', 'dwarf_planet', 'small_body']);
 export type BodyKind = z.infer<typeof bodyKindSchema>;
 
 /** ISO 8601 calendar date, e.g. '2026-08-20'. */
@@ -86,13 +86,21 @@ export const satellitesSchema = z.object({
 export const presentationSchema = z.object({
   visualScaleHint: z.number().positive().optional(),
   defaultTextureSet: z.string().min(1),
-  accentColor: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
+  accentColor: z
+    .string()
+    .regex(/^#[0-9a-fA-F]{6}$/)
+    .optional(),
 });
 
 export const celestialBodySchema = z
   .object({
     id: z.string().regex(/^[a-z0-9-]+$/, 'id must be a lowercase slug'),
     kind: bodyKindSchema,
+    /** Sourced dynamical groups; a dwarf planet such as Ceres can also belong to the main belt. */
+    classification: z
+      .object({ groups: z.array(z.enum(['main_belt', 'trojan', 'near_earth', 'centaur'])).min(1) })
+      .strict()
+      .optional(),
     parentId: z.string().nullable(),
     names: z.object({
       ru: z.string().min(1),
@@ -130,6 +138,21 @@ export const celestialBodySchema = z
     };
 
     requireSource(body.physical, 'physical');
+    if (body.classification) {
+      requireSource(body.classification, 'classification');
+      if (!['small_body', 'dwarf_planet'].includes(body.kind))
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ['classification'],
+          message: 'Small-body groups require a small body or dwarf planet.',
+        });
+      if (new Set(body.classification.groups).size !== body.classification.groups.length)
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ['classification', 'groups'],
+          message: 'Duplicate dynamical group.',
+        });
+    }
     requireSource(body.environment, 'environment');
     if (body.orbit) requireSource(body.orbit, 'orbit');
 

@@ -22,7 +22,8 @@ module.exports = {
   },
   plugins: ['@typescript-eslint', 'react-hooks'],
   extends: ['eslint:recommended', 'plugin:@typescript-eslint/recommended'],
-  ignorePatterns: ['dist', 'build', 'coverage', 'node_modules', 'backups', 'restores', '*.cjs'],
+  // Raw third-party JS is archived evidence, never application code. Importers remain linted.
+  ignorePatterns: ['dist', 'build', 'coverage', 'node_modules', 'backups', 'restores', 'outputs/**', 'data/raw-snapshots/**', '*.cjs'],
 
   rules: {
     'react-hooks/rules-of-hooks': 'error',

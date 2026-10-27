@@ -42,6 +42,7 @@
 |---|---|
 | [atlas/README.md](atlas/README.md) | актуальная матрица каждого тела, источники, пакеты и полный аудит пропусков P1 |
 | [atlas/scope-2026-10-28.md](atlas/scope-2026-10-28.md) | актуальный расширенный состав, полный каталог спутников, очередь реализации E0–E5 и будущие F1–F4 |
+| [atlas/satellites/README.md](atlas/satellites/README.md) | датированный полный реестр465 подтверждённых спутников выбранных систем, источники и состояния каждой записи |
 | [adr/](adr/) | Architecture Decision Records — почему приняты ключевые решения |
 | [tasks/kimi/](tasks/kimi/) | задания для Kimi K3 |
 | [tasks/opus/](tasks/opus/) | задания для Opus 5 |

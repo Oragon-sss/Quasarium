@@ -45,6 +45,9 @@ jobs:
       - name: Prepared satellite records (not active scene)
         run: pnpm check:drafts
 
+      - name: Confirmed satellite catalogue (not active scene)
+        run: pnpm check:satellites
+
       - name: Build
         run: pnpm build
 

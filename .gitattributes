@@ -24,3 +24,8 @@
 *.gltf  text
 *.mp4   binary
 *.zip   binary
+
+# Frozen external sources: preserve exact HTTP bytes, including line endings/whitespace.
+data/raw-snapshots/satellites-2026-10-28/*.html -text -whitespace
+data/raw-snapshots/satellites-2026-10-28/jpl-small-body-page.js -text -whitespace
+data/raw-snapshots/satellites-2026-10-28/jpl-small-body-satellites.json -text -whitespace
