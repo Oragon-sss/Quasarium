@@ -781,3 +781,17 @@ SHA-256 независимо проверен: `7152DE608DF034AB6DAED097B01E2123
 E1: import dated full confirmed satellite identities with exact source snapshots, stable IDs and small-body schema; local only
 
 SHA-256 независимо проверен: `B20CF823915041C0C28202B17F18982FA860FBA8BB5052AB171E1DFFB2414F06`. Full ZIP:1073 файлов /336,37 MB; failedEntries=0. Все690 tracked files (кроме дополненного после ZIP журнала) и10 originals assets/source совпали SHA-256; archived HEAD=`7d98b6ee4e9cec35cf9c7631bbb92376a6af80d1`. Исключены runtime/outputs/raw heaps/dependencies; полный restore/rebuild не заявлен. Verify266 app (193unit+73integration) +11 diagnostic PASS, encoding340 файлов PASS,29 локальных ссылок проверены.465 подтверждённых идентичностей/13родителей/293 без официального имени;21 прежний ID связан,5 Плутона сверены в двух источниках. Восемь raw-файлов совпали с Git-индексом без фильтров и сохранены с SHA/датой; генератор/схемы/12 адресных тестов и CI guard включены. Научная схема small_body/groups отделена от dwarf_planet; активные26 тел/17 спутников/296 provenance/168 TODO/29 ассетов прежние, четыре production JS/CSS совпали с Sites24. Краткая память проверена; публикации/credentials не было. После ZIP только журнал; отдельный итоговый SHA синхронизируется и требует собственного successful CI до сдачи. E1 — каталог/основа схемы, не465 моделей/числовых наборов; P1-02B и общие gates открыты, далее E2 пояс/кольца.
+
+## cp/20261028-0239-e2-structures
+
+| | |
+|---|---|
+| Date | 2026-10-28 02:40 |
+| Branch | main |
+| Commit | d8f01a9 |
+| Committed now | yes |
+| Archive | quasarium_full_20261028-024002_e2-structures.zip |
+
+Local main asteroid belt and Jupiter/Neptune rings; sourced radii, educational profiles, shared framing/shadows and layer toggles. Verify 270 app +11 diagnostic, 56 e2e; production 22 captures and matched-state GPU plateau. Owner/device acceptance and final optics remain open. No Sites publication.
+
+SHA-256 независимо проверен: `4A79230E4D018085CC6517597DA34DE46EEF7C48F1864CFCA97901A0FEFC0B52`. Full ZIP:803 entries, failedEntries=0;742 tracked files (кроме дополненного после ZIP журнала) и10 originals assets/source совпали SHA-256. Archived HEAD=`d8f01a9bbb7ee1a09a9eb85a6ef1fac292062a38`. Исключения runtime/outputs/heaps/dependencies проверены; полный restore/rebuild не заявлен. Verify270 app (197unit+73integration) +11 diagnostic,56 e2e /3,7min без retries/skips; staged encoding358 текстовых файлов PASS. Общий дополнительный format:check нашёл9 прежних неизменённых файлов; изменённые src проходят форматирование. Четыре raw HTML совпали с Git без фильтров; точные первичные страницы и неудачные журналы сохранены отдельно от кода. Production QA22 PNG просмотрены, их SHA/runner/четырёх JS-CSS проверены; Edge RTX3060Ti, короткие rAF67–102fps не равны draw-time или физическому телефону. Две Sun-baseline/post-FPS/hidden/shown371buffers/2470700bytes; warm0/10/20/return327/2102220,11programs/0shaders/8textures во всех точках. Нулевой рост при совпадающем конечном виде; три исходные ошибочные квалификации разных видов не переписаны в PASS. Краткая память проверена, активные26 тел/17 спутников и465 записей реестра прежние. Только локально, Sites24 не менялся/credentials не требовались. Полная ориентация/оптика P3/P5, устройства P7/личная приёмка P8 открыты. Далее E3 карликовые системы. После ZIP изменён только журнал; его отдельный итоговый SHA синхронизируется в GitHub и проходит собственный CI до сдачи.
