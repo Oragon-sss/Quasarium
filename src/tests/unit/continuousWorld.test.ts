@@ -3,17 +3,17 @@ import { coordinateMapper, PROTOTYPE_IDS, isPrototypeBody } from '@core/scale/Co
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('fixed presentation world', () => {
-  it('activates the eight planets and seventeen catalogue moons without inventing data', () => {
+  it('activates eight planets, five dwarfs and twenty-six catalogue moons without inventing data', () => {
     expect(new Set(PROTOTYPE_IDS)).toEqual(new Set(objectRegistry.all.map((b) => b.id)));
-    expect(PROTOTYPE_IDS).toHaveLength(26);
-    expect(objectRegistry.all).toHaveLength(26);
+    expect(PROTOTYPE_IDS).toHaveLength(40);
+    expect(objectRegistry.all).toHaveLength(40);
     expect(isPrototypeBody('jupiter')).toBe(true);
     expect(isPrototypeBody('unknown')).toBe(false);
     expect(() => coordinateMapper.prototypePosition('unknown')).toThrow();
   });
   it('composes every moon with its own parent and keeps its orbit clear of the parent', () => {
     for (const body of objectRegistry.all.filter((b) => b.kind === 'moon')) {
-      const near = coordinateMapper.prototypeOrbitRadius(body.id) * (1 - (body.orbit!.eccentricity ?? 0));
+      const near = coordinateMapper.prototypeOrbitRadius(body.id) * (1 - (body.orbit?.eccentricity ?? 0));
       expect(near - coordinateMapper.prototypeRadius(body.id)).toBeGreaterThan(
         coordinateMapper.prototypeVisualRadius(body.parentId!),
       );

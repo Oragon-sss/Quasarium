@@ -241,7 +241,9 @@
       "iauName": "Dysnomia",
       "designations": [],
       "aliases": [
-        "Dysnomia"
+        "Dysnomia",
+        "eris-iau-1",
+        "Дисномия"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -299,7 +301,9 @@
       "iauName": "Hi'iaka",
       "designations": [],
       "aliases": [
-        "Hi'iaka"
+        "Hi'iaka",
+        "haumea-iau-1",
+        "Хииака"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -317,7 +321,9 @@
       "iauName": "Namaka",
       "designations": [],
       "aliases": [
-        "Namaka"
+        "Namaka",
+        "haumea-iau-2",
+        "Намака"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2645,7 +2651,8 @@
         "S/2015 (136472) 1"
       ],
       "aliases": [
-        "S/2015 (136472) 1"
+        "S/2015 (136472) 1",
+        "makemake-s-2015-136472-1"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -3076,7 +3083,9 @@
       ],
       "aliases": [
         "Charon",
-        "S/1978 P1"
+        "S/1978 P1",
+        "pluto-iau-1",
+        "Харон"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -3102,7 +3111,9 @@
       ],
       "aliases": [
         "Nix",
-        "S/2005 P2"
+        "S/2005 P2",
+        "pluto-iau-2",
+        "Никта"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -3128,7 +3139,9 @@
       ],
       "aliases": [
         "Hydra",
-        "S/2005 P1"
+        "S/2005 P1",
+        "pluto-iau-3",
+        "Гидра"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -3154,7 +3167,9 @@
       ],
       "aliases": [
         "Kerberos",
-        "S/2011 (134340) 1"
+        "S/2011 (134340) 1",
+        "pluto-iau-4",
+        "Кербер"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -3180,7 +3195,9 @@
       ],
       "aliases": [
         "S/2012 (134340) 1",
-        "Styx"
+        "Styx",
+        "pluto-iau-5",
+        "Стикс"
       ],
       "confirmation": "confirmed",
       "evidence": [

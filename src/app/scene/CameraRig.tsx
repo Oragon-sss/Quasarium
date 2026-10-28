@@ -1,9 +1,10 @@
-import { useEffect, useRef, type MutableRefObject } from 'react';
+import { useEffect, useMemo, useRef, type MutableRefObject } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import { PerspectiveCamera } from 'three';
 import { useEngineStore } from '@core/engine/engineStore';
 import { useCameraGestures } from './useCameraGestures';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import { sceneFarPlane } from '@core/camera/framing';
 
 /**
  * Moves the camera toward whatever target the engine has set.
@@ -55,6 +56,7 @@ export function CameraRig({
 
   // Where the camera currently is, kept out of React so the frame loop can
   // write to it without causing a render.
+  const worldExtent = useMemo(() => coordinateMapper.prototypeWorldExtent(), []);
   const current = useRef({ radius: 0, azimuth: 0, polar: 0, lookX: 0, lookY: 0, lookZ: 0 });
   const initialised = useRef(false);
 
@@ -117,6 +119,13 @@ export function CameraRig({
       now.lookZ + now.radius * Math.sin(now.polar) * Math.cos(now.azimuth),
     );
     camera.lookAt(now.lookX, now.lookY, now.lookZ);
+    if (state.continuous && camera instanceof PerspectiveCamera) {
+      const far = sceneFarPlane(camera.position.length(), worldExtent);
+      if (Math.abs(camera.far - far) > 1) {
+        camera.far = far;
+        camera.updateProjectionMatrix();
+      }
+    }
 
     if (isTransitioning) {
       const gap =

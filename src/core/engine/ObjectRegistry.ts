@@ -8,6 +8,11 @@
 
 import { positionAt, type OrbitalElements, type Vector3Km } from '@data/ephemeris/kepler';
 import type { CelestialBody } from '@data/schema/celestialBody';
+import { equatorialOrbitToEcliptic, J2000_JD_TDB } from '@data/ephemeris/referenceFrame';
+
+export function isPrimaryBody(body: CelestialBody | undefined): boolean {
+  return body?.kind === 'planet' || body?.kind === 'dwarf_planet';
+}
 
 /** Vite inlines every body file at build time; no network request, no loading state. */
 const bodyModules = import.meta.glob<CelestialBody>('../../data/bodies/*.json', {
@@ -83,6 +88,11 @@ export class ObjectRegistry {
 
   /** Bodies orbiting the root — the planets. */
   get planets(): CelestialBody[] {
+    return this.primaries.filter((body) => body.kind === 'planet');
+  }
+
+  /** All heliocentric children, including dwarfs; never label this as eight planets. */
+  get primaries(): CelestialBody[] {
     return this.require(this.rootId).children;
   }
 
@@ -94,9 +104,12 @@ export class ObjectRegistry {
   }
 
   /** What is visible at a given level, focused on a given body. */
-  visibleAt(level: 'SOLAR_SYSTEM' | 'PLANET_SYSTEM' | 'BODY_DETAIL', focusId: string | null): CelestialBody[] {
+  visibleAt(
+    level: 'SOLAR_SYSTEM' | 'PLANET_SYSTEM' | 'BODY_DETAIL',
+    focusId: string | null,
+  ): CelestialBody[] {
     if (level === 'SOLAR_SYSTEM') {
-      return [this.root, ...this.planets];
+      return [this.root, ...this.primaries];
     }
 
     if (focusId === null) return [];
@@ -122,7 +135,7 @@ export class ObjectRegistry {
 
     // Only a body with no orbit at all belongs at the origin — that is the Sun.
     if (!body.orbit || body.orbit.semiMajorAxisKm === null) {
-      return { position: { x: 0, y: 0, z: 0 }, isApproximate: false };
+      return { position: { x: 0, y: 0, z: 0 }, isApproximate: body.kind !== 'star' };
     }
 
     // A missing period means the body cannot be animated, not that it has no
@@ -155,6 +168,22 @@ export class ObjectRegistry {
     };
   }
 
+  /** New records explicitly share the J2000 clock and mean-ecliptic plane.
+   * Historical records without adapter metadata retain their prior educational placement.
+   */
+  positionInEcliptic(id: string, daysSinceJ2000: number): { position: Vector3Km; isApproximate: boolean } {
+    const orbit = this.require(id).body.orbit;
+    const days =
+      orbit?.epochJdTdb === undefined ? daysSinceJ2000 : daysSinceJ2000 + J2000_JD_TDB - orbit.epochJdTdb;
+    const result = this.positionOf(id, days);
+    if (orbit?.framePoleRaDeg !== undefined && orbit.framePoleDecDeg !== undefined)
+      return {
+        ...result,
+        position: equatorialOrbitToEcliptic(result.position, orbit.framePoleRaDeg, orbit.framePoleDecDeg),
+      };
+    return result;
+  }
+
   /** Search by name in either language, for the search box. */
   search(query: string): CelestialBody[] {
     const needle = query.trim().toLowerCase();
@@ -164,7 +193,8 @@ export class ObjectRegistry {
       (body) =>
         body.id.includes(needle) ||
         body.names.ru.toLowerCase().includes(needle) ||
-        body.names.en.toLowerCase().includes(needle),
+        body.names.en.toLowerCase().includes(needle) ||
+        (body.names.aliases ?? []).some((alias) => alias.toLowerCase().includes(needle)),
     );
   }
 }

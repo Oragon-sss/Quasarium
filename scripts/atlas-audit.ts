@@ -119,7 +119,13 @@ export function validatePlan(plan: AtlasPlan, bodies: CelestialBody[]): string[]
       'dwarfs',
     );
     unique(plan.expansion.satellites.hosts, 'satellite hosts');
-    for (const id of dwarfs) if (ids.has(id)) errors.push(`planned dwarf already active: ${id}`);
+    const dwarfsImplemented =
+      plan.expansion.components.find((c) => c.id === 'dwarf-planets')?.state === 'implemented-local';
+    for (const id of dwarfs) {
+      if (ids.has(id) && !dwarfsImplemented) errors.push(`planned dwarf already active: ${id}`);
+      if (dwarfsImplemented && !bodies.some((body) => body.id === id && body.kind === 'dwarf_planet'))
+        errors.push(`implemented dwarf missing: ${id}`);
+    }
     for (const id of plan.expansion.satellites.hosts)
       if (!dwarfs.has(id) && !bodies.some((body) => body.id === id && body.kind === 'planet'))
         errors.push(`satellite scope: invalid host ${id}`);
@@ -198,7 +204,7 @@ export const gapPolicies = {
 
 export function gapRoute(field: string): { policy: keyof typeof gapPolicies } {
   if (field === 'highlights') return { policy: 'editorial' };
-  if (field.startsWith('orbit.')) return { policy: 'orbit' };
+  if (field === 'orbit' || field.startsWith('orbit.')) return { policy: 'orbit' };
   if (field.startsWith('satellites.')) return { policy: 'count' };
   if (
     field.startsWith('environment.') ||
@@ -215,7 +221,10 @@ function missingFields(body: CelestialBody): string[] {
   for (const group of ['physical', 'environment', 'orbit', 'satellites'] as const) {
     const value = body[group];
     // A null whole group (the Sun's orbit, a moon's satellites) is not a missing measurement.
-    if (!value) continue;
+    if (!value) {
+      if (group === 'orbit' && body.kind !== 'star') fields.push('orbit');
+      continue;
+    }
     for (const [key, leaf] of Object.entries(value)) if (leaf === null) fields.push(`${group}.${key}`);
   }
   if (body.highlights.length === 0) fields.push('highlights');
@@ -228,6 +237,7 @@ export function auditBody(body: CelestialBody) {
     ...Object.keys(body.environment).map((key) => `environment.${key}`),
     ...Object.keys(body.orbit ?? {}).map((key) => `orbit.${key}`),
     ...Object.keys(body.satellites ?? {}).map((key) => `satellites.${key}`),
+    ...(body.orbit === null && body.kind !== 'star' ? ['orbit'] : []),
     'highlights',
   ]);
   const declared = body.todo.map((note, index) => {
@@ -268,7 +278,7 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
     '',
     `**${bodies.length} тел; ${total} объявленных TODO; ${nulls} пустых полей/редакционных блоков, из них ${silent} не перечислены в старых TODO.** Это разные счётчики, не число научно несуществующих величин.`,
     '',
-    `Состав: **${plan.scopeDecision}**. ${expanded ? 'Утверждён расширенный состав с полным каталогом подтверждённых спутников и постепенной детализацией; предел 30 тел /21 спутник отменён. Статусы новых компонентов приведены ниже; каталог не равен активации моделей.' : approved ? 'Владелец утвердил 30 тел /21 спутник; четыре добавления ещё не реализованы.' : 'Четыре предложения ниже не добавлены в приложение.'} Активных тел: ${bodies.length}. Источники просмотрены по назначению; ${bodies.reduce((n, body) => n + body.provenance.length, 0)} старых field-provenance НЕ пересверены этим фактом и retrievedAt НЕ обновлён.`,
+    `Состав: **${plan.scopeDecision}**. ${expanded ? 'Утверждён расширенный состав с полным каталогом подтверждённых спутников и постепенной детализацией; предел 30 тел /21 спутник отменён. Статусы новых компонентов приведены ниже; каталог не равен активации моделей.' : approved ? 'Владелец утвердил 30 тел /21 спутник; четыре добавления ещё не реализованы.' : 'Четыре предложения ниже не добавлены в приложение.'} Активных тел: ${bodies.length}. Записей field-provenance: ${bodies.reduce((n, body) => n + body.provenance.length, 0)}. Обзор источников не означает полную повторную сверку всех полей; даты старых записей не обновлены. Новые импорты проверены в пределах их отдельных отчётов.`,
     '',
     '## Матрица каждого активного тела',
     '',

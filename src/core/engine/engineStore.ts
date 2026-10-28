@@ -420,7 +420,7 @@ export const engine: EngineFacade = {
         id = next.path.at(-1) ?? null;
         if (
           level === 'BODY_DETAIL' &&
-          focused?.kind === 'planet' &&
+          (focused?.kind === 'planet' || focused?.kind === 'dwarf_planet') &&
           objectRegistry.featuredMoons(focused.id).length === 0
         ) {
           next = INITIAL_SCALE_STATE;
@@ -431,7 +431,7 @@ export const engine: EngineFacade = {
       if (level === 'SOLAR_SYSTEM' && focused?.kind !== 'star' && candidate) {
         id = candidate.id;
         if (candidate.kind === 'star') next = INITIAL_SCALE_STATE;
-        else if (candidate.kind === 'planet') {
+        else if (candidate.kind === 'planet' || candidate.kind === 'dwarf_planet') {
           next =
             objectRegistry.featuredMoons(candidate.id).length > 0
               ? fromPath([candidate.id])
@@ -509,7 +509,10 @@ export const engine: EngineFacade = {
     // The path comes from the catalogue, so entering a moon directly from a
     // search result works exactly like arriving at it by zooming in.
     if (entry.body.kind === 'star') throw new Error('Stars use focusObject, not body detail');
-    const next = entry.body.kind === 'planet' ? fromPath([id, id]) : fromRoute(`/${entry.path.join('/')}`);
+    const next =
+      entry.body.kind === 'planet' || entry.body.kind === 'dwarf_planet'
+        ? fromPath([id, id])
+        : fromRoute(`/${entry.path.join('/')}`);
     useEngineStore.getState().navigate(next, id);
     await whenSettled();
   },
@@ -578,7 +581,7 @@ export function applyRoute(route: string): void {
   if (
     known.length === 2 &&
     known[0] === known[1] &&
-    objectRegistry.require(known[0]!).body.kind !== 'planet'
+    !['planet', 'dwarf_planet'].includes(objectRegistry.require(known[0]!).body.kind)
   ) {
     const entry = objectRegistry.require(known[0]!);
     const next = fromRoute(`/${entry.path.join('/')}`);

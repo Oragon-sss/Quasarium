@@ -1,0 +1,158 @@
+{
+  "id": "pluto-iau-4",
+  "kind": "moon",
+  "parentId": "pluto",
+  "names": {
+    "ru": "Кербер",
+    "en": "Kerberos"
+  },
+  "physical": {
+    "radiusKm": 6,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 58300,
+    "eccentricity": 0.01,
+    "inclinationDeg": 0.4,
+    "orbitalPeriodDays": 32.17,
+    "longitudeOfAscendingNodeDeg": 314.3,
+    "argumentOfPeriapsisDeg": 32.1,
+    "meanAnomalyAtEpochDeg": 276.1,
+    "epoch": "2000-01-01.5 TDB",
+    "referenceFrame": "Pluto equatorial plane; node origin at ICRF-equator intersection",
+    "epochJdTdb": 2451545,
+    "framePoleRaDeg": 132.993,
+    "framePoleDecDeg": -6.163
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "pluto-iau-4"
+  },
+  "provenance": [
+    {
+      "field": "names.en",
+      "source": "NASA/JPL SBDB — орбита и подтверждённые спутники",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=134340&phys-par=1&full-prec=1&sat=1",
+      "retrievedAt": "2026-10-28",
+      "note": "Confirmed=Y satellite identity, cross-checked against the frozen confirmed catalogue; no official name invented."
+    },
+    {
+      "field": "parentId",
+      "source": "NASA/JPL SBDB — орбита и подтверждённые спутники",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=134340&phys-par=1&full-prec=1&sat=1",
+      "retrievedAt": "2026-10-28",
+      "note": "Parent designation checked against this SBDB primary and the frozen stable ID."
+    },
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL — физические характеристики спутников",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-10-28",
+      "note": "Volume-equivalent mean radius 6.0±1.0 km; reference 3. No density or GM-derived mass adopted in this first integration.",
+      "uncertainty": 1
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "NASA/JPL — средние орбитальные элементы PLU060",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-28",
+      "note": "Complete PLU060 mean-element row; epoch TDB. Mean elements are not accurate ephemerides."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "NASA/JPL NAIF — полюс Плутона, PCK00011",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-28",
+      "note": "NAIF PCK00011 BODY999 pole, ICRF; fixed at J2000."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "NASA/JPL NAIF — полюс Плутона, PCK00011",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-28",
+      "note": "NAIF PCK00011 BODY999 pole, ICRF; fixed at J2000."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; tabulated density/GM require separate consistency review.",
+    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+    "TODO(data): highlights — editorial review remains open."
+  ]
+}

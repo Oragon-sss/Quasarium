@@ -107,7 +107,7 @@ describe('prepared moon records, not active scene', () => {
     expect(
       validateDrafts(active, [draft], plan.proposed).some((error) => error.includes('no provenance')),
     ).toBe(true);
-    expect(active).toHaveLength(26);
+    expect(active).toHaveLength(40);
     expect(active.filter((body) => ['mimas', 'tethys', 'hyperion', 'umbriel'].includes(body.id))).toEqual([]);
   });
 });

@@ -1,0 +1,4145 @@
+{
+  "method": "Production build, actual browser rendering; automated input, not owner acceptance. Weak resource keys; counts are not driver VRAM. Desktop soak, mobile viewport only.",
+  "startedAt": "2026-10-28T04:11:08.420Z",
+  "browser": "156.0.4314.50",
+  "journey": [
+    {
+      "id": "sun",
+      "name": "Солнце"
+    },
+    {
+      "id": "mercury",
+      "name": "Меркурий"
+    },
+    {
+      "id": "venus",
+      "name": "Венера"
+    },
+    {
+      "id": "earth",
+      "name": "Земля"
+    },
+    {
+      "id": "moon",
+      "name": "Луна"
+    },
+    {
+      "id": "mars",
+      "name": "Марс"
+    },
+    {
+      "id": "deimos",
+      "name": "Деймос"
+    },
+    {
+      "id": "phobos",
+      "name": "Фобос"
+    },
+    {
+      "id": "ceres",
+      "name": "Церера"
+    },
+    {
+      "id": "jupiter",
+      "name": "Юпитер"
+    },
+    {
+      "id": "callisto",
+      "name": "Каллисто"
+    },
+    {
+      "id": "europa",
+      "name": "Европа"
+    },
+    {
+      "id": "ganymede",
+      "name": "Ганимед"
+    },
+    {
+      "id": "io",
+      "name": "Ио"
+    },
+    {
+      "id": "saturn",
+      "name": "Сатурн"
+    },
+    {
+      "id": "dione",
+      "name": "Диона"
+    },
+    {
+      "id": "enceladus",
+      "name": "Энцелад"
+    },
+    {
+      "id": "iapetus",
+      "name": "Япет"
+    },
+    {
+      "id": "rhea",
+      "name": "Рея"
+    },
+    {
+      "id": "titan",
+      "name": "Титан"
+    },
+    {
+      "id": "uranus",
+      "name": "Уран"
+    },
+    {
+      "id": "ariel",
+      "name": "Ариэль"
+    },
+    {
+      "id": "miranda",
+      "name": "Миранда"
+    },
+    {
+      "id": "oberon",
+      "name": "Оберон"
+    },
+    {
+      "id": "titania",
+      "name": "Титания"
+    },
+    {
+      "id": "neptune",
+      "name": "Нептун"
+    },
+    {
+      "id": "triton",
+      "name": "Тритон"
+    },
+    {
+      "id": "pluto",
+      "name": "Плутон"
+    },
+    {
+      "id": "pluto-iau-1",
+      "name": "Харон"
+    },
+    {
+      "id": "pluto-iau-2",
+      "name": "Никта"
+    },
+    {
+      "id": "pluto-iau-3",
+      "name": "Гидра"
+    },
+    {
+      "id": "pluto-iau-4",
+      "name": "Кербер"
+    },
+    {
+      "id": "pluto-iau-5",
+      "name": "Стикс"
+    },
+    {
+      "id": "haumea",
+      "name": "Хаумеа"
+    },
+    {
+      "id": "haumea-iau-1",
+      "name": "Хииака"
+    },
+    {
+      "id": "haumea-iau-2",
+      "name": "Намака"
+    },
+    {
+      "id": "makemake",
+      "name": "Макемаке"
+    },
+    {
+      "id": "makemake-s-2015-136472-1",
+      "name": "S/2015 (136472) 1"
+    },
+    {
+      "id": "eris",
+      "name": "Эрида"
+    },
+    {
+      "id": "eris-iau-1",
+      "name": "Дисномия"
+    }
+  ],
+  "runnerSHA256": "b77c5bf0e657610027d0a662e4de640beddc28d18439729682fb5413aa23d683",
+  "buildFiles": [
+    {
+      "name": "index-D7-hY0wo.js",
+      "sha256": "796ca575e96d06fee378d387ee5ca1c03d0d1c4d5bd6483a86a010e51cbb4d2d"
+    },
+    {
+      "name": "index-DVjWGzRl.css",
+      "sha256": "4ee36bbeb26aff3ace9e142040d4416bf1ab2590a28154e4992be65cb95514f6"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-overview.png",
+      "sha256": "a7413bac2c7ad928ac81ae7f60279b2476c51cbe70004db438cc589df1072a98"
+    },
+    {
+      "file": "desktop-belt-off.png",
+      "sha256": "3819ad89c5aec6c999ab18e01f6f5432e5bf28c33a3d5f1eba6fee6f4bde646b"
+    },
+    {
+      "file": "desktop-ceres.png",
+      "sha256": "b4e14eb26a1d5e6d15587a3ee701f233b9bf0333eb3364719196121d2bb4d7b0"
+    },
+    {
+      "file": "desktop-pluto.png",
+      "sha256": "161e03ff73641cb0e7314e573447b021cc3b8f640283fa21f38f2732dd142ec7"
+    },
+    {
+      "file": "desktop-eris.png",
+      "sha256": "fac12138e1188da802c547f9ee7a2047f728453cf31e6f081172034926792281"
+    },
+    {
+      "file": "desktop-haumea.png",
+      "sha256": "25f11029c9c0a7d206b708edea05bc75487cb1594780b690bdea19ab621b3e87"
+    },
+    {
+      "file": "desktop-makemake.png",
+      "sha256": "7d78a1ddf3f9c86372bf49c61c7edc12d1f46d2d50e27e572f9a980791d336bb"
+    },
+    {
+      "file": "desktop-eris-iau-1.png",
+      "sha256": "66491d6556ff8fdcfbd896d1ea3feafbdbfc784527ec7d113181a405946920c1"
+    },
+    {
+      "file": "desktop-haumea-iau-1.png",
+      "sha256": "46032b7e97cdacef0e08f912bcfe9f46c2d56a53f5e8293a5dd90b91be827e01"
+    },
+    {
+      "file": "desktop-haumea-iau-2.png",
+      "sha256": "fa53790c1a224eb777ae12f6d63181af545d3cc8d0c19ffdf85da5b4c954b1d5"
+    },
+    {
+      "file": "desktop-makemake-s-2015-136472-1.png",
+      "sha256": "7ef49e5d11df85771c53b15a6df6ec0e27b0bb254a82b11d916f2fca99740f5c"
+    },
+    {
+      "file": "desktop-pluto-iau-1.png",
+      "sha256": "3f19e193f5d55632bedbb80f7b33a283f2c4a3411b74917d408bdb65e5e156f7"
+    },
+    {
+      "file": "desktop-pluto-iau-2.png",
+      "sha256": "50a07f37c74334a1dfc439528678796794def85cf8023069520babca440918e0"
+    },
+    {
+      "file": "desktop-pluto-iau-3.png",
+      "sha256": "a4d201ccb1fadc6764016b976c8ba9bfecc2a76d41c4d707a80a5a954e5f651f"
+    },
+    {
+      "file": "desktop-pluto-iau-4.png",
+      "sha256": "04502ada8fe362d61ca6b994db5a0556682a597dfe7e3c029f079c4e65eae0e9"
+    },
+    {
+      "file": "desktop-pluto-iau-5.png",
+      "sha256": "e3c5ce1bbf8662335188be4fa9a37c05476bc6b4e34e09521b026752abd2e9ea"
+    },
+    {
+      "file": "desktop-jupiter.png",
+      "sha256": "f16b1fb05a656b5df0b351fc4c1283096b53af2acea7c2b2c590a49b1ec611b4"
+    },
+    {
+      "file": "desktop-jupiter-sunlight.png",
+      "sha256": "7f70dddb80d1d1a6f493d3655e7e852bfc45a0225a2058b61bb3ffe68c996926"
+    },
+    {
+      "file": "desktop-neptune.png",
+      "sha256": "24f9cc3d737e322ee4ce853aee91612d6b7a017baa2b6965d2a917830c8c4b80"
+    },
+    {
+      "file": "desktop-neptune-sunlight.png",
+      "sha256": "10387624483bd439fdd891bfd282984172f9115f1d0d93413b65ebab8344551a"
+    },
+    {
+      "file": "desktop-saturn.png",
+      "sha256": "46c09b918239293c287027d588bb4671f856489a00681dc0865b8638f642312c"
+    },
+    {
+      "file": "desktop-uranus.png",
+      "sha256": "1d7f439f55a8583e36ceab28be6629419cef86718565664f1c033002dcd196d1"
+    },
+    {
+      "file": "desktop-earth.png",
+      "sha256": "1fea17c17bc48bb794e77f4f0e45f0eabee7df580ce9da4868c5eaf6dd5f61bb"
+    },
+    {
+      "file": "desktop-moon.png",
+      "sha256": "6c22d5485fd908feea624244ef212866d9e1c22f72ede5eb4d450d953087390d"
+    },
+    {
+      "file": "desktop-sun.png",
+      "sha256": "c3cf0f6f2ab8cbe27657f357fc55e1ac0c1782944fcdea4f83e04ddf62e95225"
+    },
+    {
+      "file": "mobile-overview.png",
+      "sha256": "a876c51cce110fc55ec7ac2cf2f196e0fbf5171accdd4579139a944347203728"
+    },
+    {
+      "file": "mobile-belt-off.png",
+      "sha256": "22b7350dfb1989b56e4f9cbe3f9812e2481f1c77eedcde1126767e82b3ea3346"
+    },
+    {
+      "file": "mobile-ceres.png",
+      "sha256": "026c1eecceead68c92f61d7d68302102d0895298546755d7f03196c682ecfcbb"
+    },
+    {
+      "file": "mobile-pluto.png",
+      "sha256": "f1f686ad897592a1ff4b7fdbfb97d44cbbbd1ffd2a79ac5e0a16e3a359785416"
+    },
+    {
+      "file": "mobile-eris.png",
+      "sha256": "4b28eb311b50279ea56ec5b5270e546119322fe229526956b2b310aa2726fe26"
+    },
+    {
+      "file": "mobile-haumea.png",
+      "sha256": "7195a3d39b846f3293ee2743534691cd8323274a3cbfefc2587d2380c74cbafe"
+    },
+    {
+      "file": "mobile-makemake.png",
+      "sha256": "685e8485fb45639f54499ccf7f1e4d4404f99bb5fb7419be11bf4b244ce5d277"
+    },
+    {
+      "file": "mobile-eris-iau-1.png",
+      "sha256": "ec67225ac7cd1a2ccc63b976f85310003745795036ab7983d992d36ccb739cc2"
+    },
+    {
+      "file": "mobile-haumea-iau-1.png",
+      "sha256": "9f1ea1a99c671eb3468c5967b51772124dfbec797d48c3f3aeed8e3bf4cacc3b"
+    },
+    {
+      "file": "mobile-haumea-iau-2.png",
+      "sha256": "db03e5d859f7e0a7b58b72b8ad47721dd041be485e84a1f7a6bb702f95f64324"
+    },
+    {
+      "file": "mobile-makemake-s-2015-136472-1.png",
+      "sha256": "d3bceeaf69503d4aef70b5ea081b859e6fbcbd3141caea4b49b3523b90436445"
+    },
+    {
+      "file": "mobile-pluto-iau-1.png",
+      "sha256": "13911d7f927eb709b59ac8402c26844ad25d138b3f6a2244247e1b03e05baa1a"
+    },
+    {
+      "file": "mobile-pluto-iau-2.png",
+      "sha256": "889924b4c5875eefd3889a32f7a51019c2d6f80cf079b6831e6e7d8a323f9fac"
+    },
+    {
+      "file": "mobile-pluto-iau-3.png",
+      "sha256": "cc22eb12aa9e9b814d1a2b8df0c7f18c02597886d236cacebbea29ec027bd303"
+    },
+    {
+      "file": "mobile-pluto-iau-4.png",
+      "sha256": "b94c0799f62b82daed6d3fe561daf07f9afeece6250d1113f4c72b2964397bc1"
+    },
+    {
+      "file": "mobile-pluto-iau-5.png",
+      "sha256": "cf3d7c0702d1c61acadbee9faa9a04c61b06ad5c72c22c12818d844f8b5e3288"
+    },
+    {
+      "file": "mobile-jupiter.png",
+      "sha256": "f330b900d0ae3108f36115e772a1c4c0b61a104ca816521ea67884474d02ce28"
+    },
+    {
+      "file": "mobile-jupiter-sunlight.png",
+      "sha256": "ef8ac6181611794f9d307c35fb7559259c1a75abddf6f6b66bd75118a206be49"
+    },
+    {
+      "file": "mobile-neptune.png",
+      "sha256": "61e49e3d81401aa47f5657b2f62abcca67282aa84f18f086687aad69dcbc9b5b"
+    },
+    {
+      "file": "mobile-neptune-sunlight.png",
+      "sha256": "20964a58bb1a56a4a5a6bbca46bd125dea57347f5cec1999502b4d2e1dd79469"
+    },
+    {
+      "file": "mobile-saturn.png",
+      "sha256": "6589d83e0a5011a209e08c8221054d395cb55059dbe724da33e5c84096563ec5"
+    },
+    {
+      "file": "mobile-uranus.png",
+      "sha256": "157b7708e5b8d599268c07451b4ca1ed8ea01d4d249e0d97fa7c581e1f8d4f3b"
+    },
+    {
+      "file": "mobile-earth.png",
+      "sha256": "13ef1950618a837593adb010130f8e086b70c2ebfe723d749139add4af94fce1"
+    },
+    {
+      "file": "mobile-moon.png",
+      "sha256": "4f4e1c900c564f5bf8b159f7501599a0d7506a707b396c949e2075db4366f76b"
+    },
+    {
+      "file": "mobile-sun.png",
+      "sha256": "b0c5f48ea387cfc390a091bb79d14319f733e59e7b1b8234f1278c5e00a89bc1"
+    }
+  ],
+  "fps": [
+    {
+      "name": "Плутон",
+      "frames": 264,
+      "elapsedMs": 2004.5999999999767,
+      "fps": 131.69709667764295
+    },
+    {
+      "name": "Хаумеа",
+      "frames": 261,
+      "elapsedMs": 2002.5,
+      "fps": 130.3370786516854
+    },
+    {
+      "name": "Эрида",
+      "frames": 262,
+      "elapsedMs": 2007.5999999999767,
+      "fps": 130.50408447898138
+    },
+    {
+      "name": "Макемаке",
+      "frames": 263,
+      "elapsedMs": 2002.100000000035,
+      "fps": 131.3620698266797
+    },
+    {
+      "name": "Церера",
+      "frames": 263,
+      "elapsedMs": 2004.3000000000466,
+      "fps": 131.21788155465444
+    },
+    {
+      "name": "Земля",
+      "frames": 269,
+      "elapsedMs": 2004.7000000000116,
+      "fps": 134.1846660348174
+    },
+    {
+      "name": "Солнце",
+      "frames": 261,
+      "elapsedMs": 2004.100000000035,
+      "fps": 130.23302230427396
+    }
+  ],
+  "warmupFPS": [
+    {
+      "round": 1,
+      "name": "Плутон",
+      "frames": 262,
+      "elapsedMs": 2007.2000000000116,
+      "fps": 130.53009166998729
+    },
+    {
+      "round": 1,
+      "name": "Хаумеа",
+      "frames": 262,
+      "elapsedMs": 2004.7999999999884,
+      "fps": 130.6863527533926
+    },
+    {
+      "round": 1,
+      "name": "Эрида",
+      "frames": 263,
+      "elapsedMs": 2004.6000000000058,
+      "fps": 131.19824403871058
+    },
+    {
+      "round": 1,
+      "name": "Макемаке",
+      "frames": 263,
+      "elapsedMs": 2008,
+      "fps": 130.9760956175299
+    },
+    {
+      "round": 1,
+      "name": "Церера",
+      "frames": 261,
+      "elapsedMs": 2000.2999999999884,
+      "fps": 130.48042793581038
+    },
+    {
+      "round": 1,
+      "name": "Земля",
+      "frames": 268,
+      "elapsedMs": 2003.8999999999942,
+      "fps": 133.73920854334088
+    },
+    {
+      "round": 1,
+      "name": "Солнце",
+      "frames": 262,
+      "elapsedMs": 2003.2000000000116,
+      "fps": 130.79073482428038
+    },
+    {
+      "round": 2,
+      "name": "Плутон",
+      "frames": 261,
+      "elapsedMs": 2003.5,
+      "fps": 130.27202395807336
+    },
+    {
+      "round": 2,
+      "name": "Хаумеа",
+      "frames": 262,
+      "elapsedMs": 2002.7999999999884,
+      "fps": 130.8168564010393
+    },
+    {
+      "round": 2,
+      "name": "Эрида",
+      "frames": 262,
+      "elapsedMs": 2004.0999999999767,
+      "fps": 130.731999401229
+    },
+    {
+      "round": 2,
+      "name": "Макемаке",
+      "frames": 261,
+      "elapsedMs": 2006.5,
+      "fps": 130.07724894094193
+    },
+    {
+      "round": 2,
+      "name": "Церера",
+      "frames": 262,
+      "elapsedMs": 2002.0999999999767,
+      "fps": 130.86259427601172
+    },
+    {
+      "round": 2,
+      "name": "Земля",
+      "frames": 265,
+      "elapsedMs": 2003.8000000000175,
+      "fps": 132.24872741790483
+    },
+    {
+      "round": 2,
+      "name": "Солнце",
+      "frames": 261,
+      "elapsedMs": 2002.8000000000175,
+      "fps": 130.31755542240748
+    },
+    {
+      "round": 3,
+      "name": "Плутон",
+      "frames": 261,
+      "elapsedMs": 2002.100000000035,
+      "fps": 130.3631187253361
+    },
+    {
+      "round": 3,
+      "name": "Хаумеа",
+      "frames": 263,
+      "elapsedMs": 2001.7999999999884,
+      "fps": 131.38175641922345
+    },
+    {
+      "round": 3,
+      "name": "Эрида",
+      "frames": 264,
+      "elapsedMs": 2006.2000000000116,
+      "fps": 131.59206459974004
+    },
+    {
+      "round": 3,
+      "name": "Макемаке",
+      "frames": 261,
+      "elapsedMs": 2003.6999999999534,
+      "fps": 130.25902081150176
+    },
+    {
+      "round": 3,
+      "name": "Церера",
+      "frames": 262,
+      "elapsedMs": 2007.9000000000233,
+      "fps": 130.48458588574977
+    },
+    {
+      "round": 3,
+      "name": "Земля",
+      "frames": 267,
+      "elapsedMs": 2000.600000000035,
+      "fps": 133.45996201139425
+    },
+    {
+      "round": 3,
+      "name": "Солнце",
+      "frames": 260,
+      "elapsedMs": 2004,
+      "fps": 129.74051896207584
+    }
+  ],
+  "resources": [
+    {
+      "label": "cold",
+      "route": "/",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 245,
+          "bytes": 912876,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "before-slow-path-warmup",
+      "route": "/eris/eris-iau-1",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 473,
+          "bytes": 2854604,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "terminal-prewarm",
+      "route": "/eris/eris-iau-1",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 505,
+          "bytes": 3024588,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "sun-prewarm",
+      "route": "/sun",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 529,
+          "bytes": 3276844,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "terminal-baseline-1",
+      "route": "/eris/eris-iau-1",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 509,
+          "bytes": 3042508,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "sun-baseline-1",
+      "route": "/sun",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 529,
+          "bytes": 3276844,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "terminal-baseline-2",
+      "route": "/eris/eris-iau-1",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 509,
+          "bytes": 3042508,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "sun-baseline-2",
+      "route": "/sun",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 293193.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 293240.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 293292.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 295171.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 296215.200000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 296230.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 296234.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 299204.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 299204.80000000447
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 529,
+          "bytes": 3276844,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-0",
+      "route": "/eris/eris-iau-1",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 293193.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 293240.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 293292.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 295171.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 296215.200000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 296230.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 296234.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 299204.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 299204.80000000447
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 509,
+          "bytes": 3042508,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-10",
+      "route": "/eris/eris-iau-1",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 293193.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 293240.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 293292.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 295171.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 296215.200000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 296230.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 296234.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 299204.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 299204.80000000447
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 509,
+          "bytes": 3042508,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-20",
+      "route": "/eris/eris-iau-1",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 293193.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 293240.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 293292.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 295171.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 296215.200000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 296230.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 296234.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 299204.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 299204.80000000447
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 509,
+          "bytes": 3042508,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "post-fps",
+      "route": "/sun",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 293193.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 293240.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 293292.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 295171.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 296215.200000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 296230.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 296234.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 299204.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 510766.700000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 510812.700000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 510870.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 512753.5
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 512753.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 512753.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 513810.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 513829.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 513833.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 516805.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 516805.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 516805.700000003
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 529,
+          "bytes": 3276844,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "hidden",
+      "route": "/sun",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 293193.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 293240.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 293292.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 295171.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 296215.200000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 296230.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 296234.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 299204.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 510766.700000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 510812.700000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 510870.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 512753.5
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 512753.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 512753.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 513810.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 513829.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 513833.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 516805.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 516805.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 516805.700000003
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 529,
+          "bytes": 3276844,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "shown",
+      "route": "/sun",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 293193.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 293240.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 293292.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 295171.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 296215.200000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 296230.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 296234.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 299204.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 510766.700000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 510812.700000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 510870.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 512753.5
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 512753.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 512753.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 513810.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 513829.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 513833.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 516805.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 516805.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 516805.700000003
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 529,
+          "bytes": 3276844,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "return-to-warm",
+      "route": "/eris/eris-iau-1",
+      "textureEvents": [
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 221
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 233.90000000596046
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 238
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-low.webp",
+          "time": 247.30000000447035
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 12916.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 12962.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 13006.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 14291.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 14886.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 14894.10000000149
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 14894.20000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 15567.60000000149
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 15579.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 15583.20000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/moon-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 18559.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 18559.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 18559.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 153067.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 153115.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 153161.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 155035.1000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 155035.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 156085.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 156108.30000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 156111.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 159077.70000000298
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 223097.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 223139.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 223189.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 225070.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 226128.5
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 226140.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 226144
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 229120.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 293193.1000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 293240.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 293292.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 295171.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 295171.90000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 296215.200000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 296230.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 296234.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 299204.700000003
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 299204.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 510766.700000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 510812.700000003
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 510870.40000000596
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 512753.5
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 512753.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 512753.6000000015
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-low.webp",
+          "time": 513810.40000000596
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-low.webp",
+          "time": 513829.80000000447
+        },
+        {
+          "event": "upload",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-low.webp",
+          "time": 513833.30000000447
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-high.webp",
+          "time": 516805.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-clouds-high.webp",
+          "time": 516805.6000000015
+        },
+        {
+          "event": "delete",
+          "url": "http://127.0.0.1:4173/assets/surfaces/earth-water-high.webp",
+          "time": 516805.700000003
+        }
+      ],
+      "gpu": [
+        {
+          "buffers": 509,
+          "bytes": 3042508,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "endedAt": "2026-10-28T04:22:15.429Z"
+}

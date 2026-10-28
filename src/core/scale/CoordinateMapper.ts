@@ -18,7 +18,7 @@ import { ringCameraExtent } from './ringLayout';
 
 export const PROTOTYPE_IDS: readonly string[] = [
   objectRegistry.root.id,
-  ...objectRegistry.planets.flatMap((body) => [
+  ...objectRegistry.primaries.flatMap((body) => [
     body.id,
     ...objectRegistry.featuredMoons(body.id).map((m) => m.id),
   ]),
@@ -27,7 +27,16 @@ export function isPrototypeBody(id: string): boolean {
   return (PROTOTYPE_IDS as readonly string[]).includes(id);
 }
 export const PROTOTYPE_DISCLOSURE =
-  'Непрерывная сцена: 8 планет и 17 основных спутников, список спутников неполный. Новые тела — болванки. Размеры и расстояния адаптированы независимо, не в реальном масштабе. Орбиты — учебная модель, не положение на сегодня.';
+  'Непрерывная сцена: 8 планет, 5 карликовых и 26 спутников; список неполный. Новые тела — болванки. Размеры и расстояния адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены условно.';
+
+export function isSchematicBody(id: string): boolean {
+  const body = objectRegistry.require(id).body;
+  return body.kind === 'moon' && body.orbit?.semiMajorAxisKm == null;
+}
+/** Illustrative football shape, not a measured triaxial fit or an observed surface. */
+export function prototypeShape(id: string): [number, number, number] {
+  return id === 'haumea' ? [1.4, 0.72, 1] : [1, 1, 1];
+}
 
 export function isPlaceholderBody(id: string): boolean {
   return isPrototypeBody(id) && !['sun', 'earth', 'moon'].includes(id);
@@ -160,12 +169,12 @@ export class CoordinateMapper {
     if (id === 'sun') return 6;
     if (id === 'earth') return 1;
     const body = objectRegistry.require(id).body;
-    const ratio = body.physical.radiusKm! / objectRegistry.require('earth').body.physical.radiusKm!;
-    return body.kind === 'planet' ? Math.sqrt(ratio) : Math.max(0.08, ratio);
+    const ratio = (body.physical.radiusKm ?? 0) / objectRegistry.require('earth').body.physical.radiusKm!;
+    return body.parentId === 'sun' ? Math.sqrt(ratio) : Math.max(0.08, ratio);
   }
 
   prototypeVisualRadius(id: string): number {
-    return this.prototypeRadius(id) * ringCameraExtent(id);
+    return this.prototypeRadius(id) * Math.max(ringCameraExtent(id), ...prototypeShape(id));
   }
 
   /** Fixed continuous-world adapter, also used by statistical populations. */
@@ -178,10 +187,14 @@ export class CoordinateMapper {
     const body = objectRegistry.require(id).body;
     if (id === 'sun') return 0;
     if (id === 'moon') return 6;
-    if (body.kind === 'planet') return this.prototypeHeliocentricDistance(body.orbit!.semiMajorAxisKm!);
+    if (body.parentId === 'sun') return this.prototypeHeliocentricDistance(body.orbit!.semiMajorAxisKm!);
     const parent = objectRegistry.require(body.parentId!).body;
-    const first = Math.min(...objectRegistry.featuredMoons(parent.id).map((m) => m.orbit!.semiMajorAxisKm!));
     const radius = this.prototypeRadius(parent.id);
+    if (isSchematicBody(id))
+      return radius * (4 + 2 * objectRegistry.featuredMoons(parent.id).findIndex((m) => m.id === id));
+    const first = Math.min(
+      ...objectRegistry.featuredMoons(parent.id).map((m) => m.orbit?.semiMajorAxisKm ?? Infinity),
+    );
     return radius * (3.2 + 1.5 * Math.pow(body.orbit!.semiMajorAxisKm! / first, 0.55));
   }
 
@@ -194,7 +207,7 @@ export class CoordinateMapper {
           .featuredMoons(id)
           .map(
             (m) =>
-              this.prototypeOrbitRadius(m.id) * (1 + (m.orbit!.eccentricity ?? 0)) +
+              this.prototypeOrbitRadius(m.id) * (1 + (m.orbit?.eccentricity ?? 0)) +
               this.prototypeRadius(m.id),
           ),
       ) * 1.15
@@ -205,7 +218,13 @@ export class CoordinateMapper {
     if (!isPrototypeBody(id)) throw new RangeError(`inactive prototype body: ${id}`);
     if (id === 'sun') return { x: 0, y: 0, z: 0 };
     const body = objectRegistry.require(id).body;
-    const p = objectRegistry.positionOf(id, days).position;
+    if (isSchematicBody(id)) {
+      const siblings = objectRegistry.featuredMoons(body.parentId!);
+      const angle = 0.4 + (Math.PI * 2 * siblings.findIndex((m) => m.id === id)) / siblings.length;
+      const radius = this.prototypeOrbitRadius(id);
+      return { x: radius * Math.cos(angle), y: 0, z: radius * Math.sin(angle) };
+    }
+    const p = objectRegistry.positionInEcliptic(id, days).position;
     const factor = this.prototypeOrbitRadius(id) / body.orbit!.semiMajorAxisKm!;
     return { x: p.x * factor, y: p.z * factor, z: p.y * factor };
   }
@@ -234,6 +253,18 @@ export class CoordinateMapper {
       ...points.map(({ p, r }) => Math.hypot(p.x - centre.x, p.y - centre.y, p.z - centre.z) + r),
     );
     return { centre, radius };
+  }
+
+  /** Conservative envelope about the Sun, valid through all orbital phases. */
+  prototypeWorldExtent(): number {
+    return Math.max(
+      8,
+      ...objectRegistry.primaries.map(
+        (body) =>
+          this.prototypeOrbitRadius(body.id) * (1 + (body.orbit?.eccentricity ?? 0)) +
+          this.prototypeSystemRadius(body.id),
+      ),
+    );
   }
 
   prototypeScaleDescription(): string {

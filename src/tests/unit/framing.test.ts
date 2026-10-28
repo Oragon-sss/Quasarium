@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   frameObject,
+  sceneFarPlane,
   minimumDistance,
   NO_INSETS,
   projectedDiameterPx,
@@ -13,6 +14,20 @@ const DESKTOP: Viewport = { width: 1280, height: 800 };
 const DESKTOP_INSETS: Insets = { top: 64, right: 360, bottom: 0, left: 280 };
 
 describe('visible area', () => {
+  it('keeps distant dwarf overview bounds inside the far plane without reducing detail precision', () => {
+    const frame = frameObject({
+      radius: 700,
+      fovDeg: 50,
+      viewport: { width: 393, height: 851 },
+      insets: { top: 60, bottom: 360, left: 0, right: 0 },
+      fill: 0.72,
+    });
+    const distance = frame.distance * Math.hypot(1, 0.6);
+    expect(distance).toBeGreaterThan(4000);
+    expect(sceneFarPlane(distance, 800)).toBeGreaterThan(distance + 800);
+    expect(sceneFarPlane(10, 800)).toBe(4000);
+    expect(() => sceneFarPlane(Infinity, 800)).toThrow();
+  });
   it('is the whole window when nothing covers it', () => {
     expect(visibleFraction(DESKTOP, NO_INSETS)).toEqual({ x: 1, y: 1 });
   });
@@ -109,7 +124,9 @@ describe('framing an object', () => {
     expect(() => frameObject({ radius: 1, fovDeg: 0, viewport: DESKTOP })).toThrow(RangeError);
     expect(() => frameObject({ radius: 1, fovDeg: 200, viewport: DESKTOP })).toThrow(RangeError);
     expect(() => frameObject({ radius: 1, fovDeg: 45, viewport: DESKTOP, fill: 0 })).toThrow(RangeError);
-    expect(() => frameObject({ radius: 1, fovDeg: 45, viewport: { width: 0, height: 0 } })).toThrow(RangeError);
+    expect(() => frameObject({ radius: 1, fovDeg: 45, viewport: { width: 0, height: 0 } })).toThrow(
+      RangeError,
+    );
   });
 });
 

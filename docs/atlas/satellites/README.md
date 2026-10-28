@@ -2,7 +2,7 @@
 
 Срез источников: **2026-10-28**. **465 записей** у восьми планет и пяти выбранных карликовых планет. Датированный каталог принадлежности/идентификаторов, не полный набор физических параметров и не точная эфемерида.
 
-Активная сцена: 17 спутников; отдельно подготовленные научные записи: 4. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
+Активная сцена: 26 спутников; отдельно подготовленные научные записи: 4. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
 
 Обновить воспроизводимо: `pnpm satellites:update`; проверить raw SHA/схему/полноту/связи/генерацию: `pnpm check:satellites`. Команды работают офлайн с сохранёнными источниками; не скачивают и не публикуют данные.
 
@@ -48,11 +48,11 @@ ID известных21 записей сохранены. Новые ID опи�
 | deimos | mars | Deimos | [активная](../../../src/data/bodies/deimos.json) |
 | dione | saturn | Dione | [активная](../../../src/data/bodies/dione.json) |
 | enceladus | saturn | Enceladus | [активная](../../../src/data/bodies/enceladus.json) |
-| eris-iau-1 | eris | Dysnomia | Только каталог; модель/числовые данные не подготовлены |
+| eris-iau-1 | eris | Dysnomia | [активная](../../../src/data/bodies/eris-iau-1.json) |
 | europa | jupiter | Europa | [активная](../../../src/data/bodies/europa.json) |
 | ganymede | jupiter | Ganymede | [активная](../../../src/data/bodies/ganymede.json) |
-| haumea-iau-1 | haumea | Hi'iaka | Только каталог; модель/числовые данные не подготовлены |
-| haumea-iau-2 | haumea | Namaka | Только каталог; модель/числовые данные не подготовлены |
+| haumea-iau-1 | haumea | Hi'iaka | [активная](../../../src/data/bodies/haumea-iau-1.json) |
+| haumea-iau-2 | haumea | Namaka | [активная](../../../src/data/bodies/haumea-iau-2.json) |
 | hyperion | saturn | Hyperion | [научная заготовка](../drafts/hyperion.json) |
 | iapetus | saturn | Iapetus | [активная](../../../src/data/bodies/iapetus.json) |
 | io | jupiter | Io | [активная](../../../src/data/bodies/io.json) |
@@ -167,7 +167,7 @@ ID известных21 записей сохранены. Новые ID опи�
 | jupiter-s-2022-j2 | jupiter | S/2022 J2 | Только каталог; модель/числовые данные не подготовлены |
 | jupiter-s-2022-j3 | jupiter | S/2022 J3 | Только каталог; модель/числовые данные не подготовлены |
 | jupiter-s-2024-j1 | jupiter | S/2024 J1 | Только каталог; модель/числовые данные не подготовлены |
-| makemake-s-2015-136472-1 | makemake | S/2015 (136472) 1 | Только каталог; модель/числовые данные не подготовлены |
+| makemake-s-2015-136472-1 | makemake | S/2015 (136472) 1 | [активная](../../../src/data/bodies/makemake-s-2015-136472-1.json) |
 | mimas | saturn | Mimas | [научная заготовка](../drafts/mimas.json) |
 | miranda | uranus | Miranda | [активная](../../../src/data/bodies/miranda.json) |
 | moon | earth | Moon | [активная](../../../src/data/bodies/moon.json) |
@@ -188,11 +188,11 @@ ID известных21 записей сохранены. Новые ID опи�
 | neptune-s-2021-n1 | neptune | S/2021 N1 | Только каталог; модель/числовые данные не подготовлены |
 | oberon | uranus | Oberon | [активная](../../../src/data/bodies/oberon.json) |
 | phobos | mars | Phobos | [активная](../../../src/data/bodies/phobos.json) |
-| pluto-iau-1 | pluto | Charon; S/1978 P1 | Только каталог; модель/числовые данные не подготовлены |
-| pluto-iau-2 | pluto | Nix; S/2005 P2 | Только каталог; модель/числовые данные не подготовлены |
-| pluto-iau-3 | pluto | Hydra; S/2005 P1 | Только каталог; модель/числовые данные не подготовлены |
-| pluto-iau-4 | pluto | Kerberos; S/2011 (134340) 1 | Только каталог; модель/числовые данные не подготовлены |
-| pluto-iau-5 | pluto | Styx; S/2012 (134340) 1 | Только каталог; модель/числовые данные не подготовлены |
+| pluto-iau-1 | pluto | Charon; S/1978 P1 | [активная](../../../src/data/bodies/pluto-iau-1.json) |
+| pluto-iau-2 | pluto | Nix; S/2005 P2 | [активная](../../../src/data/bodies/pluto-iau-2.json) |
+| pluto-iau-3 | pluto | Hydra; S/2005 P1 | [активная](../../../src/data/bodies/pluto-iau-3.json) |
+| pluto-iau-4 | pluto | Kerberos; S/2011 (134340) 1 | [активная](../../../src/data/bodies/pluto-iau-4.json) |
+| pluto-iau-5 | pluto | Styx; S/2012 (134340) 1 | [активная](../../../src/data/bodies/pluto-iau-5.json) |
 | rhea | saturn | Rhea | [активная](../../../src/data/bodies/rhea.json) |
 | saturn-iau-10 | saturn | Janus; S/1980 S1 | Только каталог; модель/числовые данные не подготовлены |
 | saturn-iau-11 | saturn | Epimetheus; S/1980 S3 | Только каталог; модель/числовые данные не подготовлены |

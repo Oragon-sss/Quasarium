@@ -48,6 +48,18 @@ export interface Framing {
 
 const DEG = Math.PI / 180;
 
+/** Keep the full heliocentric envelope in the frustum even on narrow overview layouts. */
+export function sceneFarPlane(cameraDistanceFromSun: number, worldExtent: number): number {
+  if (
+    !Number.isFinite(cameraDistanceFromSun) ||
+    !Number.isFinite(worldExtent) ||
+    cameraDistanceFromSun < 0 ||
+    worldExtent < 0
+  )
+    throw new RangeError('Finite non-negative scene bounds required');
+  return Math.max(4000, cameraDistanceFromSun + worldExtent * 1.1);
+}
+
 /**
  * The fraction of the window still visible after the panels take their share.
  * Returns zero for a degenerate layout rather than dividing by it.
@@ -129,7 +141,7 @@ export function projectedDiameterPx(
 
   const halfFov = (fovDeg * DEG) / 2;
   const frustumHeight = 2 * distance * Math.tan(halfFov);
-  return (2 * radius / frustumHeight) * viewportHeight;
+  return ((2 * radius) / frustumHeight) * viewportHeight;
 }
 
 /**

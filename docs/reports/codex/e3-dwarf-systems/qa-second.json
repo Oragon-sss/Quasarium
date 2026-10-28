@@ -1,0 +1,487 @@
+{
+  "method": "Production build, actual browser rendering; automated input, not owner acceptance. Weak resource keys; counts are not driver VRAM. Desktop soak, mobile viewport only.",
+  "startedAt": "2026-10-28T03:24:32.558Z",
+  "browser": "156.0.4314.50",
+  "runnerSHA256": "97065c4a7243880cc6201fa0d5f40e1977dfa8a325ed5245db4319df25cb0300",
+  "buildFiles": [
+    {
+      "name": "index-CETaQ3WL.js",
+      "sha256": "0b162a398d30d1bca34a53500af64a0a292dccd515b6fc7e2acaac3ff36c5540"
+    },
+    {
+      "name": "index-DVjWGzRl.css",
+      "sha256": "4ee36bbeb26aff3ace9e142040d4416bf1ab2590a28154e4992be65cb95514f6"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-overview.png",
+      "sha256": "a7413bac2c7ad928ac81ae7f60279b2476c51cbe70004db438cc589df1072a98"
+    },
+    {
+      "file": "desktop-belt-off.png",
+      "sha256": "3819ad89c5aec6c999ab18e01f6f5432e5bf28c33a3d5f1eba6fee6f4bde646b"
+    },
+    {
+      "file": "desktop-ceres.png",
+      "sha256": "c61bec51a2d6fa10381afdb22d8ea10bbba4c466cc18096b5b54899b3a18982a"
+    },
+    {
+      "file": "desktop-pluto.png",
+      "sha256": "27608ec0313d47792b3727c61848788ca8a50dbf6872443d029f67e22d30f1c2"
+    },
+    {
+      "file": "desktop-eris.png",
+      "sha256": "e4e4ce6c63c8d420cd7e5b9bb5988ef31288513eb33c123f0e339e5e25533a1c"
+    },
+    {
+      "file": "desktop-haumea.png",
+      "sha256": "98467d9a370928100ba380cc838eb40a8bae0981ac49c4f04c7931915a0bb474"
+    },
+    {
+      "file": "desktop-makemake.png",
+      "sha256": "aa0d9da9fd7ddb6e4aeeca70d5d1e0afb0cd968bdbdb6fd77342416ed7d24438"
+    },
+    {
+      "file": "desktop-eris-iau-1.png",
+      "sha256": "203c10a8c41022f342fef75dd371f85945c0c5570911efceefb6f59be180a723"
+    },
+    {
+      "file": "desktop-haumea-iau-1.png",
+      "sha256": "4918011df9cf5015e9a52da5cdcdd0a43b8e42916522a3ef8333a816d4faf987"
+    },
+    {
+      "file": "desktop-haumea-iau-2.png",
+      "sha256": "26203f58415eeec491edc47f6386340d83d5e96df4b5973fbdb539df5550dad0"
+    },
+    {
+      "file": "desktop-makemake-s-2015-136472-1.png",
+      "sha256": "424cd4e4dd7cb344169031b416fbb536929287b335bd5505b8f457845016a5cc"
+    },
+    {
+      "file": "desktop-pluto-iau-1.png",
+      "sha256": "89778bc29e9eef560294b017697c864331f4e424af0ba7961aa63dba2f22b86a"
+    },
+    {
+      "file": "desktop-pluto-iau-2.png",
+      "sha256": "7e0100c02ed4372f001faa2285840b303e856e24d6a426837105cbc6b364eff2"
+    },
+    {
+      "file": "desktop-pluto-iau-3.png",
+      "sha256": "742a85ff687f2024a43cf959de036152eae472df6ba2fff568ef3e6183403cae"
+    },
+    {
+      "file": "desktop-pluto-iau-4.png",
+      "sha256": "45a593a55e6ed4236dc8c24b7707453433b960e3c7012607aaa6cf2fdd746e53"
+    },
+    {
+      "file": "desktop-pluto-iau-5.png",
+      "sha256": "faed12573e5c2b275135e274bbef90d3ef90976a6e5ad9c911180f7354ed8240"
+    },
+    {
+      "file": "desktop-jupiter.png",
+      "sha256": "e658ba5e0092f07e04ba4c29f0bff1acb52ebf314adf0902ddcb2a3b5b4afeba"
+    },
+    {
+      "file": "desktop-jupiter-sunlight.png",
+      "sha256": "a371be0042ec804225b5eb65ed83289eeb97f3e6f49fdda027a53836ec7a5947"
+    },
+    {
+      "file": "desktop-neptune.png",
+      "sha256": "0c3e214423a34641802649c775f8dce0c321c1a9d0f99d31528020cb87b91f3a"
+    },
+    {
+      "file": "desktop-neptune-sunlight.png",
+      "sha256": "d06263104a2ba065428cdfc33e8490de6b9da74eb765e411b4fce37848616f5a"
+    },
+    {
+      "file": "desktop-saturn.png",
+      "sha256": "952b9d89f1ca71806dcb88841c422247513f7f3a3b941b0d22c5381cd9630ce1"
+    },
+    {
+      "file": "desktop-uranus.png",
+      "sha256": "6f1f9578b9ec29a1d5a47412d2860a62ce1df7a9670d754da38c713f21d5d42a"
+    },
+    {
+      "file": "desktop-earth.png",
+      "sha256": "a9b245e706d4cb3ce37b21206e616e87198299485f0f9fe95c426abcb53d9665"
+    },
+    {
+      "file": "desktop-moon.png",
+      "sha256": "6c22d5485fd908feea624244ef212866d9e1c22f72ede5eb4d450d953087390d"
+    },
+    {
+      "file": "desktop-sun.png",
+      "sha256": "c3cf0f6f2ab8cbe27657f357fc55e1ac0c1782944fcdea4f83e04ddf62e95225"
+    },
+    {
+      "file": "mobile-overview.png",
+      "sha256": "a876c51cce110fc55ec7ac2cf2f196e0fbf5171accdd4579139a944347203728"
+    },
+    {
+      "file": "mobile-belt-off.png",
+      "sha256": "22b7350dfb1989b56e4f9cbe3f9812e2481f1c77eedcde1126767e82b3ea3346"
+    },
+    {
+      "file": "mobile-ceres.png",
+      "sha256": "026c1eecceead68c92f61d7d68302102d0895298546755d7f03196c682ecfcbb"
+    },
+    {
+      "file": "mobile-pluto.png",
+      "sha256": "f1f686ad897592a1ff4b7fdbfb97d44cbbbd1ffd2a79ac5e0a16e3a359785416"
+    },
+    {
+      "file": "mobile-eris.png",
+      "sha256": "4b28eb311b50279ea56ec5b5270e546119322fe229526956b2b310aa2726fe26"
+    },
+    {
+      "file": "mobile-haumea.png",
+      "sha256": "7195a3d39b846f3293ee2743534691cd8323274a3cbfefc2587d2380c74cbafe"
+    },
+    {
+      "file": "mobile-makemake.png",
+      "sha256": "685e8485fb45639f54499ccf7f1e4d4404f99bb5fb7419be11bf4b244ce5d277"
+    },
+    {
+      "file": "mobile-eris-iau-1.png",
+      "sha256": "ec67225ac7cd1a2ccc63b976f85310003745795036ab7983d992d36ccb739cc2"
+    },
+    {
+      "file": "mobile-haumea-iau-1.png",
+      "sha256": "9f1ea1a99c671eb3468c5967b51772124dfbec797d48c3f3aeed8e3bf4cacc3b"
+    },
+    {
+      "file": "mobile-haumea-iau-2.png",
+      "sha256": "db03e5d859f7e0a7b58b72b8ad47721dd041be485e84a1f7a6bb702f95f64324"
+    },
+    {
+      "file": "mobile-makemake-s-2015-136472-1.png",
+      "sha256": "d3bceeaf69503d4aef70b5ea081b859e6fbcbd3141caea4b49b3523b90436445"
+    },
+    {
+      "file": "mobile-pluto-iau-1.png",
+      "sha256": "98edd3e21a031f34a4bc75c8e7a5bb67489195ccb493326c6ab7b47f966d8a3d"
+    },
+    {
+      "file": "mobile-pluto-iau-2.png",
+      "sha256": "889924b4c5875eefd3889a32f7a51019c2d6f80cf079b6831e6e7d8a323f9fac"
+    },
+    {
+      "file": "mobile-pluto-iau-3.png",
+      "sha256": "cc22eb12aa9e9b814d1a2b8df0c7f18c02597886d236cacebbea29ec027bd303"
+    },
+    {
+      "file": "mobile-pluto-iau-4.png",
+      "sha256": "b94c0799f62b82daed6d3fe561daf07f9afeece6250d1113f4c72b2964397bc1"
+    },
+    {
+      "file": "mobile-pluto-iau-5.png",
+      "sha256": "6a0f9c642e19765093c93af0ebfb2658186c0832224da4e766ce2d88cdfbfb67"
+    },
+    {
+      "file": "mobile-jupiter.png",
+      "sha256": "f330b900d0ae3108f36115e772a1c4c0b61a104ca816521ea67884474d02ce28"
+    },
+    {
+      "file": "mobile-jupiter-sunlight.png",
+      "sha256": "ef8ac6181611794f9d307c35fb7559259c1a75abddf6f6b66bd75118a206be49"
+    },
+    {
+      "file": "mobile-neptune.png",
+      "sha256": "61e49e3d81401aa47f5657b2f62abcca67282aa84f18f086687aad69dcbc9b5b"
+    },
+    {
+      "file": "mobile-neptune-sunlight.png",
+      "sha256": "20964a58bb1a56a4a5a6bbca46bd125dea57347f5cec1999502b4d2e1dd79469"
+    },
+    {
+      "file": "mobile-saturn.png",
+      "sha256": "6589d83e0a5011a209e08c8221054d395cb55059dbe724da33e5c84096563ec5"
+    },
+    {
+      "file": "mobile-uranus.png",
+      "sha256": "157b7708e5b8d599268c07451b4ca1ed8ea01d4d249e0d97fa7c581e1f8d4f3b"
+    },
+    {
+      "file": "mobile-earth.png",
+      "sha256": "0bd282ebd137152e908fc9e1b797843510bc6498b01d2becc1a4a2a6179fd328"
+    },
+    {
+      "file": "mobile-moon.png",
+      "sha256": "4f4e1c900c564f5bf8b159f7501599a0d7506a707b396c949e2075db4366f76b"
+    },
+    {
+      "file": "mobile-sun.png",
+      "sha256": "0b9d909bd07d1b9d73db20eb847abef8acebf9de2041470e424420cb3e0b91f5"
+    }
+  ],
+  "fps": [
+    {
+      "name": "Плутон",
+      "frames": 261,
+      "elapsedMs": 2006.0999999999767,
+      "fps": 130.1031852848826
+    },
+    {
+      "name": "Хаумеа",
+      "frames": 259,
+      "elapsedMs": 2002.2999999999884,
+      "fps": 129.35124606702368
+    },
+    {
+      "name": "Эрида",
+      "frames": 262,
+      "elapsedMs": 2000.5999999999767,
+      "fps": 130.9607117864656
+    },
+    {
+      "name": "Макемаке",
+      "frames": 262,
+      "elapsedMs": 2003.4000000000233,
+      "fps": 130.77767794748775
+    },
+    {
+      "name": "Церера",
+      "frames": 263,
+      "elapsedMs": 2000.2000000000116,
+      "fps": 131.48685131486775
+    },
+    {
+      "name": "Земля",
+      "frames": 269,
+      "elapsedMs": 2004,
+      "fps": 134.2315369261477
+    },
+    {
+      "name": "Солнце",
+      "frames": 263,
+      "elapsedMs": 2006.7999999999884,
+      "fps": 131.05441498903804
+    }
+  ],
+  "warmupFPS": [
+    {
+      "round": 1,
+      "name": "Плутон",
+      "frames": 262,
+      "elapsedMs": 2002.199999999997,
+      "fps": 130.85605833583077
+    },
+    {
+      "round": 1,
+      "name": "Хаумеа",
+      "frames": 262,
+      "elapsedMs": 2001.699999999997,
+      "fps": 130.88874456711815
+    },
+    {
+      "round": 1,
+      "name": "Эрида",
+      "frames": 263,
+      "elapsedMs": 2003.1000000000058,
+      "fps": 131.2964904398179
+    },
+    {
+      "round": 1,
+      "name": "Макемаке",
+      "frames": 261,
+      "elapsedMs": 2007.699999999997,
+      "fps": 129.99950191761735
+    },
+    {
+      "round": 1,
+      "name": "Церера",
+      "frames": 262,
+      "elapsedMs": 2002.2000000000116,
+      "fps": 130.85605833582983
+    },
+    {
+      "round": 1,
+      "name": "Земля",
+      "frames": 267,
+      "elapsedMs": 2004.1999999999825,
+      "fps": 133.22023750124853
+    },
+    {
+      "round": 1,
+      "name": "Солнце",
+      "frames": 262,
+      "elapsedMs": 2006.8999999999942,
+      "fps": 130.5496038666604
+    },
+    {
+      "round": 2,
+      "name": "Плутон",
+      "frames": 264,
+      "elapsedMs": 2003.7999999999884,
+      "fps": 131.74967561632974
+    },
+    {
+      "round": 2,
+      "name": "Хаумеа",
+      "frames": 262,
+      "elapsedMs": 2003.8000000000175,
+      "fps": 130.75157201317384
+    },
+    {
+      "round": 2,
+      "name": "Эрида",
+      "frames": 262,
+      "elapsedMs": 2003.6000000000058,
+      "fps": 130.76462367738034
+    },
+    {
+      "round": 2,
+      "name": "Макемаке",
+      "frames": 262,
+      "elapsedMs": 2001,
+      "fps": 130.93453273363318
+    },
+    {
+      "round": 2,
+      "name": "Церера",
+      "frames": 264,
+      "elapsedMs": 2006.5,
+      "fps": 131.57238973336655
+    },
+    {
+      "round": 2,
+      "name": "Земля",
+      "frames": 266,
+      "elapsedMs": 2004.2000000000116,
+      "fps": 132.7212853008674
+    },
+    {
+      "round": 2,
+      "name": "Солнце",
+      "frames": 260,
+      "elapsedMs": 2002.3999999999942,
+      "fps": 129.8441869756296
+    }
+  ],
+  "resources": [
+    {
+      "label": "cold",
+      "textureEvents": [],
+      "gpu": [
+        {
+          "buffers": 245,
+          "bytes": 912876,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "before-slow-path-warmup",
+      "textureEvents": [],
+      "gpu": [
+        {
+          "buffers": 469,
+          "bytes": 2803596,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "sun-baseline-1",
+      "textureEvents": [],
+      "gpu": [
+        {
+          "buffers": 521,
+          "bytes": 3207916,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "sun-baseline-2",
+      "textureEvents": [],
+      "gpu": [
+        {
+          "buffers": 521,
+          "bytes": 3207916,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-0",
+      "textureEvents": [],
+      "gpu": [
+        {
+          "buffers": 477,
+          "bytes": 2839436,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-10",
+      "textureEvents": [],
+      "gpu": [
+        {
+          "buffers": 477,
+          "bytes": 2839436,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "warm-20",
+      "textureEvents": [],
+      "gpu": [
+        {
+          "buffers": 477,
+          "bytes": 2839436,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    },
+    {
+      "label": "post-fps",
+      "textureEvents": [],
+      "gpu": [
+        {
+          "buffers": 521,
+          "bytes": 3207916,
+          "programs": 11,
+          "shaders": 0,
+          "textures": 5,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failure": "Live GPU resources grew on the warmed FPS path",
+  "endedAt": "2026-10-28T03:32:05.057Z"
+}

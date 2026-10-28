@@ -1,0 +1,16 @@
+{"label":"cold","gpu":[{"buffers":245,"bytes":912876,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"before-slow-path-warmup","gpu":[{"buffers":473,"bytes":2821516,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"sun-baseline-1","gpu":[{"buffers":521,"bytes":3207916,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"sun-baseline-2","gpu":[{"buffers":521,"bytes":3207916,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"warm-0","gpu":[{"buffers":477,"bytes":2839436,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"warm-10","gpu":[{"buffers":477,"bytes":2839436,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"warm-20","gpu":[{"buffers":477,"bytes":2839436,"programs":11,"shaders":0,"textures":8,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+{"label":"post-fps","gpu":[{"buffers":521,"bytes":3207916,"programs":11,"shaders":0,"textures":5,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"}]}
+file:///D:/Quasarium/scripts/e3-dwarfs-qa.mjs:247
+    throw new Error('Live GPU resources grew on the warmed FPS path');
+          ^
+
+Error: Live GPU resources grew on the warmed FPS path
+    at file:///D:/Quasarium/scripts/e3-dwarfs-qa.mjs:247:11
+
+Node.js v24.18.0

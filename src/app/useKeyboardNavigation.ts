@@ -72,7 +72,10 @@ export function useKeyboardNavigation(): void {
           const body = objectRegistry.require(hovered).body;
           if (state.continuous) {
             void engine.selectBody(body.id);
-          } else if (body.kind === 'planet' && state.scale.level === 'SOLAR_SYSTEM') {
+          } else if (
+            (body.kind === 'planet' || body.kind === 'dwarf_planet') &&
+            state.scale.level === 'SOLAR_SYSTEM'
+          ) {
             void engine.enterPlanetSystem(body.id);
           } else if (body.kind === 'moon') {
             void engine.enterBodyDetail(body.id);

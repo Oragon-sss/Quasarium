@@ -1,7 +1,7 @@
 import { useMemo, useRef, type MutableRefObject } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { type Group } from 'three';
-import { coordinateMapper, PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
+import { coordinateMapper, PROTOTYPE_IDS, isSchematicBody } from '@core/scale/CoordinateMapper';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 /** Persistent orbit curves; the Moon's curve travels with Earth, not the camera. */
@@ -9,7 +9,7 @@ export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) 
   const groups = useRef(new Map<string, Group>());
   const points = useMemo(
     () =>
-      PROTOTYPE_IDS.filter((id) => id !== 'sun').map((id) => {
+      PROTOTYPE_IDS.filter((id) => id !== 'sun' && !isSchematicBody(id)).map((id) => {
         const period = objectRegistry.require(id).body.orbit!.orbitalPeriodDays!;
         const positions = new Float32Array(192 * 3);
         for (let i = 0; i < 192; i++) {

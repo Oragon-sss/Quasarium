@@ -1,0 +1,95 @@
+{
+  "retrievedAt": "2026-10-28",
+  "sources": [
+    {
+      "id": "sbdb-ceres",
+      "file": "sbdb-ceres.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=1&phys-par=1&full-prec=1&sat=1",
+      "sha256": "9f34fee029df047c10cd8e3bdf0adeb731314fe107793e409a5a8682f9728367"
+    },
+    {
+      "id": "sbdb-pluto",
+      "file": "sbdb-pluto.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=134340&phys-par=1&full-prec=1&sat=1",
+      "sha256": "e206ee69eef7e28830f8dbeba8280e0add095e3db48444f66750561a2cdfa115"
+    },
+    {
+      "id": "sbdb-eris",
+      "file": "sbdb-eris.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136199&phys-par=1&full-prec=1&sat=1",
+      "sha256": "97482485add0817272f6e8fd537ae660090b2cdf934bafeed416c7153267a5be"
+    },
+    {
+      "id": "sbdb-haumea",
+      "file": "sbdb-haumea.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136108&phys-par=1&full-prec=1&sat=1",
+      "sha256": "3eb727ac467ab9c46485b0d7fb821f507b97e950753f24a783781966d8020fba"
+    },
+    {
+      "id": "sbdb-makemake",
+      "file": "sbdb-makemake.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136472&phys-par=1&full-prec=1&sat=1",
+      "sha256": "b73665c812fca9a1d4c1ac35038983b4bd7bba5a43119b505a9c73be16e26aae"
+    },
+    {
+      "id": "jpl-dwarf-physical",
+      "file": "jpl-dwarf-physical.html",
+      "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "sha256": "e49a487947295c389ba6e5833dd8fb04b63e826d39f70c123881882096e5e68b"
+    },
+    {
+      "id": "jpl-moon-physical",
+      "file": "jpl-moon-physical.html",
+      "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "sha256": "9a9c004d950923ea368a8c4815d813c9c232c332d1586402a23b15d9581370d1"
+    },
+    {
+      "id": "jpl-moon-elements",
+      "file": "jpl-moon-elements.html",
+      "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "sha256": "52c7f383c284bc9300fd151758d1df80c43993e3d1b1a1143554430c80032ed5"
+    },
+    {
+      "id": "nasa-pluto",
+      "file": "nasa-pluto.html",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "sha256": "7fac265d6a746587e77d8c6da40637fe760152375c2040f3e9d3c7ea65cfc136"
+    },
+    {
+      "id": "nasa-ceres",
+      "file": "nasa-ceres.html",
+      "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+      "sha256": "e1e816083479e0c6ce80032adfd0154ded35d2a6e913d62400dd2a4d5751f11d"
+    },
+    {
+      "id": "nasa-eris",
+      "file": "nasa-eris.html",
+      "url": "https://science.nasa.gov/dwarf-planets/eris/",
+      "sha256": "48c88908b8727898747756d605e970a17734fbcb991f3ef063cc17b35f51b265"
+    },
+    {
+      "id": "nasa-haumea",
+      "file": "nasa-haumea.html",
+      "url": "https://science.nasa.gov/dwarf-planets/haumea/",
+      "sha256": "a61d959dfc8973a8ba7eb19cc12d8d815cb69f5d3d571e50a01788235ec0e700"
+    },
+    {
+      "id": "nasa-makemake",
+      "file": "nasa-makemake.html",
+      "url": "https://science.nasa.gov/dwarf-planets/makemake/",
+      "sha256": "f4bace3c41d7752c25999d0d9aa99a7c650599d82a7abea1f1300f2ff0c40fd6"
+    },
+    {
+      "id": "sbdb-docs",
+      "file": "sbdb-docs.html",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb.html",
+      "sha256": "a7361e4de7c45407c2d929f3ec40db3bcedd4312fd322fe8a854b37065311390"
+    },
+    {
+      "id": "pluto-pole",
+      "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "file": "pck00011.tpc",
+      "sha256": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1"
+    }
+  ]
+}

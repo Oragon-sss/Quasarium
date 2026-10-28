@@ -35,11 +35,12 @@ describe('shipped catalogue', () => {
     expect(errors).toEqual([]);
   });
 
-  it('contains the Sun, eight planets and seventeen featured moons', () => {
+  it('contains the Sun, eight planets, five dwarfs and twenty-six featured moons', () => {
     expect(bodies.filter((body) => body.kind === 'star')).toHaveLength(1);
     expect(bodies.filter((body) => body.kind === 'planet')).toHaveLength(8);
-    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(17);
-    expect(bodies).toHaveLength(26);
+    expect(bodies.filter((body) => body.kind === 'dwarf_planet')).toHaveLength(5);
+    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(26);
+    expect(bodies).toHaveLength(40);
   });
 
   it('gives every populated field a source', () => {
@@ -60,7 +61,9 @@ describe('shipped catalogue', () => {
   it('points every source at a real NASA or JPL page', () => {
     for (const body of bodies) {
       for (const entry of body.provenance) {
-        expect(entry.sourceUrl, `${body.id}.${entry.field}`).toMatch(/^https:\/\/(ssd\.jpl|science)\.nasa\.gov\//);
+        expect(entry.sourceUrl, `${body.id}.${entry.field}`).toMatch(
+          /^https:\/\/(ssd\.jpl|ssd-api\.jpl|naif\.jpl|science)\.nasa\.gov\//,
+        );
         expect(entry.retrievedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       }
     }
@@ -120,7 +123,8 @@ describe('catalogue structure', () => {
     for (const body of bodies) {
       expect(body.names.ru.length, body.id).toBeGreaterThan(0);
       expect(body.names.en.length, body.id).toBeGreaterThan(0);
-      expect(body.names.ru).not.toBe(body.names.en);
+      if (body.names.designation) expect(body.names.en).toBe(body.names.designation);
+      else expect(body.names.ru).not.toBe(body.names.en);
     }
   });
 });
@@ -177,7 +181,10 @@ describe('physical plausibility', () => {
     expect(earth.physical.radiusKm).toBeCloseTo(6371, 0);
     expect(value(earth.physical.massKg, 'earth.physical.massKg') / 1e24).toBeCloseTo(5.972, 2);
     expect(earth.physical.surfaceGravityMs2).toBeCloseTo(9.8, 1);
-    expect(value(earth.orbit?.semiMajorAxisKm, 'earth.orbit.semiMajorAxisKm') / 1.495978707e8).toBeCloseTo(1, 4);
+    expect(value(earth.orbit?.semiMajorAxisKm, 'earth.orbit.semiMajorAxisKm') / 1.495978707e8).toBeCloseTo(
+      1,
+      4,
+    );
   });
 
   it('agrees with independently known values for the Moon', () => {

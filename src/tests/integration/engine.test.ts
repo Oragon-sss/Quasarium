@@ -134,7 +134,7 @@ describe('navigation rules', () => {
   });
 
   it('refuses to navigate to a body that does not exist', async () => {
-    await expect(engine.enterPlanetSystem('pluto')).rejects.toThrow();
+    await expect(engine.enterPlanetSystem('nonexistent-body')).rejects.toThrow();
     await expect(engine.focusObject('nibiru')).rejects.toThrow();
   });
 

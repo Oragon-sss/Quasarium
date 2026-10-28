@@ -48,6 +48,9 @@ jobs:
       - name: Confirmed satellite catalogue (not active scene)
         run: pnpm check:satellites
 
+      - name: Dwarf systems and source snapshots
+        run: pnpm check:dwarfs
+
       - name: Build
         run: pnpm build
 

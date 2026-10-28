@@ -61,6 +61,10 @@ export const orbitSchema = z.object({
   meanAnomalyAtEpochDeg: z.number().nullable(),
   epoch: z.string().min(1).nullable(),
   referenceFrame: z.string().min(1).nullable(),
+  /** Optional explicit common-clock adapter; absent on historical records. */
+  epochJdTdb: z.number().finite().positive().optional(),
+  framePoleRaDeg: z.number().finite().min(0).lt(360).optional(),
+  framePoleDecDeg: z.number().finite().min(-90).max(90).optional(),
 });
 
 export const environmentSchema = z.object({
@@ -106,6 +110,8 @@ export const celestialBodySchema = z
       ru: z.string().min(1),
       en: z.string().min(1),
       designation: z.string().optional(),
+      /** Search aliases/nicknames, not a replacement for the official designation. */
+      aliases: z.array(z.string().min(1)).optional(),
     }),
     physical: physicalSchema,
     orbit: orbitSchema.nullable(),
@@ -155,6 +161,15 @@ export const celestialBodySchema = z
     }
     requireSource(body.environment, 'environment');
     if (body.orbit) requireSource(body.orbit, 'orbit');
+    if (
+      body.orbit &&
+      (body.orbit.framePoleRaDeg === undefined) !== (body.orbit.framePoleDecDeg === undefined)
+    )
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['orbit'],
+        message: 'A frame pole requires both RA and declination.',
+      });
 
     // Orbital elements are meaningless without an epoch and a frame.
     if (body.orbit) {

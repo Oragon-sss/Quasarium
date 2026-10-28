@@ -32,7 +32,9 @@
     "drafts:update": "tsx scripts/check-moon-drafts.ts --write",
     "check:satellites": "tsx scripts/check-satellites.ts",
     "satellites:update": "tsx scripts/check-satellites.ts --write",
-    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:encoding",
+    "check:dwarfs": "tsx scripts/check-dwarfs.ts",
+    "dwarfs:update": "tsx scripts/check-dwarfs.ts --write",
+    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:encoding",
     "check:encoding": "tsx scripts/check-encoding.ts"
   },
   "dependencies": {

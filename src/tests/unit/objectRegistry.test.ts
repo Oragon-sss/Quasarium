@@ -3,7 +3,7 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('registry structure', () => {
   it('loads the whole shipped catalogue', () => {
-    expect(objectRegistry.all).toHaveLength(26);
+    expect(objectRegistry.all).toHaveLength(40);
   });
 
   it('finds the Sun at the root', () => {
@@ -22,9 +22,9 @@ describe('registry structure', () => {
   });
 
   it('knows a body it has never heard of is missing', () => {
-    expect(objectRegistry.has('pluto')).toBe(false);
-    expect(objectRegistry.get('pluto')).toBeUndefined();
-    expect(() => objectRegistry.require('pluto')).toThrow();
+    expect(objectRegistry.has('nonexistent-body')).toBe(false);
+    expect(objectRegistry.get('nonexistent-body')).toBeUndefined();
+    expect(() => objectRegistry.require('nonexistent-body')).toThrow();
   });
 
   it('returns the featured moons in catalogue order', () => {
@@ -36,7 +36,7 @@ describe('registry structure', () => {
 describe('visibility per level', () => {
   it('shows the Sun and the planets at the top level', () => {
     const visible = objectRegistry.visibleAt('SOLAR_SYSTEM', null);
-    expect(visible).toHaveLength(9);
+    expect(visible).toHaveLength(14);
     expect(visible.map((body) => body.id)).toContain('sun');
     expect(visible.map((body) => body.id)).toContain('neptune');
   });

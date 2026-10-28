@@ -2,6 +2,20 @@ import { test, expect } from '../e2e/fixtures';
 import type { Page } from '@playwright/test';
 type Body = { id: string; uuid: string; world: number[]; radius: number; lod: string; x: number; y: number };
 const expectedIds = [
+  'ceres',
+  'pluto',
+  'eris',
+  'haumea',
+  'makemake',
+  'pluto-iau-1',
+  'pluto-iau-2',
+  'pluto-iau-3',
+  'pluto-iau-4',
+  'pluto-iau-5',
+  'eris-iau-1',
+  'haumea-iau-1',
+  'haumea-iau-2',
+  'makemake-s-2015-136472-1',
   'sun',
   'mercury',
   'venus',

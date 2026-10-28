@@ -24,6 +24,7 @@ import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/ill
 import './App.css';
 import { BELT_DISCLOSURE } from '@core/scale/mainBelt';
 import { hasRingModel } from '@core/scale/ringLayout';
+import { isSchematicBody } from '@core/scale/CoordinateMapper';
 import { STRUCTURE_SOURCES } from '@data/structures';
 
 /**
@@ -143,9 +144,9 @@ export function App() {
 
   const focused = focusedId ? objectRegistry.get(focusedId)?.body : undefined;
   const distortion = coordinateMapper.getDistortion(level);
-  const planets = objectRegistry.planets.filter((body) => !continuous || isPrototypeBody(body.id));
+  const primaries = objectRegistry.primaries.filter((body) => !continuous || isPrototypeBody(body.id));
   const moons = continuous
-    ? objectRegistry.planets.flatMap((planet) => objectRegistry.featuredMoons(planet.id))
+    ? objectRegistry.primaries.flatMap((planet) => objectRegistry.featuredMoons(planet.id))
     : focusedId && level !== 'SOLAR_SYSTEM'
       ? objectRegistry.featuredMoons(path[0] ?? focusedId)
       : [];
@@ -153,10 +154,15 @@ export function App() {
   const systemPlanet =
     focused?.kind === 'moon'
       ? objectRegistry.require(focused.parentId!).body
-      : focused?.kind === 'planet'
+      : focused?.kind === 'planet' || focused?.kind === 'dwarf_planet'
         ? focused
         : null;
-  const systemTitle = systemPlanet?.id === 'earth' ? 'Земля и Луна' : `${systemPlanet?.names.ru} и спутники`;
+  const systemTitle =
+    systemPlanet?.id === 'earth'
+      ? 'Земля и Луна'
+      : systemPlanet && objectRegistry.featuredMoons(systemPlanet.id).length
+        ? `${systemPlanet.names.ru} и спутники`
+        : (systemPlanet?.names.ru ?? '');
   const searchResults = objectRegistry
     .search(searchQuery)
     .filter((b) => !continuous || isPrototypeBody(b.id));
@@ -264,7 +270,7 @@ export function App() {
             </div>
             <p id="catalog-search-hint" className="app-search-note">
               {continuous
-                ? '8 планет и 17 основных спутников. Новые тела — болванки; список спутников неполный. Поиск по русскому или английскому названию.'
+                ? '8 планет, 5 карликовых планет и 26 спутников. Новые тела — болванки; у четырёх спутников размещение условное. Список спутников неполный. Поиск по русскому или английскому названию.'
                 : `Русское или английское название. В каталоге ${objectRegistry.all.length} объектов; список спутников неполный.`}
             </p>
           </div>
@@ -289,7 +295,11 @@ export function App() {
                           ? `Спутник · ${objectRegistry.require(body.parentId!).body.names.ru}`
                           : body.kind === 'planet'
                             ? 'Планета'
-                            : 'Звезда'}
+                            : body.kind === 'dwarf_planet'
+                              ? 'Карликовая планета'
+                              : body.kind === 'star'
+                                ? 'Звезда'
+                                : 'Малое тело'}
                       </span>
                     </button>
                   </li>
@@ -306,9 +316,9 @@ export function App() {
               >
                 Солнце
               </button>
-              <h2 className="app-sidebar-title">Планеты</h2>
+              <h2 className="app-sidebar-title">Планеты и карликовые планеты</h2>
               <ul className="app-object-list">
-                {planets.map((planet) => (
+                {primaries.map((planet) => (
                   <li
                     key={planet.id}
                     className="app-object-group"
@@ -467,17 +477,18 @@ export function App() {
                   </button>
                 </div>
               )}
-            {focused?.kind === 'planet' && level === 'PLANET_SYSTEM' && (
-              <div className="app-scene-controls">
-                <button type="button" onClick={() => void engine.enterBodyDetail(focused.id)}>
-                  {continuous
-                    ? focused.id === 'earth'
-                      ? 'Рассмотреть Землю'
-                      : `Рассмотреть: ${focused.names.ru}`
-                    : 'Рассмотреть планету'}
-                </button>
-              </div>
-            )}
+            {(focused?.kind === 'planet' || focused?.kind === 'dwarf_planet') &&
+              level === 'PLANET_SYSTEM' && (
+                <div className="app-scene-controls">
+                  <button type="button" onClick={() => void engine.enterBodyDetail(focused.id)}>
+                    {continuous
+                      ? focused.id === 'earth'
+                        ? 'Рассмотреть Землю'
+                        : `Рассмотреть: ${focused.names.ru}`
+                      : 'Рассмотреть планету'}
+                  </button>
+                </div>
+              )}
             <div className="app-mobile-controls">
               <button
                 type="button"
@@ -605,6 +616,20 @@ function BodyCard({ id }: { id: string }) {
     <article>
       <h2 className="app-card-title">{body.names.ru}</h2>
       <p className="app-card-subtitle">{body.names.en}</p>
+      {body.kind === 'dwarf_planet' && <p className="app-card-note">Карликовая планета</p>}
+      {isSchematicBody(id) && (
+        <p className="app-card-note app-art-disclosure">
+          Условное размещение: проверенная орбита в этом наборе не задана. Спутник неподвижен относительно
+          родителя, линия орбиты не показана. Размер условный; это не наблюдённое положение или форма.
+        </p>
+      )}
+      {id === 'haumea' && (
+        <p className="app-card-note">
+          Хаумеа вытянута. Здесь показан условный эллипсоид: пропорции и ориентация художественные, не
+          измеренная трёхосная модель. Табличный средний радиус не описывает её полную форму; кольцо ещё не
+          визуализировано.
+        </p>
+      )}
       <h3 className="app-card-section">Визуальные материалы</h3>
       {continuous && surfaceStyle === 'illustrated' && supportsIllustration(id) && (
         <p className="app-card-note app-art-disclosure">{ILLUSTRATED_DISCLOSURE}</p>
@@ -717,13 +742,21 @@ function BodyCard({ id }: { id: string }) {
       <h3 className="app-card-section">Источники</h3>
       <ul className="app-sources">
         {sources.map((source) => (
-          <li key={source}>{source}</li>
+          <li key={source}>
+            <a
+              href={body.provenance.find((entry) => entry.source === source)!.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {source}
+            </a>
+          </li>
         ))}
       </ul>
 
       {body.todo.length > 0 && (
         <p className="app-card-note">
-          Часть характеристик пока не заполнена: для них не найдено проверенного источника.
+          Часть характеристик ещё не проверена или неизвестна. Пустое поле не означает нулевое значение.
         </p>
       )}
     </article>

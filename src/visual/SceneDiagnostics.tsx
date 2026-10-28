@@ -67,6 +67,20 @@ export function SceneDiagnostics() {
     }> = [];
     delete gl.domElement.dataset.belt;
     scene.traverse((object) => {
+      if (object.userData.surfaceBodyId === 'haumea') {
+        const vertices = (object as Mesh).geometry.getAttribute('position');
+        const bounds = [Infinity, Infinity, -Infinity, -Infinity];
+        for (let i = 0; i < vertices.count; i++) {
+          point.current.fromBufferAttribute(vertices, i).applyMatrix4(object.matrixWorld).project(camera);
+          const x = ((point.current.x + 1) * gl.domElement.clientWidth) / 2,
+            y = ((1 - point.current.y) * gl.domElement.clientHeight) / 2;
+          bounds[0] = Math.min(bounds[0]!, x);
+          bounds[1] = Math.min(bounds[1]!, y);
+          bounds[2] = Math.max(bounds[2]!, x);
+          bounds[3] = Math.max(bounds[3]!, y);
+        }
+        gl.domElement.dataset.haumeaBounds = JSON.stringify(bounds);
+      }
       if (object.userData.beltModel) {
         const belt = object as unknown as {
           geometry: { drawRange: { count: number }; uuid: string };

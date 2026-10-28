@@ -10,7 +10,12 @@ import { IllustratedAtmosphere } from '@visual/bodies/IllustratedAtmosphere';
 import { EarthLayers } from '@visual/bodies/EarthLayers';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { coordinateMapper, PROTOTYPE_IDS, isPlaceholderBody } from '@core/scale/CoordinateMapper';
+import {
+  coordinateMapper,
+  PROTOTYPE_IDS,
+  isPlaceholderBody,
+  prototypeShape,
+} from '@core/scale/CoordinateMapper';
 import { PlaceholderMaterial } from '@visual/bodies/PlaceholderMaterial';
 import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
@@ -150,7 +155,7 @@ function hitRadiusFor(
 /** Clicking a planet enters its system; clicking a moon opens it. */
 async function selectBody(body: CelestialBody): Promise<void> {
   if (useEngineStore.getState().continuous) return engine.selectBody(body.id);
-  if (body.kind === 'planet') {
+  if (body.kind === 'planet' || body.kind === 'dwarf_planet') {
     const level = useEngineStore.getState().scale.level;
     if (level === 'SOLAR_SYSTEM') {
       await engine.enterPlanetSystem(body.id);
@@ -218,9 +223,9 @@ function BodyMarker({
             new SphereGeometry(sceneRadius, 16, 12),
             new SphereGeometry(sceneRadius, placeholder ? 24 : 40, placeholder ? 16 : 28),
             new SphereGeometry(sceneRadius, placeholder ? 32 : 64, placeholder ? 24 : 48),
-          ]
+          ].map((geometry) => geometry.scale(...prototypeShape(body.id)))
         : [],
-    [continuous, body.kind, sceneRadius, placeholder],
+    [continuous, body.kind, body.id, sceneRadius, placeholder],
   );
   useEffect(() => () => geometries.forEach((g) => g.dispose()), [geometries]);
   let textureDistance = cameraDistance;
@@ -267,7 +272,7 @@ function BodyMarker({
     }
     if (level === 'SOLAR_SYSTEM') sunDirection.copy(group.position).negate().normalize();
     else {
-      const planetId = body.kind === 'planet' ? body.id : body.parentId;
+      const planetId = body.kind === 'planet' || body.kind === 'dwarf_planet' ? body.id : body.parentId;
       if (!planetId) return;
       const p = objectRegistry.positionOf(planetId, elapsedDays.current).position;
       sunDirection.set(-p.x, -p.z, -p.y).normalize();
@@ -383,7 +388,15 @@ function BodyMarker({
           onSelect();
         }}
       >
-        <sphereGeometry args={[continuous ? sceneRadius : Math.max(hitRadius, sceneRadius), 12, 8]} />
+        <sphereGeometry
+          args={[
+            continuous
+              ? sceneRadius * Math.max(...prototypeShape(body.id))
+              : Math.max(hitRadius, sceneRadius),
+            12,
+            8,
+          ]}
+        />
         <meshBasicMaterial transparent opacity={0} depthWrite={false} />
       </mesh>
 

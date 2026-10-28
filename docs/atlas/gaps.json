@@ -1,9 +1,9 @@
 {
   "reviewedAt": "2026-10-28",
   "totals": {
-    "bodies": 26,
-    "declaredTodos": 168,
-    "missingFields": 307,
+    "bodies": 40,
+    "declaredTodos": 219,
+    "missingFields": 477,
     "undeclaredMissingFields": 104
   },
   "policies": {
@@ -4138,6 +4138,2226 @@
           "field": "orbit.meanAnomalyAtEpochDeg",
           "declared": true,
           "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "ceres",
+      "declared": [
+        {
+          "id": "ceres/todo-1",
+          "note": "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
+          "fields": [
+            "physical.polarRadiusKm",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ceres/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "ceres/todo-3",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "ceres/todo-4",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "eris-iau-1",
+      "declared": [
+        {
+          "id": "eris-iau-1/todo-1",
+          "note": "TODO(data): physical.radiusKm,equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; a null is not zero.",
+          "fields": [
+            "physical.radiusKm",
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.radiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eris-iau-1/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eris-iau-1/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "eris-iau-1/todo-4",
+          "note": "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic.",
+          "fields": [
+            "orbit"
+          ],
+          "routes": [
+            {
+              "field": "orbit",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.radiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "eris",
+      "declared": [
+        {
+          "id": "eris/todo-1",
+          "note": "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
+          "fields": [
+            "physical.polarRadiusKm",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eris/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "eris/todo-3",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eris/todo-4",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "haumea-iau-1",
+      "declared": [
+        {
+          "id": "haumea-iau-1/todo-1",
+          "note": "TODO(data): physical.radiusKm,equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; a null is not zero.",
+          "fields": [
+            "physical.radiusKm",
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.radiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "haumea-iau-1/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "haumea-iau-1/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "haumea-iau-1/todo-4",
+          "note": "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic.",
+          "fields": [
+            "orbit"
+          ],
+          "routes": [
+            {
+              "field": "orbit",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.radiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "haumea-iau-2",
+      "declared": [
+        {
+          "id": "haumea-iau-2/todo-1",
+          "note": "TODO(data): physical.radiusKm,equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; a null is not zero.",
+          "fields": [
+            "physical.radiusKm",
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.radiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "haumea-iau-2/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "haumea-iau-2/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "haumea-iau-2/todo-4",
+          "note": "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic.",
+          "fields": [
+            "orbit"
+          ],
+          "routes": [
+            {
+              "field": "orbit",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.radiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "haumea",
+      "declared": [
+        {
+          "id": "haumea/todo-1",
+          "note": "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
+          "fields": [
+            "physical.polarRadiusKm",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "haumea/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "haumea/todo-3",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "haumea/todo-4",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "makemake-s-2015-136472-1",
+      "declared": [
+        {
+          "id": "makemake-s-2015-136472-1/todo-1",
+          "note": "TODO(data): physical.radiusKm,equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; a null is not zero.",
+          "fields": [
+            "physical.radiusKm",
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.radiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "makemake-s-2015-136472-1/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "makemake-s-2015-136472-1/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        },
+        {
+          "id": "makemake-s-2015-136472-1/todo-4",
+          "note": "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic.",
+          "fields": [
+            "orbit"
+          ],
+          "routes": [
+            {
+              "field": "orbit",
+              "policy": "orbit"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.radiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "orbit",
+          "declared": true,
+          "policy": "orbit"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "makemake",
+      "declared": [
+        {
+          "id": "makemake/todo-1",
+          "note": "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
+          "fields": [
+            "physical.polarRadiusKm",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "makemake/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "makemake/todo-3",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "makemake/todo-4",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "pluto-iau-1",
+      "declared": [
+        {
+          "id": "pluto-iau-1/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; tabulated density/GM require separate consistency review.",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-1/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-1/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "pluto-iau-2",
+      "declared": [
+        {
+          "id": "pluto-iau-2/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; tabulated density/GM require separate consistency review.",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-2/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-2/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "pluto-iau-3",
+      "declared": [
+        {
+          "id": "pluto-iau-3/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; tabulated density/GM require separate consistency review.",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-3/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-3/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "pluto-iau-4",
+      "declared": [
+        {
+          "id": "pluto-iau-4/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; tabulated density/GM require separate consistency review.",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-4/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-4/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "pluto-iau-5",
+      "declared": [
+        {
+          "id": "pluto-iau-5/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; tabulated density/GM require separate consistency review.",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm",
+            "physical.massKg",
+            "physical.densityGCm3",
+            "physical.surfaceGravityMs2",
+            "physical.rotationPeriodHours",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-5/todo-2",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto-iau-5/todo-3",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "pluto",
+      "declared": [
+        {
+          "id": "pluto/todo-1",
+          "note": "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
+          "fields": [
+            "physical.polarRadiusKm",
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "pluto/todo-3",
+          "note": "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK",
+            "environment.atmosphere",
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "pluto/todo-4",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
         },
         {
           "field": "highlights",

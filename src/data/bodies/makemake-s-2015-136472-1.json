@@ -1,0 +1,67 @@
+{
+  "id": "makemake-s-2015-136472-1",
+  "kind": "moon",
+  "parentId": "makemake",
+  "names": {
+    "ru": "S/2015 (136472) 1",
+    "en": "S/2015 (136472) 1",
+    "designation": "S/2015 (136472) 1",
+    "aliases": [
+      "MK 2",
+      "MK2",
+      "спутник Макемаке"
+    ]
+  },
+  "physical": {
+    "radiusKm": null,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": null,
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "makemake-s-2015-136472-1"
+  },
+  "provenance": [
+    {
+      "field": "names.en",
+      "source": "NASA/JPL SBDB — орбита и подтверждённые спутники",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136472&phys-par=1&full-prec=1&sat=1",
+      "retrievedAt": "2026-10-28",
+      "note": "Confirmed=Y satellite identity, cross-checked against the frozen confirmed catalogue; no official name invented."
+    },
+    {
+      "field": "parentId",
+      "source": "NASA/JPL SBDB — орбита и подтверждённые спутники",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136472&phys-par=1&full-prec=1&sat=1",
+      "retrievedAt": "2026-10-28",
+      "note": "Parent designation checked against this SBDB primary and the frozen stable ID."
+    },
+    {
+      "field": "names.aliases",
+      "source": "NASA — факты о Макемаке",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/makemake/",
+      "retrievedAt": "2026-10-28",
+      "note": "MK 2 is a NASA-described nickname; official designation is retained. Russian search phrase is editorial."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.radiusKm,equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; a null is not zero.",
+    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
+    "TODO(data): highlights — editorial review remains open.",
+    "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic."
+  ]
+}
