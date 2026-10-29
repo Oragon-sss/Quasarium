@@ -3,7 +3,7 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('registry structure', () => {
   it('loads the whole shipped catalogue', () => {
-    expect(objectRegistry.all).toHaveLength(40);
+    expect(objectRegistry.all).toHaveLength(47);
   });
 
   it('finds the Sun at the root', () => {
@@ -36,7 +36,7 @@ describe('registry structure', () => {
 describe('visibility per level', () => {
   it('shows the Sun and the planets at the top level', () => {
     const visible = objectRegistry.visibleAt('SOLAR_SYSTEM', null);
-    expect(visible).toHaveLength(14);
+    expect(visible).toHaveLength(21);
     expect(visible.map((body) => body.id)).toContain('sun');
     expect(visible.map((body) => body.id)).toContain('neptune');
   });

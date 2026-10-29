@@ -1,0 +1,35 @@
+
+Running 14 tests using 2 workers
+
+(node:10576) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15884) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15884) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:10576) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › smallBodies.spec.ts:11:1 › small-body routes, number search and truthful size/ring cards keep one world (9.3s)
+  ok 2 [desktop] › smallBodies.spec.ts:57:1 › three bounded population layers pause, resume and toggle without replacing geometries (18.7s)
+  ok 3 [desktop] › structures.spec.ts:36:1 › main belt is persistent, bounded and switchable without replacing its geometry (10.0s)
+  ok 4 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for jupiter (4.7s)
+  ok 5 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for neptune (4.4s)
+  ok 6 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for saturn (4.6s)
+  ok 7 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for uranus (4.3s)
+(node:7528) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7528) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 9 [mobile] › smallBodies.spec.ts:11:1 › small-body routes, number search and truthful size/ring cards keep one world (14.3s)
+  ok 8 [mobile] › smallBodies.spec.ts:57:1 › three bounded population layers pause, resume and toggle without replacing geometries (16.9s)
+  ok 11 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for jupiter (4.7s)
+  ok 10 [mobile] › structures.spec.ts:36:1 › main belt is persistent, bounded and switchable without replacing its geometry (9.8s)
+  ok 12 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for neptune (5.1s)
+  ok 13 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for saturn (4.6s)
+  ok 14 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for uranus (4.8s)
+
+  14 passed (1.0m)

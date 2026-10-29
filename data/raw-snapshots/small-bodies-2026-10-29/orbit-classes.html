@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="robots" content="nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <title>SBDB (filter)</title>
+    <meta name="description" content="SBDB Filter ParametersVersion: 1.0 (2021 August)change logSeveral SBDB-related APIs benefit by the ability to consider a filteredsubset of the complete SBDB....">
+  
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/app.css">
+    <link rel="canonical" href="https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html">
+
+    <script type="text/javascript" src="/js/vendor/modernizr.js"></script>
+    <script type="text/javascript" src="/js/vendor/jquery.min.js"></script>
+    <script type="text/javascript" src="/js/vendor/fastclick.js"></script>
+    <script type="text/javascript" src="/js/vendor/foundation.min.js"></script>
+
+    <link rel="stylesheet" href="/css/github-markdown.css">
+    <script src="https://cdn.rawgit.com/google/code-prettify/master/loader/run_prettify.js"></script>
+  </head>
+
+  <body>
+
+
+
+
+
+    <!-- force this div to stay at the top of the page to ensure we can always see the menu -->
+    <div class="sticky">
+      <!-- alert when Javascript is disabled -->
+      <noscript>
+        <div data-alert class="alert-box alert">
+          <a href="#" class="close">&times;</a>This site requires JavaScript for most of its functionality.
+          See <a href="http://www.enable-javascript.com">these instructions</a> for enabling JavaScript in your web browser.
+        </div>
+      </noscript>
+      <!-- Top Nav-Bar (begin) -->
+      <nav class="top-bar" role="navigation" data-topbar>
+        <!-- here is the left-side site-logo-go-to-our-home-page button/label -->
+        <ul class="title-area">
+          <li class="name">
+          
+            <div class="logo-container">
+              <div class="nasa-logo">
+                <a id="logo_link_nasa" href="https://www.nasa.gov/">
+                  <img src="/images/transparent.gif" class="hidden-image" alt="NASA Home" />
+                </a>
+                <a id="logo_link_jpl" href="http://www.jpl.nasa.gov/">
+                  <img src="/images/transparent.gif" class="hidden-image" alt="JPL Home" />
+                </a>
+                <a id="logo_link_caltech" href="http://www.caltech.edu/">
+                  <img src="/images/transparent.gif" class="hidden-image" alt="Caltech Home" />
+                </a>
+              </div>
+            </div>
+          </li>
+          
+          <li class="toggle-topbar menu-icon"><a href="/"><span><img id="gear_logo" src="/images/logo_gears.png" alt="Home" /></span></a></li>
+        </ul>
+        <!-- start of main navigation buttons -->
+        <section class="top-bar-section">
+          <ul class="right">
+            <li><a href="/"><div id="api_logo"><img src="/images/api_logo.png" alt="Home" /></div></a></li>
+            <li class="divider"></li>
+            <li><a href="/about/">About</a></li>
+            <li class="divider"></li>
+            <li><a href="/doc/">Documents</a></li>
+          </ul>
+        </section>
+      </nav>
+      <!-- Top Nav-Bar (end) -->
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+<!-- page content: begin -->
+
+
+<div class="markdown-body">
+<div class="row">
+  <div class="small-12 columns">
+
+
+
+
+
+<h1 id="sbdb-filter-parameters">SBDB Filter Parameters</h1>
+<p><strong>Version: 1.0</strong> (2021 August)<br /><a href="#change_log">change log</a></p>
+
+<p>Several SBDB-related APIs benefit by the ability to consider a filtered
+subset of the complete SBDB.
+This document details the common set of query parameters used in these APIs.</p>
+
+<p>For more information about JPL’s SBDB, see <a href="https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html">this page</a>
+from the <a href="https://ssd.jpl.nasa.gov/">SSD website</a>.</p>
+
+<h2 id="query-parameters">Query Parameters</h2>
+
+<p>Note that all parameter names are prefixed with <code class="language-plaintext highlighter-rouge">sb-</code> to reduce the chance of
+name conflicts with other API query parameters.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th style="text-align: center">Type</th>
+      <th style="text-align: center">Allowable Values</th>
+      <th style="text-align: center">Mode</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>sb-ns</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">n</code>,<code class="language-plaintext highlighter-rouge">u</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">Q</code></td>
+      <td>Numbered status: restrict query results to eher numbered (<code class="language-plaintext highlighter-rouge">n</code>) or unnumbered (<code class="language-plaintext highlighter-rouge">u</code>) small-bodies</td>
+    </tr>
+    <tr>
+      <td>sb-kind</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">a</code>,<code class="language-plaintext highlighter-rouge">c</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">Q</code></td>
+      <td>Limit results to either asteroids-only (<code class="language-plaintext highlighter-rouge">a</code>) or comets-only (<code class="language-plaintext highlighter-rouge">c</code>)</td>
+    </tr>
+    <tr>
+      <td>sb-group</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">neo</code>,<code class="language-plaintext highlighter-rouge">pha</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">Q</code></td>
+      <td>Limit results to NEOs-only (<code class="language-plaintext highlighter-rouge">neo</code>) or PHAs-only (<code class="language-plaintext highlighter-rouge">pha</code>)</td>
+    </tr>
+    <tr>
+      <td>sb-class</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: center"><em>see description</em></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">Q</code></td>
+      <td>Limit results to small-bodies with orbits of the specified class (or classes). Allowable values are valid 3-character orbit-class codes (see section below on orbit classes). If specifying more than one class, separate entities with a comma (e.g., <code class="language-plaintext highlighter-rouge">TJN,CEN</code>). Codes are <strong>case-sensitive</strong>.</td>
+    </tr>
+    <tr>
+      <td>sb-sat</td>
+      <td style="text-align: center">boolean</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">true</code> or <code class="language-plaintext highlighter-rouge">1</code>, <code class="language-plaintext highlighter-rouge">false</code> or <code class="language-plaintext highlighter-rouge">0</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">Q</code></td>
+      <td>Limit results to small-bodies with at least one known satellite.</td>
+    </tr>
+    <tr>
+      <td>sb-xfrag</td>
+      <td style="text-align: center">boolean</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">true</code> or <code class="language-plaintext highlighter-rouge">1</code>, <code class="language-plaintext highlighter-rouge">false</code> or <code class="language-plaintext highlighter-rouge">0</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">Q</code></td>
+      <td>Exclude all comet fragments (if any) from results.</td>
+    </tr>
+    <tr>
+      <td>sb-cdata</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: center"><em>see description</em></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">Q</code></td>
+      <td>Custom field constraints. See <a href="#constraints">section</a> detailing this parameter below. Maximum length is 2048 characters.</td>
+    </tr>
+    <tr>
+      <td>sb-defs</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">class</code>,<code class="language-plaintext highlighter-rouge">field</code>,<code class="language-plaintext highlighter-rouge">all</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">I</code></td>
+      <td>Return SBDB definitions and data related to available filter constraints. These data are typically only useful in supporting webpage apps. See “mode” <code class="language-plaintext highlighter-rouge">I</code> section below for details.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="available-sbdb-orbit-classes">Available SBDB Orbit Classes</h2>
+
+<p>Orbit class codes are listed in the table below, ordered by asteroids and increasing semimajor axis, then by comets.
+The “Kind” column indicates whether the class is generally associated with asteroids or comets.
+Those classes for which the object is not clearly associated with asteroids or comets is indicated with a blank value for “Kind”.
+Comet class names with a trailing <code class="language-plaintext highlighter-rouge">*</code> indicate a classical definition for that orbit class.</p>
+
+<blockquote>
+  <p>Orbit class codes are <strong>case-sensitive</strong>.</p>
+</blockquote>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Code</th>
+      <th style="text-align: left">Name</th>
+      <th style="text-align: center">Kind</th>
+      <th style="text-align: left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">IEO</td>
+      <td style="text-align: left">Atira</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">An asteroid orbit contained entirely within the orbit of the Earth (Q &lt; 0.983 au). Also known as an Interior Earth Object</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">ATE</td>
+      <td style="text-align: left">Aten</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Near-Earth asteroid orbits similar to that of 2062 Aten (a &lt; 1.0 au; Q &gt; 0.983 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">APO</td>
+      <td style="text-align: left">Apollo</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Near-Earth asteroid orbits which cross the Earth’s orbit similar to that of 1862 Apollo (a &gt; 1.0 au; q &lt; 1.017 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">AMO</td>
+      <td style="text-align: left">Amor</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Near-Earth asteroid orbits similar to that of 1221 Amor (1.017 au &lt; q &lt; 1.3 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">MCA</td>
+      <td style="text-align: left">Mars-crossing Asteroid</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Asteroids that cross the orbit of Mars constrained by (1.3 au &lt; q &lt; 1.666 au; a &lt; 3.2 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">IMB</td>
+      <td style="text-align: left">Inner Main-belt Asteroid</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Asteroids with orbital elements constrained by (a &lt; 2.0 au; q &gt; 1.666 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">MBA</td>
+      <td style="text-align: left">Main-belt Asteroid</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Asteroids with orbital elements constrained by (2.0 au &lt; a &lt; 3.2 au; q &gt; 1.666 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">OMB</td>
+      <td style="text-align: left">Outer Main-belt Asteroid</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Asteroids with orbital elements constrained by (3.2 au &lt; a &lt; 4.6 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">TJN</td>
+      <td style="text-align: left">Jupiter Trojan</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Asteroids trapped in Jupiter’s L4/L5 Lagrange points (4.6 au &lt; a &lt; 5.5 au; e &lt; 0.3)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">AST</td>
+      <td style="text-align: left">Asteroid</td>
+      <td style="text-align: center">asteroid</td>
+      <td style="text-align: left">Asteroid orbit not matching any defined orbit class</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">CEN</td>
+      <td style="text-align: left">Centaur</td>
+      <td style="text-align: center"> </td>
+      <td style="text-align: left">Objects with orbits between Jupiter and Neptune (5.5 au &lt; a &lt; 30.1 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">TNO</td>
+      <td style="text-align: left">TransNeptunian Object</td>
+      <td style="text-align: center"> </td>
+      <td style="text-align: left">Objects with orbits outside Neptune (a &gt; 30.1 au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">PAA</td>
+      <td style="text-align: left">Parabolic “Asteroid”</td>
+      <td style="text-align: center"> </td>
+      <td style="text-align: left">“Asteroids” (objects other than comets) on parabolic orbits (e = 1.0)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">HYA</td>
+      <td style="text-align: left">Hyperbolic “Asteroid”</td>
+      <td style="text-align: center"> </td>
+      <td style="text-align: left">“Asteroids” (objects other than comets) on hyperbolic orbits (e &gt; 1.0)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">ETc</td>
+      <td style="text-align: left">Encke-type Comet</td>
+      <td style="text-align: center">comet</td>
+      <td style="text-align: left">Encke-type comet, as defined by Levison and Duncan (Tj &gt; 3; a &lt; aJ)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">JFc</td>
+      <td style="text-align: left">Jupiter-family Comet</td>
+      <td style="text-align: center">comet</td>
+      <td style="text-align: left">Jupiter-family comet, as defined by Levison and Duncan (2 &lt; Tj &lt; 3)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">JFC</td>
+      <td style="text-align: left">Jupiter-family Comet*</td>
+      <td style="text-align: center">comet</td>
+      <td style="text-align: left">Jupiter-family comet, classical definition (P &lt; 20 y)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">CTc</td>
+      <td style="text-align: left">Chiron-type Comet</td>
+      <td style="text-align: center">comet</td>
+      <td style="text-align: left">Chiron-type comet, as defined by Levison and Duncan (Tj &gt; 3; a &gt; aJ)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">HTC</td>
+      <td style="text-align: left">Halley-type Comet*</td>
+      <td style="text-align: center">comet</td>
+      <td style="text-align: left">Halley-type comet, classical definition (20 y &lt; P &lt; 200 y)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">PAR</td>
+      <td style="text-align: left">Parabolic Comet</td>
+      <td style="text-align: center">comet</td>
+      <td style="text-align: left">Comets on parabolic orbits (e = 1.0)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">HYP</td>
+      <td style="text-align: left">Hyperbolic Comet</td>
+      <td style="text-align: center">comet</td>
+      <td style="text-align: left">Comets on hyperbolic orbits (e &gt; 1.0)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">COM</td>
+      <td style="text-align: left">Comet</td>
+      <td style="text-align: center">comet</td>
+      <td style="text-align: left">Comet orbit not matching any defined orbit class</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Orbit class descriptions above use the following symbols to indicate orbit parameters:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">e</code> - eccentricity</li>
+  <li><code class="language-plaintext highlighter-rouge">q</code> - perihelion distance</li>
+  <li><code class="language-plaintext highlighter-rouge">a</code> - semimajor axis</li>
+  <li><code class="language-plaintext highlighter-rouge">Q</code> - aphelion distance</li>
+  <li><code class="language-plaintext highlighter-rouge">P</code> - orbital period</li>
+  <li><code class="language-plaintext highlighter-rouge">Tj</code> - Jupiter Tisserand parameter</li>
+  <li><code class="language-plaintext highlighter-rouge">aJ</code> - Jupiter nominal semimajor axis</li>
+</ul>
+
+<h2 id="-custom-field-constraints"><a name="constraints"></a> Custom Field Constraints</h2>
+
+<p>Custom constraints provide a method of selecting only the objects of interest from the SBDB.
+A constraint is defined for a specific SBDB field using a variety of forms.
+For example, you might constrain the orbital inclination to be less than 8 degrees,
+constrain the orbital semimajor axis to be between 3.1 and 9.9 au,
+limit results to object for which a diameter is defined (i.e., exists in the SBDB),
+and/or match objects with a designation matching <code class="language-plaintext highlighter-rouge">2018 L*</code>.
+A constraint operator relates the field with user-specified values (limits, ranges, flags).
+For example, the operator <code class="language-plaintext highlighter-rouge">LT</code> says the field value must be less than the user-specified value.
+Each constraint can be combined with other constraints using the appropriate logical operator
+(either a logical <code class="language-plaintext highlighter-rouge">AND</code> or a logical <code class="language-plaintext highlighter-rouge">OR</code>).</p>
+
+<p>The sections below provide
+a list of <a href="#fields">fields</a> available for constraint,
+a list of constraint <a href="#op">operators</a>,
+constraint <a href="#format">format</a> specification,
+and some <a href="#examples">examples</a>.</p>
+
+<h3 id="-available-sbdb-fields"><a name="fields"></a> Available SBDB Fields</h3>
+
+<p>The following tables list fields available for use in custom field constraints.</p>
+
+<blockquote>
+  <p>Field names are <strong>case-sensitive</strong>.</p>
+</blockquote>
+
+<h4 id="physical-parameter-fields">Physical Parameter Fields</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Field Name</th>
+      <th style="text-align: center">Type</th>
+      <th style="text-align: left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">H</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">absolute magnitude (magnitude at 1 au from the Sun and the observer)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">G</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">magnitude slope parameter used in the standard asteroid H/G magnitude law</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">M1</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">comet total magnitude parameter</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">K1</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">comet nuclear magnitude parameter</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">M2</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">comet total magnitude slope parameter</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">K2</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">comet nuclear magnitude slope parameter</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">PC</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">comet nuclear magnitude law - phase coefficient</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">diameter</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">effective body diameter (km)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">extent</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: left">tri(or bi)-axial body dimensions (km)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">GM</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">mass expressed as a product of the mass “M” and gravitational constant “G” (km<sup>3</sup>/s<sup>2</sup>)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">density</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">bulk density (g/cm<sup>3</sup>)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">rot_per</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">body rotation period (synodic) (h)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">pole</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: left">spin-pole direction in R.A./Dec. (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">albedo</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">geometric albedo</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">BV</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">color index B-V</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">UB</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">color index U-B</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">IR</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">color index I-R</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">spec_T</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: left">Tholen spectral taxonomic classification</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">spec_B</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: left">SMASSII spectral taxonomic classification</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="orbit-and-model-parameter-fields">Orbit and Model Parameter Fields</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Field Name</th>
+      <th style="text-align: center">Type</th>
+      <th style="text-align: left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">e</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">eccentricity</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">a</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">semimajor axis (au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">q</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">perihelion distance (au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">i</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">inclination (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">om</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">longitude of the ascending node (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">w</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">argument of perihelion (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">ma</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">mean anomaly (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">tp</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">time of perihelion passage in Julian day form (TDB)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">per</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">orbital period (d)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">n</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">mean motion (deg/d)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">ad</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">aphelion distance (au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_e</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the eccentricity</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_a</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the semimajor axis (au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_q</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the perihelion distance (au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_i</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the inclination (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_om</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the longitude of the ascending node (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_w</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the argument of perihelion (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_tp</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the time of perihelion passage (d)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_ma</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the mean anomaly (deg)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_per</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the period (d)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_n</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the mean motion (deg/d)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">sigma_ad</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">1-sigma uncertainty in the aphelion distance (au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">t_jup</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">Jupiter Tisserand parameter</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">moid</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">minimum distance between the orbits of Earth and the small-body (au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">moid_jup</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">minimum distance between the orbits of Jupiter and the small-body (au)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">A1</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">non-grav. radial parameter</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">A2</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">non-grav. transverse parameter</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">A3</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">non-grav. normal parameter</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">DT</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">non-grav. peri.-maximum offset</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="orbit-determination-fields">Orbit Determination Fields</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Field Name</th>
+      <th style="text-align: center">Type</th>
+      <th style="text-align: left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">condition_code</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: left">MPC “U” parameter: orbit uncertainty estimate 0-9, with 0 being good, and 9 being highly uncertain</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">data_arc</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">number of days spanned by the observations used in the orbit determination</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">n_obs_used</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">total number of observations of all types used in the orbit</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">n_del_obs_used</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">number of radar delay observations used in the orbit</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">n_dop_obs_used</td>
+      <td style="text-align: center">number</td>
+      <td style="text-align: left">number of radar Doppler observations used in the orbit</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">two_body</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: left">flag (<code class="language-plaintext highlighter-rouge">T</code> or <code class="language-plaintext highlighter-rouge">F</code>) indicating a low-precision two-body dynamic model was used in the OD</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">source</td>
+      <td style="text-align: center">string</td>
+      <td style="text-align: left">code indicating the source of the orbit: <code class="language-plaintext highlighter-rouge">ORB</code>=”JPL orbit file”, <code class="language-plaintext highlighter-rouge">MPC:mpn</code>=”MPC numbered asteroid orbit file”, <code class="language-plaintext highlighter-rouge">MPC:mpu</code>=”MPC unnumbered asteroid multi-opposition orbit file”, <code class="language-plaintext highlighter-rouge">MPC:mpo</code>=”MPC single-opposition orbit file”, <code class="language-plaintext highlighter-rouge">MPC:mp1</code>=”MPC single-opposition two-body dynamics orbit file”</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="mission-design-fields">Mission Design Fields</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Field Name</th>
+      <th style="text-align: center">Type</th>
+      <th style="text-align: left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><em>field</em></td>
+      <td style="text-align: center"><em>type</em></td>
+      <td style="text-align: left"><em>description</em></td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="characters-allowed-in-constraint-values">Characters Allowed in Constraint Values</h4>
+
+<ul>
+  <li><strong>number fields</strong>: digits, decimal point <code class="language-plaintext highlighter-rouge">.</code>, sign <code class="language-plaintext highlighter-rouge">-</code> or <code class="language-plaintext highlighter-rouge">+</code> and exponent character <code class="language-plaintext highlighter-rouge">e</code> or <code class="language-plaintext highlighter-rouge">E</code></li>
+  <li><strong>string fields</strong>: letters, digits, space, <code class="language-plaintext highlighter-rouge">.</code>, <code class="language-plaintext highlighter-rouge">-</code>, <code class="language-plaintext highlighter-rouge">/</code>, <code class="language-plaintext highlighter-rouge">:</code>, <code class="language-plaintext highlighter-rouge">(</code>, <code class="language-plaintext highlighter-rouge">)</code>, <code class="language-plaintext highlighter-rouge">'</code> and <code class="language-plaintext highlighter-rouge">`</code></li>
+  <li><strong>regular expressions</strong>: letters, digits, space,
+<code class="language-plaintext highlighter-rouge">.</code>, <code class="language-plaintext highlighter-rouge">-</code>, <code class="language-plaintext highlighter-rouge">+</code>, <code class="language-plaintext highlighter-rouge">/</code>, <code class="language-plaintext highlighter-rouge">:</code>, <code class="language-plaintext highlighter-rouge">(</code>, <code class="language-plaintext highlighter-rouge">)</code>, <code class="language-plaintext highlighter-rouge">^</code>, <code class="language-plaintext highlighter-rouge">$</code>, <code class="language-plaintext highlighter-rouge">\</code>, <code class="language-plaintext highlighter-rouge">*</code>, <code class="language-plaintext highlighter-rouge">[</code>, <code class="language-plaintext highlighter-rouge">]</code>, <code class="language-plaintext highlighter-rouge">'</code> and <code class="language-plaintext highlighter-rouge">`</code></li>
+</ul>
+
+<h3 id="-operators"><a name="op"></a> Operators</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Code</th>
+      <th style="text-align: left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">EQ</td>
+      <td style="text-align: left">equal</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">NE</td>
+      <td style="text-align: left">not equal</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">LT</td>
+      <td style="text-align: left">less than</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">GT</td>
+      <td style="text-align: left">greater than</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">LE</td>
+      <td style="text-align: left">less than or equal</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">GE</td>
+      <td style="text-align: left">greater than or equal</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">RG</td>
+      <td style="text-align: left">inclusive range: matches values greater than or equal to the minimum and less than or equal to the maximum</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">RE</td>
+      <td style="text-align: left">regular expression</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">DF</td>
+      <td style="text-align: left">the value is defined (not NULL)</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">ND</td>
+      <td style="text-align: left">the value is <em>not</em> defined (is NULL)</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="-constraint-format-specification-json"><a name="format"></a> Constraint Format Specification (JSON)</h3>
+
+<p>The set of desired constraints are specified using the following JSON format.
+Examples of this constraint specification are given in the next section.</p>
+
+<p><em>C-OBJ</em> [<code class="language-plaintext highlighter-rouge">,</code> <em>C-OBJ</em>]…</p>
+
+<ul>
+  <li><em>C-OBJ</em> is a JSON object of the following form:</li>
+</ul>
+
+<p><code class="language-plaintext highlighter-rouge">{</code> <em>LOP</em> <code class="language-plaintext highlighter-rouge">:</code> <code class="language-plaintext highlighter-rouge">[</code> <em>CON</em> [<code class="language-plaintext highlighter-rouge">,</code> <em>CON</em>]…<code class="language-plaintext highlighter-rouge">]</code> <code class="language-plaintext highlighter-rouge">}</code></p>
+
+<ul>
+  <li><em>LOP</em> is the logical operator string and must be either <code class="language-plaintext highlighter-rouge">"AND"</code> or <code class="language-plaintext highlighter-rouge">"OR"</code></li>
+  <li><em>CON</em> is a valid constraint string of the following form:</li>
+</ul>
+
+<p><code class="language-plaintext highlighter-rouge">"</code><em>FIELD</em><code class="language-plaintext highlighter-rouge">|</code><em>OP</em>[<code class="language-plaintext highlighter-rouge">|</code><em>VALUE</em>[<code class="language-plaintext highlighter-rouge">|</code><em>VALUE2</em>] ]<code class="language-plaintext highlighter-rouge">"</code></p>
+
+<ul>
+  <li><em>FIELD</em> is a valid SBDB field name</li>
+  <li><em>OP</em> is a valid constraint operator (see table above)</li>
+  <li><em>VALUE</em> is the constraint value (must be specified unless <em>OP</em> does not require it, e.g., <code class="language-plaintext highlighter-rouge">DF</code>)</li>
+  <li><em>VALUE2</em> is the second constraint value (only required for <em>OP</em> <code class="language-plaintext highlighter-rouge">RG</code>)</li>
+</ul>
+
+<h4 id="-examples"><a name="examples"></a> Examples</h4>
+
+<h5 id="example-complex-set-of-constraints">Example: complex set of constraints</h5>
+
+<p>Consider the following query where the desired set of small-bodies are constrained as follows.</p>
+
+<ol>
+  <li>spectral class is C or D (include full C-complex types and D-complex types, e.g. <code class="language-plaintext highlighter-rouge">C</code> as well as <code class="language-plaintext highlighter-rouge">CDX:</code>)
+    <ul>
+      <li>each of these constraints can be accomplished with regular expressions</li>
+      <li><code class="language-plaintext highlighter-rouge">spec_B</code> matches <code class="language-plaintext highlighter-rouge">^[CD]</code> OR <code class="language-plaintext highlighter-rouge">spec_T</code> matches <code class="language-plaintext highlighter-rouge">^[CD]</code> ( where <code class="language-plaintext highlighter-rouge">^[CD]</code> matches any string starting with <code class="language-plaintext highlighter-rouge">C</code> or <code class="language-plaintext highlighter-rouge">D</code> )</li>
+    </ul>
+  </li>
+  <li>at least one of the three broadband color measurements is available (BV, UB, or IR)
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">BV IS DEFINED</code> OR <code class="language-plaintext highlighter-rouge">UB IS DEFINED</code> OR <code class="language-plaintext highlighter-rouge">IR IS DEFINED</code></li>
+    </ul>
+  </li>
+  <li>orbital inclination is less than 10.5 degrees
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">i&lt;10.5</code></li>
+    </ul>
+  </li>
+  <li>H is between 6 and 7 (inclusive)
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">6&lt;=H&lt;=7</code></li>
+    </ul>
+  </li>
+  <li>either a diameter or an albedo with H is available
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">diameter IS DEFINED</code> OR (<code class="language-plaintext highlighter-rouge">albedo IS DEFINED</code> AND <code class="language-plaintext highlighter-rouge">H IS DEFINED</code>)</li>
+    </ul>
+  </li>
+</ol>
+
+<p>Each of these four conditions must be met which implies they should be combined
+with a logical AND.
+Here is the JSON-form of the above constraints.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{
+  "AND":[
+    { "OR":["spec_B|RE|^[CD]","spec_T|RE|^[CD]"] },
+    { "OR":["BV|DF","UB|DF","IR|DF"] },
+    "i|LT|10.5",
+    "H|RG|7|8",
+    { "AND":["condition_code|EQ|0","source|EQ|ORB"] },
+    { "OR":[ "diameter|DF",{ "AND":["albedo|DF","H|DF"] } ] }
+  ]
+}
+</code></pre></div></div>
+
+<h5 id="example-single-constraint">Example: single constraint</h5>
+
+<p>In this example, limit results to small-bodies for which a rotation pole direction is available.</p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">pole IS DEFINED</code></li>
+</ul>
+
+<p>The JSON format in this example is as follows.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{ "AND" : [ "pole|DF" ] }
+</code></pre></div></div>
+
+<p>Note that even though there is only one constraint, we still require a logical operator
+and a list of constraints.
+In this example, the logical operator is effectively ignored
+so <code class="language-plaintext highlighter-rouge">"OR"</code> works just as well as <code class="language-plaintext highlighter-rouge">"AND"</code>.</p>
+
+<h4 id="uri-encoding">URI Encoding</h4>
+
+<p>The constraint specification in JSON format must be converted into a URI-encoded string
+before being used in the API call.
+There are many tools available to convert an arbitrary string to a URI-encoded string.</p>
+
+<p>Given this JSON-format constraint data</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{ "AND" : [ "pole|DF" ] }
+</code></pre></div></div>
+
+<p>the corresponding URI-encoded string is as follows.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>%7B%20%22AND%22%20%3A%20%5B%20%22pole%7CDF%22%20%5D%20%7D
+</code></pre></div></div>
+
+<p>With extraneous white-space removed (recommended best practice), the JSON becomes</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{"AND":["pole|DF"]}
+</code></pre></div></div>
+
+<p>the corresponding URI-encoded string (as follows) is significantly shorter.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>%7B%22AND%22%3A%5B%22pole%7CDF%22%5D%7D
+</code></pre></div></div>
+
+<h2 id="mode-i-definitions-and-information">Mode <code class="language-plaintext highlighter-rouge">I</code>: Definitions and Information</h2>
+
+<p>Container for all sections is <code class="language-plaintext highlighter-rouge">sb_defs</code></p>
+
+<p>Sample Output Sections:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>"class" : [
+  { "code" : "AMO",
+    "kind" : "A",
+    "title" : "Amor",
+    "description" : "Near-Earth asteroid orbits similar to that of 1221 Amor (1.017 au &lt; q &lt; 1.3 au)."
+  },
+  { "code" : "PAR",
+    "kind" : "C",
+    "title" : "Parabolic Comet",
+    "description" : "Comets on parabolic orbits (e = 1.0)."
+  },
+  ...
+]
+</code></pre></div></div>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>"field" : {
+  "object" : {
+    "field_label" : "Object Fields",
+    "constraint_label" : null,
+    "list" : [
+      FIELD_INFO_RECORD,
+      ...
+    ]
+  },
+  "orbit" : {
+    "field_label" : "Orbit and Model Parameter Fields",
+    "constraint_label" : "Orbital Parameter",
+    "list" : [
+      FIELD_INFO_RECORD,
+      ...
+    ]
+  },
+  "phys_par" : {
+    "field_label" : "Physical Parameter Fields",
+    "constraint_label" : "Physical Parameter",
+    "list" : [
+      FIELD_INFO_RECORD,
+      ...
+    ]
+  }
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">FIELD_INFO_RECORD</code> example:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{
+   "name" : "IR",
+   "title" : "I-R",
+   "description" : "color index I-R",
+   "units" : "mag",
+   "is_numeric" : "Y",
+   "is_constraint" : "Y",
+   "align_comp" : null,
+   "align_full" : "C"
+}
+</code></pre></div></div>
+
+<h3 id="regular-expressions-re">Regular Expressions <code class="language-plaintext highlighter-rouge">RE</code></h3>
+
+<p>Regular expressions provide a subset of those specified in
+Henry Spencer’s implementation.
+See the <a href="http://man7.org/linux/man-pages/man7/regex.7.html">regex(7)</a> man-page
+for more details.</p>
+
+<p>Only the characters from the following subset are allowed in regular expressions.</p>
+<ul>
+  <li>digits [<code class="language-plaintext highlighter-rouge">0</code>-<code class="language-plaintext highlighter-rouge">9</code>]</li>
+  <li>letters [<code class="language-plaintext highlighter-rouge">A</code>-<code class="language-plaintext highlighter-rouge">Z</code>] and [<code class="language-plaintext highlighter-rouge">a</code>-<code class="language-plaintext highlighter-rouge">z</code>]</li>
+  <li>space ` `</li>
+  <li>special characters: <code class="language-plaintext highlighter-rouge">^</code>, <code class="language-plaintext highlighter-rouge">$</code>, <code class="language-plaintext highlighter-rouge">.</code>, <code class="language-plaintext highlighter-rouge">*</code>, <code class="language-plaintext highlighter-rouge">?</code>, <code class="language-plaintext highlighter-rouge">+</code>, <code class="language-plaintext highlighter-rouge">:</code>, <code class="language-plaintext highlighter-rouge">&lt;</code>, <code class="language-plaintext highlighter-rouge">&gt;</code>, <code class="language-plaintext highlighter-rouge">(</code>, <code class="language-plaintext highlighter-rouge">)</code>, <code class="language-plaintext highlighter-rouge">[</code>, <code class="language-plaintext highlighter-rouge">]</code>, <code class="language-plaintext highlighter-rouge">'</code>, ` ``, <code class="language-plaintext highlighter-rouge">/</code>, <code class="language-plaintext highlighter-rouge">\</code></li>
+</ul>
+
+<p>Special characters and constructs:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">character/construct</th>
+      <th style="text-align: left">description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">^</code></td>
+      <td style="text-align: left">If ‘^’ is the first character of a regular expression, then it anchors the regular expression to the beginning of a line.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">$</code></td>
+      <td style="text-align: left">If ‘$’ is the last character of a regular expression, it anchors the regular expression to the end of a line.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">.</code></td>
+      <td style="text-align: left">Matches any single character.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">*</code></td>
+      <td style="text-align: left">Matches the single character regular expression or subexpression immediately preceding it zero or more times.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">?</code></td>
+      <td style="text-align: left">Optionally matches the single character regular expression or subexpression immediately preceding it.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">+</code></td>
+      <td style="text-align: left">Matches the single character regular expression or subexpression immediately preceding it one or more times.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code>&vert;</code></td>
+      <td style="text-align: left">Matches either the expression before or after <code>&vert;</code>.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">[8G-J]</code></td>
+      <td style="text-align: left">Matches any of the characters <code class="language-plaintext highlighter-rouge">8</code>, <code class="language-plaintext highlighter-rouge">G</code>, <code class="language-plaintext highlighter-rouge">H</code>, <code class="language-plaintext highlighter-rouge">I</code>, <code class="language-plaintext highlighter-rouge">J</code>. If prefixed by <code class="language-plaintext highlighter-rouge">^</code>, then negate the matching set of characters (e.g., <code class="language-plaintext highlighter-rouge">[^8G-J]</code>).</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">[[:&lt;:]]</code></td>
+      <td style="text-align: left">Match the beginning of a “word”. A “word” is a sequence of alphanumeric characters including underbar <code class="language-plaintext highlighter-rouge">_</code>. Any non-word character including the beginning and end of the string marks the word boundary.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">[[:&gt;:]]</code></td>
+      <td style="text-align: left">Match the end of a “word”. See description above.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="change-log"><a name="change_log"></a>Change Log</h2>
+
+<h3 id="version-10-2021-august">Version 1.0 (2021 August)</h3>
+
+<ul>
+  <li>Initial release</li>
+</ul>
+
+
+  </div>
+</div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-links">
+    <ul class="hide-for-small-only inline-list">
+      <li><a href="http://www.jpl.nasa.gov/copyrights.php">Privacy</a></li>
+      <li><a>|</a></li>
+      <li><a href="http://www.jpl.nasa.gov/imagepolicy">Image Policy</a></li>
+    </ul>
+    <ul class="show-for-small-only no-bullet">
+      <li><a href="http://www.jpl.nasa.gov/copyrights.php">Privacy</a></li>
+      <li><a href="http://www.jpl.nasa.gov/imagepolicy">Image Policy</a></li>
+    </ul>
+  </div>
+  <div class="footer-people">
+    <table id="footer-people-table" role="presentation">
+      <tr>
+        <td class="people-label text-right">Site Manager :</td>
+        <td class="text-left">Ryan Park</td>
+      </tr>
+      <tr>
+        <td class="people-label text-right">Webmaster :</td>
+        <td class="text-left">Alan Chamberlin</td>
+      </tr>
+      <tr>
+        <td class="people-label text-right">URS Clearance :</td>
+        <td class="text-left">CL#16-5242</td>
+      </tr>
+    </table>
+  </div>
+
+
+</footer>
+
+<script>
+var name = 'contact-ssd-api';
+var domain = 'jpl.nasa.gov';
+var maddr = name + String.fromCharCode(64) + domain;
+var html = '<tr><td class="people-label text-right">Contact :</td>';
+html += '<td class="text-left">' + maddr + '</td></tr>';
+$('#footer-people-table').append(html);
+</script>
+
+<!-- Initialize Foundation JS at the end of the BODY section -->
+<script>
+$(document).foundation({
+  accordion: {
+    multi_expand: true
+  }
+});
+//
+// Force external links to open in a new tab/window (A.Chamberlin)
+$(document).ready(function() {
+  $('a[href^="http"]').attr('target','_blank');
+});
+</script>
+
+  </body>
+</html>

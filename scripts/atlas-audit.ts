@@ -205,7 +205,7 @@ export const gapPolicies = {
 export function gapRoute(field: string): { policy: keyof typeof gapPolicies } {
   if (field === 'highlights') return { policy: 'editorial' };
   if (field === 'orbit' || field.startsWith('orbit.')) return { policy: 'orbit' };
-  if (field.startsWith('satellites.')) return { policy: 'count' };
+  if (field === 'satellites' || field.startsWith('satellites.')) return { policy: 'count' };
   if (
     field.startsWith('environment.') ||
     field === 'physical.axialTiltDeg' ||
@@ -223,6 +223,7 @@ function missingFields(body: CelestialBody): string[] {
     // A null whole group (the Sun's orbit, a moon's satellites) is not a missing measurement.
     if (!value) {
       if (group === 'orbit' && body.kind !== 'star') fields.push('orbit');
+      if (group === 'satellites' && body.kind === 'small_body') fields.push('satellites');
       continue;
     }
     for (const [key, leaf] of Object.entries(value)) if (leaf === null) fields.push(`${group}.${key}`);
@@ -238,6 +239,7 @@ export function auditBody(body: CelestialBody) {
     ...Object.keys(body.orbit ?? {}).map((key) => `orbit.${key}`),
     ...Object.keys(body.satellites ?? {}).map((key) => `satellites.${key}`),
     ...(body.orbit === null && body.kind !== 'star' ? ['orbit'] : []),
+    ...(body.satellites === null && body.kind === 'small_body' ? ['satellites'] : []),
     'highlights',
   ]);
   const declared = body.todo.map((note, index) => {

@@ -95,5 +95,6 @@ module.exports = {
         '@typescript-eslint/no-explicit-any': 'warn',
       },
     },
+    { files: ['scripts/e4-small-bodies-qa.mjs'], rules: { 'no-console': 'off' } },
   ],
 };

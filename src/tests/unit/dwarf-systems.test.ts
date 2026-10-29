@@ -117,6 +117,6 @@ describe('dwarf systems and honest scientific placement', () => {
           .filter((f) => f.endsWith('.json'))
           .map((f) => JSON.parse(readFileSync(`src/data/bodies/${f}`, 'utf8'))),
       ).all,
-    ).toHaveLength(40);
+    ).toHaveLength(47);
   });
 });

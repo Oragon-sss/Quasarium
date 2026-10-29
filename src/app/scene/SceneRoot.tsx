@@ -9,6 +9,8 @@ import { useEngineStore } from '@core/engine/engineStore';
 import { PrototypeOrbits } from './PrototypeOrbits';
 import { SceneLabels } from './SceneLabels';
 import { MainBelt } from '@visual/environment/MainBelt';
+import { SmallBodyPopulations } from '@visual/environment/SmallBodyPopulations';
+import type { PopulationGroup } from '@core/scale/smallBodyPopulations';
 
 /**
  * Everything inside the Canvas.
@@ -21,12 +23,14 @@ export function SceneRoot({
   inspectionLight,
   showBelt = true,
   showRings = true,
+  populations,
 }: {
   reducedMotion: boolean;
   surfaceRotation: number;
   inspectionLight: boolean;
   showBelt?: boolean;
   showRings?: boolean;
+  populations: Record<PopulationGroup, boolean>;
 }) {
   const clock = useRef(0);
   const continuous = useEngineStore((s) => s.continuous);
@@ -39,6 +43,7 @@ export function SceneRoot({
       <CosmicEnvironment />
       {continuous ? <PrototypeOrbits clock={clock} /> : <OrbitPaths />}
       {continuous && <MainBelt visible={showBelt} clock={clock} />}
+      {continuous && <SmallBodyPopulations visible={populations} clock={clock} />}
       <SceneDiagnostics />
       <ambientLight intensity={0.35} />
       <pointLight position={[0, 0, 0]} intensity={2.4} distance={0} decay={0} color="#ffb45a" />

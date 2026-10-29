@@ -26,6 +26,13 @@ import { BELT_DISCLOSURE } from '@core/scale/mainBelt';
 import { hasRingModel } from '@core/scale/ringLayout';
 import { isSchematicBody } from '@core/scale/CoordinateMapper';
 import { STRUCTURE_SOURCES } from '@data/structures';
+import {
+  POPULATION_GROUPS,
+  POPULATION_LABELS,
+  POPULATION_COLORS,
+  POPULATION_DISCLOSURE,
+  populationSamples,
+} from '@core/scale/smallBodyPopulations';
 
 /**
  * Application shell.
@@ -64,6 +71,7 @@ export function App() {
   const [inspectionLight, setInspectionLight] = useState(true);
   const [showBelt, setShowBelt] = useState(true);
   const [showRings, setShowRings] = useState(true);
+  const [populations, setPopulations] = useState({ trojan: true, 'near-earth': true, centaur: true });
   const studyLightControl = (
     <label className="app-map-light" title="Подсветка ночной стороны для изучения — не физическое освещение">
       <input
@@ -270,7 +278,7 @@ export function App() {
             </div>
             <p id="catalog-search-hint" className="app-search-note">
               {continuous
-                ? '8 планет, 5 карликовых планет и 26 спутников. Новые тела — болванки; у четырёх спутников размещение условное. Список спутников неполный. Поиск по русскому или английскому названию.'
+                ? '8 планет, 5 карликовых, 26 спутников и 7 малых тел. Новые модели условны; у четырёх спутников размещение схематично. Список неполный. Поиск по названию или номеру малого тела.'
                 : `Русское или английское название. В каталоге ${objectRegistry.all.length} объектов; список спутников неполный.`}
             </p>
           </div>
@@ -363,6 +371,24 @@ export function App() {
                 ))}
               </ul>
 
+              <h2 className="app-sidebar-title">Малые тела</h2>
+              <ul className="app-object-list">
+                {objectRegistry.smallBodies.map((body) => (
+                  <li key={body.id}>
+                    <button
+                      type="button"
+                      className="app-object"
+                      aria-current={focusedId === body.id ? 'true' : undefined}
+                      onMouseEnter={() => useEngineStore.getState().setHovered(body.id)}
+                      onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                      onClick={() => selectSearchResult(body.id)}
+                    >
+                      {body.names.ru}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+
               {!continuous && moons.length > 0 && (
                 <>
                   {/* "Major moons", never "moons": the catalogue is deliberately partial. */}
@@ -404,6 +430,7 @@ export function App() {
                   inspectionLight={inspectionLight}
                   showBelt={showBelt}
                   showRings={showRings}
+                  populations={populations}
                 />
               </Canvas>
             ) : (
@@ -457,6 +484,26 @@ export function App() {
                   />{' '}
                   Кольца
                 </label>
+                {POPULATION_GROUPS.map((group) => (
+                  <label key={group} className="app-map-light">
+                    <input
+                      type="checkbox"
+                      checked={populations[group]}
+                      onChange={(event) => setPopulations((s) => ({ ...s, [group]: event.target.checked }))}
+                    />
+                    <span style={{ color: POPULATION_COLORS[group] }}>{POPULATION_LABELS[group]}</span>
+                  </label>
+                ))}
+                <p>
+                  {POPULATION_DISCLOSURE} На мобильном показано до64 точек каждого слоя. Выбранные модели
+                  доступны отдельно.
+                </p>
+                {populationSamples.map((group) => (
+                  <a key={group.id} href={group.sourceUrl} target="_blank" rel="noreferrer">
+                    {POPULATION_LABELS[group.id as keyof typeof POPULATION_LABELS]} · {group.records.length}{' '}
+                    точек · JPL
+                  </a>
+                ))}
                 <p>{BELT_DISCLOSURE}</p>
                 <a href={STRUCTURE_SOURCES.belt} target="_blank" rel="noreferrer">
                   О поясе · NASA
@@ -596,7 +643,17 @@ function BodyCard({ id }: { id: string }) {
   const map = surfaceMaps[id];
 
   const rows: Array<[string, string]> = [];
-  if (body.physical.radiusKm !== null) rows.push(['Радиус', `${format(body.physical.radiusKm)} км`]);
+  if (body.physical.radiusKm !== null)
+    rows.push(
+      body.kind === 'small_body'
+        ? [
+            'Радиус по диаметру',
+            new Intl.NumberFormat('ru', { maximumSignificantDigits: 5 }).format(
+              body.physical.radiusKm < 1 ? body.physical.radiusKm * 1000 : body.physical.radiusKm,
+            ) + (body.physical.radiusKm < 1 ? ' м' : ' км'),
+          ]
+        : ['Радиус', `${format(body.physical.radiusKm)} км`],
+    );
   if (body.physical.massKg !== null) rows.push(['Масса', `${body.physical.massKg.toExponential(3)} кг`]);
   if (body.physical.densityGCm3 !== null) rows.push(['Плотность', `${body.physical.densityGCm3} г/см³`]);
   if (body.physical.surfaceGravityMs2 !== null) {
@@ -617,6 +674,27 @@ function BodyCard({ id }: { id: string }) {
       <h2 className="app-card-title">{body.names.ru}</h2>
       <p className="app-card-subtitle">{body.names.en}</p>
       {body.kind === 'dwarf_planet' && <p className="app-card-note">Карликовая планета</p>}
+      {body.kind === 'small_body' && (
+        <p className="app-card-note">
+          Малое тело ·{' '}
+          {body.classification?.groups
+            .map(
+              (group) =>
+                ({
+                  main_belt: 'Главный пояс',
+                  near_earth: 'Околоземные астероиды',
+                  trojan: 'Троянцы Юпитера',
+                  centaur: 'Кентавры',
+                })[group],
+            )
+            .join(', ')}
+          . Размер — половина принятого справочного диаметра, форма модели условная. Числа SBDB могут
+          относиться к давним измерениям.
+        </p>
+      )}
+      {id === 'chariklo' && (
+        <p className="app-card-note">У Харикло есть кольца; их визуализация ещё не добавлена.</p>
+      )}
       {isSchematicBody(id) && (
         <p className="app-card-note app-art-disclosure">
           Условное размещение: проверенная орбита в этом наборе не задана. Спутник неподвижен относительно

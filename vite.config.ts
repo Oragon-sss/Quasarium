@@ -20,7 +20,7 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
-    watch: { ignored: ['**/backups/**', '**/restores/**', '**/.sites-runtime/**'] },
+    watch: { ignored: ['**/backups/**', '**/restores/**', '**/.sites-runtime/**', '**/outputs/**'] },
   },
   build: {
     target: 'es2022',

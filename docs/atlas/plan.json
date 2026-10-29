@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-10-28",
+  "reviewedAt": "2026-10-29",
   "scopeDecision": "solar-system-expansion-approved",
   "expansion": {
     "approvedAt": "2026-10-28",
@@ -72,23 +72,26 @@
       {
         "id": "trojans",
         "name": "Троянские группы",
-        "state": "planned",
+        "state": "implemented-local",
         "package": "E4",
-        "deliverable": "Популяции и выбранные представители с источниками принадлежности; начать с Юпитера. Не рисовать сплошные кольца вокруг планеты."
+        "deliverable": "Популяции и выбранные представители с источниками принадлежности; начать с Юпитера. Не рисовать сплошные кольца вокруг планеты. E4: ограниченная реальная выборка JPL, отдельный выключатель, выбранные модели с источниками и условной формой. Не полный каталог/текущая эфемерида.",
+        "implementation": "docs/reports/codex/e4-small-bodies/report.md"
       },
       {
         "id": "near-earth",
         "name": "Околоземные астероиды",
-        "state": "planned",
+        "state": "implemented-local",
         "package": "E4",
-        "deliverable": "Фильтруемая группа с отдельными проверенными представителями; не пояс вокруг Земли и не обещание всех малых тел."
+        "deliverable": "Фильтруемая группа с отдельными проверенными представителями; не пояс вокруг Земли и не обещание всех малых тел. E4: ограниченная реальная выборка JPL, отдельный выключатель, выбранные модели с источниками и условной формой. Не полный каталог/текущая эфемерида.",
+        "implementation": "docs/reports/codex/e4-small-bodies/report.md"
       },
       {
         "id": "centaurs",
         "name": "Кентавры",
-        "state": "planned",
+        "state": "implemented-local",
         "package": "E4",
-        "deliverable": "Группа малых тел и выбранные представители; классификация и орбиты из источника, не произвольная геометрическая полоса."
+        "deliverable": "Группа малых тел и выбранные представители; классификация и орбиты из источника, не произвольная геометрическая полоса. E4: ограниченная реальная выборка JPL, отдельный выключатель, выбранные модели с источниками и условной формой. Не полный каталог/текущая эфемерида.",
+        "implementation": "docs/reports/codex/e4-small-bodies/report.md"
       },
       {
         "id": "jupiter-rings",
@@ -300,6 +303,120 @@
       "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
       "scope": "E3 Pluto equatorial-plane pole at J2000 (NAIF PCK00011)",
       "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "e4-sbdb-vesta",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=4&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-eros",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-bennu",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=101955&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-achilles",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-priamus",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=884&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-chiron",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2060&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-chariklo",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=10199&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-orbit-classes",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-trojans",
+      "url": "https://www.nasa.gov/solar-system/how-the-sun-affects-asteroids-in-our-neighborhood/",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-nea",
+      "url": "https://cneos.jpl.nasa.gov/about/neo_groups.html",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-asteroid-groups",
+      "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-chariklo",
+      "url": "https://science.nasa.gov/solar-system/asteroids/10199-chariklo/",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-centaurs",
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-chiron",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/chironfact.html",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-query-docs",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-query-fields",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?info=field",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sample-trojan",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-class=TJN&sort=spkid&limit=128&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sample-near-earth",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-group=neo&sort=spkid&limit=128&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sample-centaur",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-class=CEN&sort=spkid&limit=128&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
     }
   ],
   "proposed": [
@@ -612,6 +729,55 @@
       "liveMaterial": "placeholder",
       "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
       "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "vesta",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "eros",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "bennu",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "achilles",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "priamus",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "chiron",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "chariklo",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
     }
   ]
 }

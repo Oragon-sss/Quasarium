@@ -5,6 +5,7 @@ import { useEngineStore } from '@core/engine/engineStore';
 import { useCameraGestures } from './useCameraGestures';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
 import { sceneFarPlane } from '@core/camera/framing';
+import { populationExtent } from '@core/scale/smallBodyPopulations';
 
 /**
  * Moves the camera toward whatever target the engine has set.
@@ -56,7 +57,10 @@ export function CameraRig({
 
   // Where the camera currently is, kept out of React so the frame loop can
   // write to it without causing a render.
-  const worldExtent = useMemo(() => coordinateMapper.prototypeWorldExtent(), []);
+  const worldExtent = useMemo(
+    () => Math.max(coordinateMapper.prototypeWorldExtent(), populationExtent()),
+    [],
+  );
   const current = useRef({ radius: 0, azimuth: 0, polar: 0, lookX: 0, lookY: 0, lookZ: 0 });
   const initialised = useRef(false);
 

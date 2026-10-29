@@ -33,3 +33,5 @@ data/raw-snapshots/structures-2026-10-28/*.html -text -whitespace
 docs/reports/codex/e2-structures/*.log -text -whitespace
 data/raw-snapshots/dwarfs-2026-10-28/* -text -whitespace
 docs/reports/codex/e3-dwarf-systems/*.log -text -whitespace
+data/raw-snapshots/small-bodies-2026-10-29/* -text -whitespace
+docs/reports/codex/e4-small-bodies/*.log -text -whitespace

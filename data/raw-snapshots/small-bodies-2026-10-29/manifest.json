@@ -1,0 +1,125 @@
+{
+  "retrievedAt": "2026-10-29",
+  "sources": [
+    {
+      "id": "sbdb-vesta",
+      "file": "sbdb-vesta.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=4&phys-par=1&full-prec=1",
+      "sha256": "1269a20d8b1a3e6e975b8ea17efcbf30dd649b43f0baef66675eb5eb8de24530"
+    },
+    {
+      "id": "sbdb-eros",
+      "file": "sbdb-eros.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&full-prec=1",
+      "sha256": "cab7937d61142ae258c874bb9683608477c3012b3f64b3df81dde8453eaff924"
+    },
+    {
+      "id": "sbdb-bennu",
+      "file": "sbdb-bennu.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=101955&phys-par=1&full-prec=1",
+      "sha256": "9518fa561fb88cba15fa67fe5a500ed7f5bcd41077fa92e1636ecb00048ab0ee"
+    },
+    {
+      "id": "sbdb-achilles",
+      "file": "sbdb-achilles.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "sha256": "327d6aade51b8257414d016a68e3e877b16ab740ea13bab16da27119014f02bd"
+    },
+    {
+      "id": "sbdb-priamus",
+      "file": "sbdb-priamus.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=884&phys-par=1&full-prec=1",
+      "sha256": "3e342e17ddc6bdd8262d3f46f0eb7a973f769cd3df8f30e16c0f5506d3fee3d2"
+    },
+    {
+      "id": "sbdb-chiron",
+      "file": "sbdb-chiron.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2060&phys-par=1&full-prec=1",
+      "sha256": "3ce3e1b5e71375fef86c62edba985aae6e4e2bb021934506c97b664d97422ed9"
+    },
+    {
+      "id": "sbdb-chariklo",
+      "file": "sbdb-chariklo.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=10199&phys-par=1&full-prec=1",
+      "sha256": "eb6cd92c6e2b7545bf07dcbeb281c829069908b20c4ae2bd39637c36794cc522"
+    },
+    {
+      "id": "sbdb-docs",
+      "file": "sbdb-docs.html",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb.html",
+      "sha256": "a7361e4de7c45407c2d929f3ec40db3bcedd4312fd322fe8a854b37065311390"
+    },
+    {
+      "id": "orbit-classes",
+      "file": "orbit-classes.html",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html",
+      "sha256": "87961015b7da39ccb4496ff77deb4cc94b5897836c1e7a8e591875ba5442aed3"
+    },
+    {
+      "id": "nasa-trojans",
+      "file": "nasa-trojans.html",
+      "url": "https://www.nasa.gov/solar-system/how-the-sun-affects-asteroids-in-our-neighborhood/",
+      "sha256": "33fef1c4814b7fc97f272b228e32b40571e77f70923974ba6fe8dabbe9c2f4d6"
+    },
+    {
+      "id": "nasa-nea",
+      "file": "nasa-nea.html",
+      "url": "https://cneos.jpl.nasa.gov/about/neo_groups.html",
+      "sha256": "932ebaf0d069196ad2b7a33979c8db1b3aedbbae549f1d63c1723fcf8b3a0697"
+    },
+    {
+      "id": "nasa-asteroid-groups",
+      "file": "nasa-asteroid-groups.html",
+      "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+      "sha256": "41df1918d0e2a1ea299c0bb48b81778d0413e484231d82882d627708d59b6955"
+    },
+    {
+      "id": "nasa-chariklo",
+      "file": "nasa-chariklo.html",
+      "url": "https://science.nasa.gov/solar-system/asteroids/10199-chariklo/",
+      "sha256": "5bef65d4c4583466f2740f582dd352b9406cc35616ff1ff4c98df72bb4f9f8f8"
+    },
+    {
+      "id": "nasa-centaurs",
+      "file": "nasa-centaurs.html",
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+      "sha256": "1f17929b1ad4c208e8a4ac117afd3f9d76a1547516ec3fa94e396cf9e68477d1"
+    },
+    {
+      "id": "nasa-chiron",
+      "file": "nasa-chiron.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/chironfact.html",
+      "sha256": "7f3f630598006729efd837432d91d511ce987a2d0c4372ad81c89a2f48f2228c"
+    },
+    {
+      "id": "sbdb-query-docs",
+      "file": "sbdb-query-docs.html",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html",
+      "sha256": "f29f76995f982ba82e5e5c6e1527973ae76d3d5821ec7337314b8743bc7e37fb"
+    },
+    {
+      "id": "sbdb-query-fields",
+      "file": "sbdb-query-fields.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?info=field",
+      "sha256": "a31724df1868aa8aa1700eca0571f41356f01afb2a6244faa00648eeb6166b65"
+    },
+    {
+      "id": "sample-trojan",
+      "file": "sample-trojan.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-class=TJN&sort=spkid&limit=128&full-prec=1",
+      "sha256": "15e1b5911e82ed7e88118e750b70620877b871436fee835a083a71c78bb07687"
+    },
+    {
+      "id": "sample-near-earth",
+      "file": "sample-near-earth.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-group=neo&sort=spkid&limit=128&full-prec=1",
+      "sha256": "a685c695bd61f355e86ce4df6f9e37d84d4f2b2414bdc4ca4da382d1c56bc7f7"
+    },
+    {
+      "id": "sample-centaur",
+      "file": "sample-centaur.json",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-class=CEN&sort=spkid&limit=128&full-prec=1",
+      "sha256": "c8a7e980b4007f40ea9f240aa40259ce8f36083efb1a1944ea57ad70013e0ba8"
+    }
+  ]
+}

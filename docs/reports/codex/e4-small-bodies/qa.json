@@ -1,0 +1,285 @@
+{
+  "startedAt": "2026-10-29T16:14:55.854Z",
+  "method": "Local production Chromium. Reduced-motion deterministic view/toggle soak plus separate normal-motion fixed-overview update window. Not owner acceptance, late JS heap or driver VRAM.",
+  "browser": "131.0.6778.33",
+  "runnerSHA256": "bfbb2bae57cd526f4be24115318a2789dc246e12698aa17da6bd9874debeb2f6",
+  "probeSHA256": "0ad9c31cc6ecccfb0cd53905a08e8f7c81c7b5efd524a79ac84498d55fef4817",
+  "buildFiles": [
+    {
+      "name": "index-CLadjJVF.css",
+      "sha256": "ead69956bb629ad303874e3ed925413b348db73401c2ec0f518e7091c899be35"
+    },
+    {
+      "name": "index-CZbzExmM.js",
+      "sha256": "f90fd38e0cbeb1484324a1f58ed603128bef19547cddd6fef4ff84ae6bf921b5"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-overview.png",
+      "sha256": "e0d99758a706ed3678efc0e528854e5d6cde8e259762b8bac9c8d6796b92aa9e"
+    },
+    {
+      "file": "desktop-vesta.png",
+      "sha256": "c4d48f9515ad2419fe4fdbb5d3247a84f24581ff9120d6d58a0f603012914bd2"
+    },
+    {
+      "file": "desktop-eros.png",
+      "sha256": "1189938d729a78a09fb0321874f716fec025039f1d7f8711a34abdf4bf3eea2f"
+    },
+    {
+      "file": "desktop-bennu.png",
+      "sha256": "a48ddb0d7774daa2b0cadf16a385d49af134738f62dd39b45b0a9b08190f4211"
+    },
+    {
+      "file": "desktop-achilles.png",
+      "sha256": "169e00d7db0cf19cd37d7eed456b54719727630acc3093287dc2a7df6eefd236"
+    },
+    {
+      "file": "desktop-priamus.png",
+      "sha256": "f07b076838a67e998a61d9527ad0d99fccc498bf2fc0febc301590728263728a"
+    },
+    {
+      "file": "desktop-chiron.png",
+      "sha256": "0345acdadb645231b5dc9aecfc53636fddab17f34e5b1a5dcd76d0a6543806c1"
+    },
+    {
+      "file": "desktop-chariklo.png",
+      "sha256": "91d9ff42d3aa903b66f59c4bfb88199f8e5162f98b8b6fdd0fc473a710ff7b85"
+    },
+    {
+      "file": "desktop-earth.png",
+      "sha256": "f07cf583bf0791a1358aed40fcf6c43db54e530551a56d68f342c4370b148f9f"
+    },
+    {
+      "file": "desktop-pluto.png",
+      "sha256": "67a36404a53e996ca3f4f2a98dbd988cda50aa8060a533ec91ac35365e2d2db0"
+    },
+    {
+      "file": "desktop-sun.png",
+      "sha256": "b9b10291353358cafbb78425fd2fb27c2393b5414ebb714af05d63b198b0b42c"
+    },
+    {
+      "file": "desktop-layers.png",
+      "sha256": "a84795a2172cce5bedc7237ab7a0bb3a231ad75213a460797e932f3520d9406a"
+    },
+    {
+      "file": "desktop-group-0.png",
+      "sha256": "c420615e203c3a30b1f208aefbf1d8842e1c1256c0f65c8fe01ad99350f3b152"
+    },
+    {
+      "file": "desktop-group-1.png",
+      "sha256": "bf4ebe9bf6f1c8d00a1d56f0a7becce823a82df150dcb09f4f7b1d8e157bd288"
+    },
+    {
+      "file": "desktop-group-2.png",
+      "sha256": "e16643169f8e0a75de3028721f58dc02d8af7e5f67a945ab23564d8da9c6f2f1"
+    },
+    {
+      "file": "mobile-overview.png",
+      "sha256": "5daacf9669b70116496fd28495e14d1421c075687655e3a1e9d0eaa6f945048c"
+    },
+    {
+      "file": "mobile-vesta.png",
+      "sha256": "d3d4b6669cdbbd7feb55890fff291a3f736850ac8523df4e73c8732948fea6f4"
+    },
+    {
+      "file": "mobile-eros.png",
+      "sha256": "e095b0a2daecc7ac6092d78ad7fa1ac58866929e632076d278deb5be34a7d744"
+    },
+    {
+      "file": "mobile-bennu.png",
+      "sha256": "da524d0bfc52a9717d092ad50ffc9787f7fca7720fe7f4c9c812b4a9acc78aa1"
+    },
+    {
+      "file": "mobile-bennu-card.png",
+      "sha256": "6141c34b1561e20d1cc8ad22d2edfb91047d92bc07f552148a04ff5c28e60abd"
+    },
+    {
+      "file": "mobile-achilles.png",
+      "sha256": "a49748907645c5e57599cae96f6f0e1658acd7f89bcb8b4c4892179e208a8c72"
+    },
+    {
+      "file": "mobile-priamus.png",
+      "sha256": "e9e5b7f241379fb3747c5bad002c0d2963e5eddddfce2bb87a96c4c66f2ddd79"
+    },
+    {
+      "file": "mobile-chiron.png",
+      "sha256": "725c66922bef2af6c005e8fd29c4cb1eeee605498d0d1db795582e776ef770fb"
+    },
+    {
+      "file": "mobile-chariklo.png",
+      "sha256": "f2d88e4c5605576edb1a75b85b52c3e96ab6e1423f73e48521a8eec932236085"
+    },
+    {
+      "file": "mobile-chariklo-card.png",
+      "sha256": "f4b1f8d4f150f93f51d05008240bea572c9af37360cd4e1ed4a71a2448d32798"
+    },
+    {
+      "file": "mobile-earth.png",
+      "sha256": "d5b75d29d27d99f0c955549889631ffacc4dd5e1bf583f95604f0beeaefd557c"
+    },
+    {
+      "file": "mobile-pluto.png",
+      "sha256": "82491b40c1cd889f8e32c03d40b15826efa0d20cadaf97382d1b2dc208973a15"
+    },
+    {
+      "file": "mobile-sun.png",
+      "sha256": "91a8452537ea14901c9a8c7a4414fd1b4574cbe44e4eb04326ff2f674f74a84e"
+    },
+    {
+      "file": "mobile-layers.png",
+      "sha256": "a51c474ae7aef79518e29071e97f1bcfc4a906534a55cbed2f8def247e5e3c5a"
+    },
+    {
+      "file": "mobile-group-0.png",
+      "sha256": "e365b75c94a1afa6d892a41c954cf54d73dbc96bec15380b46290d0c8f816ca9"
+    },
+    {
+      "file": "mobile-group-1.png",
+      "sha256": "10d5e3c3d728fdcf47599c09d5a85b9ff3c5a37913817a21fe9020e226af858b"
+    },
+    {
+      "file": "mobile-group-2.png",
+      "sha256": "467088a7b62a4b6d6b8ad80b8db95c13bc2c1e1b368b6737ccfbc49d63822b87"
+    }
+  ],
+  "resources": [
+    {
+      "label": "prewarm-0",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 315,
+          "bytes": 1262384,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "prewarm-1",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 315,
+          "bytes": 1262384,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "prewarm-2",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 315,
+          "bytes": 1262384,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "baseline",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 315,
+          "bytes": 1262384,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "cycle-10",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 315,
+          "bytes": 1262384,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "cycle-20",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 315,
+          "bytes": 1262384,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "layers-restored",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 315,
+          "bytes": 1262384,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "normal-motion-start",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 283,
+          "bytes": 997840,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "normal-motion-end",
+      "route": "/",
+      "gpu": [
+        {
+          "buffers": 283,
+          "bytes": 997840,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "endedAt": "2026-10-29T16:19:56.957Z"
+}

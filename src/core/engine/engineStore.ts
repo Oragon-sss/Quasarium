@@ -509,10 +509,7 @@ export const engine: EngineFacade = {
     // The path comes from the catalogue, so entering a moon directly from a
     // search result works exactly like arriving at it by zooming in.
     if (entry.body.kind === 'star') throw new Error('Stars use focusObject, not body detail');
-    const next =
-      entry.body.kind === 'planet' || entry.body.kind === 'dwarf_planet'
-        ? fromPath([id, id])
-        : fromRoute(`/${entry.path.join('/')}`);
+    const next = entry.body.parentId === 'sun' ? fromPath([id, id]) : fromRoute(`/${entry.path.join('/')}`);
     useEngineStore.getState().navigate(next, id);
     await whenSettled();
   },
@@ -581,7 +578,7 @@ export function applyRoute(route: string): void {
   if (
     known.length === 2 &&
     known[0] === known[1] &&
-    !['planet', 'dwarf_planet'].includes(objectRegistry.require(known[0]!).body.kind)
+    objectRegistry.require(known[0]!).body.parentId !== 'sun'
   ) {
     const entry = objectRegistry.require(known[0]!);
     const next = fromRoute(`/${entry.path.join('/')}`);

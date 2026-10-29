@@ -1,0 +1,157 @@
+{
+  "id": "achilles",
+  "kind": "small_body",
+  "classification": {
+    "groups": [
+      "trojan"
+    ]
+  },
+  "parentId": "sun",
+  "names": {
+    "ru": "Ахиллес",
+    "en": "Achilles",
+    "designation": "588",
+    "aliases": [
+      "588",
+      "588 Achilles"
+    ]
+  },
+  "physical": {
+    "radiusKm": 65.0495,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 780288579.2268428,
+    "eccentricity": 0.148117524873686,
+    "inclinationDeg": 10.31507282705955,
+    "orbitalPeriodDays": 4351.041086857272,
+    "longitudeOfAscendingNodeDeg": 316.5298906019931,
+    "argumentOfPeriapsisDeg": 134.3146427558605,
+    "meanAnomalyAtEpochDeg": 93.31385566999712,
+    "epoch": "JD 2461200.5 TDB",
+    "referenceFrame": "Heliocentric mean ecliptic and equinox J2000 (IAU76/80)",
+    "epochJdTdb": 2461200.5
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "placeholder",
+    "accentColor": "#c2a482"
+  },
+  "provenance": [
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "Full-precision SBDB osculating set; source TDB epoch/equinox retained. AU ×149597870.7km. Kepler approximation, not a current ephemeris."
+    },
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "SBDB effective diameter /2, not a measured spherical shape or a new literature assessment. Reference: urn:nasa:pds:neowise_diameters_albedos::2.0[jupiter_trojans] (http://adsabs.harvard.edu/abs/2012ApJ...759...49G); ",
+      "uncertainty": 0.277
+    },
+    {
+      "field": "classification.groups",
+      "source": "NASA/JPL SBDB — параметры малого тела",
+      "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "retrievedAt": "2026-10-29",
+      "note": "SBDB orbit class TJN; dynamical membership, not a surface composition."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.equatorialRadiusKm — not adopted in E4; no guessed value.",
+    "TODO(data): physical.polarRadiusKm — not adopted in E4; no guessed value.",
+    "TODO(data): physical.massKg — not adopted in E4; no guessed value.",
+    "TODO(data): physical.densityGCm3 — not adopted in E4; no guessed value.",
+    "TODO(data): physical.surfaceGravityMs2 — not adopted in E4; no guessed value.",
+    "TODO(data): physical.rotationPeriodHours — not adopted in E4; no guessed value.",
+    "TODO(data): physical.axialTiltDeg — not adopted in E4; no guessed value.",
+    "TODO(data): environment.meanTemperatureK — not adopted in E4; no guessed value.",
+    "TODO(data): environment.minTemperatureK — not adopted in E4; no guessed value.",
+    "TODO(data): environment.maxTemperatureK — not adopted in E4; no guessed value.",
+    "TODO(data): environment.atmosphere — not adopted in E4; no guessed value.",
+    "TODO(data): environment.hasRings — not adopted in E4; no guessed value.",
+    "TODO(data): satellites — outside this planet/dwarf moon census; membership not assessed.",
+    "TODO(data): highlights — editorial review remains open."
+  ]
+}

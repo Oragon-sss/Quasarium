@@ -34,8 +34,10 @@
     "satellites:update": "tsx scripts/check-satellites.ts --write",
     "check:dwarfs": "tsx scripts/check-dwarfs.ts",
     "dwarfs:update": "tsx scripts/check-dwarfs.ts --write",
-    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:encoding",
-    "check:encoding": "tsx scripts/check-encoding.ts"
+    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:small-bodies && pnpm check:encoding",
+    "check:encoding": "tsx scripts/check-encoding.ts",
+    "check:small-bodies": "tsx scripts/check-small-bodies.ts",
+    "small-bodies:update": "tsx scripts/check-small-bodies.ts --write"
   },
   "dependencies": {
     "@react-three/drei": "9.122.0",

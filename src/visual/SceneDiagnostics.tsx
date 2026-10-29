@@ -66,7 +66,25 @@ export function SceneDiagnostics() {
       radius: unknown;
     }> = [];
     delete gl.domElement.dataset.belt;
+    const populations: Array<{
+      group: string;
+      visible: boolean;
+      geometry: string;
+      count: number;
+      positions: number[];
+    }> = [];
     scene.traverse((object) => {
+      if (typeof object.userData.populationGroup === 'string') {
+        const geometry = (object as Mesh).geometry;
+        const position = geometry.getAttribute('position');
+        populations.push({
+          group: object.userData.populationGroup,
+          visible: object.visible,
+          geometry: geometry.uuid,
+          count: geometry.drawRange.count,
+          positions: Array.from(position.array.slice(0, 6)),
+        });
+      }
       if (object.userData.surfaceBodyId === 'haumea') {
         const vertices = (object as Mesh).geometry.getAttribute('position');
         const bounds = [Infinity, Infinity, -Infinity, -Infinity];
@@ -175,6 +193,7 @@ export function SceneDiagnostics() {
     gl.domElement.dataset.surfaces = JSON.stringify(surfaces);
     gl.domElement.dataset.rings = JSON.stringify(rings);
     gl.domElement.dataset.bodies = JSON.stringify(bodies);
+    gl.domElement.dataset.populations = JSON.stringify(populations);
     timer.current = { seconds: 0, frames: 0 };
   });
   return null;

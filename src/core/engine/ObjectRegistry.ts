@@ -93,7 +93,15 @@ export class ObjectRegistry {
 
   /** All heliocentric children, including dwarfs; never label this as eight planets. */
   get primaries(): CelestialBody[] {
+    return this.heliocentric.filter(isPrimaryBody);
+  }
+
+  get heliocentric(): CelestialBody[] {
     return this.require(this.rootId).children;
+  }
+
+  get smallBodies(): CelestialBody[] {
+    return this.heliocentric.filter((body) => body.kind === 'small_body');
   }
 
   /** The moons a planet actually shows in the MVP, in the order the data lists them. */
@@ -109,7 +117,7 @@ export class ObjectRegistry {
     focusId: string | null,
   ): CelestialBody[] {
     if (level === 'SOLAR_SYSTEM') {
-      return [this.root, ...this.primaries];
+      return [this.root, ...this.heliocentric];
     }
 
     if (focusId === null) return [];

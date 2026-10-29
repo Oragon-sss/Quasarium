@@ -1,9 +1,9 @@
 {
-  "reviewedAt": "2026-10-28",
+  "reviewedAt": "2026-10-29",
   "totals": {
-    "bodies": 40,
-    "declaredTodos": 219,
-    "missingFields": 477,
+    "bodies": 47,
+    "declaredTodos": 316,
+    "missingFields": 574,
     "undeclaredMissingFields": 104
   },
   "policies": {
@@ -6358,6 +6358,1808 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "vesta",
+      "declared": [
+        {
+          "id": "vesta/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.equatorialRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-2",
+          "note": "TODO(data): physical.polarRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-3",
+          "note": "TODO(data): physical.massKg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.massKg"
+          ],
+          "routes": [
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-4",
+          "note": "TODO(data): physical.densityGCm3 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.densityGCm3"
+          ],
+          "routes": [
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-7",
+          "note": "TODO(data): physical.axialTiltDeg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-8",
+          "note": "TODO(data): environment.meanTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-9",
+          "note": "TODO(data): environment.minTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.minTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-10",
+          "note": "TODO(data): environment.maxTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-11",
+          "note": "TODO(data): environment.atmosphere — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-12",
+          "note": "TODO(data): environment.hasRings — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-13",
+          "note": "TODO(data): satellites — outside this planet/dwarf moon census; membership not assessed.",
+          "fields": [
+            "satellites"
+          ],
+          "routes": [
+            {
+              "field": "satellites",
+              "policy": "count"
+            }
+          ]
+        },
+        {
+          "id": "vesta/todo-14",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "eros",
+      "declared": [
+        {
+          "id": "eros/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.equatorialRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-2",
+          "note": "TODO(data): physical.polarRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-3",
+          "note": "TODO(data): physical.massKg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.massKg"
+          ],
+          "routes": [
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-4",
+          "note": "TODO(data): physical.densityGCm3 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.densityGCm3"
+          ],
+          "routes": [
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-7",
+          "note": "TODO(data): physical.axialTiltDeg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-8",
+          "note": "TODO(data): environment.meanTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-9",
+          "note": "TODO(data): environment.minTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.minTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-10",
+          "note": "TODO(data): environment.maxTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-11",
+          "note": "TODO(data): environment.atmosphere — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-12",
+          "note": "TODO(data): environment.hasRings — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-13",
+          "note": "TODO(data): satellites — outside this planet/dwarf moon census; membership not assessed.",
+          "fields": [
+            "satellites"
+          ],
+          "routes": [
+            {
+              "field": "satellites",
+              "policy": "count"
+            }
+          ]
+        },
+        {
+          "id": "eros/todo-14",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "bennu",
+      "declared": [
+        {
+          "id": "bennu/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.equatorialRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-2",
+          "note": "TODO(data): physical.polarRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-3",
+          "note": "TODO(data): physical.massKg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.massKg"
+          ],
+          "routes": [
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-4",
+          "note": "TODO(data): physical.densityGCm3 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.densityGCm3"
+          ],
+          "routes": [
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-7",
+          "note": "TODO(data): physical.axialTiltDeg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-8",
+          "note": "TODO(data): environment.meanTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-9",
+          "note": "TODO(data): environment.minTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.minTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-10",
+          "note": "TODO(data): environment.maxTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-11",
+          "note": "TODO(data): environment.atmosphere — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-12",
+          "note": "TODO(data): environment.hasRings — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-13",
+          "note": "TODO(data): satellites — outside this planet/dwarf moon census; membership not assessed.",
+          "fields": [
+            "satellites"
+          ],
+          "routes": [
+            {
+              "field": "satellites",
+              "policy": "count"
+            }
+          ]
+        },
+        {
+          "id": "bennu/todo-14",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "achilles",
+      "declared": [
+        {
+          "id": "achilles/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.equatorialRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-2",
+          "note": "TODO(data): physical.polarRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-3",
+          "note": "TODO(data): physical.massKg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.massKg"
+          ],
+          "routes": [
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-4",
+          "note": "TODO(data): physical.densityGCm3 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.densityGCm3"
+          ],
+          "routes": [
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-7",
+          "note": "TODO(data): physical.axialTiltDeg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-8",
+          "note": "TODO(data): environment.meanTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-9",
+          "note": "TODO(data): environment.minTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.minTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-10",
+          "note": "TODO(data): environment.maxTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-11",
+          "note": "TODO(data): environment.atmosphere — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-12",
+          "note": "TODO(data): environment.hasRings — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-13",
+          "note": "TODO(data): satellites — outside this planet/dwarf moon census; membership not assessed.",
+          "fields": [
+            "satellites"
+          ],
+          "routes": [
+            {
+              "field": "satellites",
+              "policy": "count"
+            }
+          ]
+        },
+        {
+          "id": "achilles/todo-14",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "priamus",
+      "declared": [
+        {
+          "id": "priamus/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.equatorialRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-2",
+          "note": "TODO(data): physical.polarRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-3",
+          "note": "TODO(data): physical.massKg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.massKg"
+          ],
+          "routes": [
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-4",
+          "note": "TODO(data): physical.densityGCm3 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.densityGCm3"
+          ],
+          "routes": [
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-7",
+          "note": "TODO(data): physical.axialTiltDeg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-8",
+          "note": "TODO(data): environment.meanTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-9",
+          "note": "TODO(data): environment.minTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.minTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-10",
+          "note": "TODO(data): environment.maxTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-11",
+          "note": "TODO(data): environment.atmosphere — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-12",
+          "note": "TODO(data): environment.hasRings — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-13",
+          "note": "TODO(data): satellites — outside this planet/dwarf moon census; membership not assessed.",
+          "fields": [
+            "satellites"
+          ],
+          "routes": [
+            {
+              "field": "satellites",
+              "policy": "count"
+            }
+          ]
+        },
+        {
+          "id": "priamus/todo-14",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "chiron",
+      "declared": [
+        {
+          "id": "chiron/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.equatorialRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-2",
+          "note": "TODO(data): physical.polarRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-3",
+          "note": "TODO(data): physical.massKg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.massKg"
+          ],
+          "routes": [
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-4",
+          "note": "TODO(data): physical.densityGCm3 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.densityGCm3"
+          ],
+          "routes": [
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-7",
+          "note": "TODO(data): physical.axialTiltDeg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-8",
+          "note": "TODO(data): environment.meanTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-9",
+          "note": "TODO(data): environment.minTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.minTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-10",
+          "note": "TODO(data): environment.maxTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-11",
+          "note": "TODO(data): environment.atmosphere — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-12",
+          "note": "TODO(data): environment.hasRings — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-13",
+          "note": "TODO(data): satellites — outside this planet/dwarf moon census; membership not assessed.",
+          "fields": [
+            "satellites"
+          ],
+          "routes": [
+            {
+              "field": "satellites",
+              "policy": "count"
+            }
+          ]
+        },
+        {
+          "id": "chiron/todo-14",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites",
+          "declared": true,
+          "policy": "count"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "chariklo",
+      "declared": [
+        {
+          "id": "chariklo/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.equatorialRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-2",
+          "note": "TODO(data): physical.polarRadiusKm — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-3",
+          "note": "TODO(data): physical.massKg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.massKg"
+          ],
+          "routes": [
+            {
+              "field": "physical.massKg",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-4",
+          "note": "TODO(data): physical.densityGCm3 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.densityGCm3"
+          ],
+          "routes": [
+            {
+              "field": "physical.densityGCm3",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-5",
+          "note": "TODO(data): physical.surfaceGravityMs2 — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-6",
+          "note": "TODO(data): physical.rotationPeriodHours — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-7",
+          "note": "TODO(data): physical.axialTiltDeg — not adopted in E4; no guessed value.",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-8",
+          "note": "TODO(data): environment.meanTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.meanTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-9",
+          "note": "TODO(data): environment.minTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.minTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-10",
+          "note": "TODO(data): environment.maxTemperatureK — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-11",
+          "note": "TODO(data): environment.atmosphere — not adopted in E4; no guessed value.",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-12",
+          "note": "TODO(data): satellites — outside this planet/dwarf moon census; membership not assessed.",
+          "fields": [
+            "satellites"
+          ],
+          "routes": [
+            {
+              "field": "satellites",
+              "policy": "count"
+            }
+          ]
+        },
+        {
+          "id": "chariklo/todo-13",
+          "note": "TODO(data): highlights — editorial review remains open.",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.massKg",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.densityGCm3",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "satellites",
+          "declared": true,
+          "policy": "count"
         },
         {
           "field": "highlights",

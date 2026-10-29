@@ -45,7 +45,7 @@ test('all five dwarfs and nine confirmed satellites keep one world, correct rout
   page.on('pageerror', (e) => errors.push(e.message));
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
-  await expect.poll(async () => (await identity(page)).length).toBe(40);
+  await expect.poll(async () => (await identity(page)).length).toBe(47);
   const initial = await identity(page);
   for (const [id, name] of dwarfs) {
     await choose(page, name);

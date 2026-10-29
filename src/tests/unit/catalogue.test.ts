@@ -40,7 +40,7 @@ describe('shipped catalogue', () => {
     expect(bodies.filter((body) => body.kind === 'planet')).toHaveLength(8);
     expect(bodies.filter((body) => body.kind === 'dwarf_planet')).toHaveLength(5);
     expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(26);
-    expect(bodies).toHaveLength(40);
+    expect(bodies).toHaveLength(47);
   });
 
   it('gives every populated field a source', () => {
@@ -123,7 +123,7 @@ describe('catalogue structure', () => {
     for (const body of bodies) {
       expect(body.names.ru.length, body.id).toBeGreaterThan(0);
       expect(body.names.en.length, body.id).toBeGreaterThan(0);
-      if (body.names.designation) expect(body.names.en).toBe(body.names.designation);
+      if (body.kind === 'moon' && body.names.designation) expect(body.names.en).toBe(body.names.designation);
       else expect(body.names.ru).not.toBe(body.names.en);
     }
   });

@@ -18,7 +18,7 @@ import { ringCameraExtent } from './ringLayout';
 
 export const PROTOTYPE_IDS: readonly string[] = [
   objectRegistry.root.id,
-  ...objectRegistry.primaries.flatMap((body) => [
+  ...objectRegistry.heliocentric.flatMap((body) => [
     body.id,
     ...objectRegistry.featuredMoons(body.id).map((m) => m.id),
   ]),
@@ -27,7 +27,7 @@ export function isPrototypeBody(id: string): boolean {
   return (PROTOTYPE_IDS as readonly string[]).includes(id);
 }
 export const PROTOTYPE_DISCLOSURE =
-  'Непрерывная сцена: 8 планет, 5 карликовых и 26 спутников; список неполный. Новые тела — болванки. Размеры и расстояния адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены условно.';
+  '8 планет, 5 карликовых, 26 спутников и 7 малых тел; список неполный. Новые модели условны. Размеры адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены схематично.';
 
 export function isSchematicBody(id: string): boolean {
   const body = objectRegistry.require(id).body;
@@ -170,7 +170,11 @@ export class CoordinateMapper {
     if (id === 'earth') return 1;
     const body = objectRegistry.require(id).body;
     const ratio = (body.physical.radiusKm ?? 0) / objectRegistry.require('earth').body.physical.radiusKm!;
-    return body.parentId === 'sun' ? Math.sqrt(ratio) : Math.max(0.08, ratio);
+    return body.kind === 'small_body'
+      ? Math.max(0.08, Math.sqrt(ratio))
+      : body.parentId === 'sun'
+        ? Math.sqrt(ratio)
+        : Math.max(0.08, ratio);
   }
 
   prototypeVisualRadius(id: string): number {
@@ -259,7 +263,7 @@ export class CoordinateMapper {
   prototypeWorldExtent(): number {
     return Math.max(
       8,
-      ...objectRegistry.primaries.map(
+      ...objectRegistry.heliocentric.map(
         (body) =>
           this.prototypeOrbitRadius(body.id) * (1 + (body.orbit?.eccentricity ?? 0)) +
           this.prototypeSystemRadius(body.id),
