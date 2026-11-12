@@ -865,3 +865,21 @@ E5-B: all465 dated satellite records in UI,30 model links,435 catalogue-only; mo
 Verify219 unit+73 integration=292 app,11 diagnostic PASS. Локальный полный74-case до последних исправлений:72 PASS/2 Tab failures; окончательные18 адресных Chromium сценариев /1.4min PASS без retries/skips.467 staged text encoding PASS.24 production PNG просмотрены,200% и запись без модели полноразмерно; SHA кадров/JS-CSS/runner/probe совпали. После3 прогревов/baseline/10/20 циклов каталога303buffers/1043792bytes/12programs/0shaders/8textures; послеCDP GC1document/890nodes/279listeners во всех3 измерениях, usedHeap11203088→11215780→11098428bytes. Это короткая ограниченная проверка в SwiftShader, не поздняя память/VRAM/физические устройства/P7. До исправления200% текста найдены переполнение фоновых кнопок и обрезанная подпись закрытия; исходные кадры/метаданные/логи сохранены. Итоговые проверки не ослаблены.
 
 Научные51 JSON и сам реестр465 неизменны. Всё семейство/поиск/статусы/страницы/источники/ссылки теперь в интерфейсе;435 записей не порождают фиктивных тел/орбит. E5-C/D, старые научные пробелы, финальные материалы, устройства и личная приёмка открыты. Краткая память E5-B/E5-C обновлена/прочитана обратно. Sites не публиковался, credentials не использовались. Новый CI разделяет verify и два изолированных viewport-задания: причина23.6min предыдущего браузерного прогона, не ослабление состава/порогов/retries. После отдельного коммита журнала требуется success всех3 заданий полного74-case набора именно итоговогоSHA.
+
+## cp/20261112-1618-e5b-direct-focus
+
+| | |
+|---|---|
+| Date | 2026-11-12 16:19 |
+| Branch | main |
+| Commit | a2f5ad2 |
+| Committed now | yes |
+| Archive | quasarium_full_20261112-161844_e5b-direct-focus.zip |
+
+E5-B final direct-link focus correction: return to search when no prior row; block scene keys for the complete modal lifetime. Verify292 app+11 diagnostics;8 catalogue scenarios including BODY blur;26 production captures with exact bounded GPU/DOM counters. Full74-case CI required for final journal SHA. Sites local only.
+
+Источникa2f5ad2099dbd5859db48678d3102e92d9c6b029. ZIP SHA-256:8291D20D5F43D704E00EE74516F31A6FDFB29C01FBB71207B9B63EA7DE0BC51D;1742 entries/415.50MB/0 failed entries. Независимая проверка1058 отслеживаемых файлов+10 оригиналов, archived main/exclusions PASS. Проверка целостности, не restore/rebuild.
+
+Первый CI43223014523 для54be41b был успешен:37desktop+37mobile. Дополнительная production-проверка обнаружила BODY-фокус при возврате из прямой ссылки в список; исправление получает собственную квалификацию. Verify219unit+73integration=292app+11diagnostic PASS,8 последних catalogue e2e /40.5s PASS, включая возврат к поиску и Home/стрелки при принудительном blur.467 text encoding PASS.26 production PNG/JS-CSS/runner/probe SHA проверены, все кадры просмотрены; GPU303buffers/1043792bytes/12programs/0shaders/8textures после прогревов/10/20циклов одинаков, CDP GC1document/893nodes/279listeners, usedHeap11243556→11268588→11126016bytes. SwiftShader; P7/поздняя память/физические устройства/владелец остаются открыты.
+
+Научные данные/реестр/51 модель/30 спутников неизменны. Краткая память E5-B/E5-C уже обновлена; технические подробности в отчёте. Sites/credentials не использовались. После отдельного коммита журнала требуется новый successful CI всех3 заданий полного74-case набора именно финального SHA; успех54be41b не выдаётся за проверку коррекции.
