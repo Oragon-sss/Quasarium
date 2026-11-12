@@ -80,15 +80,26 @@ describe('body readiness registry', () => {
       totals: { declaredTodos: number; missingFields: number; undeclaredMissingFields: number };
       bodies: Array<ReturnType<typeof auditBody>>;
     };
-    const historical = audit.bodies.filter((row) => {
-      const body = bodies.find((body) => body.id === row.id)!;
-      return (
-        body.kind !== 'dwarf_planet' &&
-        body.kind !== 'small_body' &&
-        !['mimas', 'tethys', 'hyperion', 'umbriel'].includes(body.id) &&
-        !['ceres', 'pluto', 'eris', 'haumea', 'makemake'].includes(body.parentId ?? '')
+    const historical = audit.bodies
+      .filter((row) => {
+        const body = bodies.find((body) => body.id === row.id)!;
+        return (
+          body.kind !== 'dwarf_planet' &&
+          body.kind !== 'small_body' &&
+          !(body.parentId === 'neptune' && body.id !== 'triton') &&
+          !['mimas', 'tethys', 'hyperion', 'umbriel'].includes(body.id) &&
+          !['ceres', 'pluto', 'eris', 'haumea', 'makemake'].includes(body.parentId ?? '')
+        );
+      })
+      .map((row) =>
+        row.id === 'triton'
+          ? auditBody(
+              JSON.parse(
+                readFileSync('data/raw-snapshots/e5c2-neptune-2026-11-12/triton-before.json', 'utf8'),
+              ),
+            )
+          : row,
       );
-    });
     expect(historical.flatMap((row) => row.declared)).toHaveLength(168);
     expect(audit.totals.declaredTodos).toBeGreaterThan(168);
     expect(audit.totals.missingFields).toBeGreaterThan(168);
@@ -109,7 +120,7 @@ describe('body readiness registry', () => {
   it('keeps stored maps distinct from active materials and leaves every body unaccepted', () => {
     const result = renderAtlas(plan, bodies);
     const matrixRows = result.markdown.split('\n').filter((line) => line.startsWith('| ['));
-    expect(matrixRows).toHaveLength(51);
+    expect(matrixRows).toHaveLength(66);
     const jupiter = matrixRows.find((line) => line.includes('jupiter.json'))!;
     expect(jupiter).toContain('Сохранена, НЕ активна');
     expect(jupiter).toContain('Болванка');
@@ -143,7 +154,7 @@ describe('body readiness registry', () => {
       ['ceres', 'pluto', 'eris', 'haumea', 'makemake'].sort(),
     );
     expect(plan.proposed).toHaveLength(0);
-    expect(bodies).toHaveLength(51);
+    expect(bodies).toHaveLength(66);
     const markdown = renderAtlas(plan, bodies).markdown;
     expect(markdown).toContain('предел 30 тел /21 спутник отменён');
     expect(markdown).toContain('Число объектов до сверки не зафиксировано');

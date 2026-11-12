@@ -43,6 +43,7 @@ export function SceneDiagnostics() {
       inspectionLight: boolean;
       illustrated: boolean;
       materialUuid: string;
+      geometryUuid: string;
       textureUuid: string;
       waterMapped: boolean;
       model: unknown;
@@ -127,6 +128,7 @@ export function SceneDiagnostics() {
         });
       }
       const mesh = object as unknown as {
+        geometry?: { uuid: string };
         material?: {
           uuid?: string;
           uniforms?: {
@@ -186,6 +188,7 @@ export function SceneDiagnostics() {
           inspectionLight: uniforms.uInspectionLight?.value ?? false,
           illustrated: uniforms.uIllustrated?.value ?? false,
           materialUuid: mesh.material?.uuid ?? '',
+          geometryUuid: mesh.geometry?.uuid ?? '',
           textureUuid: uniforms.uMap?.value?.uuid ?? '',
           waterMapped: uniforms.uHasWater?.value ?? false,
         });

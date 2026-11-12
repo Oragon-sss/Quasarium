@@ -46,7 +46,7 @@ const links: SatelliteLink[] = [
 const { catalogue, audit } = buildSatelliteCatalogue(manifest, files, links);
 
 describe('full confirmed satellite catalogue', () => {
-  it('reproduces all 465 identities, thirteen dated host counts and the linked 30 record IDs', () => {
+  it('reproduces all 465 identities, thirteen dated host counts and the linked 45 record IDs', () => {
     expect(catalogue.satellites).toHaveLength(465);
     expect(Object.fromEntries(catalogue.hosts.map((host) => [host.id, host.count]))).toEqual({
       mercury: 0,
@@ -67,7 +67,7 @@ describe('full confirmed satellite catalogue', () => {
       discoveryRows: 460,
       smallBodyRows: 9,
       plutoCrossChecks: 5,
-      linkedRecords: 30,
+      linkedRecords: 45,
       unnamed: 293,
     });
     for (const link of links)

@@ -1,0 +1,124 @@
+{
+  "id": "neptune-s-2002-n5",
+  "kind": "moon",
+  "parentId": "neptune",
+  "names": {
+    "ru": "S/2002 N5",
+    "en": "S/2002 N5",
+    "designation": "S/2002 N5",
+    "aliases": [
+      "S/2002 N5"
+    ]
+  },
+  "physical": {
+    "radiusKm": null,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 23414700,
+    "eccentricity": 0.433,
+    "inclinationDeg": 46.3,
+    "orbitalPeriodDays": 3151,
+    "longitudeOfAscendingNodeDeg": 258.3,
+    "argumentOfPeriapsisDeg": 59.1,
+    "meanAnomalyAtEpochDeg": 303.2,
+    "epoch": "2020-01-01.0",
+    "referenceFrame": "mean ecliptic and equinox of J2000",
+    "epochJdTdb": 2458849.5
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "neptune-s-2002-n5"
+  },
+  "provenance": [
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean elements NEP104",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 85051, NEP104; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.radiusKm, physical.equatorialRadiusKm, physical.polarRadiusKm, physical.massKg, physical.densityGCm3, physical.surfaceGravityMs2, physical.rotationPeriodHours, physical.axialTiltDeg — no accepted measurement/definition in this package; GM limits are not masses, no assumed spin or shape",
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK, atmosphere, hasRings — not established by the selected numerical sources",
+    "TODO(data): highlights — editorial claims require citations"
+  ]
+}

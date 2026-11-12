@@ -1,0 +1,10 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+import { buildNeptuneMoons } from './neptune-moons';
+for (const body of buildNeptuneMoons()) {
+  const path = `src/data/bodies/${body.id}.json`;
+  const text = JSON.stringify(body, null, 2) + '\n';
+  if (process.argv.includes('--write')) writeFileSync(path, text);
+  else if (readFileSync(path, 'utf8').replace(/\r\n/g, '\n') !== text)
+    throw new Error(`Neptune body drift: ${body.id}`);
+}
+console.log('Neptune:16 sourced records with accepted epoch/frame adapters; offline generation PASS');

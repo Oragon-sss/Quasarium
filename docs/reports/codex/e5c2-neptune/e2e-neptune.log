@@ -1,0 +1,24 @@
+[WebServer] (node:15664) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:22028) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:6388) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:6388) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies (6.2s)
+  ok 2 [desktop] › neptuneMoons.spec.ts:54:1 › Neptune family shares at most three live surface geometries across sixteen models and zooms (4.3s)
+(node:15376) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15376) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [mobile] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies (12.3s)
+  ok 4 [mobile] › neptuneMoons.spec.ts:54:1 › Neptune family shares at most three live surface geometries across sixteen models and zooms (3.9s)
+
+  Slow test file: [mobile] › neptuneMoons.spec.ts (16.2s)
+  Consider splitting slow test files to speed up parallel execution
+  4 passed (29.7s)

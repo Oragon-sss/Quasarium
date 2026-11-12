@@ -43,3 +43,8 @@ docs/reports/codex/e5b-satellite-catalogue/*.log -text -whitespace
 
 data/raw-snapshots/e5c-parameters-2026-11-12/*.html -text -whitespace
 docs/reports/codex/e5c-satellite-parameters/*.log -text -whitespace
+
+data/raw-snapshots/e5c2-neptune-2026-11-12/*.txt -text -whitespace
+data/raw-snapshots/e5c2-neptune-2026-11-12/*.tpc -text -whitespace
+data/raw-snapshots/e5c2-neptune-2026-11-12/triton-before.json -text -whitespace
+docs/reports/codex/e5c2-neptune/*.log -text -whitespace

@@ -62,6 +62,9 @@ jobs:
       - name: Activated E5 satellite records
         run: pnpm check:e5-moons
 
+      - name: Neptune satellite adapters and source records
+        run: pnpm check:neptune-moons
+
       - name: Build
         run: pnpm build
 

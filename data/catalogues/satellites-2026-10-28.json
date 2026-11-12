@@ -2733,7 +2733,9 @@
       ],
       "aliases": [
         "Psamathe",
-        "S/2003 N1"
+        "S/2003 N1",
+        "neptune-iau-10",
+        "Псамафа"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2754,7 +2756,9 @@
       ],
       "aliases": [
         "S/2002 N2",
-        "Sao"
+        "Sao",
+        "neptune-iau-11",
+        "Сао"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2775,7 +2779,9 @@
       ],
       "aliases": [
         "Laomedeia",
-        "S/2002 N3"
+        "S/2002 N3",
+        "neptune-iau-12",
+        "Лаомедея"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2796,7 +2802,9 @@
       ],
       "aliases": [
         "Neso",
-        "S/2002 N4"
+        "S/2002 N4",
+        "neptune-iau-13",
+        "Несо"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2817,7 +2825,9 @@
       ],
       "aliases": [
         "Hippocamp",
-        "S/2004 N1"
+        "S/2004 N1",
+        "neptune-iau-14",
+        "Гиппокамп"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2835,7 +2845,9 @@
       "iauName": "Nereid",
       "designations": [],
       "aliases": [
-        "Nereid"
+        "Nereid",
+        "neptune-iau-2",
+        "Нереида"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2856,7 +2868,9 @@
       ],
       "aliases": [
         "Naiad",
-        "S/1989 N6"
+        "S/1989 N6",
+        "neptune-iau-3",
+        "Наяда"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2877,7 +2891,9 @@
       ],
       "aliases": [
         "S/1989 N5",
-        "Thalassa"
+        "Thalassa",
+        "neptune-iau-4",
+        "Таласса"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2898,7 +2914,9 @@
       ],
       "aliases": [
         "Despina",
-        "S/1989 N3"
+        "S/1989 N3",
+        "neptune-iau-5",
+        "Деспина"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2919,7 +2937,9 @@
       ],
       "aliases": [
         "Galatea",
-        "S/1989 N4"
+        "S/1989 N4",
+        "neptune-iau-6",
+        "Галатея"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2940,7 +2960,9 @@
       ],
       "aliases": [
         "Larissa",
-        "S/1989 N2"
+        "S/1989 N2",
+        "neptune-iau-7",
+        "Ларисса"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2961,7 +2983,9 @@
       ],
       "aliases": [
         "Proteus",
-        "S/1989 N1"
+        "S/1989 N1",
+        "neptune-iau-8",
+        "Протей"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2982,7 +3006,9 @@
       ],
       "aliases": [
         "Halimede",
-        "S/2002 N1"
+        "S/2002 N1",
+        "neptune-iau-9",
+        "Галимеда"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -3002,7 +3028,8 @@
         "S/2002 N5"
       ],
       "aliases": [
-        "S/2002 N5"
+        "S/2002 N5",
+        "neptune-s-2002-n5"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -3022,7 +3049,8 @@
         "S/2021 N1"
       ],
       "aliases": [
-        "S/2021 N1"
+        "S/2021 N1",
+        "neptune-s-2021-n1"
       ],
       "confirmation": "confirmed",
       "evidence": [

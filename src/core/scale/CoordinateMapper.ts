@@ -27,7 +27,7 @@ export function isPrototypeBody(id: string): boolean {
   return (PROTOTYPE_IDS as readonly string[]).includes(id);
 }
 export const PROTOTYPE_DISCLOSURE =
-  '8 планет, 5 карликовых, 30 спутников и 7 малых тел; список неполный. Новые модели условны. Размеры адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены схематично.';
+  '8 планет, 5 карликовых, 45 спутников и 7 малых тел; список неполный. Новые модели условны. Размеры адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены схематично. Орбиты спутников Нептуна сжаты логарифмически; неизвестные радиусы не измерены.';
 
 export function isSchematicBody(id: string): boolean {
   const body = objectRegistry.require(id).body;
@@ -199,7 +199,8 @@ export class CoordinateMapper {
     const first = Math.min(
       ...objectRegistry.featuredMoons(parent.id).map((m) => m.orbit?.semiMajorAxisKm ?? Infinity),
     );
-    return radius * (3.2 + 1.5 * Math.pow(body.orbit!.semiMajorAxisKm! / first, 0.55));
+    const ratio = body.orbit!.semiMajorAxisKm! / first;
+    return radius * (3.2 + 1.5 * (parent.id === 'neptune' ? Math.log2(1 + ratio) : Math.pow(ratio, 0.55)));
   }
 
   prototypeSystemRadius(id: string): number {

@@ -1,0 +1,30 @@
+[WebServer] (node:9792) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:6580) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:7848) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7848) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (11.2s)
+  ok 2 [desktop] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (5.6s)
+  ok 3 [desktop] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (1.7s)
+  ok 4 [desktop] › e5Moons.spec.ts:2:1 › E5 satellites search, deep links, reload and family return preserve all66 models (12.5s)
+(node:1328) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1328) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [mobile] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (10.5s)
+  ok 6 [mobile] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (5.6s)
+  ok 7 [mobile] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (2.0s)
+  ok 8 [mobile] › e5Moons.spec.ts:2:1 › E5 satellites search, deep links, reload and family return preserve all66 models (15.2s)
+
+  Slow test file: [desktop] › context.spec.ts (18.4s)
+  Slow test file: [mobile] › context.spec.ts (18.2s)
+  Slow test file: [mobile] › e5Moons.spec.ts (15.2s)
+  Consider splitting slow test files to speed up parallel execution
+  8 passed (1.2m)

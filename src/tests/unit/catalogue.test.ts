@@ -39,8 +39,8 @@ describe('shipped catalogue', () => {
     expect(bodies.filter((body) => body.kind === 'star')).toHaveLength(1);
     expect(bodies.filter((body) => body.kind === 'planet')).toHaveLength(8);
     expect(bodies.filter((body) => body.kind === 'dwarf_planet')).toHaveLength(5);
-    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(30);
-    expect(bodies).toHaveLength(51);
+    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(45);
+    expect(bodies).toHaveLength(66);
   });
 
   it('gives every populated field a source', () => {
@@ -100,7 +100,8 @@ describe('catalogue structure', () => {
     expect(need('jupiter').satellites?.featured).toEqual(['io', 'europa', 'ganymede', 'callisto']);
     expect(need('saturn').satellites?.featured).toHaveLength(8);
     expect(need('uranus').satellites?.featured).toHaveLength(5);
-    expect(need('neptune').satellites?.featured).toEqual(['triton']);
+    expect(need('neptune').satellites?.featured).toHaveLength(16);
+    expect(need('neptune').satellites?.featured).toContain('triton');
   });
 
   it('supports the three reference journeys end to end', () => {

@@ -1,0 +1,167 @@
+{
+  "browser": "131.0.6778.33",
+  "method": "Production software Chromium, representative visual routes and bounded exact GPU allocation comparison after identical warmed journeys; not late heap or physical-device/VRAM qualification.",
+  "runnerSHA256": "d2af31c688ac00178e5d2fa8a30df29505ecf2e415fe7b68a83c51a4d0dff05e",
+  "build": [
+    {
+      "file": "index-BI8b1f1V.css",
+      "sha256": "9ee18a53b00ae8beafac8e7b81b05b003cb8e3394b72af06b25551311815198f"
+    },
+    {
+      "file": "index-ChDm9xjq.js",
+      "sha256": "c87b85bfd37fefd01e968518fc0b4d958bf71b6665540f259e668a223829d59a"
+    },
+    {
+      "file": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "file": "SatelliteParameters-Ben_WACU.js",
+      "sha256": "8e9f333d4a35e41f2261ae334124b6a2184ec076d832348e3981a48010b0f354"
+    },
+    {
+      "file": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-overview.png",
+      "sha256": "2cbf3e1a31014e395cb26ae1f7b261ac9da601efefcf112fe9da3f7452fea952"
+    },
+    {
+      "file": "desktop-neptune.png",
+      "sha256": "1c0e821431c70fe2021bce0c284ccb0d5371004df861a1f03d9706a153be6067"
+    },
+    {
+      "file": "desktop-neptune-iau-2.png",
+      "sha256": "80bbf338ca29ed7120b5c410681968c98ff0faaaac22f1928c6ba52d636a3a72"
+    },
+    {
+      "file": "desktop-neptune-iau-3.png",
+      "sha256": "0f180ced71b2b045ef623c40e9eb778ce5b79937f30f0ced416bc93e63da6c7f"
+    },
+    {
+      "file": "desktop-neptune-iau-10.png",
+      "sha256": "464f9420809f9e241cd18bb2d323e7568f378809abd02fc2874bb3673a825620"
+    },
+    {
+      "file": "desktop-neptune-iau-14.png",
+      "sha256": "b3aa267b4216cba4f2659f95ee7628dedf8fabe39356a4ac1057e9b4dad14549"
+    },
+    {
+      "file": "desktop-unknown-radius-note.png",
+      "sha256": "b3aa267b4216cba4f2659f95ee7628dedf8fabe39356a4ac1057e9b4dad14549"
+    },
+    {
+      "file": "desktop-neptune-s-2021-n1.png",
+      "sha256": "b2ada8d0a4e9e6855392eec42f38a328e49befaca0d3bd7f98105362d172da40"
+    },
+    {
+      "file": "desktop-triton.png",
+      "sha256": "255a6690239318693080ba9809e1b7324fcc940e18512267c26c53d01df21254"
+    },
+    {
+      "file": "desktop-regression-sun.png",
+      "sha256": "4239191d9ae1e3df4646641ab19fc1e249fa7da4612f7d9ec4122e9b49e455c3"
+    },
+    {
+      "file": "desktop-regression-earth.png",
+      "sha256": "837270a5f308846efd5ff39f4f4aef28b6930f829708f4e563423f6aacd7d1bc"
+    },
+    {
+      "file": "desktop-regression-moon.png",
+      "sha256": "19cfdd1d1a3bbe60776c65476df7dbb65d0fb09db840cea5c01930802f49fe9d"
+    },
+    {
+      "file": "mobile-overview.png",
+      "sha256": "a4e4f5c46c4d9ba67fb7e841aca2f30e6cf720bbe900434f862deec1277f40fa"
+    },
+    {
+      "file": "mobile-neptune.png",
+      "sha256": "88a2d987709b59705f6a56fe4d0ed2a17c6ebf16c4511e7be53f81306cb3fec4"
+    },
+    {
+      "file": "mobile-neptune-iau-2.png",
+      "sha256": "9adadb9bc811d25e9659175c7e921999331a3f5b776128e04c65ccfda8db7b90"
+    },
+    {
+      "file": "mobile-neptune-iau-3.png",
+      "sha256": "e1033f456adf317856e717d9a550f54ae24c23b60feea293496e5f6f44d63901"
+    },
+    {
+      "file": "mobile-neptune-iau-10.png",
+      "sha256": "941af7ba04edd730a982d447a1560d5aed050dd3fe1f37b9aa3baf3acc05b4bf"
+    },
+    {
+      "file": "mobile-neptune-iau-14.png",
+      "sha256": "a6e05a7ed4c4f872b2188f94713ea02ae9e424735623fea316c272ecca72db25"
+    },
+    {
+      "file": "mobile-unknown-radius-note.png",
+      "sha256": "4c76caa8935628ed3e3a5def9d73b496c7d62b98bb8a9fc3e510915ed2a3e87d"
+    },
+    {
+      "file": "mobile-neptune-s-2021-n1.png",
+      "sha256": "5a6c5b64d248fa76dcd78aed7d342914b98d5ea16bf380439448a1acdf9817da"
+    },
+    {
+      "file": "mobile-triton.png",
+      "sha256": "793cdf22c0fbcd8bfa289ec6077b77f9430f7cf8f737aed6a947eba601e7dbf4"
+    },
+    {
+      "file": "mobile-regression-sun.png",
+      "sha256": "e0056bd45463c5fb7799102766059efa050cf23abc68f18f66dd5ebc50816664"
+    },
+    {
+      "file": "mobile-regression-earth.png",
+      "sha256": "cb4247f72b6f38a38335b991c6e06684ee7eaf1d260b2c11ac74ee309dbe73a7"
+    },
+    {
+      "file": "mobile-regression-moon.png",
+      "sha256": "fa931c378552062c28dd010af75062b232e4163bcd474d85844a2139b8d46679"
+    }
+  ],
+  "resources": [
+    {
+      "label": "baseline",
+      "gpu": [
+        {
+          "buffers": 318,
+          "bytes": 1359632,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 4,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "cycle-5",
+      "gpu": [
+        {
+          "buffers": 318,
+          "bytes": 1359632,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 4,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "cycle-10",
+      "gpu": [
+        {
+          "buffers": 318,
+          "bytes": 1359632,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 4,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

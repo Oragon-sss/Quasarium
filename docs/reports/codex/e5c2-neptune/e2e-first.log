@@ -1,0 +1,95 @@
+[WebServer] (node:20564) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:7724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 14 tests using 1 worker
+
+(node:17600) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17600) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [desktop] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies (3.0s)
+(node:22404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [desktop] › neptuneMoons.spec.ts:54:1 › Neptune family shares at most three live surface geometries across sixteen models and zooms (4.8s)
+  ok 3 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (5.3s)
+  ok 4 [desktop] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (8.2s)
+  ok 5 [desktop] › satelliteCatalogue.spec.ts:128:1 › a catalogue-only record navigates to its real parent without adding a model (3.3s)
+  ok 6 [desktop] › satelliteCatalogue.spec.ts:143:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (735ms)
+  ok 7 [desktop] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile (5.8s)
+(node:17316) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17316) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  8 [mobile] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies (3.6s)
+(node:9132) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:9132) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 9 [mobile] › neptuneMoons.spec.ts:54:1 › Neptune family shares at most three live surface geometries across sixteen models and zooms (4.5s)
+  ok 10 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (6.4s)
+  ok 11 [mobile] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (10.7s)
+  ok 12 [mobile] › satelliteCatalogue.spec.ts:128:1 › a catalogue-only record navigates to its real parent without adding a model (3.8s)
+  ok 13 [mobile] › satelliteCatalogue.spec.ts:143:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (771ms)
+  ok 14 [mobile] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile (5.8s)
+
+
+  1) [desktop] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies 
+
+    Error: expect.toContainText: Error: strict mode violation: getByRole('status') resolved to 2 elements:
+        1) <p role="status" class="app-scene-status">Непрерывная сцена · Нептун и спутники</p> aka getByText('Непрерывная сцена · Нептун и спутники')
+        2) <p role="status" tabindex="-1" class="satellite-result-count">…</p> aka getByText('Найдено: 16. Страница 1 из')
+
+    Call log:
+    [2m  - expect.toContainText with timeout 5000ms[22m
+    [2m  - waiting for getByRole('status')[22m
+
+
+      23 |   await page.getByRole('combobox', { name: 'Семейство', exact: true }).selectOption('neptune');
+      24 |   await page.getByRole('combobox', { name: 'Доступность', exact: true }).selectOption('model');
+    > 25 |   await expect(page.getByRole('status')).toContainText('Найдено: 16.');
+         |                                          ^
+      26 |   await expect(page.locator('.satellite-list li')).toHaveCount(16);
+      27 |   for (const [query, id] of [
+      28 |     ['Нереида', 'neptune-iau-2'],
+        at D:\Quasarium\src\tests\e2e-continuous\neptuneMoons.spec.ts:25:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\neptuneMoons-all16-Neptune-79381-retains66-persistent-bodies-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies 
+
+    Error: expect.toContainText: Error: strict mode violation: getByRole('status') resolved to 2 elements:
+        1) <p role="status" class="app-scene-status">Непрерывная сцена · Нептун и спутники</p> aka getByText('Непрерывная сцена · Нептун и спутники')
+        2) <p role="status" tabindex="-1" class="satellite-result-count">…</p> aka getByText('Найдено: 16. Страница 1 из')
+
+    Call log:
+    [2m  - expect.toContainText with timeout 5000ms[22m
+    [2m  - waiting for getByRole('status')[22m
+
+
+      23 |   await page.getByRole('combobox', { name: 'Семейство', exact: true }).selectOption('neptune');
+      24 |   await page.getByRole('combobox', { name: 'Доступность', exact: true }).selectOption('model');
+    > 25 |   await expect(page.getByRole('status')).toContainText('Найдено: 16.');
+         |                                          ^
+      26 |   await expect(page.locator('.satellite-list li')).toHaveCount(16);
+      27 |   for (const [query, id] of [
+      28 |     ['Нереида', 'neptune-iau-2'],
+        at D:\Quasarium\src\tests\e2e-continuous\neptuneMoons.spec.ts:25:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\neptuneMoons-all16-Neptune-79381-retains66-persistent-bodies-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Slow test file: [mobile] › satelliteCatalogue.spec.ts (21.7s)
+  Slow test file: [desktop] › satelliteCatalogue.spec.ts (17.5s)
+  Consider splitting slow test files to speed up parallel execution
+  2 failed
+    [desktop] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies 
+    [mobile] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies 
+  12 passed (1.2m)

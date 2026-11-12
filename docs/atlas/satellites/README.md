@@ -2,7 +2,7 @@
 
 Срез источников: **2026-10-28**. **465 записей** у восьми планет и пяти выбранных карликовых планет. Датированный каталог принадлежности/идентификаторов, не полный набор физических параметров и не точная эфемерида.
 
-Активная сцена: 30 спутников; отдельно подготовленные научные записи: 0. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
+Активная сцена: 45 спутников; отдельно подготовленные научные записи: 0. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
 
 E5-B: весь реестр доступен в меню «Объекты» → «Каталог спутников ·465»: семейства, поиск, фильтры модели/каталога, страницы и источники. [Результат и ограничения интерфейса](../../reports/codex/e5b-satellite-catalogue/report.md). Статус модели не означает финальный визуал или приёмку.
 
@@ -173,21 +173,21 @@ ID известных21 записей сохранены. Новые ID опи�
 | mimas | saturn | Mimas | [активная](../../../src/data/bodies/mimas.json) |
 | miranda | uranus | Miranda | [активная](../../../src/data/bodies/miranda.json) |
 | moon | earth | Moon | [активная](../../../src/data/bodies/moon.json) |
-| neptune-iau-10 | neptune | Psamathe; S/2003 N1 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-11 | neptune | Sao; S/2002 N2 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-12 | neptune | Laomedeia; S/2002 N3 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-13 | neptune | Neso; S/2002 N4 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-14 | neptune | Hippocamp; S/2004 N1 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-2 | neptune | Nereid | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-3 | neptune | Naiad; S/1989 N6 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-4 | neptune | Thalassa; S/1989 N5 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-5 | neptune | Despina; S/1989 N3 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-6 | neptune | Galatea; S/1989 N4 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-7 | neptune | Larissa; S/1989 N2 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-8 | neptune | Proteus; S/1989 N1 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-iau-9 | neptune | Halimede; S/2002 N1 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-s-2002-n5 | neptune | S/2002 N5 | Только каталог; модель/числовые данные не подготовлены |
-| neptune-s-2021-n1 | neptune | S/2021 N1 | Только каталог; модель/числовые данные не подготовлены |
+| neptune-iau-10 | neptune | Psamathe; S/2003 N1 | [активная](../../../src/data/bodies/neptune-iau-10.json) |
+| neptune-iau-11 | neptune | Sao; S/2002 N2 | [активная](../../../src/data/bodies/neptune-iau-11.json) |
+| neptune-iau-12 | neptune | Laomedeia; S/2002 N3 | [активная](../../../src/data/bodies/neptune-iau-12.json) |
+| neptune-iau-13 | neptune | Neso; S/2002 N4 | [активная](../../../src/data/bodies/neptune-iau-13.json) |
+| neptune-iau-14 | neptune | Hippocamp; S/2004 N1 | [активная](../../../src/data/bodies/neptune-iau-14.json) |
+| neptune-iau-2 | neptune | Nereid | [активная](../../../src/data/bodies/neptune-iau-2.json) |
+| neptune-iau-3 | neptune | Naiad; S/1989 N6 | [активная](../../../src/data/bodies/neptune-iau-3.json) |
+| neptune-iau-4 | neptune | Thalassa; S/1989 N5 | [активная](../../../src/data/bodies/neptune-iau-4.json) |
+| neptune-iau-5 | neptune | Despina; S/1989 N3 | [активная](../../../src/data/bodies/neptune-iau-5.json) |
+| neptune-iau-6 | neptune | Galatea; S/1989 N4 | [активная](../../../src/data/bodies/neptune-iau-6.json) |
+| neptune-iau-7 | neptune | Larissa; S/1989 N2 | [активная](../../../src/data/bodies/neptune-iau-7.json) |
+| neptune-iau-8 | neptune | Proteus; S/1989 N1 | [активная](../../../src/data/bodies/neptune-iau-8.json) |
+| neptune-iau-9 | neptune | Halimede; S/2002 N1 | [активная](../../../src/data/bodies/neptune-iau-9.json) |
+| neptune-s-2002-n5 | neptune | S/2002 N5 | [активная](../../../src/data/bodies/neptune-s-2002-n5.json) |
+| neptune-s-2021-n1 | neptune | S/2021 N1 | [активная](../../../src/data/bodies/neptune-s-2021-n1.json) |
 | oberon | uranus | Oberon | [активная](../../../src/data/bodies/oberon.json) |
 | phobos | mars | Phobos | [активная](../../../src/data/bodies/phobos.json) |
 | pluto-iau-1 | pluto | Charon; S/1978 P1 | [активная](../../../src/data/bodies/pluto-iau-1.json) |

@@ -61,6 +61,21 @@ export function BodyMarkers({
   const viewportHeight = useEngineStore((state) => state.viewport.height);
   const fovDeg = useEngineStore((state) => state.fovDeg);
   const cameraDistance = useEngineStore((state) => state.camera.distance * state.view.zoom);
+  // One owned set for the entire Neptune family, including its pick collars.
+  // Child meshes scale unit geometry; no per-moon allocation on selection/zoom.
+  const neptuneGeometries = useMemo(
+    () =>
+      continuous
+        ? [
+            new SphereGeometry(1, 16, 12),
+            new SphereGeometry(1, 24, 16),
+            new SphereGeometry(1, 32, 24),
+            new SphereGeometry(1, 12, 8),
+          ]
+        : null,
+    [continuous],
+  );
+  useEffect(() => () => neptuneGeometries?.forEach((g) => g.dispose()), [neptuneGeometries]);
 
   const markers = useMemo<Marker[]>(() => {
     const visible = continuous
@@ -116,6 +131,9 @@ export function BodyMarkers({
         <BodyMarker
           key={continuous ? marker.body.id : `${level}:${marker.body.id}`}
           marker={marker}
+          unitGeometries={
+            marker.body.kind === 'moon' && marker.body.parentId === 'neptune' ? neptuneGeometries : null
+          }
           elapsedDays={continuous ? clock : elapsedDays}
           reducedMotion={reducedMotion}
           surfaceRotation={level === 'BODY_DETAIL' ? surfaceRotation : 0}
@@ -176,6 +194,7 @@ async function selectBody(body: CelestialBody): Promise<void> {
 }
 
 interface BodyMarkerProps {
+  unitGeometries: SphereGeometry[] | null;
   continuous: boolean;
   ringsVisible: boolean;
   elapsedDays: MutableRefObject<number>;
@@ -190,6 +209,7 @@ interface BodyMarkerProps {
 }
 
 function BodyMarker({
+  unitGeometries,
   elapsedDays,
   marker,
   isHovered,
@@ -218,16 +238,22 @@ function BodyMarker({
   const view = useEngineStore((s) => s.view);
   const geometries = useMemo(
     () =>
-      continuous && body.kind !== 'star'
+      unitGeometries ??
+      (continuous && body.kind !== 'star'
         ? [
             new SphereGeometry(sceneRadius, 16, 12),
             new SphereGeometry(sceneRadius, placeholder ? 24 : 40, placeholder ? 16 : 28),
             new SphereGeometry(sceneRadius, placeholder ? 32 : 64, placeholder ? 24 : 48),
           ].map((geometry) => geometry.scale(...prototypeShape(body.id)))
-        : [],
-    [continuous, body.kind, body.id, sceneRadius, placeholder],
+        : []),
+    [continuous, body.kind, body.id, sceneRadius, placeholder, unitGeometries],
   );
-  useEffect(() => () => geometries.forEach((g) => g.dispose()), [geometries]);
+  useEffect(
+    () => () => {
+      if (!unitGeometries) geometries.forEach((g) => g.dispose());
+    },
+    [geometries, unitGeometries],
+  );
   let textureDistance = cameraDistance;
   if (continuous) {
     const focused = useEngineStore.getState().focusedId;
@@ -262,7 +288,9 @@ function BodyMarker({
         size.height,
       );
       const next = surfaceQuality(diameter, size.width < 768, liveGeometryQuality.current);
-      hitRef.current?.scale.setScalar(Math.max(1, MIN_HIT_TARGET_PX / Math.max(diameter, 0.01)));
+      hitRef.current?.scale.setScalar(
+        Math.max(1, MIN_HIT_TARGET_PX / Math.max(diameter, 0.01)) * (unitGeometries ? sceneRadius : 1),
+      );
       liveGeometryQuality.current = next;
       group.userData.geometryLOD = next;
       if (surfaceRef.current && geometries.length)
@@ -292,6 +320,7 @@ function BodyMarker({
       ) : (
         <mesh
           ref={surfaceRef}
+          scale={unitGeometries ? sceneRadius : 1}
           userData={{ surfaceBodyId: body.id, ...(placeholder ? { surfaceModel: 'placeholder-v1' } : {}) }}
           {...(continuous ? { geometry: geometries[0]! } : {})}
         >
@@ -377,6 +406,8 @@ function BodyMarker({
       {/* Invisible collar so a body only a few pixels wide is still clickable. */}
       <mesh
         ref={hitRef}
+        scale={unitGeometries ? sceneRadius : 1}
+        {...(unitGeometries ? { geometry: unitGeometries[3]! } : {})}
         visible={false}
         onPointerOver={(event) => {
           event.stopPropagation();
@@ -388,15 +419,17 @@ function BodyMarker({
           onSelect();
         }}
       >
-        <sphereGeometry
-          args={[
-            continuous
-              ? sceneRadius * Math.max(...prototypeShape(body.id))
-              : Math.max(hitRadius, sceneRadius),
-            12,
-            8,
-          ]}
-        />
+        {!unitGeometries && (
+          <sphereGeometry
+            args={[
+              continuous
+                ? sceneRadius * Math.max(...prototypeShape(body.id))
+                : Math.max(hitRadius, sceneRadius),
+              12,
+              8,
+            ]}
+          />
+        )}
         <meshBasicMaterial transparent opacity={0} depthWrite={false} />
       </mesh>
 

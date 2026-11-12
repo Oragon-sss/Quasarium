@@ -138,7 +138,7 @@ describe('prepared moon records, not active scene', () => {
         snapshot.bodies.map(({ id, parentId }) => ({ id, parentId })),
       ).some((error) => error.includes('no provenance')),
     ).toBe(true);
-    expect(active).toHaveLength(47);
+    expect(active).toHaveLength(62);
     expect(active.filter((body) => ['mimas', 'tethys', 'hyperion', 'umbriel'].includes(body.id))).toEqual([]);
   });
 });

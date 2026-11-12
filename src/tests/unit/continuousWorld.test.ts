@@ -5,8 +5,8 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 describe('fixed presentation world', () => {
   it('activates eight planets, five dwarfs and thirty catalogue moons without inventing data', () => {
     expect(new Set(PROTOTYPE_IDS)).toEqual(new Set(objectRegistry.all.map((b) => b.id)));
-    expect(PROTOTYPE_IDS).toHaveLength(51);
-    expect(objectRegistry.all).toHaveLength(51);
+    expect(PROTOTYPE_IDS).toHaveLength(66);
+    expect(objectRegistry.all).toHaveLength(66);
     expect(isPrototypeBody('jupiter')).toBe(true);
     expect(isPrototypeBody('unknown')).toBe(false);
     expect(() => coordinateMapper.prototypePosition('unknown')).toThrow();
