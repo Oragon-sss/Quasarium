@@ -16,7 +16,7 @@ export function useKeyboardNavigation(): void {
       // Never steal keys from a text field.
       const target = event.target as HTMLElement | null;
       // Native catalogue dialog owns arrows, Home, Escape and its focus trap.
-      if (target?.closest('dialog[open]')) return;
+      if (document.querySelector('dialog[open]')) return;
       if (
         target &&
         (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)

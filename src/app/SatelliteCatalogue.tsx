@@ -54,7 +54,10 @@ export default function SatelliteCatalogue({
     if (route.id) {
       if (bodyRef.current) bodyRef.current.scrollTop = 0;
       headingRef.current?.focus({ preventScroll: true });
-    } else if (lastRow.current) document.getElementById(`satellite-row-${lastRow.current}`)?.focus();
+    } else {
+      const row = lastRow.current ? document.getElementById(`satellite-row-${lastRow.current}`) : null;
+      (row ?? dialogRef.current?.querySelector<HTMLInputElement>('input[type="search"]'))?.focus();
+    }
   }, [route.id]);
   useEffect(() => {
     if (bodyRef.current) bodyRef.current.scrollTop = 0;

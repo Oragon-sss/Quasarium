@@ -1,13 +1,13 @@
 {
-  "startedAt": "2026-11-12T12:51:21.631Z",
+  "startedAt": "2026-11-12T13:15:10.357Z",
   "browser": "131.0.6778.33",
   "method": "Production desktop/mobile capture and bounded modal/query/filter navigation soak. Software Chromium, not final device/VRAM/late-heap qualification.",
-  "runnerSHA256": "14b8375af5429525ae1b14049fa90a7a46d85ab603989d61888be0a28e7ac0e3",
+  "runnerSHA256": "4e9dfcf5fb1051eb3cb6cb27339d7fa32ade6a6967db0281965e2632c5ca494a",
   "probeSHA256": "0ad9c31cc6ecccfb0cd53905a08e8f7c81c7b5efd524a79ac84498d55fef4817",
   "buildFiles": [
     {
-      "file": "index-asLp-xMX.js",
-      "sha256": "a8a7b25ec39404c2c3572d11f16b6c3c6ebd7f0fa216fb7dac86cd2e3ee31824"
+      "file": "index-B20EkNaN.js",
+      "sha256": "ceed9d80d9dbcd46249d0d27cedbcbc144eb3ead199c6180c47b3c4073dc3f4f"
     },
     {
       "file": "index-ByHxH4yI.css",
@@ -29,15 +29,15 @@
     },
     {
       "file": "desktop-all.png",
-      "sha256": "747ff1289403832c7b93d06799dd9342515423705b307c9ffa29dd34ac8cb845"
+      "sha256": "848cab54021c19397c670ed49c364df1c8e273fd5733f3cac9d85bfa8414248c"
     },
     {
       "file": "desktop-available-models.png",
-      "sha256": "fba2453d30f920052257ff5dfc87a4738a1c312ce348845de3a58023c9ecbb23"
+      "sha256": "2eb85171c2a0d6940683321fd2e23947f0038c0049f7e421b075fcafa372c385"
     },
     {
       "file": "desktop-saturn-catalogue.png",
-      "sha256": "ab7828ff50dd0721e716af00262db2636bffa807969cd9090523d79df519bbe9"
+      "sha256": "73369ffa489dc487f36e5e94f1665f959fa018890a8ed641b9cf4003f7a5edf2"
     },
     {
       "file": "desktop-saturn-page2.png",
@@ -49,23 +49,27 @@
     },
     {
       "file": "desktop-catalogue-record.png",
-      "sha256": "50b79bf3715e9a8cf47dc4d04138da7018e49a8d93413016d9acafb843a84357"
+      "sha256": "bdd3ddebf324ef2ff83595e9af288744db73ef875133957abea3b0cc26cc5328"
     },
     {
       "file": "desktop-model-record.png",
       "sha256": "95523094d7d9b3051e007e41ab5dc0bb5542087e34d150727ab891defbcd8d78"
     },
     {
+      "file": "desktop-direct-link-list.png",
+      "sha256": "848cab54021c19397c670ed49c364df1c8e273fd5733f3cac9d85bfa8414248c"
+    },
+    {
       "file": "desktop-empty.png",
-      "sha256": "f2685bc8a845f3a978518d1475f2a66538bde72848604d2fa7a167f362cb3e41"
+      "sha256": "a178cdd6f76448cd6c0fd16c36831aac64b6fe7f4536cbe2e79ad762ea93adcf"
     },
     {
       "file": "desktop-unknown.png",
-      "sha256": "feca1610562b92ca4853c5907f37a588a257dfb5b59b5d2b5fd0a1dd6aef9f59"
+      "sha256": "fc5fe2f57459ed759dda186985895f686d82b3143342a23678c99e6a912fdb5d"
     },
     {
       "file": "desktop-last-page.png",
-      "sha256": "2252bb820790908bb22e0afe48930fa7e6805305b78e69632dab5242f2e65d4c"
+      "sha256": "7c1ff79f28856f5e14d5fae32ab3093cfa7a3652f2beeb00cd853e86606cf268"
     },
     {
       "file": "mobile-overview.png",
@@ -73,15 +77,15 @@
     },
     {
       "file": "mobile-all.png",
-      "sha256": "9e434c916c3216bde1fe6d437a92542d732363fafb9606df78b87ed413ed6191"
+      "sha256": "35b40f7c35cc3fc84aceeebdf696eb7797a6e7959f0d112c1d3025fee65a8eb1"
     },
     {
       "file": "mobile-available-models.png",
-      "sha256": "b4ac0593610a0517ceb977d401441b85710a9d7edad473f37ffe74b07d641a3d"
+      "sha256": "7b6d0dba7e94c1bc100551c29b4af36dd95282a58c568e52aab4d648a2fdf251"
     },
     {
       "file": "mobile-saturn-catalogue.png",
-      "sha256": "42c33355b18ccb08d7e27870e8263d9f00f734bb4fa4d134257d919744071795"
+      "sha256": "ca782fa09e2ea76499337cdb84387cb93cd0803dba2e21f566bb695d2485d0df"
     },
     {
       "file": "mobile-saturn-page2.png",
@@ -100,16 +104,20 @@
       "sha256": "b8e7f78e74261baede3e31e09c86c814ef77b4106c6fc88ba971180bc6ddb26a"
     },
     {
+      "file": "mobile-direct-link-list.png",
+      "sha256": "35b40f7c35cc3fc84aceeebdf696eb7797a6e7959f0d112c1d3025fee65a8eb1"
+    },
+    {
       "file": "mobile-empty.png",
-      "sha256": "fff91977b5e2fdfa848ed361df6c57b22e1808e345f2cab0d39343aaa724ec84"
+      "sha256": "e39f7d65c2c6d75887b696046aaa9a549ec64b05404e1ac8ff91b211ff0898a5"
     },
     {
       "file": "mobile-unknown.png",
-      "sha256": "9f4da448d5d56b8609afd90b071b62384cbd426ebd5841b6d5cdcff6d5a950db"
+      "sha256": "2d05b8c8051a2dc931c7b4afa45b85d61acaa2c2c2b5845a3385b205d3b6557c"
     },
     {
       "file": "mobile-last-page.png",
-      "sha256": "ea4ceac335f72a4e600c173dc973e8e81c2d5f6f045dc25ac82a9e0ed7e32f05"
+      "sha256": "e1b9aff3869e7b5f82c0f3233e3f35bd989bb19bded68c75b41f2bb5bf85a4f4"
     },
     {
       "file": "mobile-model-record-large.png",
@@ -135,11 +143,11 @@
       ],
       "dom": {
         "documents": 1,
-        "nodes": 890,
+        "nodes": 893,
         "jsEventListeners": 279
       },
       "heap": {
-        "usedSize": 11203088,
+        "usedSize": 11243556,
         "totalSize": 15753216
       }
     },
@@ -157,12 +165,12 @@
       ],
       "dom": {
         "documents": 1,
-        "nodes": 890,
+        "nodes": 893,
         "jsEventListeners": 279
       },
       "heap": {
-        "usedSize": 11215780,
-        "totalSize": 15228928
+        "usedSize": 11268588,
+        "totalSize": 16015360
       }
     },
     {
@@ -179,15 +187,15 @@
       ],
       "dom": {
         "documents": 1,
-        "nodes": 890,
+        "nodes": 893,
         "jsEventListeners": 279
       },
       "heap": {
-        "usedSize": 11098428,
-        "totalSize": 16015360
+        "usedSize": 11126016,
+        "totalSize": 15753216
       }
     }
   ],
   "errors": [],
-  "endedAt": "2026-11-12T12:52:18.668Z"
+  "endedAt": "2026-11-12T13:16:12.797Z"
 }

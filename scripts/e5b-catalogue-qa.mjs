@@ -81,6 +81,10 @@ try {
       await page.goto(base + url);
       await page.getByRole('dialog').waitFor();
       await capture(page, kind + '-' + file + '.png');
+      if (file === 'model-record') {
+        await page.getByRole('button', { name: 'К списку спутников', exact: true }).click();
+        await capture(page, kind + '-direct-link-list.png');
+      }
     }
     if (kind === 'mobile') {
       await page.goto(base + '/?moons=umbriel');

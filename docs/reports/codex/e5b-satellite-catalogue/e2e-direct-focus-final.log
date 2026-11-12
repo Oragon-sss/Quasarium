@@ -1,0 +1,29 @@
+[WebServer] (node:28012) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:23836) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:28480) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28480) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (5.1s)
+  ok 2 [desktop] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (7.1s)
+  ok 3 [desktop] › satelliteCatalogue.spec.ts:128:1 › a catalogue-only record navigates to its real parent without adding a model (3.2s)
+  ok 4 [desktop] › satelliteCatalogue.spec.ts:143:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (686ms)
+(node:25388) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25388) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (6.7s)
+  ok 6 [mobile] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (9.7s)
+  ok 7 [mobile] › satelliteCatalogue.spec.ts:128:1 › a catalogue-only record navigates to its real parent without adding a model (3.7s)
+  ok 8 [mobile] › satelliteCatalogue.spec.ts:143:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (702ms)
+
+  Slow test file: [mobile] › satelliteCatalogue.spec.ts (20.9s)
+  Slow test file: [desktop] › satelliteCatalogue.spec.ts (16.0s)
+  Consider splitting slow test files to speed up parallel execution
+  8 passed (40.5s)

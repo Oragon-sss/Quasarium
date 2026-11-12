@@ -115,6 +115,14 @@ test('catalogue links reload, Back/Forward and modal keyboard preserve the under
   await expect(page.locator('.satellite-list li')).toHaveCount(15);
   await page.reload();
   await expect(page.getByRole('dialog').getByRole('status')).toHaveText('Найдено: 465. Страница 19 из 19.');
+  await page.goto('/saturn/detail?moons=umbriel');
+  await page.getByRole('button', { name: 'К списку спутников', exact: true }).click();
+  await expect(page.getByRole('searchbox', { name: 'Имя или обозначение', exact: true })).toBeFocused();
+  await page.evaluate(() => (document.activeElement as HTMLElement).blur());
+  await page.keyboard.press('Home');
+  await page.keyboard.press('ArrowRight');
+  expect(await page.evaluate(() => window.__quasariumQA.engine.getState().focusedId)).toBe('saturn');
+  await expect(page.getByRole('dialog')).toBeVisible();
 });
 
 test('a catalogue-only record navigates to its real parent without adding a model', async ({ page }) => {
