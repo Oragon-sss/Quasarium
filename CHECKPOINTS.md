@@ -847,3 +847,21 @@ E5-A: four sourced moons,51 persistent models;287 app+11 diagnostic tests,66 bro
 Verify214unit+73integration+11diagnostic PASS,66 native Chromium e2e /7.7min без retries/flaky/skips.456 staged text encoding PASS.28 production PNG просмотрены; SHA кадров/JS-CSS/runner/probe совпали. Ограниченное точное GPU-плато319buffers/1184720bytes/12programs/0shaders/8textures после прогревов/10–20 циклов/60 toggles; отдельный normal-motion обзор20s303/1043792/12/0/8. SwiftShader, не физический GPU/поздняя память/закрытие P7. Прерванные и неуспешные попытки сохранены с причинами/пределами в отчёте. Прежние47 научных записей сохранены; только featured двух родителей расширены. Четыре raw SHA совпали с Git-индексом.
 
 E5 целиком не закрыт:435 спутников остаются в каталоге. Формы/карты/вращение, старая научная доводка P1-02B, устройства и приёмка открыты. Краткая память проекта и дневная запись2026-11-12 обновлены/прочитаны обратно. Sites не публиковался, credentials не использовались. Следующий отдельный коммит этого журнала синхронизируется в private GitHub и требует successful CI именно своего итогового SHA.
+
+## cp/20261112-1557-e5b-satellite-catalogue
+
+| | |
+|---|---|
+| Date | 2026-11-12 15:58 |
+| Branch | main |
+| Commit | 0aa6d9a |
+| Committed now | yes |
+| Archive | quasarium_full_20261112-155744_e5b-satellite-catalogue.zip |
+
+E5-B: all465 dated satellite records in UI,30 model links,435 catalogue-only; modal focus/history/pagination and mobile200pct fixes. Verify292 app+11 diagnostic;18 final targeted browser scenarios;24 production captures; bounded GPU/DOM soak. Full74-case CI required for final journal SHA. Sites local only.
+
+Источник0aa6d9a3481a0cfa104e9b0baefe09b15af497de. ZIP SHA-256:A6A03B861D61700A7F583629B46CC4A856945E6DD1745247C96341AE9C72C93D;1699 entries/414.31MB/0 failed entries. Независимая проверка1055 отслеживаемых файлов и10 исходных материалов, archived main/exclusions PASS. Целостность файлов проверена; restore/rebuild остаётся P9.
+
+Verify219 unit+73 integration=292 app,11 diagnostic PASS. Локальный полный74-case до последних исправлений:72 PASS/2 Tab failures; окончательные18 адресных Chromium сценариев /1.4min PASS без retries/skips.467 staged text encoding PASS.24 production PNG просмотрены,200% и запись без модели полноразмерно; SHA кадров/JS-CSS/runner/probe совпали. После3 прогревов/baseline/10/20 циклов каталога303buffers/1043792bytes/12programs/0shaders/8textures; послеCDP GC1document/890nodes/279listeners во всех3 измерениях, usedHeap11203088→11215780→11098428bytes. Это короткая ограниченная проверка в SwiftShader, не поздняя память/VRAM/физические устройства/P7. До исправления200% текста найдены переполнение фоновых кнопок и обрезанная подпись закрытия; исходные кадры/метаданные/логи сохранены. Итоговые проверки не ослаблены.
+
+Научные51 JSON и сам реестр465 неизменны. Всё семейство/поиск/статусы/страницы/источники/ссылки теперь в интерфейсе;435 записей не порождают фиктивных тел/орбит. E5-C/D, старые научные пробелы, финальные материалы, устройства и личная приёмка открыты. Краткая память E5-B/E5-C обновлена/прочитана обратно. Sites не публиковался, credentials не использовались. Новый CI разделяет verify и два изолированных viewport-задания: причина23.6min предыдущего браузерного прогона, не ослабление состава/порогов/retries. После отдельного коммита журнала требуется success всех3 заданий полного74-case набора именно итоговогоSHA.
