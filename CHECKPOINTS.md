@@ -883,3 +883,17 @@ E5-B final direct-link focus correction: return to search when no prior row; blo
 Первый CI43223014523 для54be41b был успешен:37desktop+37mobile. Дополнительная production-проверка обнаружила BODY-фокус при возврате из прямой ссылки в список; исправление получает собственную квалификацию. Verify219unit+73integration=292app+11diagnostic PASS,8 последних catalogue e2e /40.5s PASS, включая возврат к поиску и Home/стрелки при принудительном blur.467 text encoding PASS.26 production PNG/JS-CSS/runner/probe SHA проверены, все кадры просмотрены; GPU303buffers/1043792bytes/12programs/0shaders/8textures после прогревов/10/20циклов одинаков, CDP GC1document/893nodes/279listeners, usedHeap11243556→11268588→11126016bytes. SwiftShader; P7/поздняя память/физические устройства/владелец остаются открыты.
 
 Научные данные/реестр/51 модель/30 спутников неизменны. Краткая память E5-B/E5-C уже обновлена; технические подробности в отчёте. Sites/credentials не использовались. После отдельного коммита журнала требуется новый successful CI всех3 заданий полного74-case набора именно финального SHA; успех54be41b не выдаётся за проверку коррекции.
+
+## cp/20261112-1938-e5c1-satellite-parameters
+
+| | |
+|---|---|
+| Date | 2026-11-12 19:38 |
+| Branch | main |
+| Commit | d249b84 |
+| Committed now | yes |
+| Archive | quasarium_full_20261112-193803_e5c1-satellite-parameters.zip |
+
+E5-C1: sourced numerical catalogue and cards; E5-C model activation remains open; local only
+
+Source SHA: d249b840d587b01594512f0cd901c0bccbf3ca55. Full ZIP SHA-256:14414FB7360EE1DD3370345D88A5CE1AE03335C27896756C80E5F99A039A5880. Archive audit PASS:1828 entries/0 failures,1085 tracked files+10 originals compared byte-for-byte; archived HEAD matches, runtime/dependencies excluded. Integrity check, not restore/rebuild. Verify296 app+11 diagnostic PASS; local8 existing catalogue scenarios+2 new parameter scenarios PASS after correcting test initialization race. Production10 frames with SHA reviewed, no page errors/overflow. E5-C1 only:51 scene models/30 moons unchanged; orbit adapters and remaining model activation are next. Final journal SHA must pass GitHub CI independently; result queried after synchronization.
