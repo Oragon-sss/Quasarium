@@ -102,6 +102,9 @@
   .app-mobile-controls {
     display: flex;
     gap: var(--space-2);
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 100%;
   }
   .mobile-panel-close {
     display: block;

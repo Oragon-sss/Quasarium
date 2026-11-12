@@ -9,8 +9,8 @@ on:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    # E3's 60 browser scenarios took 16.5m; E4 adds groups and 47 persistent bodies.
-    # This is the job budget only; test assertions/retries/timeouts stay unchanged.
+    # E5-A's browser pass alone took23.6m. E5-B keeps checks separate and
+    # runs desktop/mobile in isolated jobs, with one worker per runner.
     timeout-minutes: 30
 
     steps:
@@ -62,12 +62,6 @@ jobs:
       - name: Build
         run: pnpm build
 
-      - name: Install Playwright browsers
-        run: pnpm exec playwright install --with-deps chromium
-
-      - name: End-to-end and visual regression
-        run: pnpm test:e2e
-
       - name: Asset licence check
         run: pnpm check:assets
         env:
@@ -82,10 +76,32 @@ jobs:
       - name: Encoding check
         run: pnpm check:encoding
 
+  browser:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [desktop, mobile]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.10.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Install Playwright browsers
+        run: pnpm exec playwright install --with-deps chromium
+      - name: End-to-end and visual regression
+        run: pnpm exec playwright test --project=${{ matrix.project }}
       - name: Upload Playwright report
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-report
+          name: playwright-report-${{ matrix.project }}
           path: playwright-report/
           retention-days: 7

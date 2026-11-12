@@ -1,0 +1,41 @@
+[WebServer] (node:8508) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:6560) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 18 tests using 1 worker
+
+(node:27184) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27184) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (5.7s)
+  ok 2 [desktop] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (7.4s)
+  ok 3 [desktop] › satelliteCatalogue.spec.ts:120:1 › a catalogue-only record navigates to its real parent without adding a model (3.2s)
+  ok 4 [desktop] › satelliteCatalogue.spec.ts:135:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (701ms)
+  ok 5 [desktop] › structures.spec.ts:36:1 › main belt is persistent, bounded and switchable without replacing its geometry (7.4s)
+  ok 6 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for jupiter (3.2s)
+  ok 7 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for neptune (3.1s)
+  ok 8 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for saturn (3.0s)
+  ok 9 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for uranus (3.1s)
+(node:24072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 10 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (6.8s)
+  ok 11 [mobile] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (9.6s)
+  ok 12 [mobile] › satelliteCatalogue.spec.ts:120:1 › a catalogue-only record navigates to its real parent without adding a model (3.9s)
+  ok 13 [mobile] › satelliteCatalogue.spec.ts:135:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (765ms)
+  ok 14 [mobile] › structures.spec.ts:36:1 › main belt is persistent, bounded and switchable without replacing its geometry (8.9s)
+  ok 15 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for jupiter (3.1s)
+  ok 16 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for neptune (3.2s)
+  ok 17 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for saturn (3.2s)
+  ok 18 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for uranus (3.0s)
+
+  Slow test file: [mobile] › structures.spec.ts (21.5s)
+  Slow test file: [mobile] › satelliteCatalogue.spec.ts (21.0s)
+  Slow test file: [desktop] › structures.spec.ts (19.8s)
+  Slow test file: [desktop] › satelliteCatalogue.spec.ts (16.9s)
+  Consider splitting slow test files to speed up parallel execution
+  18 passed (1.4m)

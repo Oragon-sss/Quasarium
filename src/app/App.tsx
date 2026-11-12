@@ -22,6 +22,8 @@ import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
 import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
 import './App.css';
+import SatelliteCatalogue from './SatelliteCatalogue';
+import { INITIAL_CATALOGUE, useSatelliteCatalogueRoute } from './routes/useSatelliteCatalogueRoute';
 import { BELT_DISCLOSURE } from '@core/scale/mainBelt';
 import { hasRingModel } from '@core/scale/ringLayout';
 import { isSchematicBody } from '@core/scale/CoordinateMapper';
@@ -67,6 +69,7 @@ export function App() {
   }, []);
   const [mobilePanel, setMobilePanel] = useState<'objects' | 'facts' | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
+  const catalogue = useSatelliteCatalogueRoute();
   const searchRef = useRef<HTMLInputElement>(null);
   const [inspectionLight, setInspectionLight] = useState(true);
   const [showBelt, setShowBelt] = useState(true);
@@ -250,6 +253,17 @@ export function App() {
             Закрыть список
           </button>
           <div className="app-search">
+            <button
+              type="button"
+              id="satellite-catalogue-open"
+              className="satellite-catalogue-launch"
+              onClick={() => {
+                setMobilePanel(null);
+                catalogue.update({ ...INITIAL_CATALOGUE }, true);
+              }}
+            >
+              Каталог спутников · 465
+            </button>
             <label htmlFor="catalog-search">Найти объект</label>
             <div className="app-search-field">
               <input
@@ -620,6 +634,27 @@ export function App() {
           )}
         </aside>
       </div>
+      {catalogue.route && (
+        <SatelliteCatalogue
+          route={catalogue.route}
+          onChange={catalogue.update}
+          onClose={() => catalogue.close()}
+          onModel={(id) => {
+            catalogue.navigate(`/${objectRegistry.require(id).path.join('/')}`);
+            selectSearchResult(id);
+            requestAnimationFrame(() => sceneRef.current?.focus({ preventScroll: true }));
+          }}
+          onSystem={(id) => {
+            catalogue.navigate(`/${id}`);
+            setMobilePanel(null);
+            setSearchQuery('');
+            useEngineStore.getState().setHovered(null);
+            sceneRef.current?.focus({ preventScroll: true });
+            void engine.enterPlanetSystem(id);
+            requestAnimationFrame(() => sceneRef.current?.focus({ preventScroll: true }));
+          }}
+        />
+      )}
     </div>
   );
 }

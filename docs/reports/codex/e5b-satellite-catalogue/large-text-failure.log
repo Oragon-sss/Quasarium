@@ -1,0 +1,9 @@
+file:///D:/Quasarium/scripts/e5b-catalogue-qa.mjs:39
+    throw Error('Invalid production view ' + file + JSON.stringify(state));
+          ^
+
+Error: Invalid production view mobile-model-record-large.png{"overflow":true,"dialogOverflow":false,"dev":false}
+    at capture (file:///D:/Quasarium/scripts/e5b-catalogue-qa.mjs:39:11)
+    at async file:///D:/Quasarium/scripts/e5b-catalogue-qa.mjs:91:7
+
+Node.js v24.18.0

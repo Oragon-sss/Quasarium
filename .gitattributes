@@ -38,3 +38,5 @@ docs/reports/codex/e4-small-bodies/*.log -text -whitespace
 
 data/raw-snapshots/e5-moons-2026-10-29/* -text -whitespace
 docs/reports/codex/e5a-four-moons/*.log -text -whitespace
+
+docs/reports/codex/e5b-satellite-catalogue/*.log -text -whitespace

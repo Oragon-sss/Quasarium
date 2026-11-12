@@ -95,6 +95,6 @@ module.exports = {
         '@typescript-eslint/no-explicit-any': 'warn',
       },
     },
-    { files: ['scripts/e4-small-bodies-qa.mjs', 'scripts/e5a-four-moons-qa.mjs'], rules: { 'no-console': 'off' } },
+    { files: ['scripts/e4-small-bodies-qa.mjs', 'scripts/e5a-four-moons-qa.mjs', 'scripts/e5b-catalogue-qa.mjs'], rules: { 'no-console': 'off' } },
   ],
 };

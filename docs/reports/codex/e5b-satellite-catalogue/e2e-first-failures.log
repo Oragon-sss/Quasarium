@@ -1,0 +1,154 @@
+[WebServer] (node:26432) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:24828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:13104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (9.0s)
+(node:28248) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28248) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  2 [desktop] › satelliteCatalogue.spec.ts:55:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (9.3s)
+(node:21972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [desktop] › satelliteCatalogue.spec.ts:95:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (718ms)
+(node:28504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  4 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (11.3s)
+(node:23588) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23588) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  5 [mobile] › satelliteCatalogue.spec.ts:55:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (10.6s)
+(node:28404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 6 [mobile] › satelliteCatalogue.spec.ts:95:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (789ms)
+
+
+  1) [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models 
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mnot[2m.[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m
+
+    Locator: getByRole('dialog').getByRole('status')
+    Expected string: not [32m"Найдено: 0."[39m
+    Received string: [31m"[7mНайдено: 0.[27m Страница 1 из 1."[39m
+    Call log:
+    [2m  - expect.not.toContainText with timeout 5000ms[22m
+    [2m  - waiting for getByRole('dialog').getByRole('status')[22m
+    [2m    8 × locator resolved to <p role="status" class="satellite-result-count">…</p>[22m
+    [2m      - unexpected value "Найдено: 0. Страница 1 из 1."[22m
+
+
+      47 |   await dialog.getByRole('button', { name: 'Сбросить фильтры', exact: true }).click();
+      48 |   await dialog.getByRole('searchbox', { name: 'Имя или обозначение', exact: true }).fill('S/2023J1');
+    > 49 |   await expect(dialog.getByRole('status')).not.toContainText('Найдено: 0.');
+         |                                                ^
+      50 |   await page.keyboard.press('Escape');
+      51 |   await expect(dialog).toHaveCount(0);
+      52 |   await expect(page).toHaveURL(/\/earth\/detail$/);
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteCatalogue.spec.ts:49:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteCatalogue-all465--7624e-ds-and-no-fabricated-models-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [desktop] › satelliteCatalogue.spec.ts:55:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world 
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoBeFocused[2m()[22m
+
+    Locator: getByRole('main')
+    Expected: focused
+    Received: inactive
+    Call log:
+    [2m  - expect.toBeFocused with timeout 5000ms[22m
+    [2m  - waiting for getByRole('main')[22m
+    [2m    8 × locator resolved to <main tabindex="-1" class="app-scene" aria-label="Сцена атласа">…</main>[22m
+    [2m      - unexpected value "not focused"[22m
+
+
+      86 |   await expect(page.getByRole('dialog')).toHaveCount(0);
+      87 |   await expect(page).toHaveURL(/\/uranus\/umbriel$/);
+    > 88 |   await expect(page.getByRole('main')).toBeFocused();
+         |                                        ^
+      89 |   await page.goto('/?moons=not-a-real-satellite');
+      90 |   await expect(page.getByRole('heading', { name: 'Запись не найдена' })).toBeVisible();
+      91 |   await expect(page.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(0);
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteCatalogue.spec.ts:88:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteCatalogue-catalog-aeca1-eserve-the-underlying-world-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models 
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mnot[2m.[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m
+
+    Locator: getByRole('dialog').getByRole('status')
+    Expected string: not [32m"Найдено: 0."[39m
+    Received string: [31m"[7mНайдено: 0.[27m Страница 1 из 1."[39m
+    Call log:
+    [2m  - expect.not.toContainText with timeout 5000ms[22m
+    [2m  - waiting for getByRole('dialog').getByRole('status')[22m
+    [2m    8 × locator resolved to <p role="status" class="satellite-result-count">…</p>[22m
+    [2m      - unexpected value "Найдено: 0. Страница 1 из 1."[22m
+
+
+      47 |   await dialog.getByRole('button', { name: 'Сбросить фильтры', exact: true }).click();
+      48 |   await dialog.getByRole('searchbox', { name: 'Имя или обозначение', exact: true }).fill('S/2023J1');
+    > 49 |   await expect(dialog.getByRole('status')).not.toContainText('Найдено: 0.');
+         |                                                ^
+      50 |   await page.keyboard.press('Escape');
+      51 |   await expect(dialog).toHaveCount(0);
+      52 |   await expect(page).toHaveURL(/\/earth\/detail$/);
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteCatalogue.spec.ts:49:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteCatalogue-all465--7624e-ds-and-no-fabricated-models-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [mobile] › satelliteCatalogue.spec.ts:55:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world 
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoBeFocused[2m()[22m
+
+    Locator: getByRole('main')
+    Expected: focused
+    Received: inactive
+    Call log:
+    [2m  - expect.toBeFocused with timeout 5000ms[22m
+    [2m  - waiting for getByRole('main')[22m
+    [2m    8 × locator resolved to <main tabindex="-1" class="app-scene" aria-label="Сцена атласа">…</main>[22m
+    [2m      - unexpected value "not focused"[22m
+
+
+      86 |   await expect(page.getByRole('dialog')).toHaveCount(0);
+      87 |   await expect(page).toHaveURL(/\/uranus\/umbriel$/);
+    > 88 |   await expect(page.getByRole('main')).toBeFocused();
+         |                                        ^
+      89 |   await page.goto('/?moons=not-a-real-satellite');
+      90 |   await expect(page.getByRole('heading', { name: 'Запись не найдена' })).toBeVisible();
+      91 |   await expect(page.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(0);
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteCatalogue.spec.ts:88:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteCatalogue-catalog-aeca1-eserve-the-underlying-world-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models 
+    [desktop] › satelliteCatalogue.spec.ts:55:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world 
+    [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models 
+    [mobile] › satelliteCatalogue.spec.ts:55:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world 
+  2 passed (47.6s)

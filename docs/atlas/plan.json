@@ -163,7 +163,8 @@
     "licences": "assets/licenses/asset-registry.csv",
     "scaffold": "docs/reports/codex/p0-03-late-memory/report.md",
     "earth": "docs/reports/codex/visual-04-water-poles/report.md",
-    "sun": "docs/reports/codex/visual-05-sun-photosphere/report.md"
+    "sun": "docs/reports/codex/visual-05-sun-photosphere/report.md",
+    "satelliteBrowser": "docs/reports/codex/e5b-satellite-catalogue/report.md"
   },
   "sources": [
     {

@@ -33,7 +33,10 @@ export function useRouteSync(): void {
 
   // Address bar -> engine.
   useEffect(() => {
-    const onPopState = () => applyRoute(window.location.pathname);
+    const onPopState = () => {
+      // Catalogue history changes query parameters without moving the camera.
+      if (window.location.pathname !== currentRoute()) applyRoute(window.location.pathname);
+    };
 
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);

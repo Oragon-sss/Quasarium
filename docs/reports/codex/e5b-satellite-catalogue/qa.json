@@ -1,0 +1,193 @@
+{
+  "startedAt": "2026-11-12T12:51:21.631Z",
+  "browser": "131.0.6778.33",
+  "method": "Production desktop/mobile capture and bounded modal/query/filter navigation soak. Software Chromium, not final device/VRAM/late-heap qualification.",
+  "runnerSHA256": "14b8375af5429525ae1b14049fa90a7a46d85ab603989d61888be0a28e7ac0e3",
+  "probeSHA256": "0ad9c31cc6ecccfb0cd53905a08e8f7c81c7b5efd524a79ac84498d55fef4817",
+  "buildFiles": [
+    {
+      "file": "index-asLp-xMX.js",
+      "sha256": "a8a7b25ec39404c2c3572d11f16b6c3c6ebd7f0fa216fb7dac86cd2e3ee31824"
+    },
+    {
+      "file": "index-ByHxH4yI.css",
+      "sha256": "ee7df845c97a8e123654095a1f82a3a8ee4f47721da446b8f6e9f73e3daa3c4c"
+    },
+    {
+      "file": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "file": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-overview.png",
+      "sha256": "a52cd5349eafbd069622a7ed84357825ef80d179038b1333914ea10f62c0bb31"
+    },
+    {
+      "file": "desktop-all.png",
+      "sha256": "747ff1289403832c7b93d06799dd9342515423705b307c9ffa29dd34ac8cb845"
+    },
+    {
+      "file": "desktop-available-models.png",
+      "sha256": "fba2453d30f920052257ff5dfc87a4738a1c312ce348845de3a58023c9ecbb23"
+    },
+    {
+      "file": "desktop-saturn-catalogue.png",
+      "sha256": "ab7828ff50dd0721e716af00262db2636bffa807969cd9090523d79df519bbe9"
+    },
+    {
+      "file": "desktop-saturn-page2.png",
+      "sha256": "1427b95c00b2467c2c7b65bb681052c1da6729598b9ef9561c7fb8b32c790592"
+    },
+    {
+      "file": "desktop-search.png",
+      "sha256": "6308e345f718a5d1b73da2260a47ee2df43fe1c1e7297d9f6211f433fc639d9e"
+    },
+    {
+      "file": "desktop-catalogue-record.png",
+      "sha256": "50b79bf3715e9a8cf47dc4d04138da7018e49a8d93413016d9acafb843a84357"
+    },
+    {
+      "file": "desktop-model-record.png",
+      "sha256": "95523094d7d9b3051e007e41ab5dc0bb5542087e34d150727ab891defbcd8d78"
+    },
+    {
+      "file": "desktop-empty.png",
+      "sha256": "f2685bc8a845f3a978518d1475f2a66538bde72848604d2fa7a167f362cb3e41"
+    },
+    {
+      "file": "desktop-unknown.png",
+      "sha256": "feca1610562b92ca4853c5907f37a588a257dfb5b59b5d2b5fd0a1dd6aef9f59"
+    },
+    {
+      "file": "desktop-last-page.png",
+      "sha256": "2252bb820790908bb22e0afe48930fa7e6805305b78e69632dab5242f2e65d4c"
+    },
+    {
+      "file": "mobile-overview.png",
+      "sha256": "d3d9ad1742fdd7c8a3cfe94e50da5ae27bd8bc6b5f4a617922bc132b7b247d0c"
+    },
+    {
+      "file": "mobile-all.png",
+      "sha256": "9e434c916c3216bde1fe6d437a92542d732363fafb9606df78b87ed413ed6191"
+    },
+    {
+      "file": "mobile-available-models.png",
+      "sha256": "b4ac0593610a0517ceb977d401441b85710a9d7edad473f37ffe74b07d641a3d"
+    },
+    {
+      "file": "mobile-saturn-catalogue.png",
+      "sha256": "42c33355b18ccb08d7e27870e8263d9f00f734bb4fa4d134257d919744071795"
+    },
+    {
+      "file": "mobile-saturn-page2.png",
+      "sha256": "ca79bd833e978628d4e8c6e5019de9f57245474872b5bdf4a3bccf6cc4d791ec"
+    },
+    {
+      "file": "mobile-search.png",
+      "sha256": "f16b726e2f47a50f8c2014c1018cb948f54d3eea8f5537e43942f88c93a81713"
+    },
+    {
+      "file": "mobile-catalogue-record.png",
+      "sha256": "2a071918b4fdf74f4f608dfa75ea1ca6a9d5fd10b4c46790b3232bebaa72d40f"
+    },
+    {
+      "file": "mobile-model-record.png",
+      "sha256": "b8e7f78e74261baede3e31e09c86c814ef77b4106c6fc88ba971180bc6ddb26a"
+    },
+    {
+      "file": "mobile-empty.png",
+      "sha256": "fff91977b5e2fdfa848ed361df6c57b22e1808e345f2cab0d39343aaa724ec84"
+    },
+    {
+      "file": "mobile-unknown.png",
+      "sha256": "9f4da448d5d56b8609afd90b071b62384cbd426ebd5841b6d5cdcff6d5a950db"
+    },
+    {
+      "file": "mobile-last-page.png",
+      "sha256": "ea4ceac335f72a4e600c173dc973e8e81c2d5f6f045dc25ac82a9e0ed7e32f05"
+    },
+    {
+      "file": "mobile-model-record-large.png",
+      "sha256": "0a60afd1ed4626f6617a7c08104cd0fdabd116803b6f31c55c6a86778dd2ff19"
+    },
+    {
+      "file": "mobile-webgl-fallback.png",
+      "sha256": "aa94a374c1e17cfc86c7f7326fd88ac6243a16dff3031d02eba62b5545cec3cb"
+    }
+  ],
+  "resources": [
+    {
+      "label": "baseline",
+      "gpu": [
+        {
+          "buffers": 303,
+          "bytes": 1043792,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ],
+      "dom": {
+        "documents": 1,
+        "nodes": 890,
+        "jsEventListeners": 279
+      },
+      "heap": {
+        "usedSize": 11203088,
+        "totalSize": 15753216
+      }
+    },
+    {
+      "label": "cycle-10",
+      "gpu": [
+        {
+          "buffers": 303,
+          "bytes": 1043792,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ],
+      "dom": {
+        "documents": 1,
+        "nodes": 890,
+        "jsEventListeners": 279
+      },
+      "heap": {
+        "usedSize": 11215780,
+        "totalSize": 15228928
+      }
+    },
+    {
+      "label": "cycle-20",
+      "gpu": [
+        {
+          "buffers": 303,
+          "bytes": 1043792,
+          "programs": 12,
+          "shaders": 0,
+          "textures": 8,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ],
+      "dom": {
+        "documents": 1,
+        "nodes": 890,
+        "jsEventListeners": 279
+      },
+      "heap": {
+        "usedSize": 11098428,
+        "totalSize": 16015360
+      }
+    }
+  ],
+  "errors": [],
+  "endedAt": "2026-11-12T12:52:18.668Z"
+}

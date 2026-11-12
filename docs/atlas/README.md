@@ -219,5 +219,6 @@
 - scaffold: [файл](../../docs/reports/codex/p0-03-late-memory/report.md).
 - earth: [файл](../../docs/reports/codex/visual-04-water-poles/report.md).
 - sun: [файл](../../docs/reports/codex/visual-05-sun-photosphere/report.md).
+- satelliteBrowser: [файл](../../docs/reports/codex/e5b-satellite-catalogue/report.md).
 
 Полный поэлементный список старых TODO, дополнительных null и маршрутов исправления — [gaps.json](gaps.json). Отдельный check:assets проверяет файлы/SHA/регистрацию; check:data — схему/provenance. Здесь они не заменяются флажком «NASA». Все карты/эффекты требуют собственной проверки покрытия, диапазона, полюсов, света, загрузки/ошибок, памяти и личной приёмки. Реалистичность не разрешает выдавать реконструкцию за измерение.

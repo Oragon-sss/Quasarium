@@ -1,0 +1,150 @@
+[WebServer] (node:19084) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:21544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 74 tests using 1 worker
+
+(node:21584) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21584) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (7.9s)
+  ok 2 [desktop] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (5.0s)
+  ok 3 [desktop] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (844ms)
+  ok 4 [desktop] › dwarfs.spec.ts:40:1 › all five dwarfs and nine confirmed satellites keep one world, correct routes and family return (9.7s)
+  ok 5 [desktop] › dwarfs.spec.ts:74:1 › dwarf deep links, search, browser back and Haumea framing stay usable (6.0s)
+  ok 6 [desktop] › e5Moons.spec.ts:2:1 › E5 satellites search, deep links, reload and family return preserve all 51 models (8.3s)
+  ok 7 [desktop] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (3.8s)
+  ok 8 [desktop] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (8.1s)
+  ok 9 [desktop] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (3.0s)
+  ok 10 [desktop] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (3.2s)
+  ok 11 [desktop] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (3.8s)
+  ok 12 [desktop] › prototype.spec.ts:59:1 › placeholder families are selectable without surface downloads or world replacement (10.4s)
+  ok 13 [desktop] › prototype.spec.ts:102:1 › archived internal illustration changes pixels but keeps the default sourced view and identities (11.1s)
+  ok 14 [desktop] › prototype.spec.ts:173:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (2.8s)
+  ok 15 [desktop] › prototype.spec.ts:197:1 › body selection is consistent across menu search keyboard and scene with explicit system overview (11.0s)
+  ok 16 [desktop] › prototype.spec.ts:261:1 › labels avoid each other and overlays without capturing canvas input (7.1s)
+  ok 17 [desktop] › prototype.spec.ts:315:1 › touch drag and pinch operate on the same persistent world (4.4s)
+  ok 18 [desktop] › prototype.spec.ts:352:1 › normal-motion orbits advance and the pause freezes scientific positions (6.6s)
+  ok 19 [desktop] › prototype.spec.ts:366:1 › a failed 4K upgrade retains a sourced Earth map and live scene (2.7s)
+  ok 20 [desktop] › prototype.spec.ts:438:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (3.1s)
+  ok 21 [desktop] › prototype.spec.ts:454:1 › all world positions radii and instances persist through every view (9.3s)
+  ok 22 [desktop] › prototype.spec.ts:470:1 › wheel moves the camera continuously without rescaling bodies (9.2s)
+  ok 23 [desktop] › prototype.spec.ts:495:1 › LOD changes while the sourced Moon map and instance remain intact (4.1s)
+  ok 24 [desktop] › prototype.spec.ts:505:1 › drag reset and native Ctrl wheel preserve navigation (4.8s)
+  ok 25 [desktop] › prototype.spec.ts:525:1 › Back reload and new moon deep links retain the permanent catalogue world (5.9s)
+  ok 26 [desktop] › prototype.spec.ts:537:1 › scientific cards keyboard and pause work for the three active bodies (3.7s)
+  ok 27 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (4.2s)
+  x  28 [desktop] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (2.6s)
+(node:23176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 29 [desktop] › satelliteCatalogue.spec.ts:112:1 › a catalogue-only record navigates to its real parent without adding a model (3.1s)
+  ok 30 [desktop] › satelliteCatalogue.spec.ts:124:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (618ms)
+  ok 31 [desktop] › smallBodies.spec.ts:11:1 › small-body routes, number search and truthful size/ring cards keep one world (7.0s)
+  ok 32 [desktop] › smallBodies.spec.ts:57:1 › three bounded population layers pause, resume and toggle without replacing geometries (15.5s)
+  ok 33 [desktop] › structures.spec.ts:36:1 › main belt is persistent, bounded and switchable without replacing its geometry (7.6s)
+  ok 34 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for jupiter (3.0s)
+  ok 35 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for neptune (3.9s)
+  ok 36 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for saturn (3.1s)
+  ok 37 [desktop] › structures.spec.ts:70:3 › ring envelope and light remain usable for uranus (3.0s)
+(node:27376) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27376) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 38 [mobile] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (8.1s)
+  ok 39 [mobile] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (5.1s)
+  ok 40 [mobile] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (1.0s)
+  ok 41 [mobile] › dwarfs.spec.ts:40:1 › all five dwarfs and nine confirmed satellites keep one world, correct routes and family return (17.2s)
+  ok 42 [mobile] › dwarfs.spec.ts:74:1 › dwarf deep links, search, browser back and Haumea framing stay usable (6.5s)
+  ok 43 [mobile] › e5Moons.spec.ts:2:1 › E5 satellites search, deep links, reload and family return preserve all 51 models (10.2s)
+  ok 44 [mobile] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (3.9s)
+  ok 45 [mobile] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (8.6s)
+  ok 46 [mobile] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (3.5s)
+  ok 47 [mobile] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (3.2s)
+  ok 48 [mobile] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (3.8s)
+  ok 49 [mobile] › prototype.spec.ts:59:1 › placeholder families are selectable without surface downloads or world replacement (21.2s)
+  ok 50 [mobile] › prototype.spec.ts:102:1 › archived internal illustration changes pixels but keeps the default sourced view and identities (10.9s)
+  ok 51 [mobile] › prototype.spec.ts:173:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (2.8s)
+  ok 52 [mobile] › prototype.spec.ts:197:1 › body selection is consistent across menu search keyboard and scene with explicit system overview (12.6s)
+  ok 53 [mobile] › prototype.spec.ts:261:1 › labels avoid each other and overlays without capturing canvas input (8.6s)
+  ok 54 [mobile] › prototype.spec.ts:315:1 › touch drag and pinch operate on the same persistent world (4.3s)
+  ok 55 [mobile] › prototype.spec.ts:352:1 › normal-motion orbits advance and the pause freezes scientific positions (6.7s)
+  ok 56 [mobile] › prototype.spec.ts:366:1 › a failed 4K upgrade retains a sourced Earth map and live scene (2.7s)
+  ok 57 [mobile] › prototype.spec.ts:438:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (3.7s)
+  ok 58 [mobile] › prototype.spec.ts:454:1 › all world positions radii and instances persist through every view (10.7s)
+  ok 59 [mobile] › prototype.spec.ts:470:1 › wheel moves the camera continuously without rescaling bodies (8.2s)
+  ok 60 [mobile] › prototype.spec.ts:495:1 › LOD changes while the sourced Moon map and instance remain intact (4.2s)
+  ok 61 [mobile] › prototype.spec.ts:505:1 › drag reset and native Ctrl wheel preserve navigation (4.8s)
+  ok 62 [mobile] › prototype.spec.ts:525:1 › Back reload and new moon deep links retain the permanent catalogue world (6.3s)
+  ok 63 [mobile] › prototype.spec.ts:537:1 › scientific cards keyboard and pause work for the three active bodies (4.4s)
+  ok 64 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (6.3s)
+  x  65 [mobile] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (3.9s)
+(node:16536) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16536) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 66 [mobile] › satelliteCatalogue.spec.ts:112:1 › a catalogue-only record navigates to its real parent without adding a model (3.7s)
+  ok 67 [mobile] › satelliteCatalogue.spec.ts:124:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (665ms)
+  ok 68 [mobile] › smallBodies.spec.ts:11:1 › small-body routes, number search and truthful size/ring cards keep one world (10.9s)
+  ok 69 [mobile] › smallBodies.spec.ts:57:1 › three bounded population layers pause, resume and toggle without replacing geometries (13.6s)
+  ok 70 [mobile] › structures.spec.ts:36:1 › main belt is persistent, bounded and switchable without replacing its geometry (7.5s)
+  ok 71 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for jupiter (3.2s)
+  ok 72 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for neptune (4.0s)
+  ok 73 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for saturn (3.2s)
+  ok 74 [mobile] › structures.spec.ts:70:3 › ring envelope and light remain usable for uranus (4.1s)
+
+
+  1) [desktop] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32mtrue[39m
+    Received: [31mfalse[39m
+
+      79 |   for (let step = 0; step < 10; step++) {
+      80 |     await page.keyboard.press('Tab');
+    > 81 |     expect(await page.evaluate(() => !!document.activeElement?.closest('dialog[open]'))).toBe(true);
+         |                                                                                          ^
+      82 |   }
+      83 |   await page.goBack();
+      84 |   await expect(page.getByRole('dialog')).toHaveCount(0);
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteCatalogue.spec.ts:81:90
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteCatalogue-catalog-aeca1-eserve-the-underlying-world-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32mtrue[39m
+    Received: [31mfalse[39m
+
+      79 |   for (let step = 0; step < 10; step++) {
+      80 |     await page.keyboard.press('Tab');
+    > 81 |     expect(await page.evaluate(() => !!document.activeElement?.closest('dialog[open]'))).toBe(true);
+         |                                                                                          ^
+      82 |   }
+      83 |   await page.goBack();
+      84 |   await expect(page.getByRole('dialog')).toHaveCount(0);
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteCatalogue.spec.ts:81:90
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteCatalogue-catalog-aeca1-eserve-the-underlying-world-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Slow test file: [mobile] › prototype.spec.ts (1.9m)
+  Slow test file: [desktop] › prototype.spec.ts (1.6m)
+  Slow test file: [mobile] › smallBodies.spec.ts (24.4s)
+  Slow test file: [mobile] › dwarfs.spec.ts (23.7s)
+  Slow test file: [mobile] › earthSun.spec.ts (23.0s)
+  Consider splitting slow test files to speed up parallel execution
+  2 failed
+    [desktop] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world 
+    [mobile] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world 
+  72 passed (7.6m)

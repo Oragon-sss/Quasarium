@@ -1,0 +1,90 @@
+[WebServer] (node:27988) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:27560) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:28500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (9.1s)
+(node:27452) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27452) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [desktop] › satelliteCatalogue.spec.ts:55:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (5.8s)
+  ok 3 [desktop] › satelliteCatalogue.spec.ts:97:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (645ms)
+(node:1252) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1252) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  4 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (11.6s)
+(node:25672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [mobile] › satelliteCatalogue.spec.ts:55:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (7.2s)
+  ok 6 [mobile] › satelliteCatalogue.spec.ts:97:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (714ms)
+
+
+  1) [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models 
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoHaveCount[2m([22m[32mexpected[39m[2m)[22m
+
+    Locator: getByRole('dialog')
+    Expected: [32m0[39m
+    Received: [31m1[39m
+    Call log:
+    [2m  - expect.toHaveCount with timeout 5000ms[22m
+    [2m  - waiting for getByRole('dialog')[22m
+    [2m    9 × locator resolved to 1 element[22m
+    [2m      - unexpected value "1"[22m
+
+
+      49 |   await expect(dialog.getByRole('status')).not.toContainText('Найдено: 0.');
+      50 |   await page.keyboard.press('Escape');
+    > 51 |   await expect(dialog).toHaveCount(0);
+         |                        ^
+      52 |   await expect(page).toHaveURL(/\/earth\/detail$/);
+      53 |   expect(await identity(page)).toEqual(before);
+      54 | });
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteCatalogue.spec.ts:51:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteCatalogue-all465--7624e-ds-and-no-fabricated-models-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models 
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoHaveCount[2m([22m[32mexpected[39m[2m)[22m
+
+    Locator: getByRole('dialog')
+    Expected: [32m0[39m
+    Received: [31m1[39m
+    Call log:
+    [2m  - expect.toHaveCount with timeout 5000ms[22m
+    [2m  - waiting for getByRole('dialog')[22m
+    [2m    8 × locator resolved to 1 element[22m
+    [2m      - unexpected value "1"[22m
+
+
+      49 |   await expect(dialog.getByRole('status')).not.toContainText('Найдено: 0.');
+      50 |   await page.keyboard.press('Escape');
+    > 51 |   await expect(dialog).toHaveCount(0);
+         |                        ^
+      52 |   await expect(page).toHaveURL(/\/earth\/detail$/);
+      53 |   expect(await identity(page)).toEqual(before);
+      54 | });
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteCatalogue.spec.ts:51:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteCatalogue-all465--7624e-ds-and-no-fabricated-models-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models 
+    [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models 
+  4 passed (39.7s)
