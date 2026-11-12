@@ -1,0 +1,28 @@
+[WebServer] (node:19108) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:2456) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 66 tests using 1 worker
+
+(node:25636) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25636) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (23.2s)
+  ok 2 [desktop] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (5.4s)
+  ok 3 [desktop] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (933ms)
+  ok 4 [desktop] › dwarfs.spec.ts:40:1 › all five dwarfs and nine confirmed satellites keep one world, correct routes and family return (10.0s)
+  ok 5 [desktop] › dwarfs.spec.ts:74:1 › dwarf deep links, search, browser back and Haumea framing stay usable (6.2s)
+  x  6 [desktop] › e5Moons.spec.ts:2:1 › E5 satellites search, deep links, reload and family return preserve all 51 models (2.5m)
+(node:27520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 7 [desktop] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (4.6s)
+  ok 8 [desktop] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (9.2s)
+  ok 9 [desktop] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (3.2s)
+  ok 10 [desktop] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (3.4s)
+  ok 11 [desktop] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (3.9s)
+  ok 12 [desktop] › prototype.spec.ts:59:1 › placeholder families are selectable without surface downloads or world replacement (11.3s)

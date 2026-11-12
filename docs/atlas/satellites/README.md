@@ -2,7 +2,7 @@
 
 Срез источников: **2026-10-28**. **465 записей** у восьми планет и пяти выбранных карликовых планет. Датированный каталог принадлежности/идентификаторов, не полный набор физических параметров и не точная эфемерида.
 
-Активная сцена: 26 спутников; отдельно подготовленные научные записи: 4. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
+Активная сцена: 30 спутников; отдельно подготовленные научные записи: 0. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
 
 Обновить воспроизводимо: `pnpm satellites:update`; проверить raw SHA/схему/полноту/связи/генерацию: `pnpm check:satellites`. Команды работают офлайн с сохранёнными источниками; не скачивают и не публикуют данные.
 
@@ -53,7 +53,7 @@ ID известных21 записей сохранены. Новые ID опи�
 | ganymede | jupiter | Ganymede | [активная](../../../src/data/bodies/ganymede.json) |
 | haumea-iau-1 | haumea | Hi'iaka | [активная](../../../src/data/bodies/haumea-iau-1.json) |
 | haumea-iau-2 | haumea | Namaka | [активная](../../../src/data/bodies/haumea-iau-2.json) |
-| hyperion | saturn | Hyperion | [научная заготовка](../drafts/hyperion.json) |
+| hyperion | saturn | Hyperion | [активная](../../../src/data/bodies/hyperion.json) |
 | iapetus | saturn | Iapetus | [активная](../../../src/data/bodies/iapetus.json) |
 | io | jupiter | Io | [активная](../../../src/data/bodies/io.json) |
 | jupiter-iau-10 | jupiter | Lysithea | Только каталог; модель/числовые данные не подготовлены |
@@ -168,7 +168,7 @@ ID известных21 записей сохранены. Новые ID опи�
 | jupiter-s-2022-j3 | jupiter | S/2022 J3 | Только каталог; модель/числовые данные не подготовлены |
 | jupiter-s-2024-j1 | jupiter | S/2024 J1 | Только каталог; модель/числовые данные не подготовлены |
 | makemake-s-2015-136472-1 | makemake | S/2015 (136472) 1 | [активная](../../../src/data/bodies/makemake-s-2015-136472-1.json) |
-| mimas | saturn | Mimas | [научная заготовка](../drafts/mimas.json) |
+| mimas | saturn | Mimas | [активная](../../../src/data/bodies/mimas.json) |
 | miranda | uranus | Miranda | [активная](../../../src/data/bodies/miranda.json) |
 | moon | earth | Moon | [активная](../../../src/data/bodies/moon.json) |
 | neptune-iau-10 | neptune | Psamathe; S/2003 N1 | Только каталог; модель/числовые данные не подготовлены |
@@ -479,11 +479,11 @@ ID известных21 записей сохранены. Новые ID опи�
 | saturn-s-2023-s7 | saturn | S/2023 S7 | Только каталог; модель/числовые данные не подготовлены |
 | saturn-s-2023-s8 | saturn | S/2023 S8 | Только каталог; модель/числовые данные не подготовлены |
 | saturn-s-2023-s9 | saturn | S/2023 S9 | Только каталог; модель/числовые данные не подготовлены |
-| tethys | saturn | Tethys | [научная заготовка](../drafts/tethys.json) |
+| tethys | saturn | Tethys | [активная](../../../src/data/bodies/tethys.json) |
 | titan | saturn | Titan | [активная](../../../src/data/bodies/titan.json) |
 | titania | uranus | Titania | [активная](../../../src/data/bodies/titania.json) |
 | triton | neptune | Triton | [активная](../../../src/data/bodies/triton.json) |
-| umbriel | uranus | Umbriel | [научная заготовка](../drafts/umbriel.json) |
+| umbriel | uranus | Umbriel | [активная](../../../src/data/bodies/umbriel.json) |
 | uranus-iau-10 | uranus | Desdemona; S/1986 U6 | Только каталог; модель/числовые данные не подготовлены |
 | uranus-iau-11 | uranus | Juliet; S/1986 U2 | Только каталог; модель/числовые данные не подготовлены |
 | uranus-iau-12 | uranus | Portia; S/1986 U1 | Только каталог; модель/числовые данные не подготовлены |

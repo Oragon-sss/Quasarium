@@ -1,0 +1,164 @@
+{
+  "id": "mimas",
+  "kind": "moon",
+  "parentId": "saturn",
+  "names": {
+    "ru": "Мимас",
+    "en": "Mimas"
+  },
+  "physical": {
+    "radiusKm": 198.2,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": 37509401735013420000,
+    "densityGCm3": 1.1501,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 186000,
+    "eccentricity": 0.02,
+    "inclinationDeg": 1.6,
+    "orbitalPeriodDays": 0.942422,
+    "longitudeOfAscendingNodeDeg": 66.2,
+    "argumentOfPeriapsisDeg": 160.4,
+    "meanAnomalyAtEpochDeg": 275.3,
+    "epoch": "2000-01-01.5",
+    "referenceFrame": "Laplace plane",
+    "epochJdTdb": 2451545,
+    "framePoleRaDeg": 40.6,
+    "framePoleDecDeg": 83.5
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "mimas"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "JPL satellite physical parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-10-25",
+      "note": "Volume-equivalent mean radius; not a triaxial shape model.",
+      "uncertainty": 0.4
+    },
+    {
+      "field": "physical.massKg",
+      "source": "JPL GM + NIST CODATA 2022 G",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-10-25",
+      "note": "Derived mass = GM/G: GM=2.50349 km^3/s^2 (SAT441), G=6.6743e-11 m^3 kg^-1 s^-2 ×1e-9. NIST CODATA 2022: https://physics.nist.gov/cuu/Constants/Table/allascii.txt. Input sigmas retained in source snapshot; mass uncertainty not propagated, output digits are not measured precision."
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "JPL satellite physical parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-10-25",
+      "note": "Published mean density, itself derived by JPL; not an independent measurement.",
+      "uncertainty": 0.007
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean elements · SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Laplace plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean satellite elements",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-29",
+      "note": "TDB epoch J2000. Laplace pole RA/Dec relative to ICRF; node measured from reference-plane node on ICRF equator. Fixed mean plane, not a current ephemeris."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "JPL mean satellite elements",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-29",
+      "note": "TDB epoch J2000. Laplace pole RA/Dec relative to ICRF; node measured from reference-plane node on ICRF equator. Fixed mean plane, not a current ephemeris."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "JPL mean satellite elements",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-29",
+      "note": "TDB epoch J2000. Laplace pole RA/Dec relative to ICRF; node measured from reference-plane node on ICRF equator. Fixed mean plane, not a current ephemeris."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.equatorialRadiusKm, polarRadiusKm — a mean radius does not specify a shape",
+    "TODO(data): physical.surfaceGravityMs2 — source/definition and shape dependence need review",
+    "TODO(data): physical.rotationPeriodHours — do not assume synchronous or uniform rotation",
+    "TODO(data): physical.axialTiltDeg — source and reference convention need review",
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK — source, layer and range need review",
+    "TODO(data): environment.atmosphere — not established by the consulted numerical tables",
+    "TODO(data): environment.hasRings — absence is not inferred from an omitted column",
+    "TODO(data): highlights — editorial claims and citations pending"
+  ]
+}

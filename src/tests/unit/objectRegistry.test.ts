@@ -3,7 +3,7 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('registry structure', () => {
   it('loads the whole shipped catalogue', () => {
-    expect(objectRegistry.all).toHaveLength(47);
+    expect(objectRegistry.all).toHaveLength(51);
   });
 
   it('finds the Sun at the root', () => {
@@ -50,6 +50,9 @@ describe('visibility per level', () => {
       'rhea',
       'dione',
       'iapetus',
+      'mimas',
+      'tethys',
+      'hyperion',
     ]);
   });
 

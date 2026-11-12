@@ -44,7 +44,7 @@ jobs:
       - name: Integration tests
         run: pnpm test:integration
 
-      - name: Prepared satellite records (not active scene)
+      - name: Historical satellite drafts (preserved source records)
         run: pnpm check:drafts
 
       - name: Confirmed satellite catalogue (not active scene)
@@ -55,6 +55,9 @@ jobs:
 
       - name: Small bodies and bounded source samples
         run: pnpm check:small-bodies
+
+      - name: Activated E5 satellite records
+        run: pnpm check:e5-moons
 
       - name: Build
         run: pnpm build

@@ -35,12 +35,12 @@ describe('shipped catalogue', () => {
     expect(errors).toEqual([]);
   });
 
-  it('contains the Sun, eight planets, five dwarfs and twenty-six featured moons', () => {
+  it('contains the Sun, eight planets, five dwarfs and thirty featured moons', () => {
     expect(bodies.filter((body) => body.kind === 'star')).toHaveLength(1);
     expect(bodies.filter((body) => body.kind === 'planet')).toHaveLength(8);
     expect(bodies.filter((body) => body.kind === 'dwarf_planet')).toHaveLength(5);
-    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(26);
-    expect(bodies).toHaveLength(47);
+    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(30);
+    expect(bodies).toHaveLength(51);
   });
 
   it('gives every populated field a source', () => {
@@ -98,8 +98,8 @@ describe('catalogue structure', () => {
     expect(need('earth').satellites?.featured).toEqual(['moon']);
     expect(need('mars').satellites?.featured).toEqual(['phobos', 'deimos']);
     expect(need('jupiter').satellites?.featured).toEqual(['io', 'europa', 'ganymede', 'callisto']);
-    expect(need('saturn').satellites?.featured).toHaveLength(5);
-    expect(need('uranus').satellites?.featured).toHaveLength(4);
+    expect(need('saturn').satellites?.featured).toHaveLength(8);
+    expect(need('uranus').satellites?.featured).toHaveLength(5);
     expect(need('neptune').satellites?.featured).toEqual(['triton']);
   });
 

@@ -419,36 +419,7 @@
       "reviewedAt": "2026-10-29"
     }
   ],
-  "proposed": [
-    {
-      "id": "mimas",
-      "name": "Мимас",
-      "parentId": "saturn",
-      "sourceId": "saturn-selection",
-      "dataFile": "docs/atlas/drafts/mimas.json"
-    },
-    {
-      "id": "tethys",
-      "name": "Тефия",
-      "parentId": "saturn",
-      "sourceId": "saturn-selection",
-      "dataFile": "docs/atlas/drafts/tethys.json"
-    },
-    {
-      "id": "hyperion",
-      "name": "Гиперион",
-      "parentId": "saturn",
-      "sourceId": "saturn-selection",
-      "dataFile": "docs/atlas/drafts/hyperion.json"
-    },
-    {
-      "id": "umbriel",
-      "name": "Умбриэль",
-      "parentId": "uranus",
-      "sourceId": "uranus-selection",
-      "dataFile": "docs/atlas/drafts/umbriel.json"
-    }
-  ],
+  "proposed": [],
   "bodies": [
     {
       "id": "sun",
@@ -778,6 +749,34 @@
       "liveMaterial": "placeholder",
       "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
       "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "mimas",
+      "package": "E5-A / P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера по среднему радиусу. Наблюдённая карта, форма и эффекты не реализованы.",
+      "open": "Форма, вращение, карты/покрытие, устройства и личная приёмка открыты."
+    },
+    {
+      "id": "tethys",
+      "package": "E5-A / P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера по среднему радиусу. Наблюдённая карта, форма и эффекты не реализованы.",
+      "open": "Форма, вращение, карты/покрытие, устройства и личная приёмка открыты."
+    },
+    {
+      "id": "hyperion",
+      "package": "E5-A / P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера по среднему радиусу. Наблюдённая карта, форма и эффекты не реализованы.",
+      "open": "Форма, вращение, карты/покрытие, устройства и личная приёмка открыты."
+    },
+    {
+      "id": "umbriel",
+      "package": "E5-A / P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера по среднему радиусу. Наблюдённая карта, форма и эффекты не реализованы.",
+      "open": "Форма, вращение, карты/покрытие, устройства и личная приёмка открыты."
     }
   ]
 }

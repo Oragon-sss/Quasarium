@@ -1,0 +1,164 @@
+{
+  "id": "umbriel",
+  "kind": "moon",
+  "parentId": "uranus",
+  "names": {
+    "ru": "Умбриэль",
+    "en": "Umbriel"
+  },
+  "physical": {
+    "radiusKm": 584.7,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": 1.2750400791094197e+21,
+    "densityGCm3": 1.523,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 265986,
+    "eccentricity": 0.004,
+    "inclinationDeg": 0.1,
+    "orbitalPeriodDays": 4.144177,
+    "longitudeOfAscendingNodeDeg": 174.8,
+    "argumentOfPeriapsisDeg": 183.4,
+    "meanAnomalyAtEpochDeg": 253,
+    "epoch": "2000-01-01.5",
+    "referenceFrame": "Equatorial plane",
+    "epochJdTdb": 2451545,
+    "framePoleRaDeg": 77.311,
+    "framePoleDecDeg": 15.175
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "umbriel"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "JPL satellite physical parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-10-25",
+      "note": "Volume-equivalent mean radius; not a triaxial shape model.",
+      "uncertainty": 2.8
+    },
+    {
+      "field": "physical.massKg",
+      "source": "JPL GM + NIST CODATA 2022 G",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-10-25",
+      "note": "Derived mass = GM/G: GM=85.1 km^3/s^2 (URA111), G=6.6743e-11 m^3 kg^-1 s^-2 ×1e-9. NIST CODATA 2022: https://physics.nist.gov/cuu/Constants/Table/allascii.txt. Input sigmas retained in source snapshot; mass uncertainty not propagated, output digits are not measured precision."
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "JPL satellite physical parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-10-25",
+      "note": "Published mean density, itself derived by JPL; not an independent measurement.",
+      "uncertainty": 0.041
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean elements · URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-25",
+      "note": "Equatorial plane; complete row kept in source-2026-10-25.json, not transformed to scene coordinates."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean satellite elements",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-10-29",
+      "note": "TDB epoch J2000. Oriented equatorial pole is antipode of IAU north pole: RA77.311 Dec+15.175; checked against J2000 Horizons r cross v. Positive mean motion follows Umbriel retrograde-to-ecliptic direction. Fixed mean plane, not an ephemeris."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "NAIF PCK00011 + Horizons oriented-plane check",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-29",
+      "note": "TDB epoch J2000. Oriented equatorial pole is antipode of IAU north pole: RA77.311 Dec+15.175; checked against J2000 Horizons r cross v. Positive mean motion follows Umbriel retrograde-to-ecliptic direction. Fixed mean plane, not an ephemeris."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "NAIF PCK00011 + Horizons oriented-plane check",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-29",
+      "note": "TDB epoch J2000. Oriented equatorial pole is antipode of IAU north pole: RA77.311 Dec+15.175; checked against J2000 Horizons r cross v. Positive mean motion follows Umbriel retrograde-to-ecliptic direction. Fixed mean plane, not an ephemeris."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.equatorialRadiusKm, polarRadiusKm — a mean radius does not specify a shape",
+    "TODO(data): physical.surfaceGravityMs2 — source/definition and shape dependence need review",
+    "TODO(data): physical.rotationPeriodHours — do not assume synchronous or uniform rotation",
+    "TODO(data): physical.axialTiltDeg — source and reference convention need review",
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK — source, layer and range need review",
+    "TODO(data): environment.atmosphere — not established by the consulted numerical tables",
+    "TODO(data): environment.hasRings — absence is not inferred from an omitted column",
+    "TODO(data): highlights — editorial claims and citations pending"
+  ]
+}

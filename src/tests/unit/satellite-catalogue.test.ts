@@ -32,7 +32,10 @@ const active = readdirSync('src/data/bodies')
 const prepared = ['mimas', 'tethys', 'hyperion', 'umbriel'].map((id) =>
   celestialBodySchema.parse(JSON.parse(readFileSync(`docs/atlas/drafts/${id}.json`, 'utf8'))),
 );
-const links: SatelliteLink[] = [...active, ...prepared]
+const links: SatelliteLink[] = [
+  ...active,
+  ...prepared.filter((row) => !active.some((body) => body.id === row.id)),
+]
   .filter((body) => body.kind === 'moon')
   .map((body) => ({
     id: body.id,

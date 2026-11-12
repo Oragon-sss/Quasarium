@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { validateCatalogue } from '@data/schema/celestialBody';
-import { atlasPlanSchema, auditBody } from '../../../scripts/atlas-audit';
+import { auditBody } from '../../../scripts/atlas-audit';
 import {
   buildMoonDrafts,
   moonSnapshotSchema,
@@ -12,19 +12,24 @@ import {
 const snapshot = moonSnapshotSchema.parse(
   JSON.parse(readFileSync('docs/atlas/drafts/source-2026-10-25.json', 'utf8')),
 );
-const plan = atlasPlanSchema.parse(JSON.parse(readFileSync('docs/atlas/plan.json', 'utf8')));
 const active = validateCatalogue(
   readdirSync('src/data/bodies')
     .filter((file) => file.endsWith('.json'))
     .map((file) => JSON.parse(readFileSync(`src/data/bodies/${file}`, 'utf8')) as unknown),
-).bodies;
+).bodies.filter((body) => !['mimas', 'tethys', 'hyperion', 'umbriel'].includes(body.id));
 
 describe('prepared moon records, not active scene', () => {
   it('builds four reproducible sourced records with no input mutation', () => {
     const before = JSON.stringify(snapshot);
     const drafts = buildMoonDrafts(snapshot);
     expect(drafts.map((body) => body.id)).toEqual(['mimas', 'tethys', 'hyperion', 'umbriel']);
-    expect(validateDrafts(active, drafts, plan.proposed)).toEqual([]);
+    expect(
+      validateDrafts(
+        active,
+        drafts,
+        snapshot.bodies.map(({ id, parentId }) => ({ id, parentId })),
+      ),
+    ).toEqual([]);
     expect(drafts.every((body) => body.provenance.length === 12)).toBe(true);
     expect(JSON.stringify(snapshot)).toBe(before);
     expect(buildMoonDrafts(snapshot)).toEqual(drafts);
@@ -86,17 +91,39 @@ describe('prepared moon records, not active scene', () => {
   });
   it('rejects overlap with active catalogue, missing/out-of-plan records and inconsistent density', () => {
     const drafts = buildMoonDrafts(snapshot);
-    expect(validateDrafts([...active, drafts[0]!], drafts, plan.proposed)).toContain(
-      'draft already active: mimas',
-    );
-    expect(validateDrafts(active, drafts.slice(1), plan.proposed)).toContain('missing draft: mimas');
+    expect(
+      validateDrafts(
+        [...active, drafts[0]!],
+        drafts,
+        snapshot.bodies.map(({ id, parentId }) => ({ id, parentId })),
+      ),
+    ).toContain('draft already active: mimas');
+    expect(
+      validateDrafts(
+        active,
+        drafts.slice(1),
+        snapshot.bodies.map(({ id, parentId }) => ({ id, parentId })),
+      ),
+    ).toContain('missing draft: mimas');
     expect(validateDrafts(active, drafts, [])).toContain('draft outside approved plan: mimas');
     const wrong = structuredClone(drafts);
     wrong[0]!.physical.densityGCm3 = 5;
-    expect(validateDrafts(active, wrong, plan.proposed)).toContain('draft density mismatch: mimas');
+    expect(
+      validateDrafts(
+        active,
+        wrong,
+        snapshot.bodies.map(({ id, parentId }) => ({ id, parentId })),
+      ),
+    ).toContain('draft density mismatch: mimas');
     wrong[0]!.physical.massKg = null;
     wrong[0]!.physical.densityGCm3 = null;
-    expect(validateDrafts(active, wrong, plan.proposed)).toContain('incomplete scientific draft: mimas');
+    expect(
+      validateDrafts(
+        active,
+        wrong,
+        snapshot.bodies.map(({ id, parentId }) => ({ id, parentId })),
+      ),
+    ).toContain('incomplete scientific draft: mimas');
   });
   it('fails source validation for populated values without provenance and keeps active IDs unchanged', () => {
     const malformed = structuredClone(snapshot) as MoonSnapshot;
@@ -105,7 +132,11 @@ describe('prepared moon records, not active scene', () => {
     const draft = buildMoonDrafts(snapshot)[0]!;
     draft.provenance = draft.provenance.filter((source) => source.field !== 'physical.radiusKm');
     expect(
-      validateDrafts(active, [draft], plan.proposed).some((error) => error.includes('no provenance')),
+      validateDrafts(
+        active,
+        [draft],
+        snapshot.bodies.map(({ id, parentId }) => ({ id, parentId })),
+      ).some((error) => error.includes('no provenance')),
     ).toBe(true);
     expect(active).toHaveLength(47);
     expect(active.filter((body) => ['mimas', 'tethys', 'hyperion', 'umbriel'].includes(body.id))).toEqual([]);

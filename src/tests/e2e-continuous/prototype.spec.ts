@@ -2,6 +2,10 @@ import { test, expect } from '../e2e/fixtures';
 import type { Page } from '@playwright/test';
 type Body = { id: string; uuid: string; world: number[]; radius: number; lod: string; x: number; y: number };
 const expectedIds = [
+  'mimas',
+  'tethys',
+  'hyperion',
+  'umbriel',
   'vesta',
   'eros',
   'bennu',

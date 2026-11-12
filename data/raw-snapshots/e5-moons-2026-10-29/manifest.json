@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "id": "jpl-moon-elements",
+      "file": "jpl-moon-elements.html",
+      "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "sha256": "52c7f383c284bc9300fd151758d1df80c43993e3d1b1a1143554430c80032ed5"
+    },
+    {
+      "id": "jpl-moon-physical",
+      "file": "jpl-moon-physical.html",
+      "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "sha256": "9a9c004d950923ea368a8c4815d813c9c232c332d1586402a23b15d9581370d1"
+    },
+    {
+      "id": "uranus-pole",
+      "file": "pck00011.tpc",
+      "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "sha256": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1"
+    },
+    {
+      "id": "umbriel-horizons-check",
+      "file": "umbriel-horizons-check.txt",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27702%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%40799%27&START_TIME=%272000-01-01%2012%3A00%27&STOP_TIME=%272000-01-01%2013%3A00%27&STEP_SIZE=%271h%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27FRAME%27&VEC_TABLE=%272%27&CSV_FORMAT=%27YES%27",
+      "sha256": "1feeb7bb3180436bc7e412019f4cb9ac38dfc7203159ec4e015a245b83a12cfa"
+    }
+  ],
+  "retrievedAt": "2026-10-29"
+}

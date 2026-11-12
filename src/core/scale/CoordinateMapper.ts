@@ -27,7 +27,7 @@ export function isPrototypeBody(id: string): boolean {
   return (PROTOTYPE_IDS as readonly string[]).includes(id);
 }
 export const PROTOTYPE_DISCLOSURE =
-  '8 планет, 5 карликовых, 26 спутников и 7 малых тел; список неполный. Новые модели условны. Размеры адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены схематично.';
+  '8 планет, 5 карликовых, 30 спутников и 7 малых тел; список неполный. Новые модели условны. Размеры адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены схематично.';
 
 export function isSchematicBody(id: string): boolean {
   const body = objectRegistry.require(id).body;

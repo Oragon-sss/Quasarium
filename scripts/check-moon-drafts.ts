@@ -11,7 +11,14 @@ const active = validateCatalogue(
     .filter((file) => file.endsWith('.json'))
     .map((file) => JSON.parse(readFileSync(`src/data/bodies/${file}`, 'utf8')) as unknown),
 );
-const errors = [...active.errors, ...validateDrafts(active.bodies, drafts, plan.proposed)];
+const errors = [
+  ...active.errors,
+  ...validateDrafts(
+    active.bodies.filter((body) => !drafts.some((draft) => draft.id === body.id)),
+    drafts,
+    drafts.map(({ id, parentId }) => ({ id, parentId: parentId! })),
+  ),
+];
 if (plan.scopeDecision === 'pending-owner') errors.push('drafts require approved scope');
 const expected = new Set([
   'source-2026-10-25.json',
@@ -38,4 +45,4 @@ for (const document of documents) {
   )
     throw new Error(`${document.path} is stale; run pnpm drafts:update and review`);
 }
-console.log(`moon-draft-check: ${drafts.length} prepared; ${active.bodies.length} active; no scene mutation`);
+console.log(`moon-draft-check: ${drafts.length} historical drafts; ${active.bodies.length} active; no scene mutation`);

@@ -1,0 +1,37 @@
+[WebServer] (node:12088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:26748) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 66 tests using 1 worker
+
+(node:25464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (10.7s)
+  ok 2 [desktop] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (4.4s)
+  ok 3 [desktop] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (895ms)
+  ok 4 [desktop] › dwarfs.spec.ts:40:1 › all five dwarfs and nine confirmed satellites keep one world, correct routes and family return (11.8s)
+  ok 5 [desktop] › dwarfs.spec.ts:74:1 › dwarf deep links, search, browser back and Haumea framing stay usable (7.0s)
+  x  6 [desktop] › e5Moons.spec.ts:2:1 › E5 satellites search, deep links, reload and family return preserve all 51 models (2.5m)
+(node:30436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:30436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 7 [desktop] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (8.1s)
+  x  8 [desktop] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (5.4s)
+(node:1060) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1060) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 9 [desktop] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (9.0s)
+  ok 10 [desktop] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (7.6s)
+  ok 11 [desktop] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (6.7s)
+  ok 12 [desktop] › prototype.spec.ts:59:1 › placeholder families are selectable without surface downloads or world replacement (23.8s)
+  ok 13 [desktop] › prototype.spec.ts:102:1 › archived internal illustration changes pixels but keeps the default sourced view and identities (22.8s)
+  ok 14 [desktop] › prototype.spec.ts:173:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (5.5s)
+  ok 15 [desktop] › prototype.spec.ts:197:1 › body selection is consistent across menu search keyboard and scene with explicit system overview (19.5s)
+  ok 16 [desktop] › prototype.spec.ts:261:1 › labels avoid each other and overlays without capturing canvas input (11.2s)
+  ok 17 [desktop] › prototype.spec.ts:315:1 › touch drag and pinch operate on the same persistent world (9.5s)
