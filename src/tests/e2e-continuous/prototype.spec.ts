@@ -2,6 +2,21 @@ import { test, expect } from '../e2e/fixtures';
 import type { Page } from '@playwright/test';
 type Body = { id: string; uuid: string; world: number[]; radius: number; lod: string; x: number; y: number };
 const expectedIds = [
+  'neptune-iau-2',
+  'neptune-iau-3',
+  'neptune-iau-4',
+  'neptune-iau-5',
+  'neptune-iau-6',
+  'neptune-iau-7',
+  'neptune-iau-8',
+  'neptune-iau-9',
+  'neptune-iau-10',
+  'neptune-iau-11',
+  'neptune-iau-12',
+  'neptune-iau-13',
+  'neptune-iau-14',
+  'neptune-s-2002-n5',
+  'neptune-s-2021-n1',
   'mimas',
   'tethys',
   'hyperion',

@@ -1,0 +1,29 @@
+[WebServer] (node:22928) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:22340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:4784) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4784) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › prototype.spec.ts:188:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (3.1s)
+  ok 2 [desktop] › prototype.spec.ts:381:1 › a failed 4K upgrade retains a sourced Earth map and live scene (3.0s)
+  ok 3 [desktop] › prototype.spec.ts:453:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (3.3s)
+  ok 4 [desktop] › prototype.spec.ts:540:1 › Back reload and new moon deep links retain the permanent catalogue world (6.4s)
+(node:24476) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24476) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [mobile] › prototype.spec.ts:188:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (3.0s)
+  ok 6 [mobile] › prototype.spec.ts:381:1 › a failed 4K upgrade retains a sourced Earth map and live scene (2.8s)
+  ok 7 [mobile] › prototype.spec.ts:453:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (4.1s)
+  ok 8 [mobile] › prototype.spec.ts:540:1 › Back reload and new moon deep links retain the permanent catalogue world (7.2s)
+
+  Slow test file: [mobile] › prototype.spec.ts (17.1s)
+  Slow test file: [desktop] › prototype.spec.ts (15.8s)
+  Consider splitting slow test files to speed up parallel execution
+  8 passed (36.0s)
