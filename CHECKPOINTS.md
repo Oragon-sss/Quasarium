@@ -911,3 +911,17 @@ Source SHA: d249b840d587b01594512f0cd901c0bccbf3ca55. Full ZIP SHA-256:14414FB73
 E5-C1 final report: correct full browser count to76; implementation unchanged; local only
 
 Final source SHA:0f91d00dac14153511b8b2b9aaed748c9842ec99. Full ZIP SHA-256:0D7707C83ACB75CAC7D073B5B40318D7E7BF83BBD69933CBC37B82CCADCB67AD. Audit PASS:1840 entries/0 failures,1085 tracked+10 originals exact bytes, archived HEAD/exclusions PASS. This checkpoint corrects only the reported browser count:74 previous+2 new=76. Earlier source/archive retained. Final journal commit receives its own exact-SHA CI check after synchronization.
+
+## cp/20261112-2122-e5c2-neptune-family
+
+| | |
+|---|---|
+| Date | 2026-11-12 21:22 |
+| Branch | main |
+| Commit | 1b906d0 |
+| Committed now | yes |
+| Archive | quasarium_full_20261112-212204_e5c2-neptune-family.zip |
+
+E5-C2: Neptune16,66 models/45 moons; sourced mean-orbit adapters and shared geometry; local only
+
+Source SHA:1b906d07ab22589c1a9a4bebd732f32e7e5c6a2c. ZIP SHA-256:A47B58676A5F5A15473E01FD865E1EC919130D4639350FDBEAC5F1F0A32E93F4. Archive audit PASS:2022 entries/0 failures,1145 tracked+10 originals exact bytes, archived HEAD and exclusions verified. Integrity check, not restore/rebuild. Verify300 app+11 diagnostic PASS. Local12/14 first browser PASS with2 new test locator errors; corrected final4 Neptune cases PASS,8 context/legacy cases PASS. Production24 frames and final JS/CSS/runner SHA checked, no page/shader/overflow/DEV errors. Bounded warmed GPU baseline/5/10 cycles identical318 buffers/1359632bytes/12programs/0shaders/4textures; not final physical-device/VRAM/late-heap qualification. Full80-case GitHub CI must succeed on the final journal SHA after sync.66 models/45 moons/420 catalogue-only; all16 Neptune models are placeholders. Next E5-C3 Uranus; E5-C overall and P1–P9 open. Sites not published.
