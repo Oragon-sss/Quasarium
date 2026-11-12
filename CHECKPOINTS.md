@@ -925,3 +925,17 @@ Final source SHA:0f91d00dac14153511b8b2b9aaed748c9842ec99. Full ZIP SHA-256:0D77
 E5-C2: Neptune16,66 models/45 moons; sourced mean-orbit adapters and shared geometry; local only
 
 Source SHA:1b906d07ab22589c1a9a4bebd732f32e7e5c6a2c. ZIP SHA-256:A47B58676A5F5A15473E01FD865E1EC919130D4639350FDBEAC5F1F0A32E93F4. Archive audit PASS:2022 entries/0 failures,1145 tracked+10 originals exact bytes, archived HEAD and exclusions verified. Integrity check, not restore/rebuild. Verify300 app+11 diagnostic PASS. Local12/14 first browser PASS with2 new test locator errors; corrected final4 Neptune cases PASS,8 context/legacy cases PASS. Production24 frames and final JS/CSS/runner SHA checked, no page/shader/overflow/DEV errors. Bounded warmed GPU baseline/5/10 cycles identical318 buffers/1359632bytes/12programs/0shaders/4textures; not final physical-device/VRAM/late-heap qualification. Full80-case GitHub CI must succeed on the final journal SHA after sync.66 models/45 moons/420 catalogue-only; all16 Neptune models are placeholders. Next E5-C3 Uranus; E5-C overall and P1–P9 open. Sites not published.
+
+## cp/20261112-2140-e5c2-expected-identities
+
+| | |
+|---|---|
+| Date | 2026-11-12 21:41 |
+| Branch | main |
+| Commit | 68e082b |
+| Committed now | yes |
+| Archive | quasarium_full_20261112-214037_e5c2-expected-identities.zip |
+
+E5-C2: strict expected model IDs corrected to66; eight regressions pass; runtime unchanged; local only
+
+Final source SHA:68e082b532fcb011c7623bd8fc6ced99757f33d0. ZIP SHA-256:C68141C932DB9790549A3A312AA9D90748B3F0A72A89AB98F69DD0A6D140F858. Audit PASS:2044 entries/0 failures,1148 tracked+10 originals exact bytes; archived HEAD/exclusions PASS. First CI43279337621 on66ee13f had verify success and72 browser PASS/8 FAIL from the stale literal51-ID fixture; all repeated attempts failed on the same15 missing expected IDs. Literal now explicitly includes66 approved IDs, equality preserved; eight addressed desktop/mobile scenarios PASS/36s, typecheck/lint/format PASS. Runtime/build/24 production frames and GPU evidence unchanged and hashes remain valid. Earlier tag/archive/failing logs retained. New full80-case CI must qualify the final journal SHA after sync.
