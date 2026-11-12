@@ -191,6 +191,17 @@
   color: #cab8f7;
   text-decoration: underline;
 }
+.satellite-parameters {
+  border-top: 1px solid var(--panel-border);
+  margin-top: 24px;
+  padding-top: 8px;
+}
+.satellite-orbit-solution {
+  margin-block: 16px;
+}
+.satellite-parameters h5 {
+  font-size: 1rem;
+}
 .satellite-sources {
   padding-left: 22px;
 }

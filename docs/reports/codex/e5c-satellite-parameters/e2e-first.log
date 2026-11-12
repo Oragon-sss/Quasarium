@@ -1,0 +1,69 @@
+[WebServer] (node:20704) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:3236) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 10 tests using 1 worker
+
+(node:14520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (9.6s)
+  ok 2 [desktop] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (7.6s)
+  ok 3 [desktop] › satelliteCatalogue.spec.ts:128:1 › a catalogue-only record navigates to its real parent without adding a model (3.3s)
+  ok 4 [desktop] › satelliteCatalogue.spec.ts:143:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (789ms)
+  x  5 [desktop] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile (5.2s)
+(node:14936) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14936) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 6 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (6.6s)
+  ok 7 [mobile] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (10.3s)
+  ok 8 [mobile] › satelliteCatalogue.spec.ts:128:1 › a catalogue-only record navigates to its real parent without adding a model (3.9s)
+  ok 9 [mobile] › satelliteCatalogue.spec.ts:143:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (766ms)
+  x  10 [mobile] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile (5.3s)
+
+
+  1) [desktop] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile 
+
+    TypeError: Cannot read properties of null (reading 'length')
+
+      19 |   await expect(params.getByText(/орбитальные элементы не опубликованы/)).toBeVisible();
+      20 |   await expect(params.getByText(/физические параметры не опубликованы/)).toBeVisible();
+    > 21 |   expect(JSON.parse((await page.locator('canvas').getAttribute('data-bodies'))!).length).toBe(
+         |                                                                                 ^
+      22 |     JSON.parse(ids!).length,
+      23 |   );
+      24 |   await page.addStyleTag({ content: 'html {font-size: 200% !important}' });
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteParameters.spec.ts:21:81
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteParameters-catalo-bccd6-er-limits-on-desktop-mobile-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile 
+
+    TypeError: Cannot read properties of null (reading 'length')
+
+      19 |   await expect(params.getByText(/орбитальные элементы не опубликованы/)).toBeVisible();
+      20 |   await expect(params.getByText(/физические параметры не опубликованы/)).toBeVisible();
+    > 21 |   expect(JSON.parse((await page.locator('canvas').getAttribute('data-bodies'))!).length).toBe(
+         |                                                                                 ^
+      22 |     JSON.parse(ids!).length,
+      23 |   );
+      24 |   await page.addStyleTag({ content: 'html {font-size: 200% !important}' });
+        at D:\Quasarium\src\tests\e2e-continuous\satelliteParameters.spec.ts:21:81
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\satelliteParameters-catalo-bccd6-er-limits-on-desktop-mobile-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Slow test file: [mobile] › satelliteCatalogue.spec.ts (21.5s)
+  Slow test file: [desktop] › satelliteCatalogue.spec.ts (21.3s)
+  Consider splitting slow test files to speed up parallel execution
+  2 failed
+    [desktop] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile 
+    [mobile] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile 
+  8 passed (56.7s)

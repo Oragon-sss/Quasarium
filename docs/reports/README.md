@@ -43,3 +43,5 @@
 - E5-A · четыре спутника: [отчёт](codex/e5a-four-moons/report.md); E5 целиком открыт.
 
 - E5-B · [каталог спутников](codex/e5b-satellite-catalogue/report.md), E5-C/D и личная приёмка открыты.
+
+- E5-C1 · [числовые параметры каталога](codex/e5c-satellite-parameters/report.md); E5-C продолжается, модели подключаются следующими пакетами.

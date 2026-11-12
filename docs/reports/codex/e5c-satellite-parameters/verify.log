@@ -1,0 +1,110 @@
+$ pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:small-bodies && pnpm check:encoding && pnpm check:e5-moons && pnpm check:satellite-parameters
+$ tsc --noEmit
+$ eslint . --max-warnings 0
+$ eslint scripts/heap-soak.mjs scripts/heap-native-soak.mjs scripts/heap-diff.mjs scripts/heap-diff.test.mjs scripts/lod-inventory.mjs scripts/lod-inventory.test.mjs scripts/heap-code-owners.mjs scripts/heap-code-owners.test.mjs scripts/p0-stability.mjs --max-warnings 0
+$ vitest run
+
+ RUN  v3.2.4 D:/Quasarium
+
+ ✓ |unit| src/tests/unit/satellite-parameters.test.ts (4 tests) 170ms
+ ✓ |unit| src/tests/unit/satellite-catalogue.test.ts (12 tests) 202ms
+ ✓ |unit| src/tests/unit/moon-drafts.test.ts (7 tests) 46ms
+ ✓ |unit| src/tests/unit/atlas-audit.test.ts (10 tests) 60ms
+ ✓ |unit| src/tests/unit/small-bodies.test.ts (6 tests) 104ms
+ ✓ |unit| src/tests/unit/dwarf-systems.test.ts (7 tests) 46ms
+ ✓ |unit| src/tests/unit/main-belt.test.ts (4 tests) 106ms
+ ✓ |unit| src/tests/unit/catalogue.test.ts (21 tests) 47ms
+ ✓ |unit| src/tests/unit/surfaceMaps.test.ts (10 tests) 24ms
+ ✓ |unit| src/tests/unit/continuousWorld.test.ts (5 tests) 16ms
+ ✓ |unit| src/tests/unit/e5-moons.test.ts (3 tests) 20ms
+ ✓ |unit| src/tests/unit/satelliteBrowser.test.ts (5 tests) 32ms
+ ✓ |unit| src/tests/unit/oceanAndSun.test.ts (8 tests) 13ms
+ ✓ |unit| src/tests/unit/kepler.test.ts (19 tests) 14ms
+ ✓ |unit| src/tests/unit/AssetManager.test.ts (5 tests) 11ms
+ ✓ |unit| src/tests/unit/ProgressiveAsset.test.ts (6 tests) 10ms
+ ✓ |unit| src/tests/unit/objectRegistry.test.ts (21 tests) 10ms
+ ✓ |unit| src/tests/unit/framing.test.ts (18 tests) 9ms
+ ✓ |unit| src/tests/unit/rings.test.ts (6 tests) 5ms
+ ✓ |unit| src/tests/unit/scaleLevel.test.ts (12 tests) 6ms
+ ✓ |unit| src/tests/unit/coordinateMapper.test.ts (19 tests) 8ms
+ ✓ |unit| src/tests/unit/labelLayout.test.ts (5 tests) 6ms
+ ✓ |unit| src/tests/unit/graphicsContext.test.ts (2 tests) 7ms
+ ✓ |unit| src/tests/unit/cameraGestures.test.ts (3 tests) 4ms
+ ✓ |unit| src/tests/unit/orbitGeometry.test.ts (2 tests) 5ms
+ ✓ |unit| src/tests/unit/solarSystemLayout.test.ts (3 tests) 4ms
+ ✓ |integration| src/tests/integration/cameraNavigation.test.ts (8 tests) 9ms
+ ✓ |integration| src/tests/integration/engine.test.ts (21 tests) 14ms
+ ✓ |integration| src/tests/integration/surfaceStyle.test.ts (4 tests) 14ms
+ ✓ |integration| src/tests/integration/continuousCamera.test.ts (16 tests) 94ms
+ ✓ |integration| src/tests/integration/surfaceTexture.test.tsx (4 tests) 23ms
+stderr | src/tests/integration/App.test.tsx
+WARNING: Multiple instances of Three.js being imported.
+
+ ✓ |integration| src/tests/integration/App.test.tsx (20 tests) 1111ms
+
+ Test Files  32 passed (32)
+      Tests  296 passed (296)
+   Start at  19:31:48
+   Duration  28.30s (transform 1.38s, setup 20.20s, collect 26.27s, tests 2.25s, environment 71.97s, prepare 6.99s)
+
+$ node --test scripts/heap-diff.test.mjs scripts/lod-inventory.test.mjs scripts/heap-code-owners.test.mjs
+✔ attributes replacement code to the same surviving function rather than inventing new functions (2.983ms)
+✔ counts code shared by multiple closures once (0.4841ms)
+✔ weak links do not establish code ownership and missing owners remain unattributed (0.2438ms)
+✔ attributes hidden deoptimization payloads without following maps or unrelated objects (0.3071ms)
+✔ detects newly retained shared functions even when code is shared with an old function (0.5256ms)
+✔ heap diff separates replacement from growth and excludes weak retaining edges (61.5384ms)
+✔ diagnostic markers count actual UtilityScript and native resource nodes, not strings (54.2614ms)
+✔ finds all three LODs behind one mesh, not only the displayed geometry (2.8434ms)
+✔ rejects missing/duplicate owners and geometry or mesh replacements (0.7044ms)
+✔ does not interpret weak links as array elements (0.2559ms)
+✔ release gate rejects leftover meshes or native wrappers independently of the surface pools (0.3522ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 196.1007
+$ tsc --noEmit && vite build
+vite v6.0.5 building for production...
+transforming...
+✓ 725 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                1.09 kB │ gzip:   0.69 kB
+dist/assets/index-BI8b1f1V.css                17.07 kB │ gzip:   4.22 kB
+dist/assets/react-DfHzj6yB.js                141.32 kB │ gzip:  45.46 kB │ map:   344.81 kB
+dist/assets/SatelliteParameters-DXYaBv6e.js  248.44 kB │ gzip:  32.75 kB │ map:     7.68 kB
+dist/assets/three-CsOoxFpC.js                688.74 kB │ gzip: 176.93 kB │ map: 2,253.39 kB
+dist/assets/index-CZVOW4ft.js                759.55 kB │ gzip: 161.03 kB │ map:   794.46 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.10s
+$ tsx scripts/check-asset-licenses.ts
+asset-license-check: 29 registry row(s), 29 registered file(s)
+  OK    every asset has provenance and a licence status
+$ tsx scripts/validate-data.ts
+validate-data: 51 bodies, 611 sourced values, 348 declared gaps
+  OK    catalogue schema and recorded provenance passed; check:atlas audits null coverage separately
+$ tsx scripts/check-atlas.ts
+atlas-check: 51 bodies; every TODO and null audited; scope solar-system-expansion-approved
+$ tsx scripts/check-moon-drafts.ts
+moon-draft-check: 4 historical drafts; 51 active; no scene mutation
+$ tsx scripts/check-satellites.ts
+satellite-check: 465 confirmed; 30 linked records; 5 cross-source matches; active scene unchanged
+$ tsx scripts/check-dwarfs.ts
+dwarf-check: 5 dwarfs +9 confirmed satellites; 4 explicitly schematic placements, no fabricated orbital values
+$ tsx scripts/check-small-bodies.ts
+small-body-check: 7 sourced representatives; 3 bounded real-orbit subsets; source counts are not a complete rendered catalogue
+$ tsx scripts/check-encoding.ts
+encoding-check: 467 text file(s)
+  OK    no byte-order marks and no double-encoded text
+$ tsx scripts/check-e5-moons.ts
+E5-A: four sourced satellite records; offline generation verified
+$ tsx scripts/check-satellite-parameters.ts
+Satellite parameters: 465 identities, 460 with mean orbits (461 solutions), 46 physical rows; source SHA and crosswalk verified offline

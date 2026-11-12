@@ -1,0 +1,68 @@
+{
+  "browser": "131.0.6778.33",
+  "captures": [
+    {
+      "file": "desktop-puck.png",
+      "sha256": "cc85d25e9687e64bc23ab29d3b1d23967829cad44ec8c1dd3043a8ad02e9b57d"
+    },
+    {
+      "file": "desktop-puck-second-solution.png",
+      "sha256": "b28d6fc1b8e4988701908d17edb7de5d513ed7a2388c8499aa8ea57993dc7391"
+    },
+    {
+      "file": "desktop-kerberos.png",
+      "sha256": "3ad8338dacabf860f0b5fac3e6f04d56d6acf054b61dc351667f9bab9827dcf8"
+    },
+    {
+      "file": "desktop-missing.png",
+      "sha256": "6ab477c0c9185fef325491c556069092ea85fd1ac136b3e088e3e99d86b7033b"
+    },
+    {
+      "file": "desktop-missing-large-text.png",
+      "sha256": "bea592925e2beae21779dcc11d6e3fa9e92e0f7d692e56fb5804592c292ace18"
+    },
+    {
+      "file": "mobile-puck.png",
+      "sha256": "4456f10fb331197f40821a7a4b61a8129096edf7bced10af6b91e9bc175f6f6f"
+    },
+    {
+      "file": "mobile-puck-second-solution.png",
+      "sha256": "85504da083f7b86b3029a91c398004423ef4326627ff3cee6c57adf69523d2ba"
+    },
+    {
+      "file": "mobile-kerberos.png",
+      "sha256": "e386133a3f40b951aa080137f4adb0e08923616a1df739dcdabb477548bed94a"
+    },
+    {
+      "file": "mobile-missing.png",
+      "sha256": "6051e8b200408e46e97dfc511d785e2825da172510aa2fd10605af483b19c039"
+    },
+    {
+      "file": "mobile-missing-large-text.png",
+      "sha256": "bf6d52eaae7eb6320169bf3995972d156daa1dd9d6b672d7536e1120585c5541"
+    }
+  ],
+  "errors": [],
+  "build": [
+    {
+      "file": "index-BI8b1f1V.css",
+      "sha256": "9ee18a53b00ae8beafac8e7b81b05b003cb8e3394b72af06b25551311815198f"
+    },
+    {
+      "file": "index-CZVOW4ft.js",
+      "sha256": "e2c0808bc07e50f6512e69627f7cc00a38a02c1d6805d35c86fe982820febe63"
+    },
+    {
+      "file": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "file": "SatelliteParameters-DXYaBv6e.js",
+      "sha256": "ede4bab16b4a8a00407cd84f2c29f77063e73dffb42f71d19cc3bd597547f5d7"
+    },
+    {
+      "file": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ]
+}

@@ -1,9 +1,11 @@
-import { useEffect, useMemo, useRef } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef } from 'react';
 import { browseSatellites, satelliteLabel, satelliteSnapshot } from '@data/satelliteBrowser';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { isPlaceholderBody } from '@core/scale/CoordinateMapper';
 import type { CatalogueRoute } from './routes/useSatelliteCatalogueRoute';
 import './SatelliteCatalogue.css';
+
+const SatelliteParameters = lazy(() => import('./SatelliteParameters'));
 
 const activeIds = new Set(objectRegistry.all.filter((body) => body.kind === 'moon').map((body) => body.id));
 const parentName = (id: string) => objectRegistry.require(id).body.names.ru;
@@ -247,7 +249,7 @@ export default function SatelliteCatalogue({
                     ? isPlaceholderBody(selected.id)
                       ? 'В сцене доступна условная модель. Детальная форма, поверхности и эффекты ещё готовятся.'
                       : 'Модель доступна в сцене. Материалы и источники указаны в её карточке.'
-                    : 'Идентичность и принадлежность подтверждены источником. Проверенные физические параметры, орбита и модель ещё не добавлены; положение в сцене для этой записи не задаётся.'}
+                    : 'Идентичность и принадлежность подтверждены источником. Доступные параметры приведены ниже; модель ещё не добавлена, положение в сцене для этой записи не задаётся.'}
                 </p>
                 <dl className="satellite-facts">
                   <dt>Родительское тело</dt>
@@ -263,7 +265,10 @@ export default function SatelliteCatalogue({
                   <dt>Подтверждение</dt>
                   <dd>Подтверждён на {satelliteSnapshot.asOf}</dd>
                 </dl>
-                <h4>Источники</h4>
+                <Suspense fallback={<p role="status">Загружаются параметры…</p>}>
+                  <SatelliteParameters id={selected.id} />
+                </Suspense>
+                <h4>Источники идентичности</h4>
                 <ul className="satellite-sources">
                   {[...new Set(selected.evidence.map((e) => e.sourceId))].map((id) => {
                     const source = satelliteSnapshot.sources.find((s) => s.id === id)!;

@@ -40,3 +40,6 @@ data/raw-snapshots/e5-moons-2026-10-29/* -text -whitespace
 docs/reports/codex/e5a-four-moons/*.log -text -whitespace
 
 docs/reports/codex/e5b-satellite-catalogue/*.log -text -whitespace
+
+data/raw-snapshots/e5c-parameters-2026-11-12/*.html -text -whitespace
+docs/reports/codex/e5c-satellite-parameters/*.log -text -whitespace
