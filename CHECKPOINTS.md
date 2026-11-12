@@ -897,3 +897,17 @@ E5-B final direct-link focus correction: return to search when no prior row; blo
 E5-C1: sourced numerical catalogue and cards; E5-C model activation remains open; local only
 
 Source SHA: d249b840d587b01594512f0cd901c0bccbf3ca55. Full ZIP SHA-256:14414FB7360EE1DD3370345D88A5CE1AE03335C27896756C80E5F99A039A5880. Archive audit PASS:1828 entries/0 failures,1085 tracked files+10 originals compared byte-for-byte; archived HEAD matches, runtime/dependencies excluded. Integrity check, not restore/rebuild. Verify296 app+11 diagnostic PASS; local8 existing catalogue scenarios+2 new parameter scenarios PASS after correcting test initialization race. Production10 frames with SHA reviewed, no page errors/overflow. E5-C1 only:51 scene models/30 moons unchanged; orbit adapters and remaining model activation are next. Final journal SHA must pass GitHub CI independently; result queried after synchronization.
+
+## cp/20261112-1942-e5c1-report-final
+
+| | |
+|---|---|
+| Date | 2026-11-12 19:43 |
+| Branch | main |
+| Commit | 0f91d00 |
+| Committed now | yes |
+| Archive | quasarium_full_20261112-194243_e5c1-report-final.zip |
+
+E5-C1 final report: correct full browser count to76; implementation unchanged; local only
+
+Final source SHA:0f91d00dac14153511b8b2b9aaed748c9842ec99. Full ZIP SHA-256:0D7707C83ACB75CAC7D073B5B40318D7E7BF83BBD69933CBC37B82CCADCB67AD. Audit PASS:1840 entries/0 failures,1085 tracked+10 originals exact bytes, archived HEAD/exclusions PASS. This checkpoint corrects only the reported browser count:74 previous+2 new=76. Earlier source/archive retained. Final journal commit receives its own exact-SHA CI check after synchronization.
