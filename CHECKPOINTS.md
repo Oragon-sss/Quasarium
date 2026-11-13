@@ -939,3 +939,17 @@ Source SHA:1b906d07ab22589c1a9a4bebd732f32e7e5c6a2c. ZIP SHA-256:A47B58676A5F5A1
 E5-C2: strict expected model IDs corrected to66; eight regressions pass; runtime unchanged; local only
 
 Final source SHA:68e082b532fcb011c7623bd8fc6ced99757f33d0. ZIP SHA-256:C68141C932DB9790549A3A312AA9D90748B3F0A72A89AB98F69DD0A6D140F858. Audit PASS:2044 entries/0 failures,1148 tracked+10 originals exact bytes; archived HEAD/exclusions PASS. First CI43279337621 on66ee13f had verify success and72 browser PASS/8 FAIL from the stale literal51-ID fixture; all repeated attempts failed on the same15 missing expected IDs. Literal now explicitly includes66 approved IDs, equality preserved; eight addressed desktop/mobile scenarios PASS/36s, typecheck/lint/format PASS. Runtime/build/24 production frames and GPU evidence unchanged and hashes remain valid. Earlier tag/archive/failing logs retained. New full80-case CI must qualify the final journal SHA after sync.
+
+## cp/20261113-1146-e5c3-uranus-family
+
+| | |
+|---|---|
+| Date | 2026-11-13 11:47 |
+| Branch | main |
+| Commit | e0f0946 |
+| Committed now | yes |
+| Archive | quasarium_full_20261113-114621_e5c3-uranus-family.zip |
+
+E5-C3:24 Uranus additions,90 models/69 moons; source frames and historical radii; local only
+
+Source SHA:e0f0946c4b8d2ac9db21035c43524491f53c55ea. Full ZIP SHA-256:81C57E30AA36D49F18186E4965C146E30233229B8F4560D2F331D4A0A4215FA1. Audit PASS:2251 entries/0 failures,1219 tracked+10 originals exact bytes; archived HEAD/exclusions PASS. Integrity only, not restore/rebuild. Verify302 app+11 diagnostic PASS. Local12 context/Neptune/parameter regressions PASS; addressed prototype cases PASS,4 Uranus cases PASS after explicitly checking25+4 pagination. Earlier overlapping dev-server failure and incorrect pagination expectation retained in report logs; no weakened checks. Production24 PNG/build/runner hashes verified and reviewed; bounded warmed GPU baseline/3/5 identical322 buffers/1369008bytes/12programs/0shaders/4textures. Not final physical-device/late-heap qualification. New full84-case CI must pass on the final journal SHA.29 Uranus models,90 total/69 moons/396 catalogue-only. Old5 Uranian scientific records not requalified; P1/E5-D and final visual/owner gates open. Next E5-C4 Jupiter; Sites not published. Concise project/daily memory saved and read back.
