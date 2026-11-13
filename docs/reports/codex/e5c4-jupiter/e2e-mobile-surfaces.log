@@ -1,0 +1,32 @@
+
+Running 20 tests using 1 worker
+
+(node:8488) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8488) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [mobile] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (6.4s)
+  ok 2 [mobile] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (14.0s)
+  ok 3 [mobile] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (6.6s)
+  ok 4 [mobile] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (6.1s)
+  ok 5 [mobile] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (5.5s)
+  ok 6 [mobile] › prototype.spec.ts:209:1 › placeholder families are selectable without surface downloads or world replacement (37.1s)
+  ok 7 [mobile] › prototype.spec.ts:252:1 › archived internal illustration changes pixels but keeps the default sourced view and identities (18.6s)
+  ok 8 [mobile] › prototype.spec.ts:323:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (5.3s)
+  ok 9 [mobile] › prototype.spec.ts:347:1 › body selection is consistent across menu search keyboard and scene with explicit system overview (22.4s)
+  ok 10 [mobile] › prototype.spec.ts:411:1 › labels avoid each other and overlays without capturing canvas input (15.3s)
+  ok 11 [mobile] › prototype.spec.ts:465:1 › touch drag and pinch operate on the same persistent world (7.7s)
+  ok 12 [mobile] › prototype.spec.ts:502:1 › normal-motion orbits advance and the pause freezes scientific positions (9.1s)
+  ok 13 [mobile] › prototype.spec.ts:516:1 › a failed 4K upgrade retains a sourced Earth map and live scene (4.6s)
+  ok 14 [mobile] › prototype.spec.ts:588:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (5.9s)
+  ok 15 [mobile] › prototype.spec.ts:604:1 › all world positions radii and instances persist through every view (16.2s)
+  ok 16 [mobile] › prototype.spec.ts:620:1 › wheel moves the camera continuously without rescaling bodies (10.1s)
+  ok 17 [mobile] › prototype.spec.ts:645:1 › LOD changes while the sourced Moon map and instance remain intact (5.2s)
+  ok 18 [mobile] › prototype.spec.ts:655:1 › drag reset and native Ctrl wheel preserve navigation (6.0s)
+  ok 19 [mobile] › prototype.spec.ts:675:1 › Back reload and new moon deep links retain the permanent catalogue world (7.8s)
+  ok 20 [mobile] › prototype.spec.ts:687:1 › scientific cards keyboard and pause work for the three active bodies (5.4s)
+
+  Slow test file: [mobile] › prototype.spec.ts (2.9m)
+  Slow test file: [mobile] › earthSun.spec.ts (38.7s)
+  Consider splitting slow test files to speed up parallel execution
+  20 passed (3.6m)

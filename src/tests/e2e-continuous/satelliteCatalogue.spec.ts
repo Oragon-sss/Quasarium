@@ -127,18 +127,18 @@ test('catalogue links reload, Back/Forward and modal keyboard preserve the under
 
 test('a catalogue-only record navigates to its real parent without adding a model', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/earth/detail?moons=jupiter-iau-51');
+  await page.goto('/earth/detail?moons=saturn-s-2009-s1');
   await expect.poll(async () => (await identity(page)).length).toBe(201);
   const before = await identity(page);
   await expect(page.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(0);
-  await page.getByRole('button', { name: 'К системе: Юпитер', exact: true }).click();
-  await expect(page).toHaveURL(/\/jupiter$/);
+  await page.getByRole('button', { name: 'К системе: Сатурн', exact: true }).click();
+  await expect(page).toHaveURL(/\/saturn$/);
   await expect(page.getByRole('dialog')).toHaveCount(0);
   await expect(page.getByRole('main')).toBeFocused();
   expect(await identity(page)).toEqual(before);
   await page.goBack();
-  await expect(page.getByRole('dialog').getByText('S/2010 J1', { exact: true }).first()).toBeVisible();
-  await expect(page).toHaveURL(/moons=jupiter-iau-51/);
+  await expect(page.getByRole('dialog').getByText('S/2009 S1', { exact: true }).first()).toBeVisible();
+  await expect(page).toHaveURL(/moons=saturn-s-2009-s1/);
 });
 test('full satellite catalogue remains usable without WebGL and opens an active fallback body', async ({
   page,

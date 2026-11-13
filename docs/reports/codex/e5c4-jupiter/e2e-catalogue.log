@@ -1,0 +1,24 @@
+
+Running 8 tests using 1 worker
+
+(node:26028) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26028) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (5.9s)
+  ok 2 [desktop] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (10.3s)
+  ok 3 [desktop] › satelliteCatalogue.spec.ts:128:1 › a catalogue-only record navigates to its real parent without adding a model (3.8s)
+  ok 4 [desktop] › satelliteCatalogue.spec.ts:143:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (1.1s)
+(node:25348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (7.0s)
+  ok 6 [mobile] › satelliteCatalogue.spec.ts:61:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (12.3s)
+  ok 7 [mobile] › satelliteCatalogue.spec.ts:128:1 › a catalogue-only record navigates to its real parent without adding a model (4.1s)
+  ok 8 [mobile] › satelliteCatalogue.spec.ts:143:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (1.2s)
+
+  Slow test file: [mobile] › satelliteCatalogue.spec.ts (24.6s)
+  Slow test file: [desktop] › satelliteCatalogue.spec.ts (21.2s)
+  Consider splitting slow test files to speed up parallel execution
+  8 passed (47.8s)

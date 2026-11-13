@@ -26,7 +26,7 @@ async function sample(page,label){
  result.resources.push({label,gpu:value});return JSON.stringify(value);
 }
 try{
- for(const [kind,viewport] of [['desktop',{width:1600,height:1000}],['mobile',{width:393,height:851}]]){
+ for(const [kind,viewport] of [['desktop',{width:1600,height:1000}],['mobile',{width:393,height:727}]]){
   const context=await browser.newContext({viewport,reducedMotion:'reduce'});await context.addInitScript(gpuProbe);
   const page=await context.newPage();page.on('pageerror',e=>result.errors.push(e.message));page.on('console',m=>{if(m.type()==='error'&&/shader|webgl|compile/i.test(m.text()))result.errors.push(m.text());});
   await page.goto(base);await page.locator('canvas').waitFor();await page.waitForTimeout(1800);await capture(page,kind+'-overview.png');
