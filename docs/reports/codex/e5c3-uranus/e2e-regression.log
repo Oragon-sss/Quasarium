@@ -1,0 +1,33 @@
+[WebServer] (node:9556) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:22028) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 12 tests using 1 worker
+
+(node:14456) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14456) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (20.2s)
+  ok 2 [desktop] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (4.8s)
+  ok 3 [desktop] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (971ms)
+  ok 4 [desktop] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies (7.3s)
+  ok 5 [desktop] › neptuneMoons.spec.ts:54:1 › Neptune family shares at most three live surface geometries across sixteen models and zooms (4.6s)
+  ok 6 [desktop] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile (6.0s)
+(node:26464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 7 [mobile] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (8.1s)
+  ok 8 [mobile] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (5.5s)
+  ok 9 [mobile] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (1.2s)
+  ok 10 [mobile] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains66 persistent bodies (15.7s)
+  ok 11 [mobile] › neptuneMoons.spec.ts:54:1 › Neptune family shares at most three live surface geometries across sixteen models and zooms (8.0s)
+  ok 12 [mobile] › satelliteParameters.spec.ts:3:1 › catalogue parameters preserve alternate frames, missing data and upper limits on desktop/mobile (9.3s)
+
+  Slow test file: [desktop] › context.spec.ts (25.9s)
+  Slow test file: [mobile] › neptuneMoons.spec.ts (23.7s)
+  Consider splitting slow test files to speed up parallel execution
+  12 passed (1.6m)

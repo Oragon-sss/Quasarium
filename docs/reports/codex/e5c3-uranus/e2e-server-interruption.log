@@ -1,0 +1,225 @@
+
+Running 12 tests using 1 worker
+
+(node:25828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › prototype.spec.ts:212:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (5.4s)
+  ok 2 [desktop] › prototype.spec.ts:405:1 › a failed 4K upgrade retains a sourced Earth map and live scene (5.9s)
+  ok 3 [desktop] › prototype.spec.ts:477:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (4.2s)
+  ok 4 [desktop] › prototype.spec.ts:564:1 › Back reload and new moon deep links retain the permanent catalogue world (10.2s)
+  x  5 [desktop] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies (2.6s)
+(node:25644) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25644) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  6 [desktop] › uranusMoons.spec.ts:54:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms (2.6s)
+(node:14228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  7 [mobile] › prototype.spec.ts:212:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (2.7s)
+(node:25328) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25328) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  8 [mobile] › prototype.spec.ts:405:1 › a failed 4K upgrade retains a sourced Earth map and live scene (2.7s)
+(node:25016) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25016) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  9 [mobile] › prototype.spec.ts:477:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (2.7s)
+(node:26484) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26484) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  10 [mobile] › prototype.spec.ts:564:1 › Back reload and new moon deep links retain the permanent catalogue world (2.7s)
+(node:26464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  11 [mobile] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies (2.7s)
+(node:14292) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14292) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  12 [mobile] › uranusMoons.spec.ts:54:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms (2.7s)
+
+
+  1) [desktop] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/uranus
+    Call log:
+    [2m  - navigating to "http://localhost:5173/uranus", waiting until "load"[22m
+
+
+      17 |   test.setTimeout(180000);
+      18 |   await page.emulateMedia({ reducedMotion: 'reduce' });
+    > 19 |   await page.goto('/uranus');
+         |              ^
+      20 |   await expect.poll(async () => (await identities(page)).length).toBe(90);
+      21 |   const before = await identities(page);
+      22 |   await openCatalogue(page);
+        at D:\Quasarium\src\tests\e2e-continuous\uranusMoons.spec.ts:19:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\uranusMoons-all29-Uranus-c-d78b3-retains66-persistent-bodies-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [desktop] › uranusMoons.spec.ts:54:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/
+    Call log:
+    [2m  - navigating to "http://localhost:5173/", waiting until "load"[22m
+
+
+      56 | }) => {
+      57 |   test.setTimeout(90000);
+    > 58 |   await page.goto('/');
+         |              ^
+      59 |   const pool = () =>
+      60 |     page.locator('canvas').evaluate((c) => {
+      61 |       const surfaces = JSON.parse((c as HTMLCanvasElement).dataset.surfaces ?? '[]') as Array<{
+        at D:\Quasarium\src\tests\e2e-continuous\uranusMoons.spec.ts:58:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\uranusMoons-Uranus-family--41e16-wenty-nine-models-and-zooms-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [mobile] › prototype.spec.ts:212:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/earth/detail
+    Call log:
+    [2m  - navigating to "http://localhost:5173/earth/detail", waiting until "load"[22m
+
+
+      428 | async function ready(page: Page, route = '/') {
+      429 |   await page.emulateMedia({ reducedMotion: 'reduce' });
+    > 430 |   await page.goto(route);
+          |              ^
+      431 |   await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
+      432 |   await settled(page);
+      433 | }
+        at ready (D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:430:14)
+        at D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:216:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\prototype-sourced-view-kee-db0b4-if-all-Earth-map-tiers-fail-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [mobile] › prototype.spec.ts:405:1 › a failed 4K upgrade retains a sourced Earth map and live scene 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/earth/detail
+    Call log:
+    [2m  - navigating to "http://localhost:5173/earth/detail", waiting until "load"[22m
+
+
+      428 | async function ready(page: Page, route = '/') {
+      429 |   await page.emulateMedia({ reducedMotion: 'reduce' });
+    > 430 |   await page.goto(route);
+          |              ^
+      431 |   await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
+      432 |   await settled(page);
+      433 | }
+        at ready (D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:430:14)
+        at D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:409:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\prototype-a-failed-4K-upgr-370b8-ed-Earth-map-and-live-scene-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [mobile] › prototype.spec.ts:477:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/
+    Call log:
+    [2m  - navigating to "http://localhost:5173/", waiting until "load"[22m
+
+
+      428 | async function ready(page: Page, route = '/') {
+      429 |   await page.emulateMedia({ reducedMotion: 'reduce' });
+    > 430 |   await page.goto(route);
+          |              ^
+      431 |   await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
+      432 |   await settled(page);
+      433 | }
+        at ready (D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:430:14)
+        at D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:480:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\prototype-all-catalogue-bo-a4289-adapted-scale-are-disclosed-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [mobile] › prototype.spec.ts:564:1 › Back reload and new moon deep links retain the permanent catalogue world 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/earth/detail
+    Call log:
+    [2m  - navigating to "http://localhost:5173/earth/detail", waiting until "load"[22m
+
+
+      428 | async function ready(page: Page, route = '/') {
+      429 |   await page.emulateMedia({ reducedMotion: 'reduce' });
+    > 430 |   await page.goto(route);
+          |              ^
+      431 |   await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
+      432 |   await settled(page);
+      433 | }
+        at ready (D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:430:14)
+        at D:\Quasarium\src\tests\e2e-continuous\prototype.spec.ts:565:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\prototype-Back-reload-and--b5fbe-e-permanent-catalogue-world-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [mobile] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/uranus
+    Call log:
+    [2m  - navigating to "http://localhost:5173/uranus", waiting until "load"[22m
+
+
+      17 |   test.setTimeout(180000);
+      18 |   await page.emulateMedia({ reducedMotion: 'reduce' });
+    > 19 |   await page.goto('/uranus');
+         |              ^
+      20 |   await expect.poll(async () => (await identities(page)).length).toBe(90);
+      21 |   const before = await identities(page);
+      22 |   await openCatalogue(page);
+        at D:\Quasarium\src\tests\e2e-continuous\uranusMoons.spec.ts:19:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\uranusMoons-all29-Uranus-c-d78b3-retains66-persistent-bodies-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [mobile] › uranusMoons.spec.ts:54:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/
+    Call log:
+    [2m  - navigating to "http://localhost:5173/", waiting until "load"[22m
+
+
+      56 | }) => {
+      57 |   test.setTimeout(90000);
+    > 58 |   await page.goto('/');
+         |              ^
+      59 |   const pool = () =>
+      60 |     page.locator('canvas').evaluate((c) => {
+      61 |       const surfaces = JSON.parse((c as HTMLCanvasElement).dataset.surfaces ?? '[]') as Array<{
+        at D:\Quasarium\src\tests\e2e-continuous\uranusMoons.spec.ts:58:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\uranusMoons-Uranus-family--41e16-wenty-nine-models-and-zooms-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Slow test file: [desktop] › prototype.spec.ts (25.7s)
+  Consider splitting slow test files to speed up parallel execution
+  8 failed
+    [desktop] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies 
+    [desktop] › uranusMoons.spec.ts:54:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms 
+    [mobile] › prototype.spec.ts:212:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail 
+    [mobile] › prototype.spec.ts:405:1 › a failed 4K upgrade retains a sourced Earth map and live scene 
+    [mobile] › prototype.spec.ts:477:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed 
+    [mobile] › prototype.spec.ts:564:1 › Back reload and new moon deep links retain the permanent catalogue world 
+    [mobile] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies 
+    [mobile] › uranusMoons.spec.ts:54:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms 
+  4 passed (54.6s)

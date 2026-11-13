@@ -3,7 +3,7 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('registry structure', () => {
   it('loads the whole shipped catalogue', () => {
-    expect(objectRegistry.all).toHaveLength(66);
+    expect(objectRegistry.all).toHaveLength(90);
   });
 
   it('finds the Sun at the root', () => {

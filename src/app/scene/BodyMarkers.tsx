@@ -132,7 +132,9 @@ export function BodyMarkers({
           key={continuous ? marker.body.id : `${level}:${marker.body.id}`}
           marker={marker}
           unitGeometries={
-            marker.body.kind === 'moon' && marker.body.parentId === 'neptune' ? neptuneGeometries : null
+            marker.body.kind === 'moon' && ['neptune', 'uranus'].includes(marker.body.parentId ?? '')
+              ? neptuneGeometries
+              : null
           }
           elapsedDays={continuous ? clock : elapsedDays}
           reducedMotion={reducedMotion}

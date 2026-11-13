@@ -65,6 +65,9 @@ jobs:
       - name: Neptune satellite adapters and source records
         run: pnpm check:neptune-moons
 
+      - name: Uranus satellite records and sources
+        run: pnpm check:uranus-moons
+
       - name: Build
         run: pnpm build
 

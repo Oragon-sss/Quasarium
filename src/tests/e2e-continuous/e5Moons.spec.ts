@@ -13,7 +13,7 @@ test('E5 satellites search, deep links, reload and family return preserve all66 
         .map((b: { id: string; uuid: string }) => `${b.id}:${b.uuid}`)
         .sort(),
     );
-  await expect.poll(async () => (await identity()).length).toBe(66);
+  await expect.poll(async () => (await identity()).length).toBe(90);
   const before = await identity();
   for (const [id, name, parent, parentName] of [
     ['mimas', 'Мимас', 'saturn', 'Сатурн'],

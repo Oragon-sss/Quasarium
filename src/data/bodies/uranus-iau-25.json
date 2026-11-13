@@ -1,0 +1,139 @@
+{
+  "id": "uranus-iau-25",
+  "kind": "moon",
+  "parentId": "uranus",
+  "names": {
+    "ru": "Пердита",
+    "en": "Perdita",
+    "aliases": [
+      "S/1986 U10"
+    ]
+  },
+  "physical": {
+    "radiusKm": null,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 76418,
+    "eccentricity": 0.005,
+    "inclinationDeg": 1.6,
+    "orbitalPeriodDays": 0.6382,
+    "longitudeOfAscendingNodeDeg": 270.4,
+    "argumentOfPeriapsisDeg": 296.9,
+    "meanAnomalyAtEpochDeg": 168,
+    "epoch": "2025-01-01.0",
+    "referenceFrame": "JPL local Laplace plane; node on ICRF equator",
+    "epochJdTdb": 2460676.5,
+    "framePoleRaDeg": 77.3,
+    "framePoleDecDeg": 15.2
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "uranus-iau-25"
+  },
+  "provenance": [
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "JPL mean elements URA184",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 725. Published oriented Laplace pole used without a second antipode; ecliptic rows are not rotated. Mean educational orbit, NOT a precise/current ephemeris. Gregorian TDB calendar arithmetic for JD. Puck explicitly selects URA184; URA182 alternative retained in numerical catalogue."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.radiusKm, physical.equatorialRadiusKm, physical.polarRadiusKm, physical.massKg, physical.densityGCm3, physical.surfaceGravityMs2, physical.rotationPeriodHours, physical.axialTiltDeg — no accepted measurement, uncertainty, spin or shape inferred",
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK, atmosphere, hasRings — not established by selected sources",
+    "TODO(data): highlights — editorial citations pending"
+  ]
+}

@@ -48,3 +48,7 @@ data/raw-snapshots/e5c2-neptune-2026-11-12/*.txt -text -whitespace
 data/raw-snapshots/e5c2-neptune-2026-11-12/*.tpc -text -whitespace
 data/raw-snapshots/e5c2-neptune-2026-11-12/triton-before.json -text -whitespace
 docs/reports/codex/e5c2-neptune/*.log -text -whitespace
+
+data/raw-snapshots/e5c3-uranus-2026-11-13/*.txt -text -whitespace
+data/raw-snapshots/e5c3-uranus-2026-11-13/*.tpc -text -whitespace
+docs/reports/codex/e5c3-uranus/*.log -text -whitespace

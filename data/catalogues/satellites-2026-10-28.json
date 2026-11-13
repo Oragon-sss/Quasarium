@@ -9123,7 +9123,9 @@
       ],
       "aliases": [
         "Desdemona",
-        "S/1986 U6"
+        "S/1986 U6",
+        "uranus-iau-10",
+        "Дездемона"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9144,7 +9146,9 @@
       ],
       "aliases": [
         "Juliet",
-        "S/1986 U2"
+        "S/1986 U2",
+        "uranus-iau-11",
+        "Джульетта"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9165,7 +9169,9 @@
       ],
       "aliases": [
         "Portia",
-        "S/1986 U1"
+        "S/1986 U1",
+        "uranus-iau-12",
+        "Порция"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9186,7 +9192,9 @@
       ],
       "aliases": [
         "Rosalind",
-        "S/1986 U4"
+        "S/1986 U4",
+        "uranus-iau-13",
+        "Розалинда"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9207,7 +9215,9 @@
       ],
       "aliases": [
         "Belinda",
-        "S/1986 U5"
+        "S/1986 U5",
+        "uranus-iau-14",
+        "Белинда"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9228,7 +9238,9 @@
       ],
       "aliases": [
         "Puck",
-        "S/1985 U1"
+        "S/1985 U1",
+        "uranus-iau-15",
+        "Пак"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9249,7 +9261,9 @@
       ],
       "aliases": [
         "Caliban",
-        "S/1997 U1"
+        "S/1997 U1",
+        "uranus-iau-16",
+        "Калибан"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9270,7 +9284,9 @@
       ],
       "aliases": [
         "S/1997 U2",
-        "Sycorax"
+        "Sycorax",
+        "uranus-iau-17",
+        "Сикоракса"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9291,7 +9307,9 @@
       ],
       "aliases": [
         "Prospero",
-        "S/1999 U3"
+        "S/1999 U3",
+        "uranus-iau-18",
+        "Просперо"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9312,7 +9330,9 @@
       ],
       "aliases": [
         "S/1999 U1",
-        "Setebos"
+        "Setebos",
+        "uranus-iau-19",
+        "Сетебос"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9333,7 +9353,9 @@
       ],
       "aliases": [
         "S/1999 U2",
-        "Stephano"
+        "Stephano",
+        "uranus-iau-20",
+        "Стефано"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9354,7 +9376,9 @@
       ],
       "aliases": [
         "S/2001 U1",
-        "Trinculo"
+        "Trinculo",
+        "uranus-iau-21",
+        "Тринкуло"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9375,7 +9399,9 @@
       ],
       "aliases": [
         "Francisco",
-        "S/2001 U3"
+        "S/2001 U3",
+        "uranus-iau-22",
+        "Франциско"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9396,7 +9422,9 @@
       ],
       "aliases": [
         "Margaret",
-        "S/2003 U3"
+        "S/2003 U3",
+        "uranus-iau-23",
+        "Маргарита"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9417,7 +9445,9 @@
       ],
       "aliases": [
         "Ferdinand",
-        "S/2001 U2"
+        "S/2001 U2",
+        "uranus-iau-24",
+        "Фердинанд"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9438,7 +9468,9 @@
       ],
       "aliases": [
         "Perdita",
-        "S/1986 U10"
+        "S/1986 U10",
+        "uranus-iau-25",
+        "Пердита"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9459,7 +9491,9 @@
       ],
       "aliases": [
         "Mab",
-        "S/2003 U1"
+        "S/2003 U1",
+        "uranus-iau-26",
+        "Маб"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9480,7 +9514,9 @@
       ],
       "aliases": [
         "Cupid",
-        "S/2003 U2"
+        "S/2003 U2",
+        "uranus-iau-27",
+        "Купидон"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9500,7 +9536,8 @@
         "S/2025 U1"
       ],
       "aliases": [
-        "S/2025 U1"
+        "S/2025 U1",
+        "uranus-iau-28"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9521,7 +9558,9 @@
       ],
       "aliases": [
         "Cordelia",
-        "S/1986 U7"
+        "S/1986 U7",
+        "uranus-iau-6",
+        "Корделия"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9542,7 +9581,9 @@
       ],
       "aliases": [
         "Ophelia",
-        "S/1986 U8"
+        "S/1986 U8",
+        "uranus-iau-7",
+        "Офелия"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9563,7 +9604,9 @@
       ],
       "aliases": [
         "Bianca",
-        "S/1986 U9"
+        "S/1986 U9",
+        "uranus-iau-8",
+        "Бианка"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9584,7 +9627,9 @@
       ],
       "aliases": [
         "Cressida",
-        "S/1986 U3"
+        "S/1986 U3",
+        "uranus-iau-9",
+        "Крессида"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -9604,7 +9649,8 @@
         "S/2023 U1"
       ],
       "aliases": [
-        "S/2023 U1"
+        "S/2023 U1",
+        "uranus-s-2023-u1"
       ],
       "confirmation": "confirmed",
       "evidence": [

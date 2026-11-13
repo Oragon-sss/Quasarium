@@ -10,17 +10,17 @@ test('catalogue parameters preserve alternate frames, missing data and upper lim
   await expect(params.getByRole('heading', { name: /URA182/ })).toBeVisible();
   await expect(params.getByRole('heading', { name: /URA184/ })).toBeVisible();
   await expect(params.getByText('2025-01-01.0')).toBeVisible();
-  await expect(params.getByText(/не выбран автоматически/)).toBeVisible();
-  await expect(dialog.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(0);
+  await expect(params.getByText(/для модели Пака принят URA184/)).toBeVisible();
+  await expect(dialog.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(1);
   const bodyCount = async () =>
     JSON.parse((await page.locator('canvas').getAttribute('data-bodies')) ?? '[]').length as number;
-  await expect.poll(bodyCount).toBe(66);
+  await expect.poll(bodyCount).toBe(90);
   await page.goto('/?moons=pluto-iau-4');
   await expect(params.getByText('< 0,0002', { exact: true })).toBeVisible();
   await page.goto('/?moons=saturn-s-2009-s1');
   await expect(params.getByText(/орбитальные элементы не опубликованы/)).toBeVisible();
   await expect(params.getByText(/физические параметры не опубликованы/)).toBeVisible();
-  await expect.poll(bodyCount).toBe(66);
+  await expect.poll(bodyCount).toBe(90);
   await page.addStyleTag({ content: 'html {font-size: 200% !important}' });
   expect(await dialog.evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await page.keyboard.press('Escape');

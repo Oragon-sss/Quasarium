@@ -2,7 +2,7 @@
 
 Срез источников: **2026-10-28**. **465 записей** у восьми планет и пяти выбранных карликовых планет. Датированный каталог принадлежности/идентификаторов, не полный набор физических параметров и не точная эфемерида.
 
-Активная сцена: 45 спутников; отдельно подготовленные научные записи: 0. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
+Активная сцена: 69 спутников; отдельно подготовленные научные записи: 0. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
 
 E5-B: весь реестр доступен в меню «Объекты» → «Каталог спутников ·465»: семейства, поиск, фильтры модели/каталога, страницы и источники. [Результат и ограничения интерфейса](../../reports/codex/e5b-satellite-catalogue/report.md). Статус модели не означает финальный визуал или приёмку.
 
@@ -486,29 +486,29 @@ ID известных21 записей сохранены. Новые ID опи�
 | titania | uranus | Titania | [активная](../../../src/data/bodies/titania.json) |
 | triton | neptune | Triton | [активная](../../../src/data/bodies/triton.json) |
 | umbriel | uranus | Umbriel | [активная](../../../src/data/bodies/umbriel.json) |
-| uranus-iau-10 | uranus | Desdemona; S/1986 U6 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-11 | uranus | Juliet; S/1986 U2 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-12 | uranus | Portia; S/1986 U1 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-13 | uranus | Rosalind; S/1986 U4 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-14 | uranus | Belinda; S/1986 U5 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-15 | uranus | Puck; S/1985 U1 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-16 | uranus | Caliban; S/1997 U1 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-17 | uranus | Sycorax; S/1997 U2 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-18 | uranus | Prospero; S/1999 U3 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-19 | uranus | Setebos; S/1999 U1 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-20 | uranus | Stephano; S/1999 U2 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-21 | uranus | Trinculo; S/2001 U1 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-22 | uranus | Francisco; S/2001 U3 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-23 | uranus | Margaret; S/2003 U3 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-24 | uranus | Ferdinand; S/2001 U2 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-25 | uranus | Perdita; S/1986 U10 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-26 | uranus | Mab; S/2003 U1 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-27 | uranus | Cupid; S/2003 U2 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-28 | uranus | S/2025 U1 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-6 | uranus | Cordelia; S/1986 U7 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-7 | uranus | Ophelia; S/1986 U8 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-8 | uranus | Bianca; S/1986 U9 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-iau-9 | uranus | Cressida; S/1986 U3 | Только каталог; модель/числовые данные не подготовлены |
-| uranus-s-2023-u1 | uranus | S/2023 U1 | Только каталог; модель/числовые данные не подготовлены |
+| uranus-iau-10 | uranus | Desdemona; S/1986 U6 | [активная](../../../src/data/bodies/uranus-iau-10.json) |
+| uranus-iau-11 | uranus | Juliet; S/1986 U2 | [активная](../../../src/data/bodies/uranus-iau-11.json) |
+| uranus-iau-12 | uranus | Portia; S/1986 U1 | [активная](../../../src/data/bodies/uranus-iau-12.json) |
+| uranus-iau-13 | uranus | Rosalind; S/1986 U4 | [активная](../../../src/data/bodies/uranus-iau-13.json) |
+| uranus-iau-14 | uranus | Belinda; S/1986 U5 | [активная](../../../src/data/bodies/uranus-iau-14.json) |
+| uranus-iau-15 | uranus | Puck; S/1985 U1 | [активная](../../../src/data/bodies/uranus-iau-15.json) |
+| uranus-iau-16 | uranus | Caliban; S/1997 U1 | [активная](../../../src/data/bodies/uranus-iau-16.json) |
+| uranus-iau-17 | uranus | Sycorax; S/1997 U2 | [активная](../../../src/data/bodies/uranus-iau-17.json) |
+| uranus-iau-18 | uranus | Prospero; S/1999 U3 | [активная](../../../src/data/bodies/uranus-iau-18.json) |
+| uranus-iau-19 | uranus | Setebos; S/1999 U1 | [активная](../../../src/data/bodies/uranus-iau-19.json) |
+| uranus-iau-20 | uranus | Stephano; S/1999 U2 | [активная](../../../src/data/bodies/uranus-iau-20.json) |
+| uranus-iau-21 | uranus | Trinculo; S/2001 U1 | [активная](../../../src/data/bodies/uranus-iau-21.json) |
+| uranus-iau-22 | uranus | Francisco; S/2001 U3 | [активная](../../../src/data/bodies/uranus-iau-22.json) |
+| uranus-iau-23 | uranus | Margaret; S/2003 U3 | [активная](../../../src/data/bodies/uranus-iau-23.json) |
+| uranus-iau-24 | uranus | Ferdinand; S/2001 U2 | [активная](../../../src/data/bodies/uranus-iau-24.json) |
+| uranus-iau-25 | uranus | Perdita; S/1986 U10 | [активная](../../../src/data/bodies/uranus-iau-25.json) |
+| uranus-iau-26 | uranus | Mab; S/2003 U1 | [активная](../../../src/data/bodies/uranus-iau-26.json) |
+| uranus-iau-27 | uranus | Cupid; S/2003 U2 | [активная](../../../src/data/bodies/uranus-iau-27.json) |
+| uranus-iau-28 | uranus | S/2025 U1 | [активная](../../../src/data/bodies/uranus-iau-28.json) |
+| uranus-iau-6 | uranus | Cordelia; S/1986 U7 | [активная](../../../src/data/bodies/uranus-iau-6.json) |
+| uranus-iau-7 | uranus | Ophelia; S/1986 U8 | [активная](../../../src/data/bodies/uranus-iau-7.json) |
+| uranus-iau-8 | uranus | Bianca; S/1986 U9 | [активная](../../../src/data/bodies/uranus-iau-8.json) |
+| uranus-iau-9 | uranus | Cressida; S/1986 U3 | [активная](../../../src/data/bodies/uranus-iau-9.json) |
+| uranus-s-2023-u1 | uranus | S/2023 U1 | [активная](../../../src/data/bodies/uranus-s-2023-u1.json) |
 
 Полный машиночитаемый [снимок](../../../data/catalogues/satellites-2026-10-28.json), [сырьё и контракт обновления](../../../data/raw-snapshots/satellites-2026-10-28/README.md). Исторические knownCount в активных JSON этим этапом не переписаны; это отдельная адресная сверка P1-02B, не актуальные счётчики нового реестра.

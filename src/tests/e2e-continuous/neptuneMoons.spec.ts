@@ -17,7 +17,7 @@ test('all16 Neptune catalogue entries have models; representative navigation ret
   test.setTimeout(180000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/neptune');
-  await expect.poll(async () => (await identities(page)).length).toBe(66);
+  await expect.poll(async () => (await identities(page)).length).toBe(90);
   const before = await identities(page);
   await openCatalogue(page);
   await page.getByRole('combobox', { name: 'Семейство', exact: true }).selectOption('neptune');

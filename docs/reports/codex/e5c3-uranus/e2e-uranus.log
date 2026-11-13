@@ -1,0 +1,25 @@
+[WebServer] (node:26456) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:14040) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:24640) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24640) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies (18.0s)
+  ok 2 [desktop] › uranusMoons.spec.ts:56:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms (6.1s)
+(node:26004) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26004) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [mobile] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies (21.7s)
+  ok 4 [mobile] › uranusMoons.spec.ts:56:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms (6.3s)
+
+  Slow test file: [mobile] › uranusMoons.spec.ts (27.9s)
+  Slow test file: [desktop] › uranusMoons.spec.ts (24.1s)
+  Consider splitting slow test files to speed up parallel execution
+  4 passed (58.0s)

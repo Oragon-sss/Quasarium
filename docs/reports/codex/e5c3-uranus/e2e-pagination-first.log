@@ -1,0 +1,99 @@
+[WebServer] (node:7720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:19844) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 12 tests using 1 worker
+
+(node:23348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › prototype.spec.ts:212:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (3.5s)
+  ok 2 [desktop] › prototype.spec.ts:405:1 › a failed 4K upgrade retains a sourced Earth map and live scene (3.4s)
+  ok 3 [desktop] › prototype.spec.ts:477:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (3.5s)
+  ok 4 [desktop] › prototype.spec.ts:564:1 › Back reload and new moon deep links retain the permanent catalogue world (7.5s)
+  x  5 [desktop] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies (7.9s)
+(node:23444) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23444) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 6 [desktop] › uranusMoons.spec.ts:54:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms (5.6s)
+(node:18608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 7 [mobile] › prototype.spec.ts:212:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (4.6s)
+  ok 8 [mobile] › prototype.spec.ts:405:1 › a failed 4K upgrade retains a sourced Earth map and live scene (4.5s)
+  ok 9 [mobile] › prototype.spec.ts:477:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (6.6s)
+  ok 10 [mobile] › prototype.spec.ts:564:1 › Back reload and new moon deep links retain the permanent catalogue world (10.4s)
+  x  11 [mobile] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies (11.0s)
+(node:392) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:392) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 12 [mobile] › uranusMoons.spec.ts:54:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms (5.8s)
+
+
+  1) [desktop] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies 
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoHaveCount[2m([22m[32mexpected[39m[2m)[22m
+
+    Locator: locator('.satellite-list li')
+    Expected: [32m29[39m
+    Received: [31m25[39m
+    Call log:
+    [2m  - expect.toHaveCount with timeout 5000ms[22m
+    [2m  - waiting for locator('.satellite-list li')[22m
+    [2m    8 × locator resolved to 25 elements[22m
+    [2m      - unexpected value "25"[22m
+
+
+      24 |   await page.getByRole('combobox', { name: 'Доступность', exact: true }).selectOption('model');
+      25 |   await expect(page.getByRole('dialog').getByRole('status')).toContainText('Найдено: 29.');
+    > 26 |   await expect(page.locator('.satellite-list li')).toHaveCount(29);
+         |                                                    ^
+      27 |   for (const [query, id] of [
+      28 |     ['Корделия', 'uranus-iau-6'],
+      29 |     ['Пак', 'uranus-iau-15'],
+        at D:\Quasarium\src\tests\e2e-continuous\uranusMoons.spec.ts:26:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\uranusMoons-all29-Uranus-c-d78b3-retains66-persistent-bodies-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies 
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoHaveCount[2m([22m[32mexpected[39m[2m)[22m
+
+    Locator: locator('.satellite-list li')
+    Expected: [32m29[39m
+    Received: [31m25[39m
+    Call log:
+    [2m  - expect.toHaveCount with timeout 5000ms[22m
+    [2m  - waiting for locator('.satellite-list li')[22m
+    [2m    8 × locator resolved to 25 elements[22m
+    [2m      - unexpected value "25"[22m
+
+
+      24 |   await page.getByRole('combobox', { name: 'Доступность', exact: true }).selectOption('model');
+      25 |   await expect(page.getByRole('dialog').getByRole('status')).toContainText('Найдено: 29.');
+    > 26 |   await expect(page.locator('.satellite-list li')).toHaveCount(29);
+         |                                                    ^
+      27 |   for (const [query, id] of [
+      28 |     ['Корделия', 'uranus-iau-6'],
+      29 |     ['Пак', 'uranus-iau-15'],
+        at D:\Quasarium\src\tests\e2e-continuous\uranusMoons.spec.ts:26:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\uranusMoons-all29-Uranus-c-d78b3-retains66-persistent-bodies-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Slow test file: [mobile] › prototype.spec.ts (26.1s)
+  Slow test file: [desktop] › prototype.spec.ts (17.9s)
+  Consider splitting slow test files to speed up parallel execution
+  2 failed
+    [desktop] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies 
+    [mobile] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains66 persistent bodies 
+  10 passed (1.3m)
