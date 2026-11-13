@@ -981,3 +981,17 @@ Source SHA:796e68b6709f1fb234f83935e803400030f467af. ZIP SHA-256:A60640A92807075
 E5-C4: fix short mobile framing and catalogue-only fixture after full CI; reshot production evidence
 
 Source SHA:86781f006e5a1b485d3c50e5a60737a2afc02a28. Full ZIP SHA-256:A32C0F5341710645B2C8CB9FF38DA999C2505404242DD344D2A0B52D7C9B391D. Audit PASS:1509 entries/0 failed,1379 tracked+10 originals exact bytes; archived HEAD/exclusions verified. Integrity only, not restore/rebuild. Previous CI43462780059/e35e6f5 failed: desktop43 passed/1 failed, mobile39 passed/5 failed. Official annotations preserved in E5-C4 report. Catalogue-only fixture moved from newly activated Jupiter51 to unmodeled SaturnS2009S1; no assertions weakened. Actual short-mobile framing regression fixed by shortening constant footer and preserving scientific explanations in cards, restoring water/Sun contrast and Earth/Moon LOD. All8 catalogue cases,4 addressed mobile cases,20 full mobile surface/prototype cases PASS; verify305 app+11 diagnostics repeated PASS. All24 production frames reshot/reviewed at1600×1000/393×727; SHA/build/runner checked. Bounded warmed GPU baseline/3/5 identical360 buffers/1721024bytes/13programs/0shaders/4textures. New final journal SHA requires successful full88-case CI; previous failed run not accepted/relabelled. Same201 logical bodies/180 moons/285 Saturn-only records; scientific JSON and intended next E5-C5 unchanged. Sites not published. Late heap/real devices/final owner acceptance remain open; concise memory state/queue already saved/read back. Logs may be verified via official Playwright summary annotations if raw Azure log redirect still times out.
+
+## cp/20261114-0022-e5c5-saturn-family
+
+| | |
+|---|---|
+| Date | 2026-11-14 00:23 |
+| Branch | main |
+| Commit | b8b07e5 |
+| Committed now | yes |
+| Archive | quasarium_full_20261114-002249_e5c5-saturn-family.zip |
+
+E5-C5: dated Saturn family293; full465 moon activation with bounded rendering and scientific frame checks
+
+Source SHA:b8b07e5479d1e498f4e8bdb505de102323180571. ZIP SHA-256:95FAD627654F2101E8474E09E394515B01C0CA0BF59B6E8FEB341ABF25D44571. Audit PASS:2238 entries/0 failed,1707 tracked+10 originals exact bytes; archived HEAD/exclusions verified. Integrity only, not restore/rebuild. Verify310 app+11 diagnostic PASS;486 bodies/465 moons, no catalogue-only identities in frozen2026-10-28 set. Added285 Saturn models/293 totalfamily;284 newmeanorbits+S2009S1 explicitly static/noorbit. Fiveindependentnormalchecks inclPhoebe+SAT480fractionalepoch,8oldscientificJSONbytepreserved,8JPLmeans/277unknownradii. Sharedgeometries+onepointdraw/family+12spherebudget, boundedstaticS1slot/pericenteraboverings, limitedsidebarwithfullsearch/catalogue; avoidunnecessarywholeworldcamerarecompute.24localcontext/catalogue/Earth/SuncasesPASS; final19mobileprototype/Jupiter/SaturnPASSsequentially after earlier shared-server ERR_CONNECTION_REFUSED (not accepted). Production24PNG1600×1000/393×727/build/runnerhashesreviewed; GPUbaseline/3/5 exactly279buffers/1267632bytes/13programs/0shaders/5textures, boundedsoftwareonly. Newfull92-caseCI mustpassonfinalseparatejournalSHA; officialjobannotations+ignoredoutputsproof verifyresult. Memoryproject/dailyconcise state/nextE5-D saved/readback. ScientificE5-D/P1/finalmaterials/effects/devices/lateheap/owneracceptanceopen. Sitesnotpublished.
