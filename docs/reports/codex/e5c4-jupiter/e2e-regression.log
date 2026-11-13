@@ -1,0 +1,37 @@
+
+Running 18 tests using 1 worker
+
+(node:3608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:3608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (8.8s)
+  ok 2 [desktop] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (5.9s)
+  ok 3 [desktop] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (1.4s)
+  ok 4 [desktop] › jupiterMoons.spec.ts:9:1 › Jupiter115 models paginate, navigate via aliases/designations and preserve201 identities (10.6s)
+  ok 5 [desktop] › jupiterMoons.spec.ts:55:1 › Jupiter far points and bounded spheres share persistent geometry and survive direct link/reload (9.3s)
+  ok 6 [desktop] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains201 persistent bodies (8.8s)
+  ok 7 [desktop] › neptuneMoons.spec.ts:54:1 › Neptune family shares at most three live surface geometries across sixteen models and zooms (4.8s)
+  ok 8 [desktop] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains201 persistent bodies (10.1s)
+  ok 9 [desktop] › uranusMoons.spec.ts:56:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms (6.1s)
+(node:1100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 10 [mobile] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (12.1s)
+  ok 11 [mobile] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (6.4s)
+  ok 12 [mobile] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (3.3s)
+  ok 13 [mobile] › jupiterMoons.spec.ts:9:1 › Jupiter115 models paginate, navigate via aliases/designations and preserve201 identities (30.5s)
+  ok 14 [mobile] › jupiterMoons.spec.ts:55:1 › Jupiter far points and bounded spheres share persistent geometry and survive direct link/reload (13.0s)
+  ok 15 [mobile] › neptuneMoons.spec.ts:14:1 › all16 Neptune catalogue entries have models; representative navigation retains201 persistent bodies (23.6s)
+  ok 16 [mobile] › neptuneMoons.spec.ts:54:1 › Neptune family shares at most three live surface geometries across sixteen models and zooms (7.8s)
+  ok 17 [mobile] › uranusMoons.spec.ts:14:1 › all29 Uranus catalogue entries have models; representative navigation retains201 persistent bodies (28.1s)
+  ok 18 [mobile] › uranusMoons.spec.ts:56:1 › Uranus family shares at most three live surface geometries across twenty-nine models and zooms (7.0s)
+
+  Slow test file: [mobile] › jupiterMoons.spec.ts (43.5s)
+  Slow test file: [mobile] › uranusMoons.spec.ts (35.1s)
+  Slow test file: [mobile] › neptuneMoons.spec.ts (31.4s)
+  Slow test file: [mobile] › context.spec.ts (21.8s)
+  Slow test file: [desktop] › jupiterMoons.spec.ts (20.0s)
+  Consider splitting slow test files to speed up parallel execution
+  18 passed (3.3m)

@@ -401,7 +401,9 @@
       "iauName": "Lysithea",
       "designations": [],
       "aliases": [
-        "Lysithea"
+        "Lysithea",
+        "jupiter-iau-10",
+        "Лиситея"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -419,7 +421,9 @@
       "iauName": "Carme",
       "designations": [],
       "aliases": [
-        "Carme"
+        "Carme",
+        "jupiter-iau-11",
+        "Карме"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -437,7 +441,9 @@
       "iauName": "Ananke",
       "designations": [],
       "aliases": [
-        "Ananke"
+        "Ananke",
+        "jupiter-iau-12",
+        "Ананке"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -455,7 +461,9 @@
       "iauName": "Leda",
       "designations": [],
       "aliases": [
-        "Leda"
+        "Leda",
+        "jupiter-iau-13",
+        "Леда"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -476,7 +484,9 @@
       ],
       "aliases": [
         "S/1979 J2",
-        "Thebe"
+        "Thebe",
+        "jupiter-iau-14",
+        "Фива"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -497,7 +507,9 @@
       ],
       "aliases": [
         "Adrastea",
-        "S/1979 J1"
+        "S/1979 J1",
+        "jupiter-iau-15",
+        "Адрастея"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -518,7 +530,9 @@
       ],
       "aliases": [
         "Metis",
-        "S/1979 J3"
+        "S/1979 J3",
+        "jupiter-iau-16",
+        "Метида"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -539,7 +553,9 @@
       ],
       "aliases": [
         "Callirrhoe",
-        "S/1999 J1"
+        "S/1999 J1",
+        "jupiter-iau-17",
+        "Каллирое"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -562,7 +578,9 @@
       "aliases": [
         "S/1975 J1",
         "S/2000 J1",
-        "Themisto"
+        "Themisto",
+        "jupiter-iau-18",
+        "Фемисто"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -583,7 +601,9 @@
       ],
       "aliases": [
         "Megaclite",
-        "S/2000 J8"
+        "S/2000 J8",
+        "jupiter-iau-19",
+        "Мегаклите"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -604,7 +624,9 @@
       ],
       "aliases": [
         "S/2000 J9",
-        "Taygete"
+        "Taygete",
+        "jupiter-iau-20",
+        "Тайгете"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -625,7 +647,9 @@
       ],
       "aliases": [
         "Chaldene",
-        "S/2000 J10"
+        "S/2000 J10",
+        "jupiter-iau-21",
+        "Халдене"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -646,7 +670,9 @@
       ],
       "aliases": [
         "Harpalyke",
-        "S/2000 J5"
+        "S/2000 J5",
+        "jupiter-iau-22",
+        "Гарпалике"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -667,7 +693,9 @@
       ],
       "aliases": [
         "Kalyke",
-        "S/2000 J2"
+        "S/2000 J2",
+        "jupiter-iau-23",
+        "Калике"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -688,7 +716,9 @@
       ],
       "aliases": [
         "Iocaste",
-        "S/2000 J3"
+        "S/2000 J3",
+        "jupiter-iau-24",
+        "Иокасте"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -709,7 +739,9 @@
       ],
       "aliases": [
         "Erinome",
-        "S/2000 J4"
+        "S/2000 J4",
+        "jupiter-iau-25",
+        "Эриноме"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -730,7 +762,9 @@
       ],
       "aliases": [
         "Isonoe",
-        "S/2000 J6"
+        "S/2000 J6",
+        "jupiter-iau-26",
+        "Исоное"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -751,7 +785,9 @@
       ],
       "aliases": [
         "Praxidike",
-        "S/2000 J7"
+        "S/2000 J7",
+        "jupiter-iau-27",
+        "Праксидике"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -772,7 +808,9 @@
       ],
       "aliases": [
         "Autonoe",
-        "S/2001 J1"
+        "S/2001 J1",
+        "jupiter-iau-28",
+        "Автоное"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -793,7 +831,9 @@
       ],
       "aliases": [
         "S/2001 J2",
-        "Thyone"
+        "Thyone",
+        "jupiter-iau-29",
+        "Тионе"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -814,7 +854,9 @@
       ],
       "aliases": [
         "Hermippe",
-        "S/2001 J3"
+        "S/2001 J3",
+        "jupiter-iau-30",
+        "Гермиппе"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -835,7 +877,9 @@
       ],
       "aliases": [
         "Aitne",
-        "S/2001 J11"
+        "S/2001 J11",
+        "jupiter-iau-31",
+        "Этне"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -856,7 +900,9 @@
       ],
       "aliases": [
         "Eurydome",
-        "S/2001 J4"
+        "S/2001 J4",
+        "jupiter-iau-32",
+        "Эвридоме"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -877,7 +923,9 @@
       ],
       "aliases": [
         "Euanthe",
-        "S/2001 J7"
+        "S/2001 J7",
+        "jupiter-iau-33",
+        "Эванте"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -898,7 +946,9 @@
       ],
       "aliases": [
         "Euporie",
-        "S/2001 J10"
+        "S/2001 J10",
+        "jupiter-iau-34",
+        "Эвпорие"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -919,7 +969,9 @@
       ],
       "aliases": [
         "Orthosie",
-        "S/2001 J9"
+        "S/2001 J9",
+        "jupiter-iau-35",
+        "Ортозие"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -940,7 +992,9 @@
       ],
       "aliases": [
         "S/2001 J5",
-        "Sponde"
+        "Sponde",
+        "jupiter-iau-36",
+        "Спонде"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -961,7 +1015,9 @@
       ],
       "aliases": [
         "Kale",
-        "S/2001 J8"
+        "S/2001 J8",
+        "jupiter-iau-37",
+        "Кале"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -982,7 +1038,9 @@
       ],
       "aliases": [
         "Pasithee",
-        "S/2001 J6"
+        "S/2001 J6",
+        "jupiter-iau-38",
+        "Паситее"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1003,7 +1061,9 @@
       ],
       "aliases": [
         "Hegemone",
-        "S/2003 J8"
+        "S/2003 J8",
+        "jupiter-iau-39",
+        "Гегемоне"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1024,7 +1084,9 @@
       ],
       "aliases": [
         "Mneme",
-        "S/2003 J21"
+        "S/2003 J21",
+        "jupiter-iau-40",
+        "Мнеме"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1045,7 +1107,9 @@
       ],
       "aliases": [
         "Aoede",
-        "S/2003 J7"
+        "S/2003 J7",
+        "jupiter-iau-41",
+        "Аоэде"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1066,7 +1130,9 @@
       ],
       "aliases": [
         "S/2003 J22",
-        "Thelxinoe"
+        "Thelxinoe",
+        "jupiter-iau-42",
+        "Телксиное"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1087,7 +1153,9 @@
       ],
       "aliases": [
         "Arche",
-        "S/2002 J1"
+        "S/2002 J1",
+        "jupiter-iau-43",
+        "Архе"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1108,7 +1176,9 @@
       ],
       "aliases": [
         "Kallichore",
-        "S/2003 J11"
+        "S/2003 J11",
+        "jupiter-iau-44",
+        "Каллихоре"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1129,7 +1199,9 @@
       ],
       "aliases": [
         "Helike",
-        "S/2003 J6"
+        "S/2003 J6",
+        "jupiter-iau-45",
+        "Гелике"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1150,7 +1222,9 @@
       ],
       "aliases": [
         "Carpo",
-        "S/2003 J20"
+        "S/2003 J20",
+        "jupiter-iau-46",
+        "Карпо"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1171,7 +1245,9 @@
       ],
       "aliases": [
         "Eukelade",
-        "S/2003 J1"
+        "S/2003 J1",
+        "jupiter-iau-47",
+        "Эвкеладе"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1192,7 +1268,9 @@
       ],
       "aliases": [
         "Cyllene",
-        "S/2003 J13"
+        "S/2003 J13",
+        "jupiter-iau-48",
+        "Киллене"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1213,7 +1291,9 @@
       ],
       "aliases": [
         "Kore",
-        "S/2003 J14"
+        "S/2003 J14",
+        "jupiter-iau-49",
+        "Коре"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1231,7 +1311,9 @@
       "iauName": "Amalthea",
       "designations": [],
       "aliases": [
-        "Amalthea"
+        "Amalthea",
+        "jupiter-iau-5",
+        "Амальтея"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1252,7 +1334,9 @@
       ],
       "aliases": [
         "Herse",
-        "S/2003 J17"
+        "S/2003 J17",
+        "jupiter-iau-50",
+        "Герсе"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1272,7 +1356,8 @@
         "S/2010 J1"
       ],
       "aliases": [
-        "S/2010 J1"
+        "S/2010 J1",
+        "jupiter-iau-51"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1292,7 +1377,8 @@
         "S/2010 J2"
       ],
       "aliases": [
-        "S/2010 J2"
+        "S/2010 J2",
+        "jupiter-iau-52"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1313,7 +1399,9 @@
       ],
       "aliases": [
         "Dia",
-        "S/2000 J11"
+        "S/2000 J11",
+        "jupiter-iau-53",
+        "Дия"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1333,7 +1421,8 @@
         "S/2016 J1"
       ],
       "aliases": [
-        "S/2016 J1"
+        "S/2016 J1",
+        "jupiter-iau-54"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1353,7 +1442,8 @@
         "S/2003 J18"
       ],
       "aliases": [
-        "S/2003 J18"
+        "S/2003 J18",
+        "jupiter-iau-55"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1373,7 +1463,8 @@
         "S/2011 J2"
       ],
       "aliases": [
-        "S/2011 J2"
+        "S/2011 J2",
+        "jupiter-iau-56"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1394,7 +1485,9 @@
       ],
       "aliases": [
         "Eirene",
-        "S/2003 J5"
+        "S/2003 J5",
+        "jupiter-iau-57",
+        "Эйрене"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1415,7 +1508,9 @@
       ],
       "aliases": [
         "Philophrosyne",
-        "S/2003 J15"
+        "S/2003 J15",
+        "jupiter-iau-58",
+        "Филофросине"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1435,7 +1530,8 @@
         "S/2017 J1"
       ],
       "aliases": [
-        "S/2017 J1"
+        "S/2017 J1",
+        "jupiter-iau-59"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1453,7 +1549,9 @@
       "iauName": "Himalia",
       "designations": [],
       "aliases": [
-        "Himalia"
+        "Himalia",
+        "jupiter-iau-6",
+        "Гималия"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1474,7 +1572,9 @@
       ],
       "aliases": [
         "Eupheme",
-        "S/2003 J3"
+        "S/2003 J3",
+        "jupiter-iau-60",
+        "Эвфеме"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1494,7 +1594,8 @@
         "S/2003 J19"
       ],
       "aliases": [
-        "S/2003 J19"
+        "S/2003 J19",
+        "jupiter-iau-61"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1515,7 +1616,9 @@
       ],
       "aliases": [
         "S/2016 J2",
-        "Valetudo"
+        "Valetudo",
+        "jupiter-iau-62",
+        "Валетудо"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1535,7 +1638,8 @@
         "S/2017 J2"
       ],
       "aliases": [
-        "S/2017 J2"
+        "S/2017 J2",
+        "jupiter-iau-63"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1555,7 +1659,8 @@
         "S/2017 J3"
       ],
       "aliases": [
-        "S/2017 J3"
+        "S/2017 J3",
+        "jupiter-iau-64"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1576,7 +1681,9 @@
       ],
       "aliases": [
         "Pandia",
-        "S/2017 J4"
+        "S/2017 J4",
+        "jupiter-iau-65",
+        "Пандия"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1596,7 +1703,8 @@
         "S/2017 J5"
       ],
       "aliases": [
-        "S/2017 J5"
+        "S/2017 J5",
+        "jupiter-iau-66"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1616,7 +1724,8 @@
         "S/2017 J6"
       ],
       "aliases": [
-        "S/2017 J6"
+        "S/2017 J6",
+        "jupiter-iau-67"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1636,7 +1745,8 @@
         "S/2017 J7"
       ],
       "aliases": [
-        "S/2017 J7"
+        "S/2017 J7",
+        "jupiter-iau-68"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1656,7 +1766,8 @@
         "S/2017 J8"
       ],
       "aliases": [
-        "S/2017 J8"
+        "S/2017 J8",
+        "jupiter-iau-69"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1674,7 +1785,9 @@
       "iauName": "Elara",
       "designations": [],
       "aliases": [
-        "Elara"
+        "Elara",
+        "jupiter-iau-7",
+        "Элара"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1694,7 +1807,8 @@
         "S/2017 J9"
       ],
       "aliases": [
-        "S/2017 J9"
+        "S/2017 J9",
+        "jupiter-iau-70"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1715,7 +1829,9 @@
       ],
       "aliases": [
         "Ersa",
-        "S/2018 J1"
+        "S/2018 J1",
+        "jupiter-iau-71",
+        "Эрса"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1735,7 +1851,8 @@
         "S/2011 J1"
       ],
       "aliases": [
-        "S/2011 J1"
+        "S/2011 J1",
+        "jupiter-iau-72"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1755,7 +1872,8 @@
         "S/2003 J2"
       ],
       "aliases": [
-        "S/2003 J2"
+        "S/2003 J2",
+        "jupiter-iau-73"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1773,7 +1891,9 @@
       "iauName": "Pasiphae",
       "designations": [],
       "aliases": [
-        "Pasiphae"
+        "Pasiphae",
+        "jupiter-iau-8",
+        "Пасифе"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1791,7 +1911,9 @@
       "iauName": "Sinope",
       "designations": [],
       "aliases": [
-        "Sinope"
+        "Sinope",
+        "jupiter-iau-9",
+        "Синопе"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1811,7 +1933,8 @@
         "S/2003 J10"
       ],
       "aliases": [
-        "S/2003 J10"
+        "S/2003 J10",
+        "jupiter-s-2003-j10"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1831,7 +1954,8 @@
         "S/2003 J12"
       ],
       "aliases": [
-        "S/2003 J12"
+        "S/2003 J12",
+        "jupiter-s-2003-j12"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1851,7 +1975,8 @@
         "S/2003 J16"
       ],
       "aliases": [
-        "S/2003 J16"
+        "S/2003 J16",
+        "jupiter-s-2003-j16"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1871,7 +1996,8 @@
         "S/2003 J23"
       ],
       "aliases": [
-        "S/2003 J23"
+        "S/2003 J23",
+        "jupiter-s-2003-j23"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1891,7 +2017,8 @@
         "S/2003 J24"
       ],
       "aliases": [
-        "S/2003 J24"
+        "S/2003 J24",
+        "jupiter-s-2003-j24"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1911,7 +2038,8 @@
         "S/2003 J4"
       ],
       "aliases": [
-        "S/2003 J4"
+        "S/2003 J4",
+        "jupiter-s-2003-j4"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1931,7 +2059,8 @@
         "S/2003 J9"
       ],
       "aliases": [
-        "S/2003 J9"
+        "S/2003 J9",
+        "jupiter-s-2003-j9"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1951,7 +2080,8 @@
         "S/2010 J3"
       ],
       "aliases": [
-        "S/2010 J3"
+        "S/2010 J3",
+        "jupiter-s-2010-j3"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1971,7 +2101,8 @@
         "S/2010 J4"
       ],
       "aliases": [
-        "S/2010 J4"
+        "S/2010 J4",
+        "jupiter-s-2010-j4"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -1991,7 +2122,8 @@
         "S/2010 J5"
       ],
       "aliases": [
-        "S/2010 J5"
+        "S/2010 J5",
+        "jupiter-s-2010-j5"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2011,7 +2143,8 @@
         "S/2010 J6"
       ],
       "aliases": [
-        "S/2010 J6"
+        "S/2010 J6",
+        "jupiter-s-2010-j6"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2031,7 +2164,8 @@
         "S/2011 J3"
       ],
       "aliases": [
-        "S/2011 J3"
+        "S/2011 J3",
+        "jupiter-s-2011-j3"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2051,7 +2185,8 @@
         "S/2011 J4"
       ],
       "aliases": [
-        "S/2011 J4"
+        "S/2011 J4",
+        "jupiter-s-2011-j4"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2071,7 +2206,8 @@
         "S/2011 J5"
       ],
       "aliases": [
-        "S/2011 J5"
+        "S/2011 J5",
+        "jupiter-s-2011-j5"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2091,7 +2227,8 @@
         "S/2011 J6"
       ],
       "aliases": [
-        "S/2011 J6"
+        "S/2011 J6",
+        "jupiter-s-2011-j6"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2111,7 +2248,8 @@
         "S/2016 J3"
       ],
       "aliases": [
-        "S/2016 J3"
+        "S/2016 J3",
+        "jupiter-s-2016-j3"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2131,7 +2269,8 @@
         "S/2016 J4"
       ],
       "aliases": [
-        "S/2016 J4"
+        "S/2016 J4",
+        "jupiter-s-2016-j4"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2151,7 +2290,8 @@
         "S/2017 J10"
       ],
       "aliases": [
-        "S/2017 J10"
+        "S/2017 J10",
+        "jupiter-s-2017-j10"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2171,7 +2311,8 @@
         "S/2017 J11"
       ],
       "aliases": [
-        "S/2017 J11"
+        "S/2017 J11",
+        "jupiter-s-2017-j11"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2191,7 +2332,8 @@
         "S/2017 J12"
       ],
       "aliases": [
-        "S/2017 J12"
+        "S/2017 J12",
+        "jupiter-s-2017-j12"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2211,7 +2353,8 @@
         "S/2017 J13"
       ],
       "aliases": [
-        "S/2017 J13"
+        "S/2017 J13",
+        "jupiter-s-2017-j13"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2231,7 +2374,8 @@
         "S/2017 J14"
       ],
       "aliases": [
-        "S/2017 J14"
+        "S/2017 J14",
+        "jupiter-s-2017-j14"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2251,7 +2395,8 @@
         "S/2017 J15"
       ],
       "aliases": [
-        "S/2017 J15"
+        "S/2017 J15",
+        "jupiter-s-2017-j15"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2271,7 +2416,8 @@
         "S/2017 J16"
       ],
       "aliases": [
-        "S/2017 J16"
+        "S/2017 J16",
+        "jupiter-s-2017-j16"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2291,7 +2437,8 @@
         "S/2017 J17"
       ],
       "aliases": [
-        "S/2017 J17"
+        "S/2017 J17",
+        "jupiter-s-2017-j17"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2311,7 +2458,8 @@
         "S/2017 J18"
       ],
       "aliases": [
-        "S/2017 J18"
+        "S/2017 J18",
+        "jupiter-s-2017-j18"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2331,7 +2479,8 @@
         "S/2018 J2"
       ],
       "aliases": [
-        "S/2018 J2"
+        "S/2018 J2",
+        "jupiter-s-2018-j2"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2351,7 +2500,8 @@
         "S/2018 J3"
       ],
       "aliases": [
-        "S/2018 J3"
+        "S/2018 J3",
+        "jupiter-s-2018-j3"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2371,7 +2521,8 @@
         "S/2018 J4"
       ],
       "aliases": [
-        "S/2018 J4"
+        "S/2018 J4",
+        "jupiter-s-2018-j4"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2391,7 +2542,8 @@
         "S/2018 J5"
       ],
       "aliases": [
-        "S/2018 J5"
+        "S/2018 J5",
+        "jupiter-s-2018-j5"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2411,7 +2563,8 @@
         "S/2021 J1"
       ],
       "aliases": [
-        "S/2021 J1"
+        "S/2021 J1",
+        "jupiter-s-2021-j1"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2431,7 +2584,8 @@
         "S/2021 J2"
       ],
       "aliases": [
-        "S/2021 J2"
+        "S/2021 J2",
+        "jupiter-s-2021-j2"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2451,7 +2605,8 @@
         "S/2021 J3"
       ],
       "aliases": [
-        "S/2021 J3"
+        "S/2021 J3",
+        "jupiter-s-2021-j3"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2471,7 +2626,8 @@
         "S/2021 J4"
       ],
       "aliases": [
-        "S/2021 J4"
+        "S/2021 J4",
+        "jupiter-s-2021-j4"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2491,7 +2647,8 @@
         "S/2021 J5"
       ],
       "aliases": [
-        "S/2021 J5"
+        "S/2021 J5",
+        "jupiter-s-2021-j5"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2511,7 +2668,8 @@
         "S/2021 J6"
       ],
       "aliases": [
-        "S/2021 J6"
+        "S/2021 J6",
+        "jupiter-s-2021-j6"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2531,7 +2689,8 @@
         "S/2021 J7"
       ],
       "aliases": [
-        "S/2021 J7"
+        "S/2021 J7",
+        "jupiter-s-2021-j7"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2551,7 +2710,8 @@
         "S/2021 J8"
       ],
       "aliases": [
-        "S/2021 J8"
+        "S/2021 J8",
+        "jupiter-s-2021-j8"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2571,7 +2731,8 @@
         "S/2022 J1"
       ],
       "aliases": [
-        "S/2022 J1"
+        "S/2022 J1",
+        "jupiter-s-2022-j1"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2591,7 +2752,8 @@
         "S/2022 J2"
       ],
       "aliases": [
-        "S/2022 J2"
+        "S/2022 J2",
+        "jupiter-s-2022-j2"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2611,7 +2773,8 @@
         "S/2022 J3"
       ],
       "aliases": [
-        "S/2022 J3"
+        "S/2022 J3",
+        "jupiter-s-2022-j3"
       ],
       "confirmation": "confirmed",
       "evidence": [
@@ -2631,7 +2794,8 @@
         "S/2024 J1"
       ],
       "aliases": [
-        "S/2024 J1"
+        "S/2024 J1",
+        "jupiter-s-2024-j1"
       ],
       "confirmation": "confirmed",
       "evidence": [

@@ -182,17 +182,19 @@ describe('routes', () => {
 });
 
 describe('camera targeting', () => {
-  it('moves the camera closer as the reader descends', async () => {
-    const system = useEngineStore.getState().camera.distance;
-
-    await engine.enterPlanetSystem('jupiter');
-    const planet = useEngineStore.getState().camera.distance;
-
-    await engine.enterBodyDetail('europa');
-    const body = useEngineStore.getState().camera.distance;
-
-    expect(planet).toBeLessThan(system);
-    expect(body).toBeLessThan(planet);
+  it('moves the continuous camera closer through the full Jupiter family', async () => {
+    useEngineStore.getState().setContinuousPrototype(true);
+    try {
+      const system = useEngineStore.getState().camera.distance;
+      await engine.enterPlanetSystem('jupiter');
+      const planet = useEngineStore.getState().camera.distance;
+      await engine.enterBodyDetail('europa');
+      const body = useEngineStore.getState().camera.distance;
+      expect(planet).toBeLessThan(system);
+      expect(body).toBeLessThan(planet);
+    } finally {
+      useEngineStore.getState().setContinuousPrototype(false);
+    }
   });
 
   it('keeps the object clear of the panels', () => {

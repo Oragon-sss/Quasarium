@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, type MutableRefObject } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
-import { SphereGeometry, Vector3, type Group, type Mesh } from 'three';
+import { SphereGeometry, Vector3, Mesh, type Group } from 'three';
 import { PlanetRings } from '@visual/bodies/PlanetRings';
 import { hasRingModel } from '@core/scale/ringLayout';
 import { Sun } from '@visual/sun/Sun';
@@ -20,6 +20,8 @@ import { PlaceholderMaterial } from '@visual/bodies/PlaceholderMaterial';
 import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
 import { surfaceQuality } from '@core/assets/AssetManager';
+import { detailedSatelliteIds } from '@core/scale/satelliteRepresentation';
+import { DistantJupiterMoons } from './DistantJupiterMoons';
 
 /**
  * Scientific scene composition with procedural visual materials.
@@ -61,9 +63,9 @@ export function BodyMarkers({
   const viewportHeight = useEngineStore((state) => state.viewport.height);
   const fovDeg = useEngineStore((state) => state.fovDeg);
   const cameraDistance = useEngineStore((state) => state.camera.distance * state.view.zoom);
-  // One owned set for the entire Neptune family, including its pick collars.
+  // One owned set for the three large moon families, including pick collars.
   // Child meshes scale unit geometry; no per-moon allocation on selection/zoom.
-  const neptuneGeometries = useMemo(
+  const satelliteGeometries = useMemo(
     () =>
       continuous
         ? [
@@ -75,7 +77,7 @@ export function BodyMarkers({
         : null,
     [continuous],
   );
-  useEffect(() => () => neptuneGeometries?.forEach((g) => g.dispose()), [neptuneGeometries]);
+  useEffect(() => () => satelliteGeometries?.forEach((g) => g.dispose()), [satelliteGeometries]);
 
   const markers = useMemo<Marker[]>(() => {
     const visible = continuous
@@ -99,8 +101,9 @@ export function BodyMarkers({
 
   const groups = useRef(new Map<string, Group>());
   const elapsedDays = useRef(0);
+  const projected = useMemo(() => new Vector3(), []);
 
-  useFrame((_, delta) => {
+  useFrame(({ camera, size }, delta) => {
     if (!reducedMotion) elapsedDays.current += delta * DAYS_PER_SECOND;
 
     // Positions are written straight onto the Three.js objects. No React state
@@ -123,6 +126,30 @@ export function BodyMarkers({
       const scene = coordinateMapper.toScene(position, level);
       group.position.set(scene.x, scene.z, scene.y);
     }
+    if (continuous) {
+      const candidates = markers
+        .filter((m) => m.body.parentId === 'jupiter')
+        .map((m) => {
+          const group = groups.current.get(m.body.id)!;
+          projected.copy(group.position).project(camera);
+          return {
+            id: m.body.id,
+            diameter: projectedDiameterPx(
+              m.sceneRadius,
+              camera.position.distanceTo(group.position),
+              fovDeg,
+              size.height,
+            ),
+            inView:
+              projected.z >= -1 &&
+              projected.z <= 1 &&
+              Math.abs(projected.x) <= 1 &&
+              Math.abs(projected.y) <= 1,
+          };
+        });
+      const details = detailedSatelliteIds(candidates, useEngineStore.getState().focusedId);
+      for (const c of candidates) groups.current.get(c.id)!.userData.distantPoint = !details.has(c.id);
+    }
   });
 
   return (
@@ -132,8 +159,9 @@ export function BodyMarkers({
           key={continuous ? marker.body.id : `${level}:${marker.body.id}`}
           marker={marker}
           unitGeometries={
-            marker.body.kind === 'moon' && ['neptune', 'uranus'].includes(marker.body.parentId ?? '')
-              ? neptuneGeometries
+            marker.body.kind === 'moon' &&
+            ['neptune', 'uranus', 'jupiter'].includes(marker.body.parentId ?? '')
+              ? satelliteGeometries
               : null
           }
           elapsedDays={continuous ? clock : elapsedDays}
@@ -155,6 +183,7 @@ export function BodyMarkers({
           }}
         />
       ))}
+      {continuous && <DistantJupiterMoons groups={groups} />}
     </group>
   );
 }
@@ -295,6 +324,8 @@ function BodyMarker({
       );
       liveGeometryQuality.current = next;
       group.userData.geometryLOD = next;
+      if (surfaceRef.current && body.parentId === 'jupiter')
+        surfaceRef.current.visible = !group.userData.distantPoint;
       if (surfaceRef.current && geometries.length)
         surfaceRef.current.geometry = geometries[next === 'high' ? 2 : next === 'medium' ? 1 : 0]!;
       sunDirection.copy(group.position).negate().normalize();
@@ -408,6 +439,15 @@ function BodyMarker({
       {/* Invisible collar so a body only a few pixels wide is still clickable. */}
       <mesh
         ref={hitRef}
+        raycast={(raycaster, intersections) => {
+          // At overview,115 enlarged moon collars must not intercept the planet.
+          if (continuous && body.parentId === 'jupiter') {
+            const focus = useEngineStore.getState().focusedId;
+            if (focus !== 'jupiter' && (!focus || objectRegistry.require(focus).body.parentId !== 'jupiter'))
+              return;
+          }
+          if (hitRef.current) Mesh.prototype.raycast.call(hitRef.current, raycaster, intersections);
+        }}
         scale={unitGeometries ? sceneRadius : 1}
         {...(unitGeometries ? { geometry: unitGeometries[3]! } : {})}
         visible={false}

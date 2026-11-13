@@ -34,7 +34,7 @@
     "satellites:update": "tsx scripts/check-satellites.ts --write",
     "check:dwarfs": "tsx scripts/check-dwarfs.ts",
     "dwarfs:update": "tsx scripts/check-dwarfs.ts --write",
-    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:small-bodies && pnpm check:encoding && pnpm check:e5-moons && pnpm check:satellite-parameters && pnpm check:neptune-moons && pnpm check:uranus-moons",
+    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:small-bodies && pnpm check:encoding && pnpm check:e5-moons && pnpm check:satellite-parameters && pnpm check:neptune-moons && pnpm check:uranus-moons && pnpm check:jupiter-moons",
     "check:encoding": "tsx scripts/check-encoding.ts",
     "check:small-bodies": "tsx scripts/check-small-bodies.ts",
     "small-bodies:update": "tsx scripts/check-small-bodies.ts --write",
@@ -44,7 +44,9 @@
     "check:neptune-moons": "tsx scripts/check-neptune-moons.ts",
     "neptune-moons:update": "tsx scripts/check-neptune-moons.ts --write",
     "check:uranus-moons": "tsx scripts/check-uranus-moons.ts",
-    "uranus-moons:update": "tsx scripts/check-uranus-moons.ts --write"
+    "uranus-moons:update": "tsx scripts/check-uranus-moons.ts --write",
+    "check:jupiter-moons": "tsx scripts/check-jupiter-moons.ts",
+    "jupiter-moons:update": "tsx scripts/check-jupiter-moons.ts --write"
   },
   "dependencies": {
     "@react-three/drei": "9.122.0",

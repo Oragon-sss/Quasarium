@@ -68,6 +68,9 @@ jobs:
       - name: Uranus satellite records and sources
         run: pnpm check:uranus-moons
 
+      - name: Jupiter satellite records and sources
+        run: pnpm check:jupiter-moons
+
       - name: Build
         run: pnpm build
 

@@ -59,6 +59,7 @@ export function SceneLabels() {
       const focused = state.focusedId ? objectRegistry.require(state.focusedId).body : null;
       const parent = focused?.kind === 'moon' ? focused.parentId : focused?.id;
       if (body.kind === 'moon' && body.parentId !== parent && id !== state.hoveredId) return;
+      if (body.parentId === 'jupiter' && object.userData.distantPoint && id !== state.hoveredId) return;
       object.getWorldPosition(point.current);
       const distance = camera.position.distanceTo(point.current);
       point.current.project(camera);

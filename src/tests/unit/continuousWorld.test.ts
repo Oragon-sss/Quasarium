@@ -3,10 +3,10 @@ import { coordinateMapper, PROTOTYPE_IDS, isPrototypeBody } from '@core/scale/Co
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('fixed presentation world', () => {
-  it('activates eight planets, five dwarfs and thirty catalogue moons without inventing data', () => {
+  it('activates the dated model families without inventing scientific data', () => {
     expect(new Set(PROTOTYPE_IDS)).toEqual(new Set(objectRegistry.all.map((b) => b.id)));
-    expect(PROTOTYPE_IDS).toHaveLength(90);
-    expect(objectRegistry.all).toHaveLength(90);
+    expect(PROTOTYPE_IDS).toHaveLength(201);
+    expect(objectRegistry.all).toHaveLength(201);
     expect(isPrototypeBody('jupiter')).toBe(true);
     expect(isPrototypeBody('unknown')).toBe(false);
     expect(() => coordinateMapper.prototypePosition('unknown')).toThrow();

@@ -16,13 +16,13 @@ describe('E5 first satellite family package', () => {
       expect(objectRegistry.featuredMoons(body.parentId!).map((b) => b.id)).toContain(body.id);
     }
   });
-  it('preserves the full 465-record catalogue with45 active moons and420 remaining', () => {
+  it('preserves the full465-record catalogue with180 active moons and285 remaining', () => {
     const catalogue = JSON.parse(readFileSync('data/catalogues/satellites-2026-10-28.json', 'utf8')) as {
       satellites: Array<{ id: string }>;
     };
     const active = objectRegistry.all.filter((b) => b.kind === 'moon');
-    expect(active).toHaveLength(69);
-    expect(catalogue.satellites.filter((b) => !active.some((a) => a.id === b.id))).toHaveLength(396);
+    expect(active).toHaveLength(180);
+    expect(catalogue.satellites.filter((b) => !active.some((a) => a.id === b.id))).toHaveLength(285);
   });
   it('makes Umbriel follow the observed orbital direction, including the Uranus antipode', () => {
     const source = readFileSync('data/raw-snapshots/e5-moons-2026-10-29/umbriel-horizons-check.txt', 'utf8');

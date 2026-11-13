@@ -1,0 +1,123 @@
+{
+  "id": "jupiter-iau-47",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "names": {
+    "ru": "Эвкеладе",
+    "en": "Eukelade",
+    "aliases": [
+      "S/2003 J1"
+    ]
+  },
+  "physical": {
+    "radiusKm": null,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 23062400,
+    "eccentricity": 0.274,
+    "inclinationDeg": 164.7,
+    "orbitalPeriodDays": 715.6868,
+    "longitudeOfAscendingNodeDeg": 200.4,
+    "argumentOfPeriapsisDeg": 290.1,
+    "meanAnomalyAtEpochDeg": 234.2,
+    "epoch": "2000-01-01.5",
+    "referenceFrame": "mean ecliptic and equinox of J2000",
+    "epochJdTdb": 2451545
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "jupiter-iau-47"
+  },
+  "provenance": [
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean elements JUP347",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 547. Published oriented Laplace pole, no IAU substitution/antipode; ecliptic rows not rotated. Gregorian TDB calendar to JD. Rounded mean educational orbit, NOT a precise/current ephemeris; published e=0 is table precision, not proof of an exact circle."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.radiusKm, physical.equatorialRadiusKm, physical.polarRadiusKm, physical.massKg, physical.densityGCm3, physical.surfaceGravityMs2, physical.rotationPeriodHours, physical.axialTiltDeg — no accepted measurement; GM limits not converted to mass, no assumed spin or shape",
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK, atmosphere, hasRings — not established by selected sources",
+    "TODO(data): highlights — editorial citations pending"
+  ]
+}

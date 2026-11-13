@@ -2,7 +2,7 @@
 
 Срез источников: **2026-10-28**. **465 записей** у восьми планет и пяти выбранных карликовых планет. Датированный каталог принадлежности/идентификаторов, не полный набор физических параметров и не точная эфемерида.
 
-Активная сцена: 69 спутников; отдельно подготовленные научные записи: 0. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
+Активная сцена: 180 спутников; отдельно подготовленные научные записи: 0. У 293 записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.
 
 E5-B: весь реестр доступен в меню «Объекты» → «Каталог спутников ·465»: семейства, поиск, фильтры модели/каталога, страницы и источники. [Результат и ограничения интерфейса](../../reports/codex/e5b-satellite-catalogue/report.md). Статус модели не означает финальный визуал или приёмку.
 
@@ -58,117 +58,117 @@ ID известных21 записей сохранены. Новые ID опи�
 | hyperion | saturn | Hyperion | [активная](../../../src/data/bodies/hyperion.json) |
 | iapetus | saturn | Iapetus | [активная](../../../src/data/bodies/iapetus.json) |
 | io | jupiter | Io | [активная](../../../src/data/bodies/io.json) |
-| jupiter-iau-10 | jupiter | Lysithea | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-11 | jupiter | Carme | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-12 | jupiter | Ananke | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-13 | jupiter | Leda | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-14 | jupiter | Thebe; S/1979 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-15 | jupiter | Adrastea; S/1979 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-16 | jupiter | Metis; S/1979 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-17 | jupiter | Callirrhoe; S/1999 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-18 | jupiter | Themisto; S/1975 J1; S/2000 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-19 | jupiter | Megaclite; S/2000 J8 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-20 | jupiter | Taygete; S/2000 J9 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-21 | jupiter | Chaldene; S/2000 J10 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-22 | jupiter | Harpalyke; S/2000 J5 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-23 | jupiter | Kalyke; S/2000 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-24 | jupiter | Iocaste; S/2000 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-25 | jupiter | Erinome; S/2000 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-26 | jupiter | Isonoe; S/2000 J6 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-27 | jupiter | Praxidike; S/2000 J7 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-28 | jupiter | Autonoe; S/2001 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-29 | jupiter | Thyone; S/2001 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-30 | jupiter | Hermippe; S/2001 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-31 | jupiter | Aitne; S/2001 J11 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-32 | jupiter | Eurydome; S/2001 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-33 | jupiter | Euanthe; S/2001 J7 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-34 | jupiter | Euporie; S/2001 J10 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-35 | jupiter | Orthosie; S/2001 J9 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-36 | jupiter | Sponde; S/2001 J5 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-37 | jupiter | Kale; S/2001 J8 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-38 | jupiter | Pasithee; S/2001 J6 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-39 | jupiter | Hegemone; S/2003 J8 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-40 | jupiter | Mneme; S/2003 J21 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-41 | jupiter | Aoede; S/2003 J7 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-42 | jupiter | Thelxinoe; S/2003 J22 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-43 | jupiter | Arche; S/2002 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-44 | jupiter | Kallichore; S/2003 J11 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-45 | jupiter | Helike; S/2003 J6 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-46 | jupiter | Carpo; S/2003 J20 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-47 | jupiter | Eukelade; S/2003 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-48 | jupiter | Cyllene; S/2003 J13 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-49 | jupiter | Kore; S/2003 J14 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-5 | jupiter | Amalthea | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-50 | jupiter | Herse; S/2003 J17 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-51 | jupiter | S/2010 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-52 | jupiter | S/2010 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-53 | jupiter | Dia; S/2000 J11 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-54 | jupiter | S/2016 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-55 | jupiter | S/2003 J18 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-56 | jupiter | S/2011 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-57 | jupiter | Eirene; S/2003 J5 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-58 | jupiter | Philophrosyne; S/2003 J15 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-59 | jupiter | S/2017 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-6 | jupiter | Himalia | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-60 | jupiter | Eupheme; S/2003 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-61 | jupiter | S/2003 J19 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-62 | jupiter | Valetudo; S/2016 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-63 | jupiter | S/2017 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-64 | jupiter | S/2017 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-65 | jupiter | Pandia; S/2017 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-66 | jupiter | S/2017 J5 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-67 | jupiter | S/2017 J6 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-68 | jupiter | S/2017 J7 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-69 | jupiter | S/2017 J8 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-7 | jupiter | Elara | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-70 | jupiter | S/2017 J9 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-71 | jupiter | Ersa; S/2018 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-72 | jupiter | S/2011 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-73 | jupiter | S/2003 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-8 | jupiter | Pasiphae | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-iau-9 | jupiter | Sinope | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2003-j10 | jupiter | S/2003 J10 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2003-j12 | jupiter | S/2003 J12 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2003-j16 | jupiter | S/2003 J16 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2003-j23 | jupiter | S/2003 J23 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2003-j24 | jupiter | S/2003 J24 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2003-j4 | jupiter | S/2003 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2003-j9 | jupiter | S/2003 J9 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2010-j3 | jupiter | S/2010 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2010-j4 | jupiter | S/2010 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2010-j5 | jupiter | S/2010 J5 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2010-j6 | jupiter | S/2010 J6 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2011-j3 | jupiter | S/2011 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2011-j4 | jupiter | S/2011 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2011-j5 | jupiter | S/2011 J5 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2011-j6 | jupiter | S/2011 J6 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2016-j3 | jupiter | S/2016 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2016-j4 | jupiter | S/2016 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j10 | jupiter | S/2017 J10 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j11 | jupiter | S/2017 J11 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j12 | jupiter | S/2017 J12 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j13 | jupiter | S/2017 J13 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j14 | jupiter | S/2017 J14 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j15 | jupiter | S/2017 J15 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j16 | jupiter | S/2017 J16 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j17 | jupiter | S/2017 J17 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2017-j18 | jupiter | S/2017 J18 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2018-j2 | jupiter | S/2018 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2018-j3 | jupiter | S/2018 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2018-j4 | jupiter | S/2018 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2018-j5 | jupiter | S/2018 J5 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2021-j1 | jupiter | S/2021 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2021-j2 | jupiter | S/2021 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2021-j3 | jupiter | S/2021 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2021-j4 | jupiter | S/2021 J4 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2021-j5 | jupiter | S/2021 J5 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2021-j6 | jupiter | S/2021 J6 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2021-j7 | jupiter | S/2021 J7 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2021-j8 | jupiter | S/2021 J8 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2022-j1 | jupiter | S/2022 J1 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2022-j2 | jupiter | S/2022 J2 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2022-j3 | jupiter | S/2022 J3 | Только каталог; модель/числовые данные не подготовлены |
-| jupiter-s-2024-j1 | jupiter | S/2024 J1 | Только каталог; модель/числовые данные не подготовлены |
+| jupiter-iau-10 | jupiter | Lysithea | [активная](../../../src/data/bodies/jupiter-iau-10.json) |
+| jupiter-iau-11 | jupiter | Carme | [активная](../../../src/data/bodies/jupiter-iau-11.json) |
+| jupiter-iau-12 | jupiter | Ananke | [активная](../../../src/data/bodies/jupiter-iau-12.json) |
+| jupiter-iau-13 | jupiter | Leda | [активная](../../../src/data/bodies/jupiter-iau-13.json) |
+| jupiter-iau-14 | jupiter | Thebe; S/1979 J2 | [активная](../../../src/data/bodies/jupiter-iau-14.json) |
+| jupiter-iau-15 | jupiter | Adrastea; S/1979 J1 | [активная](../../../src/data/bodies/jupiter-iau-15.json) |
+| jupiter-iau-16 | jupiter | Metis; S/1979 J3 | [активная](../../../src/data/bodies/jupiter-iau-16.json) |
+| jupiter-iau-17 | jupiter | Callirrhoe; S/1999 J1 | [активная](../../../src/data/bodies/jupiter-iau-17.json) |
+| jupiter-iau-18 | jupiter | Themisto; S/1975 J1; S/2000 J1 | [активная](../../../src/data/bodies/jupiter-iau-18.json) |
+| jupiter-iau-19 | jupiter | Megaclite; S/2000 J8 | [активная](../../../src/data/bodies/jupiter-iau-19.json) |
+| jupiter-iau-20 | jupiter | Taygete; S/2000 J9 | [активная](../../../src/data/bodies/jupiter-iau-20.json) |
+| jupiter-iau-21 | jupiter | Chaldene; S/2000 J10 | [активная](../../../src/data/bodies/jupiter-iau-21.json) |
+| jupiter-iau-22 | jupiter | Harpalyke; S/2000 J5 | [активная](../../../src/data/bodies/jupiter-iau-22.json) |
+| jupiter-iau-23 | jupiter | Kalyke; S/2000 J2 | [активная](../../../src/data/bodies/jupiter-iau-23.json) |
+| jupiter-iau-24 | jupiter | Iocaste; S/2000 J3 | [активная](../../../src/data/bodies/jupiter-iau-24.json) |
+| jupiter-iau-25 | jupiter | Erinome; S/2000 J4 | [активная](../../../src/data/bodies/jupiter-iau-25.json) |
+| jupiter-iau-26 | jupiter | Isonoe; S/2000 J6 | [активная](../../../src/data/bodies/jupiter-iau-26.json) |
+| jupiter-iau-27 | jupiter | Praxidike; S/2000 J7 | [активная](../../../src/data/bodies/jupiter-iau-27.json) |
+| jupiter-iau-28 | jupiter | Autonoe; S/2001 J1 | [активная](../../../src/data/bodies/jupiter-iau-28.json) |
+| jupiter-iau-29 | jupiter | Thyone; S/2001 J2 | [активная](../../../src/data/bodies/jupiter-iau-29.json) |
+| jupiter-iau-30 | jupiter | Hermippe; S/2001 J3 | [активная](../../../src/data/bodies/jupiter-iau-30.json) |
+| jupiter-iau-31 | jupiter | Aitne; S/2001 J11 | [активная](../../../src/data/bodies/jupiter-iau-31.json) |
+| jupiter-iau-32 | jupiter | Eurydome; S/2001 J4 | [активная](../../../src/data/bodies/jupiter-iau-32.json) |
+| jupiter-iau-33 | jupiter | Euanthe; S/2001 J7 | [активная](../../../src/data/bodies/jupiter-iau-33.json) |
+| jupiter-iau-34 | jupiter | Euporie; S/2001 J10 | [активная](../../../src/data/bodies/jupiter-iau-34.json) |
+| jupiter-iau-35 | jupiter | Orthosie; S/2001 J9 | [активная](../../../src/data/bodies/jupiter-iau-35.json) |
+| jupiter-iau-36 | jupiter | Sponde; S/2001 J5 | [активная](../../../src/data/bodies/jupiter-iau-36.json) |
+| jupiter-iau-37 | jupiter | Kale; S/2001 J8 | [активная](../../../src/data/bodies/jupiter-iau-37.json) |
+| jupiter-iau-38 | jupiter | Pasithee; S/2001 J6 | [активная](../../../src/data/bodies/jupiter-iau-38.json) |
+| jupiter-iau-39 | jupiter | Hegemone; S/2003 J8 | [активная](../../../src/data/bodies/jupiter-iau-39.json) |
+| jupiter-iau-40 | jupiter | Mneme; S/2003 J21 | [активная](../../../src/data/bodies/jupiter-iau-40.json) |
+| jupiter-iau-41 | jupiter | Aoede; S/2003 J7 | [активная](../../../src/data/bodies/jupiter-iau-41.json) |
+| jupiter-iau-42 | jupiter | Thelxinoe; S/2003 J22 | [активная](../../../src/data/bodies/jupiter-iau-42.json) |
+| jupiter-iau-43 | jupiter | Arche; S/2002 J1 | [активная](../../../src/data/bodies/jupiter-iau-43.json) |
+| jupiter-iau-44 | jupiter | Kallichore; S/2003 J11 | [активная](../../../src/data/bodies/jupiter-iau-44.json) |
+| jupiter-iau-45 | jupiter | Helike; S/2003 J6 | [активная](../../../src/data/bodies/jupiter-iau-45.json) |
+| jupiter-iau-46 | jupiter | Carpo; S/2003 J20 | [активная](../../../src/data/bodies/jupiter-iau-46.json) |
+| jupiter-iau-47 | jupiter | Eukelade; S/2003 J1 | [активная](../../../src/data/bodies/jupiter-iau-47.json) |
+| jupiter-iau-48 | jupiter | Cyllene; S/2003 J13 | [активная](../../../src/data/bodies/jupiter-iau-48.json) |
+| jupiter-iau-49 | jupiter | Kore; S/2003 J14 | [активная](../../../src/data/bodies/jupiter-iau-49.json) |
+| jupiter-iau-5 | jupiter | Amalthea | [активная](../../../src/data/bodies/jupiter-iau-5.json) |
+| jupiter-iau-50 | jupiter | Herse; S/2003 J17 | [активная](../../../src/data/bodies/jupiter-iau-50.json) |
+| jupiter-iau-51 | jupiter | S/2010 J1 | [активная](../../../src/data/bodies/jupiter-iau-51.json) |
+| jupiter-iau-52 | jupiter | S/2010 J2 | [активная](../../../src/data/bodies/jupiter-iau-52.json) |
+| jupiter-iau-53 | jupiter | Dia; S/2000 J11 | [активная](../../../src/data/bodies/jupiter-iau-53.json) |
+| jupiter-iau-54 | jupiter | S/2016 J1 | [активная](../../../src/data/bodies/jupiter-iau-54.json) |
+| jupiter-iau-55 | jupiter | S/2003 J18 | [активная](../../../src/data/bodies/jupiter-iau-55.json) |
+| jupiter-iau-56 | jupiter | S/2011 J2 | [активная](../../../src/data/bodies/jupiter-iau-56.json) |
+| jupiter-iau-57 | jupiter | Eirene; S/2003 J5 | [активная](../../../src/data/bodies/jupiter-iau-57.json) |
+| jupiter-iau-58 | jupiter | Philophrosyne; S/2003 J15 | [активная](../../../src/data/bodies/jupiter-iau-58.json) |
+| jupiter-iau-59 | jupiter | S/2017 J1 | [активная](../../../src/data/bodies/jupiter-iau-59.json) |
+| jupiter-iau-6 | jupiter | Himalia | [активная](../../../src/data/bodies/jupiter-iau-6.json) |
+| jupiter-iau-60 | jupiter | Eupheme; S/2003 J3 | [активная](../../../src/data/bodies/jupiter-iau-60.json) |
+| jupiter-iau-61 | jupiter | S/2003 J19 | [активная](../../../src/data/bodies/jupiter-iau-61.json) |
+| jupiter-iau-62 | jupiter | Valetudo; S/2016 J2 | [активная](../../../src/data/bodies/jupiter-iau-62.json) |
+| jupiter-iau-63 | jupiter | S/2017 J2 | [активная](../../../src/data/bodies/jupiter-iau-63.json) |
+| jupiter-iau-64 | jupiter | S/2017 J3 | [активная](../../../src/data/bodies/jupiter-iau-64.json) |
+| jupiter-iau-65 | jupiter | Pandia; S/2017 J4 | [активная](../../../src/data/bodies/jupiter-iau-65.json) |
+| jupiter-iau-66 | jupiter | S/2017 J5 | [активная](../../../src/data/bodies/jupiter-iau-66.json) |
+| jupiter-iau-67 | jupiter | S/2017 J6 | [активная](../../../src/data/bodies/jupiter-iau-67.json) |
+| jupiter-iau-68 | jupiter | S/2017 J7 | [активная](../../../src/data/bodies/jupiter-iau-68.json) |
+| jupiter-iau-69 | jupiter | S/2017 J8 | [активная](../../../src/data/bodies/jupiter-iau-69.json) |
+| jupiter-iau-7 | jupiter | Elara | [активная](../../../src/data/bodies/jupiter-iau-7.json) |
+| jupiter-iau-70 | jupiter | S/2017 J9 | [активная](../../../src/data/bodies/jupiter-iau-70.json) |
+| jupiter-iau-71 | jupiter | Ersa; S/2018 J1 | [активная](../../../src/data/bodies/jupiter-iau-71.json) |
+| jupiter-iau-72 | jupiter | S/2011 J1 | [активная](../../../src/data/bodies/jupiter-iau-72.json) |
+| jupiter-iau-73 | jupiter | S/2003 J2 | [активная](../../../src/data/bodies/jupiter-iau-73.json) |
+| jupiter-iau-8 | jupiter | Pasiphae | [активная](../../../src/data/bodies/jupiter-iau-8.json) |
+| jupiter-iau-9 | jupiter | Sinope | [активная](../../../src/data/bodies/jupiter-iau-9.json) |
+| jupiter-s-2003-j10 | jupiter | S/2003 J10 | [активная](../../../src/data/bodies/jupiter-s-2003-j10.json) |
+| jupiter-s-2003-j12 | jupiter | S/2003 J12 | [активная](../../../src/data/bodies/jupiter-s-2003-j12.json) |
+| jupiter-s-2003-j16 | jupiter | S/2003 J16 | [активная](../../../src/data/bodies/jupiter-s-2003-j16.json) |
+| jupiter-s-2003-j23 | jupiter | S/2003 J23 | [активная](../../../src/data/bodies/jupiter-s-2003-j23.json) |
+| jupiter-s-2003-j24 | jupiter | S/2003 J24 | [активная](../../../src/data/bodies/jupiter-s-2003-j24.json) |
+| jupiter-s-2003-j4 | jupiter | S/2003 J4 | [активная](../../../src/data/bodies/jupiter-s-2003-j4.json) |
+| jupiter-s-2003-j9 | jupiter | S/2003 J9 | [активная](../../../src/data/bodies/jupiter-s-2003-j9.json) |
+| jupiter-s-2010-j3 | jupiter | S/2010 J3 | [активная](../../../src/data/bodies/jupiter-s-2010-j3.json) |
+| jupiter-s-2010-j4 | jupiter | S/2010 J4 | [активная](../../../src/data/bodies/jupiter-s-2010-j4.json) |
+| jupiter-s-2010-j5 | jupiter | S/2010 J5 | [активная](../../../src/data/bodies/jupiter-s-2010-j5.json) |
+| jupiter-s-2010-j6 | jupiter | S/2010 J6 | [активная](../../../src/data/bodies/jupiter-s-2010-j6.json) |
+| jupiter-s-2011-j3 | jupiter | S/2011 J3 | [активная](../../../src/data/bodies/jupiter-s-2011-j3.json) |
+| jupiter-s-2011-j4 | jupiter | S/2011 J4 | [активная](../../../src/data/bodies/jupiter-s-2011-j4.json) |
+| jupiter-s-2011-j5 | jupiter | S/2011 J5 | [активная](../../../src/data/bodies/jupiter-s-2011-j5.json) |
+| jupiter-s-2011-j6 | jupiter | S/2011 J6 | [активная](../../../src/data/bodies/jupiter-s-2011-j6.json) |
+| jupiter-s-2016-j3 | jupiter | S/2016 J3 | [активная](../../../src/data/bodies/jupiter-s-2016-j3.json) |
+| jupiter-s-2016-j4 | jupiter | S/2016 J4 | [активная](../../../src/data/bodies/jupiter-s-2016-j4.json) |
+| jupiter-s-2017-j10 | jupiter | S/2017 J10 | [активная](../../../src/data/bodies/jupiter-s-2017-j10.json) |
+| jupiter-s-2017-j11 | jupiter | S/2017 J11 | [активная](../../../src/data/bodies/jupiter-s-2017-j11.json) |
+| jupiter-s-2017-j12 | jupiter | S/2017 J12 | [активная](../../../src/data/bodies/jupiter-s-2017-j12.json) |
+| jupiter-s-2017-j13 | jupiter | S/2017 J13 | [активная](../../../src/data/bodies/jupiter-s-2017-j13.json) |
+| jupiter-s-2017-j14 | jupiter | S/2017 J14 | [активная](../../../src/data/bodies/jupiter-s-2017-j14.json) |
+| jupiter-s-2017-j15 | jupiter | S/2017 J15 | [активная](../../../src/data/bodies/jupiter-s-2017-j15.json) |
+| jupiter-s-2017-j16 | jupiter | S/2017 J16 | [активная](../../../src/data/bodies/jupiter-s-2017-j16.json) |
+| jupiter-s-2017-j17 | jupiter | S/2017 J17 | [активная](../../../src/data/bodies/jupiter-s-2017-j17.json) |
+| jupiter-s-2017-j18 | jupiter | S/2017 J18 | [активная](../../../src/data/bodies/jupiter-s-2017-j18.json) |
+| jupiter-s-2018-j2 | jupiter | S/2018 J2 | [активная](../../../src/data/bodies/jupiter-s-2018-j2.json) |
+| jupiter-s-2018-j3 | jupiter | S/2018 J3 | [активная](../../../src/data/bodies/jupiter-s-2018-j3.json) |
+| jupiter-s-2018-j4 | jupiter | S/2018 J4 | [активная](../../../src/data/bodies/jupiter-s-2018-j4.json) |
+| jupiter-s-2018-j5 | jupiter | S/2018 J5 | [активная](../../../src/data/bodies/jupiter-s-2018-j5.json) |
+| jupiter-s-2021-j1 | jupiter | S/2021 J1 | [активная](../../../src/data/bodies/jupiter-s-2021-j1.json) |
+| jupiter-s-2021-j2 | jupiter | S/2021 J2 | [активная](../../../src/data/bodies/jupiter-s-2021-j2.json) |
+| jupiter-s-2021-j3 | jupiter | S/2021 J3 | [активная](../../../src/data/bodies/jupiter-s-2021-j3.json) |
+| jupiter-s-2021-j4 | jupiter | S/2021 J4 | [активная](../../../src/data/bodies/jupiter-s-2021-j4.json) |
+| jupiter-s-2021-j5 | jupiter | S/2021 J5 | [активная](../../../src/data/bodies/jupiter-s-2021-j5.json) |
+| jupiter-s-2021-j6 | jupiter | S/2021 J6 | [активная](../../../src/data/bodies/jupiter-s-2021-j6.json) |
+| jupiter-s-2021-j7 | jupiter | S/2021 J7 | [активная](../../../src/data/bodies/jupiter-s-2021-j7.json) |
+| jupiter-s-2021-j8 | jupiter | S/2021 J8 | [активная](../../../src/data/bodies/jupiter-s-2021-j8.json) |
+| jupiter-s-2022-j1 | jupiter | S/2022 J1 | [активная](../../../src/data/bodies/jupiter-s-2022-j1.json) |
+| jupiter-s-2022-j2 | jupiter | S/2022 J2 | [активная](../../../src/data/bodies/jupiter-s-2022-j2.json) |
+| jupiter-s-2022-j3 | jupiter | S/2022 J3 | [активная](../../../src/data/bodies/jupiter-s-2022-j3.json) |
+| jupiter-s-2024-j1 | jupiter | S/2024 J1 | [активная](../../../src/data/bodies/jupiter-s-2024-j1.json) |
 | makemake-s-2015-136472-1 | makemake | S/2015 (136472) 1 | [активная](../../../src/data/bodies/makemake-s-2015-136472-1.json) |
 | mimas | saturn | Mimas | [активная](../../../src/data/bodies/mimas.json) |
 | miranda | uranus | Miranda | [активная](../../../src/data/bodies/miranda.json) |

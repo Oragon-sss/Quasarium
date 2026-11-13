@@ -3,6 +3,7 @@ import { useFrame } from '@react-three/fiber';
 import { type Group } from 'three';
 import { coordinateMapper, PROTOTYPE_IDS, isSchematicBody } from '@core/scale/CoordinateMapper';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
+import { useEngineStore } from '@core/engine/engineStore';
 
 /** Persistent orbit curves; the Moon's curve travels with Earth, not the camera. */
 export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) {
@@ -23,7 +24,28 @@ export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) 
   useFrame(() => {
     for (const path of points) {
       const p = coordinateMapper.prototypePosition(path.parent, clock.current);
-      groups.current.get(path.id)?.position.set(p.x, p.y, p.z);
+      const group = groups.current.get(path.id);
+      if (!group) continue;
+      group.position.set(p.x, p.y, p.z);
+      // Large irregular families show a selected/hovered path, not a tangle of107 curves.
+      if (path.parent === 'jupiter') {
+        const s = useEngineStore.getState();
+        const inner = [
+          'io',
+          'europa',
+          'ganymede',
+          'callisto',
+          'jupiter-iau-5',
+          'jupiter-iau-14',
+          'jupiter-iau-15',
+          'jupiter-iau-16',
+        ].includes(path.id);
+        const focus = s.focusedId ? objectRegistry.require(s.focusedId).body : null;
+        group.visible =
+          path.id === s.focusedId ||
+          path.id === s.hoveredId ||
+          (inner && (focus?.id === 'jupiter' || focus?.parentId === 'jupiter'));
+      }
     }
   });
   const curve = (positions: Float32Array) => (
@@ -39,6 +61,7 @@ export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) 
       {points.map((path) => (
         <group
           key={path.id}
+          userData={{ orbitBodyId: path.id, orbitParent: path.parent }}
           ref={(group) => {
             if (group) groups.current.set(path.id, group);
             else groups.current.delete(path.id);

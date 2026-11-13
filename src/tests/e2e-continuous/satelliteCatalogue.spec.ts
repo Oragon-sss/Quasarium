@@ -18,7 +18,7 @@ test('all465 catalogue identities have bounded pages, family/status filters, sou
   test.setTimeout(90000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/earth/detail');
-  await expect.poll(async () => (await identity(page)).length).toBe(90);
+  await expect.poll(async () => (await identity(page)).length).toBe(201);
   const before = await identity(page);
   await open(page);
   const dialog = page.getByRole('dialog');
@@ -64,7 +64,7 @@ test('catalogue links reload, Back/Forward and modal keyboard preserve the under
   test.setTimeout(90000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/saturn/detail');
-  await expect.poll(async () => (await identity(page)).length).toBe(90);
+  await expect.poll(async () => (await identity(page)).length).toBe(201);
   const before = await identity(page);
   const cameraBefore = await page.locator('canvas').getAttribute('data-camera');
   await open(page);
@@ -128,7 +128,7 @@ test('catalogue links reload, Back/Forward and modal keyboard preserve the under
 test('a catalogue-only record navigates to its real parent without adding a model', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/earth/detail?moons=jupiter-iau-51');
-  await expect.poll(async () => (await identity(page)).length).toBe(90);
+  await expect.poll(async () => (await identity(page)).length).toBe(201);
   const before = await identity(page);
   await expect(page.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(0);
   await page.getByRole('button', { name: 'К системе: Юпитер', exact: true }).click();

@@ -20,7 +20,7 @@ test('small-body routes, number search and truthful size/ring cards keep one wor
         .map((b: { id: string; uuid: string }) => `${b.id}:${b.uuid}`)
         .sort(),
     );
-  await expect.poll(async () => (await identities()).length).toBe(90);
+  await expect.poll(async () => (await identities()).length).toBe(201);
   const before = await identities();
   for (const [id, name] of choices) {
     const open = page.getByRole('button', { name: 'Объекты', exact: true });

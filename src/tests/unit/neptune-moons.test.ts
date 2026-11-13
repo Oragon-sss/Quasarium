@@ -12,7 +12,7 @@ import { J2000_OBLIQUITY } from '@data/ephemeris/referenceFrame';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
 
 describe('E5-C2 Neptune family', () => {
-  it('ships exactly16 reproducible identities,45 active moons and no invented radii/spin', () => {
+  it('ships exactly16 reproducible Neptune identities within180 moons, with no invented radii/spin', () => {
     const moons = buildNeptuneMoons();
     expect(
       objectRegistry
@@ -22,7 +22,7 @@ describe('E5-C2 Neptune family', () => {
     ).toEqual(moons.map((b) => b.id).sort());
     expect(moons).toHaveLength(16);
     for (const b of moons) expect(objectRegistry.require(b.id).body).toEqual(b);
-    expect(objectRegistry.all.filter((b) => b.kind === 'moon')).toHaveLength(69);
+    expect(objectRegistry.all.filter((b) => b.kind === 'moon')).toHaveLength(180);
     expect(moons.filter((b) => b.physical.radiusKm === null)).toHaveLength(8);
     for (const b of moons.filter((b) => b.id !== 'triton')) expect(b.physical.rotationPeriodHours).toBeNull();
     const before = JSON.parse(readFileSync(`${NEPTUNE_ROOT}/triton-before.json`, 'utf8'));

@@ -27,7 +27,7 @@ export function isPrototypeBody(id: string): boolean {
   return (PROTOTYPE_IDS as readonly string[]).includes(id);
 }
 export const PROTOTYPE_DISCLOSURE =
-  '8 планет, 5 карликовых, 69 спутников и 7 малых тел; список неполный. Новые модели условны. Размеры адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены схематично. Орбиты спутников Нептуна и Урана сжаты логарифмически; неизвестные радиусы не измерены.';
+  '8 планет, 5 карликовых, 180 спутников и 7 малых тел; список неполный. Новые модели условны. Размеры адаптированы, не в реальном масштабе. Орбиты учебные, не положение на сегодня. Четыре спутника размещены схематично. Орбиты спутников Юпитера, Нептуна и Урана сжаты логарифмически; неизвестные радиусы не измерены. Далёкие спутники Юпитера показаны условными точками, отдельные траектории — при выборе.';
 
 export function isSchematicBody(id: string): boolean {
   const body = objectRegistry.require(id).body;
@@ -151,6 +151,7 @@ export interface Distortion {
 
 export class CoordinateMapper {
   private readonly configs: Record<ScaleLevel, LevelConfig>;
+  private readonly orbitRadii = new Map<string, number>();
 
   constructor(configs: Record<ScaleLevel, LevelConfig> = LEVEL_CONFIGS) {
     this.configs = configs;
@@ -188,6 +189,8 @@ export class CoordinateMapper {
   }
 
   prototypeOrbitRadius(id: string): number {
+    const cached = this.orbitRadii.get(id);
+    if (cached !== undefined) return cached;
     const body = objectRegistry.require(id).body;
     if (id === 'sun') return 0;
     if (id === 'moon') return 6;
@@ -200,10 +203,15 @@ export class CoordinateMapper {
       ...objectRegistry.featuredMoons(parent.id).map((m) => m.orbit?.semiMajorAxisKm ?? Infinity),
     );
     const ratio = body.orbit!.semiMajorAxisKm! / first;
-    return (
+    const result =
       radius *
-      (3.2 + 1.5 * (['neptune', 'uranus'].includes(parent.id) ? Math.log2(1 + ratio) : Math.pow(ratio, 0.55)))
-    );
+      (3.2 +
+        1.5 *
+          (['neptune', 'uranus', 'jupiter'].includes(parent.id)
+            ? Math.log2(1 + ratio)
+            : Math.pow(ratio, 0.55)));
+    this.orbitRadii.set(id, result);
+    return result;
   }
 
   prototypeSystemRadius(id: string): number {

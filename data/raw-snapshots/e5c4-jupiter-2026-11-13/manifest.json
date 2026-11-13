@@ -1,0 +1,29 @@
+{
+  "acceptedAt": "2026-11-13",
+  "sources": [
+    {
+      "code": "505",
+      "epoch": "2000-01-01.5",
+      "file": "505.txt",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27505%27&CENTER=%27500%40599%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272000-01-01+12%3A00%27&TIME_TYPE=%27TDB%27&REF_PLANE=%27FRAME%27&REF_SYSTEM=%27ICRF%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&CSV_FORMAT=%27YES%27",
+      "sha256": "586323fbb1650eb0db9790bb44a0a1c120aaeae80df6a867de23a00a79d440d6",
+      "accepted": true
+    },
+    {
+      "code": "506",
+      "epoch": "2000-01-01.5",
+      "file": "506.txt",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27506%27&CENTER=%27500%40599%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272000-01-01+12%3A00%27&TIME_TYPE=%27TDB%27&REF_PLANE=%27FRAME%27&REF_SYSTEM=%27ICRF%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&CSV_FORMAT=%27YES%27",
+      "sha256": "78eea19e3415590813d3c763f281823cc3ebf52e0ca1dac57b4b68a97ea34940",
+      "accepted": true
+    },
+    {
+      "code": "508",
+      "epoch": "2000-01-01.5",
+      "file": "508.txt",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27508%27&CENTER=%27500%40599%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&TLIST=%272000-01-01+12%3A00%27&TIME_TYPE=%27TDB%27&REF_PLANE=%27FRAME%27&REF_SYSTEM=%27ICRF%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&CSV_FORMAT=%27YES%27",
+      "sha256": "61dedd706dca4b72f83e5ef35b7edc95e73bbbfde9c473fe9f10bf050810c4bf",
+      "accepted": true
+    }
+  ]
+}

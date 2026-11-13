@@ -3,7 +3,7 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('registry structure', () => {
   it('loads the whole shipped catalogue', () => {
-    expect(objectRegistry.all).toHaveLength(90);
+    expect(objectRegistry.all).toHaveLength(201);
   });
 
   it('finds the Sun at the root', () => {
@@ -29,7 +29,9 @@ describe('registry structure', () => {
 
   it('returns the featured moons in catalogue order', () => {
     const moons = objectRegistry.featuredMoons('jupiter').map((moon) => moon.id);
-    expect(moons).toEqual(['io', 'europa', 'ganymede', 'callisto']);
+    expect(moons).toHaveLength(115);
+    expect(moons.slice(0, 4)).toEqual(['io', 'europa', 'ganymede', 'callisto']);
+    expect(moons).toEqual(objectRegistry.require('jupiter').body.satellites!.featured);
   });
 });
 

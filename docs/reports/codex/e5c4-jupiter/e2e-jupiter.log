@@ -1,0 +1,20 @@
+
+Running 4 tests using 1 worker
+
+(node:25056) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25056) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › jupiterMoons.spec.ts:9:1 › Jupiter115 models paginate, navigate via aliases/designations and preserve201 identities (13.8s)
+  ok 2 [desktop] › jupiterMoons.spec.ts:55:1 › Jupiter far points and bounded spheres share persistent geometry and survive direct link/reload (11.7s)
+(node:27040) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27040) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [mobile] › jupiterMoons.spec.ts:9:1 › Jupiter115 models paginate, navigate via aliases/designations and preserve201 identities (20.5s)
+  ok 4 [mobile] › jupiterMoons.spec.ts:55:1 › Jupiter far points and bounded spheres share persistent geometry and survive direct link/reload (11.5s)
+
+  Slow test file: [mobile] › jupiterMoons.spec.ts (32.0s)
+  Slow test file: [desktop] › jupiterMoons.spec.ts (25.5s)
+  Consider splitting slow test files to speed up parallel execution
+  4 passed (1.0m)

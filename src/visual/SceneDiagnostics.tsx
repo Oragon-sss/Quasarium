@@ -46,6 +46,7 @@ export function SceneDiagnostics() {
       geometryUuid: string;
       textureUuid: string;
       waterMapped: boolean;
+      visible: boolean;
       model: unknown;
       modelTime: number;
     }> = [];
@@ -75,6 +76,15 @@ export function SceneDiagnostics() {
       positions: number[];
     }> = [];
     scene.traverse((object) => {
+      if (object.userData.distantMoonFamily === 'jupiter') {
+        const geometry = (object as Mesh).geometry;
+        const active = geometry.getAttribute('aVisible');
+        gl.domElement.dataset.distantJupiter = JSON.stringify({
+          count: active.count,
+          active: Array.from(active.array).filter((v) => v > 0).length,
+          geometry: geometry.uuid,
+        });
+      }
       if (typeof object.userData.populationGroup === 'string') {
         const geometry = (object as Mesh).geometry;
         const position = geometry.getAttribute('position');
@@ -191,6 +201,7 @@ export function SceneDiagnostics() {
           geometryUuid: mesh.geometry?.uuid ?? '',
           textureUuid: uniforms.uMap?.value?.uuid ?? '',
           waterMapped: uniforms.uHasWater?.value ?? false,
+          visible: object.visible,
         });
     });
     gl.domElement.dataset.surfaces = JSON.stringify(surfaces);
