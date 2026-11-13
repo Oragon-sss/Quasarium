@@ -953,3 +953,17 @@ Final source SHA:68e082b532fcb011c7623bd8fc6ced99757f33d0. ZIP SHA-256:C68141C93
 E5-C3:24 Uranus additions,90 models/69 moons; source frames and historical radii; local only
 
 Source SHA:e0f0946c4b8d2ac9db21035c43524491f53c55ea. Full ZIP SHA-256:81C57E30AA36D49F18186E4965C146E30233229B8F4560D2F331D4A0A4215FA1. Audit PASS:2251 entries/0 failures,1219 tracked+10 originals exact bytes; archived HEAD/exclusions PASS. Integrity only, not restore/rebuild. Verify302 app+11 diagnostic PASS. Local12 context/Neptune/parameter regressions PASS; addressed prototype cases PASS,4 Uranus cases PASS after explicitly checking25+4 pagination. Earlier overlapping dev-server failure and incorrect pagination expectation retained in report logs; no weakened checks. Production24 PNG/build/runner hashes verified and reviewed; bounded warmed GPU baseline/3/5 identical322 buffers/1369008bytes/12programs/0shaders/4textures. Not final physical-device/late-heap qualification. New full84-case CI must pass on the final journal SHA.29 Uranus models,90 total/69 moons/396 catalogue-only. Old5 Uranian scientific records not requalified; P1/E5-D and final visual/owner gates open. Next E5-C4 Jupiter; Sites not published. Concise project/daily memory saved and read back.
+
+## cp/20261113-1924-e5c4-jupiter-family
+
+| | |
+|---|---|
+| Date | 2026-11-13 19:25 |
+| Branch | main |
+| Commit | 796e68b |
+| Committed now | yes |
+| Archive | quasarium_full_20261113-192457_e5c4-jupiter-family.zip |
+
+E5-C4: complete dated Jupiter family with bounded point/surface rendering and sourced mean orbits
+
+Source SHA:796e68b6709f1fb234f83935e803400030f467af. ZIP SHA-256:A60640A9280707589A5C37452792C9C6DBA135E6A45146EF645F98538E71A9B4. Audit PASS:1449 entries/0 failed,1373 tracked+10 originals exact bytes; archived HEAD/exclusions verified. Integrity only, not restore/rebuild. Verify305 app+11 diagnostic PASS,18 local context/Jupiter/Uranus/Neptune cases before final GLSL correction;4 Jupiter cases after correction enforce no shader/WebGL/page errors. Initial reserved GLSL attribute failure retained in report; all24 production frames reshot on corrected build. Build/runner/PNG hashes verified, bounded GPU baseline/3/5 identical360 buffers/1721024bytes/13programs/0shaders/5textures. Not final devices/VRAM/late heap. Full88-case CI must pass on final separate journal SHA; official result and ignored outputs proof are checked after synchronization.201 logical models/180 moons/285 Saturn catalogue-only; Jupiter115 with one far-point draw/max12 visible spheres. Five JPL means/106 unknown radii, new J2000/Laplace/ecliptic adapters; old4 Galileans not scientifically requalified. Final P1/E5-D/visual/owner gates open. Next E5-C5 Saturn. Concise project/daily memory saved/read back. Sites not published. Format:check reports3 unchanged pre-existing style files, lint and changed-file formatting pass.
