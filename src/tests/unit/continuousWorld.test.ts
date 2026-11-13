@@ -5,8 +5,8 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 describe('fixed presentation world', () => {
   it('activates the dated model families without inventing scientific data', () => {
     expect(new Set(PROTOTYPE_IDS)).toEqual(new Set(objectRegistry.all.map((b) => b.id)));
-    expect(PROTOTYPE_IDS).toHaveLength(201);
-    expect(objectRegistry.all).toHaveLength(201);
+    expect(PROTOTYPE_IDS).toHaveLength(486);
+    expect(objectRegistry.all).toHaveLength(486);
     expect(isPrototypeBody('jupiter')).toBe(true);
     expect(isPrototypeBody('unknown')).toBe(false);
     expect(() => coordinateMapper.prototypePosition('unknown')).toThrow();

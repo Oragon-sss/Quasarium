@@ -11,13 +11,13 @@ async function openCatalogue(page: Page) {
   if (await button.isVisible()) await button.click();
   await page.getByRole('button', { name: 'Каталог спутников · 465', exact: true }).click();
 }
-test('all29 Uranus catalogue entries have models; representative navigation retains201 persistent bodies', async ({
+test('all29 Uranus catalogue entries have models; representative navigation retains486 persistent bodies', async ({
   page,
 }) => {
   test.setTimeout(180000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/uranus');
-  await expect.poll(async () => (await identities(page)).length).toBe(201);
+  await expect.poll(async () => (await identities(page)).length).toBe(486);
   const before = await identities(page);
   await openCatalogue(page);
   await page.getByRole('combobox', { name: 'Семейство', exact: true }).selectOption('uranus');

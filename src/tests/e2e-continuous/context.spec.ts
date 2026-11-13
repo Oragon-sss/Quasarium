@@ -27,7 +27,7 @@ test('real context loss keeps the atlas usable and restores the same world twice
           .sort((a, b) => a.id.localeCompare(b.id)),
       );
   const first = await identity();
-  expect(first).toHaveLength(201);
+  expect(first).toHaveLength(486);
   for (const [name, route] of [
     ['Европа', '/jupiter/europa'],
     ['Титан', '/saturn/titan'],

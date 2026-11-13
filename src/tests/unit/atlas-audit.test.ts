@@ -88,6 +88,7 @@ describe('body readiness registry', () => {
           body.kind !== 'small_body' &&
           !body.id.startsWith('uranus-') &&
           !body.id.startsWith('jupiter-') &&
+          !body.id.startsWith('saturn-') &&
           !(body.parentId === 'neptune' && body.id !== 'triton') &&
           !['mimas', 'tethys', 'hyperion', 'umbriel'].includes(body.id) &&
           !['ceres', 'pluto', 'eris', 'haumea', 'makemake'].includes(body.parentId ?? '')
@@ -122,7 +123,7 @@ describe('body readiness registry', () => {
   it('keeps stored maps distinct from active materials and leaves every body unaccepted', () => {
     const result = renderAtlas(plan, bodies);
     const matrixRows = result.markdown.split('\n').filter((line) => line.startsWith('| ['));
-    expect(matrixRows).toHaveLength(201);
+    expect(matrixRows).toHaveLength(486);
     const jupiter = matrixRows.find((line) => line.includes('jupiter.json'))!;
     expect(jupiter).toContain('Сохранена, НЕ активна');
     expect(jupiter).toContain('Болванка');
@@ -156,7 +157,7 @@ describe('body readiness registry', () => {
       ['ceres', 'pluto', 'eris', 'haumea', 'makemake'].sort(),
     );
     expect(plan.proposed).toHaveLength(0);
-    expect(bodies).toHaveLength(201);
+    expect(bodies).toHaveLength(486);
     const markdown = renderAtlas(plan, bodies).markdown;
     expect(markdown).toContain('предел 30 тел /21 спутник отменён');
     expect(markdown).toContain('Число объектов до сверки не зафиксировано');

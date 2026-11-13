@@ -1,0 +1,37 @@
+[WebServer] (node:6960) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] $ vite
+[WebServer] (node:25872) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 19 tests using 1 worker
+
+(node:11104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [mobile] › jupiterMoons.spec.ts:9:1 › Jupiter115 models paginate, navigate via aliases/designations and preserve486 identities (24.3s)
+  ok 2 [mobile] › jupiterMoons.spec.ts:55:1 › Jupiter far points and bounded spheres share persistent geometry and survive direct link/reload (10.5s)
+  ok 3 [mobile] › prototype.spec.ts:494:1 › placeholder families are selectable without surface downloads or world replacement (28.8s)
+  ok 4 [mobile] › prototype.spec.ts:537:1 › archived internal illustration changes pixels but keeps the default sourced view and identities (14.7s)
+  ok 5 [mobile] › prototype.spec.ts:608:1 › sourced view keeps the disclosed fallback if all Earth map tiers fail (4.0s)
+  ok 6 [mobile] › prototype.spec.ts:632:1 › body selection is consistent across menu search keyboard and scene with explicit system overview (17.2s)
+  ok 7 [mobile] › prototype.spec.ts:696:1 › labels avoid each other and overlays without capturing canvas input (10.6s)
+  ok 8 [mobile] › prototype.spec.ts:750:1 › touch drag and pinch operate on the same persistent world (6.0s)
+  ok 9 [mobile] › prototype.spec.ts:787:1 › normal-motion orbits advance and the pause freezes scientific positions (7.4s)
+  ok 10 [mobile] › prototype.spec.ts:801:1 › a failed 4K upgrade retains a sourced Earth map and live scene (3.7s)
+  ok 11 [mobile] › prototype.spec.ts:873:1 › all catalogue bodies are active and placeholder scope and adapted scale are disclosed (4.5s)
+  ok 12 [mobile] › prototype.spec.ts:889:1 › all world positions radii and instances persist through every view (13.2s)
+  ok 13 [mobile] › prototype.spec.ts:905:1 › wheel moves the camera continuously without rescaling bodies (8.8s)
+  ok 14 [mobile] › prototype.spec.ts:930:1 › LOD changes while the sourced Moon map and instance remain intact (5.7s)
+  ok 15 [mobile] › prototype.spec.ts:940:1 › drag reset and native Ctrl wheel preserve navigation (6.5s)
+  ok 16 [mobile] › prototype.spec.ts:960:1 › Back reload and new moon deep links retain the permanent catalogue world (9.0s)
+  ok 17 [mobile] › prototype.spec.ts:972:1 › scientific cards keyboard and pause work for the three active bodies (5.5s)
+  ok 18 [mobile] › saturnMoons.spec.ts:9:1 › Saturn293 models paginate, navigate via aliases/designations and preserve486 identities (26.5s)
+  ok 19 [mobile] › saturnMoons.spec.ts:55:1 › Saturn far points and bounded spheres share persistent geometry and survive direct link/reload (10.4s)
+
+  Slow test file: [mobile] › prototype.spec.ts (2.4m)
+  Slow test file: [mobile] › saturnMoons.spec.ts (36.9s)
+  Slow test file: [mobile] › jupiterMoons.spec.ts (34.8s)
+  Consider splitting slow test files to speed up parallel execution
+  19 passed (3.7m)

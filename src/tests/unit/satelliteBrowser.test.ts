@@ -18,8 +18,8 @@ describe('dated satellite browser', () => {
     expect(JSON.stringify(satelliteSnapshot)).toBe(before);
   });
   it('separates180 active moons from285 catalogue-only rows and preserves every host count', () => {
-    expect(browseSatellites({ ...INITIAL_CATALOGUE, availability: 'model' }, active).total).toBe(180);
-    expect(browseSatellites({ ...INITIAL_CATALOGUE, availability: 'catalogue' }, active).total).toBe(285);
+    expect(browseSatellites({ ...INITIAL_CATALOGUE, availability: 'model' }, active).total).toBe(465);
+    expect(browseSatellites({ ...INITIAL_CATALOGUE, availability: 'catalogue' }, active).total).toBe(0);
     for (const host of satelliteSnapshot.hosts)
       expect(browseSatellites({ ...INITIAL_CATALOGUE, host: host.id }, active).total).toBe(host.count);
   });

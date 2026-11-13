@@ -21,8 +21,8 @@ describe('E5 first satellite family package', () => {
       satellites: Array<{ id: string }>;
     };
     const active = objectRegistry.all.filter((b) => b.kind === 'moon');
-    expect(active).toHaveLength(180);
-    expect(catalogue.satellites.filter((b) => !active.some((a) => a.id === b.id))).toHaveLength(285);
+    expect(active).toHaveLength(465);
+    expect(catalogue.satellites.filter((b) => !active.some((a) => a.id === b.id))).toHaveLength(0);
   });
   it('makes Umbriel follow the observed orbital direction, including the Uranus antipode', () => {
     const source = readFileSync('data/raw-snapshots/e5-moons-2026-10-29/umbriel-horizons-check.txt', 'utf8');

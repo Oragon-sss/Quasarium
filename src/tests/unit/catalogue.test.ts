@@ -39,8 +39,8 @@ describe('shipped catalogue', () => {
     expect(bodies.filter((body) => body.kind === 'star')).toHaveLength(1);
     expect(bodies.filter((body) => body.kind === 'planet')).toHaveLength(8);
     expect(bodies.filter((body) => body.kind === 'dwarf_planet')).toHaveLength(5);
-    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(180);
-    expect(bodies).toHaveLength(201);
+    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(465);
+    expect(bodies).toHaveLength(486);
   });
 
   it('gives every populated field a source', () => {
@@ -104,7 +104,7 @@ describe('catalogue structure', () => {
       'ganymede',
       'callisto',
     ]);
-    expect(need('saturn').satellites?.featured).toHaveLength(8);
+    expect(need('saturn').satellites?.featured).toHaveLength(293);
     expect(need('uranus').satellites?.featured).toHaveLength(29);
     expect(need('neptune').satellites?.featured).toHaveLength(16);
     expect(need('neptune').satellites?.featured).toContain('triton');

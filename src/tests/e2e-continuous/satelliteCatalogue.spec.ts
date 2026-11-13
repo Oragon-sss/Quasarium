@@ -18,7 +18,7 @@ test('all465 catalogue identities have bounded pages, family/status filters, sou
   test.setTimeout(90000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/earth/detail');
-  await expect.poll(async () => (await identity(page)).length).toBe(201);
+  await expect.poll(async () => (await identity(page)).length).toBe(486);
   const before = await identity(page);
   await open(page);
   const dialog = page.getByRole('dialog');
@@ -29,19 +29,7 @@ test('all465 catalogue identities have bounded pages, family/status filters, sou
   await dialog.getByRole('combobox', { name: 'Семейство', exact: true }).selectOption('saturn');
   await expect(dialog.getByRole('status')).toHaveText('Найдено: 293. Страница 1 из 12.');
   await dialog.getByRole('combobox', { name: 'Доступность', exact: true }).selectOption('catalogue');
-  await expect(dialog.getByRole('status')).toHaveText('Найдено: 285. Страница 1 из 12.');
-  const first = dialog.locator('.satellite-list button').first();
-  const label = await first.locator('.satellite-row-name').innerText();
-  await first.click();
-  await expect(dialog.getByRole('heading', { name: label, exact: true })).toBeVisible();
-  await expect(dialog.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(0);
-  await expect(dialog.getByRole('link', { name: /NASA\/JPL/ }).first()).toHaveAttribute(
-    'href',
-    /^https:\/\/(ssd|ssd-api)\.jpl\.nasa\.gov\//,
-  );
-  await expect(dialog.getByText(/положение в сцене для этой записи не задаётся/)).toBeVisible();
-  await dialog.getByRole('button', { name: 'К списку спутников', exact: true }).click();
-  await expect(dialog.getByRole('status')).toContainText('Найдено: 285.');
+  await expect(dialog.getByRole('status')).toContainText('Найдено: 0.');
   await dialog.getByRole('combobox', { name: 'Семейство', exact: true }).selectOption('mercury');
   await expect(dialog.getByText(/В выбранном семействе нет подтверждённых спутников/)).toBeVisible();
   await dialog.getByRole('button', { name: 'Сбросить фильтры', exact: true }).click();
@@ -64,7 +52,7 @@ test('catalogue links reload, Back/Forward and modal keyboard preserve the under
   test.setTimeout(90000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/saturn/detail');
-  await expect.poll(async () => (await identity(page)).length).toBe(201);
+  await expect.poll(async () => (await identity(page)).length).toBe(486);
   const before = await identity(page);
   const cameraBefore = await page.locator('canvas').getAttribute('data-camera');
   await open(page);
@@ -125,12 +113,12 @@ test('catalogue links reload, Back/Forward and modal keyboard preserve the under
   await expect(page.getByRole('dialog')).toBeVisible();
 });
 
-test('a catalogue-only record navigates to its real parent without adding a model', async ({ page }) => {
+test('an explicitly schematic moon opens its model and returns to the actual parent', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/earth/detail?moons=saturn-s-2009-s1');
-  await expect.poll(async () => (await identity(page)).length).toBe(201);
+  await expect.poll(async () => (await identity(page)).length).toBe(486);
   const before = await identity(page);
-  await expect(page.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Открыть модель', exact: true })).toHaveCount(1);
   await page.getByRole('button', { name: 'К системе: Сатурн', exact: true }).click();
   await expect(page).toHaveURL(/\/saturn$/);
   await expect(page.getByRole('dialog')).toHaveCount(0);

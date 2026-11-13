@@ -27,7 +27,7 @@ export function isPrototypeBody(id: string): boolean {
   return (PROTOTYPE_IDS as readonly string[]).includes(id);
 }
 export const PROTOTYPE_DISCLOSURE =
-  '8 планет, 5 карликовых, 180 спутников и 7 малых тел; список неполный. Новые модели условны, размеры и расстояния не в реальном масштабе. Орбиты учебные, не на сегодня; четыре спутника размещены схематично. Подробности — в карточках.';
+  '8 планет, 5 карликовых, 465 спутников и 7 малых тел; каталог спутников на 2026-10-28. Новые модели условны, размеры и расстояния не в реальном масштабе. Орбиты учебные, не на сегодня; пять спутников размещены схематично. Подробности — в карточках.';
 
 export function isSchematicBody(id: string): boolean {
   const body = objectRegistry.require(id).body;
@@ -197,6 +197,7 @@ export class CoordinateMapper {
     if (body.parentId === 'sun') return this.prototypeHeliocentricDistance(body.orbit!.semiMajorAxisKm!);
     const parent = objectRegistry.require(body.parentId!).body;
     const radius = this.prototypeRadius(parent.id);
+    if (id === 'saturn-s-2009-s1') return radius * 4;
     if (isSchematicBody(id))
       return radius * (4 + 2 * objectRegistry.featuredMoons(parent.id).findIndex((m) => m.id === id));
     const first = Math.min(
@@ -207,11 +208,19 @@ export class CoordinateMapper {
       radius *
       (3.2 +
         1.5 *
-          (['neptune', 'uranus', 'jupiter'].includes(parent.id)
+          (['neptune', 'uranus', 'jupiter', 'saturn'].includes(parent.id)
             ? Math.log2(1 + ratio)
             : Math.pow(ratio, 0.55)));
-    this.orbitRadii.set(id, result);
-    return result;
+    const displayed =
+      parent.id === 'saturn'
+        ? Math.max(
+            result,
+            (this.prototypeVisualRadius(parent.id) + this.prototypeRadius(id) + radius * 0.15) /
+              (1 - body.orbit!.eccentricity!),
+          )
+        : result;
+    this.orbitRadii.set(id, displayed);
+    return displayed;
   }
 
   prototypeSystemRadius(id: string): number {
@@ -236,7 +245,10 @@ export class CoordinateMapper {
     const body = objectRegistry.require(id).body;
     if (isSchematicBody(id)) {
       const siblings = objectRegistry.featuredMoons(body.parentId!);
-      const angle = 0.4 + (Math.PI * 2 * siblings.findIndex((m) => m.id === id)) / siblings.length;
+      const angle =
+        id === 'saturn-s-2009-s1'
+          ? 0.4
+          : 0.4 + (Math.PI * 2 * siblings.findIndex((m) => m.id === id)) / siblings.length;
       const radius = this.prototypeOrbitRadius(id);
       return { x: radius * Math.cos(angle), y: 0, z: radius * Math.sin(angle) };
     }

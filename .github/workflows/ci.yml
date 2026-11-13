@@ -71,6 +71,9 @@ jobs:
       - name: Jupiter satellite records and sources
         run: pnpm check:jupiter-moons
 
+      - name: Saturn satellite records and sources
+        run: pnpm check:saturn-moons
+
       - name: Build
         run: pnpm build
 

@@ -1,0 +1,140 @@
+{
+  "id": "saturn-s-2009-s2",
+  "kind": "moon",
+  "parentId": "saturn",
+  "names": {
+    "ru": "S/2009 S2",
+    "en": "S/2009 S2",
+    "designation": "S/2009 S2",
+    "aliases": [
+      "S/2009 S2"
+    ]
+  },
+  "physical": {
+    "radiusKm": null,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 117061,
+    "eccentricity": 0,
+    "inclinationDeg": 0,
+    "orbitalPeriodDays": 0.473026,
+    "longitudeOfAscendingNodeDeg": 0,
+    "argumentOfPeriapsisDeg": 0,
+    "meanAnomalyAtEpochDeg": 293.4,
+    "epoch": "2009-02-26.03",
+    "referenceFrame": "Saturn equatorial plane; frozen PCK00011 pole at element epoch; node on ICRF equator",
+    "epochJdTdb": 2454888.53,
+    "framePoleRaDeg": 40.58570452895277,
+    "framePoleDecDeg": 83.53663383655031
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "saturn-s-2009-s2"
+  },
+  "provenance": [
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean elements SAT480",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "NAIF PCK00011 BODY699 pole",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-29",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "NAIF PCK00011 BODY699 pole",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-29",
+      "note": "Code 65304; Gregorian TDB calendar to JD. PCK secular pole evaluated at JD2454888.53, then held fixed; approximate adapter, not a published SAT480 pole. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.radiusKm, physical.equatorialRadiusKm, physical.polarRadiusKm, physical.massKg, physical.densityGCm3, physical.surfaceGravityMs2, physical.rotationPeriodHours, physical.axialTiltDeg — no accepted measurement; no inferred mass, rotation or shape",
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK, atmosphere, hasRings — not established by selected sources",
+    "TODO(data): highlights — editorial citations pending"
+  ]
+}

@@ -1,0 +1,43 @@
+
+Running 24 tests using 1 worker
+
+(node:30348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:30348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (12.8s)
+  ok 2 [desktop] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (6.3s)
+  ok 3 [desktop] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (2.6s)
+  ok 4 [desktop] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (5.2s)
+  ok 5 [desktop] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (11.8s)
+  ok 6 [desktop] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (5.0s)
+  ok 7 [desktop] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (4.9s)
+  ok 8 [desktop] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (5.4s)
+  ok 9 [desktop] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (8.2s)
+  ok 10 [desktop] › satelliteCatalogue.spec.ts:49:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (14.6s)
+  ok 11 [desktop] › satelliteCatalogue.spec.ts:116:1 › an explicitly schematic moon opens its model and returns to the actual parent (5.2s)
+  ok 12 [desktop] › satelliteCatalogue.spec.ts:131:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (1.5s)
+(node:29672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:29672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 13 [mobile] › context.spec.ts:13:1 › real context loss keeps the atlas usable and restores the same world twice (11.1s)
+  ok 14 [mobile] › context.spec.ts:76:1 › the recovery reload button is clickable above the actual footer and keeps the route (6.0s)
+  ok 15 [mobile] › context.spec.ts:93:1 › all families remain reachable when WebGL cannot be created (2.7s)
+  ok 16 [mobile] › earthSun.spec.ts:19:1 › ocean-only fallback remains blue with educational lighting, not a black disc (5.7s)
+  ok 17 [mobile] › earthSun.spec.ts:99:1 › clouds are a separate leased layer and educational light preserves the permanent Earth (11.4s)
+  ok 18 [mobile] › earthSun.spec.ts:153:1 › the Sun renders the disclosed photosphere and retains the historical UV source (6.0s)
+  ok 19 [mobile] › earthSun.spec.ts:174:1 › the photosphere needs no solar bitmap and keeps navigation when old tiers are unavailable (4.6s)
+  ok 20 [mobile] › earthSun.spec.ts:201:1 › solar granulation has visible contrast and animation retains the material (4.8s)
+  ok 21 [mobile] › satelliteCatalogue.spec.ts:15:1 › all465 catalogue identities have bounded pages, family/status filters, source records and no fabricated models (7.2s)
+  ok 22 [mobile] › satelliteCatalogue.spec.ts:49:1 › catalogue links reload, Back/Forward and modal keyboard preserve the underlying world (15.1s)
+  ok 23 [mobile] › satelliteCatalogue.spec.ts:116:1 › an explicitly schematic moon opens its model and returns to the actual parent (5.8s)
+  ok 24 [mobile] › satelliteCatalogue.spec.ts:131:1 › full satellite catalogue remains usable without WebGL and opens an active fallback body (1.5s)
+
+  Slow test file: [mobile] › earthSun.spec.ts (32.5s)
+  Slow test file: [desktop] › earthSun.spec.ts (32.3s)
+  Slow test file: [mobile] › satelliteCatalogue.spec.ts (29.6s)
+  Slow test file: [desktop] › satelliteCatalogue.spec.ts (29.4s)
+  Slow test file: [desktop] › context.spec.ts (21.7s)
+  Consider splitting slow test files to speed up parallel execution
+  24 passed (2.8m)

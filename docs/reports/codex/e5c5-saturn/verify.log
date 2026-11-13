@@ -1,0 +1,128 @@
+$ pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:small-bodies && pnpm check:encoding && pnpm check:e5-moons && pnpm check:satellite-parameters && pnpm check:neptune-moons && pnpm check:uranus-moons && pnpm check:jupiter-moons && pnpm check:saturn-moons
+$ tsc --noEmit
+$ eslint . --max-warnings 0
+$ eslint scripts/heap-soak.mjs scripts/heap-native-soak.mjs scripts/heap-diff.mjs scripts/heap-diff.test.mjs scripts/lod-inventory.mjs scripts/lod-inventory.test.mjs scripts/heap-code-owners.mjs scripts/heap-code-owners.test.mjs scripts/p0-stability.mjs --max-warnings 0
+$ vitest run
+
+ RUN  v3.2.4 D:/Quasarium
+
+ ✓ |unit| src/tests/unit/catalogue.test.ts (21 tests) 365ms
+ ✓ |integration| src/tests/integration/surfaceTexture.test.tsx (4 tests) 30ms
+stderr | src/tests/integration/App.test.tsx
+WARNING: Multiple instances of Three.js being imported.
+
+ ✓ |unit| src/tests/unit/satellite-catalogue.test.ts (12 tests) 211ms
+ ✓ |unit| src/tests/unit/continuousWorld.test.ts (5 tests) 201ms
+ ✓ |unit| src/tests/unit/uranus-moons.test.ts (2 tests) 281ms
+ ✓ |unit| src/tests/unit/jupiter-moons.test.ts (3 tests) 314ms
+   ✓ Jupiter satellite package > activates exact111 records with five JPL means,106 unknown radii and no invented spin/mass  308ms
+ ✓ |integration| src/tests/integration/cameraNavigation.test.ts (8 tests) 21ms
+ ✓ |integration| src/tests/integration/engine.test.ts (21 tests) 84ms
+ ✓ |integration| src/tests/integration/surfaceStyle.test.ts (4 tests) 105ms
+ ✓ |unit| src/tests/unit/neptune-moons.test.ts (4 tests) 514ms
+ ✓ |unit| src/tests/unit/saturn-moons.test.ts (5 tests) 685ms
+   ✓ Saturn satellite package > activates exact285 identities with284 orbits,8 sourced means and277 unknown radii  386ms
+ ✓ |unit| src/tests/unit/atlas-audit.test.ts (10 tests) 442ms
+ ✓ |unit| src/tests/unit/moon-drafts.test.ts (7 tests) 258ms
+ ✓ |unit| src/tests/unit/surfaceMaps.test.ts (10 tests) 25ms
+ ✓ |unit| src/tests/unit/satellite-parameters.test.ts (4 tests) 365ms
+   ✓ E5-C numerical sources without fabricated scene data > fails closed on ambiguous parent/name, duplicate solutions, corrupted numeric cells and new planes  352ms
+ ✓ |unit| src/tests/unit/oceanAndSun.test.ts (8 tests) 13ms
+ ✓ |unit| src/tests/unit/small-bodies.test.ts (6 tests) 160ms
+ ✓ |unit| src/tests/unit/AssetManager.test.ts (5 tests) 12ms
+ ✓ |unit| src/tests/unit/main-belt.test.ts (4 tests) 176ms
+ ✓ |unit| src/tests/unit/e5-moons.test.ts (3 tests) 25ms
+ ✓ |unit| src/tests/unit/dwarf-systems.test.ts (7 tests) 110ms
+ ✓ |unit| src/tests/unit/satelliteBrowser.test.ts (5 tests) 37ms
+ ✓ |unit| src/tests/unit/objectRegistry.test.ts (21 tests) 14ms
+ ✓ |integration| src/tests/integration/continuousCamera.test.ts (16 tests) 2126ms
+   ✓ continuous camera intentions > selects and reloads every catalogue body on its canonical parent path  1744ms
+ ✓ |unit| src/tests/unit/kepler.test.ts (19 tests) 14ms
+ ✓ |unit| src/tests/unit/ProgressiveAsset.test.ts (6 tests) 11ms
+ ✓ |unit| src/tests/unit/labelLayout.test.ts (5 tests) 7ms
+ ✓ |unit| src/tests/unit/framing.test.ts (18 tests) 9ms
+ ✓ |unit| src/tests/unit/rings.test.ts (6 tests) 5ms
+ ✓ |unit| src/tests/unit/orbitGeometry.test.ts (2 tests) 5ms
+ ✓ |unit| src/tests/unit/graphicsContext.test.ts (2 tests) 6ms
+ ✓ |unit| src/tests/unit/scaleLevel.test.ts (12 tests) 7ms
+ ✓ |unit| src/tests/unit/solarSystemLayout.test.ts (3 tests) 4ms
+ ✓ |unit| src/tests/unit/cameraGestures.test.ts (3 tests) 4ms
+ ✓ |unit| src/tests/unit/coordinateMapper.test.ts (19 tests) 8ms
+ ✓ |integration| src/tests/integration/App.test.tsx (20 tests) 1738ms
+   ✓ application shell > nests the Moon under Earth and marks only the selected body current  319ms
+   ✓ application shell > separates body selection from the Earth Moon system overview  442ms
+
+ Test Files  36 passed (36)
+      Tests  310 passed (310)
+   Start at  00:11:41
+   Duration  13.35s (transform 4.25s, setup 1.48s, collect 104.26s, tests 8.39s, environment 5.20s, prepare 6.28s)
+
+$ node --test scripts/heap-diff.test.mjs scripts/lod-inventory.test.mjs scripts/heap-code-owners.test.mjs
+✔ attributes replacement code to the same surviving function rather than inventing new functions (2.8217ms)
+✔ counts code shared by multiple closures once (0.2514ms)
+✔ weak links do not establish code ownership and missing owners remain unattributed (0.1363ms)
+✔ attributes hidden deoptimization payloads without following maps or unrelated objects (0.15ms)
+✔ detects newly retained shared functions even when code is shared with an old function (0.2408ms)
+✔ heap diff separates replacement from growth and excludes weak retaining edges (57.1324ms)
+✔ diagnostic markers count actual UtilityScript and native resource nodes, not strings (48.7552ms)
+✔ finds all three LODs behind one mesh, not only the displayed geometry (2.2564ms)
+✔ rejects missing/duplicate owners and geometry or mesh replacements (0.4923ms)
+✔ does not interpret weak links as array elements (0.1723ms)
+✔ release gate rejects leftover meshes or native wrappers independently of the surface pools (0.2381ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 182.9899
+$ tsc --noEmit && vite build
+vite v6.0.5 building for production...
+transforming...
+✓ 1162 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                  1.09 kB │ gzip:   0.69 kB
+dist/assets/index-BI8b1f1V.css                  17.07 kB │ gzip:   4.22 kB
+dist/assets/react-DfHzj6yB.js                  141.32 kB │ gzip:  45.46 kB │ map:   344.81 kB
+dist/assets/SatelliteParameters-CSs8gtms.js    248.47 kB │ gzip:  32.78 kB │ map:     7.71 kB
+dist/assets/three-AHgZOz8i.js                  688.75 kB │ gzip: 176.93 kB │ map: 2,253.39 kB
+dist/assets/index-DfBRx_dg.js                3,374.94 kB │ gzip: 265.94 kB │ map:   826.77 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 5.45s
+$ tsx scripts/check-asset-licenses.ts
+asset-license-check: 29 registry row(s), 29 registered file(s)
+  OK    every asset has provenance and a licence status
+$ tsx scripts/validate-data.ts
+validate-data: 486 bodies, 5090 sourced values, 1653 declared gaps
+  OK    catalogue schema and recorded provenance passed; check:atlas audits null coverage separately
+$ tsx scripts/check-atlas.ts
+atlas-check: 486 bodies; every TODO and null audited; scope solar-system-expansion-approved
+$ tsx scripts/check-moon-drafts.ts
+moon-draft-check: 4 historical drafts; 486 active; no scene mutation
+$ tsx scripts/check-satellites.ts
+satellite-check: 465 confirmed; 465 linked records; 5 cross-source matches; active scene unchanged
+$ tsx scripts/check-dwarfs.ts
+dwarf-check: 5 dwarfs +9 confirmed satellites; 4 explicitly schematic placements, no fabricated orbital values
+$ tsx scripts/check-small-bodies.ts
+small-body-check: 7 sourced representatives; 3 bounded real-orbit subsets; source counts are not a complete rendered catalogue
+$ tsx scripts/check-encoding.ts
+encoding-check: 664 text file(s)
+  OK    no byte-order marks and no double-encoded text
+$ tsx scripts/check-e5-moons.ts
+E5-A: four sourced satellite records; offline generation verified
+$ tsx scripts/check-satellite-parameters.ts
+Satellite parameters: 465 identities, 460 with mean orbits (461 solutions), 46 physical rows; source SHA and crosswalk verified offline
+$ tsx scripts/check-neptune-moons.ts
+Neptune:16 sourced records with accepted epoch/frame adapters; offline generation PASS
+$ tsx scripts/check-uranus-moons.ts
+Uranus24 new sourced records, selected frames/epochs and historical radii: PASS
+$ tsx scripts/check-jupiter-moons.ts
+Jupiter111 new sourced records, exact epochs/frames and explicit unknowns: PASS
+$ tsx scripts/check-saturn-moons.ts
+Saturn285 new records: 284 accepted orbits, one explicit schematic, 8 sourced mean radii: PASS

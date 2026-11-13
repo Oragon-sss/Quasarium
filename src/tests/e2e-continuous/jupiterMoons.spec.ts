@@ -6,13 +6,13 @@ const identities = (page: Page) =>
       .map((b: { id: string; uuid: string }) => `${b.id}:${b.uuid}`)
       .sort(),
   );
-test('Jupiter115 models paginate, navigate via aliases/designations and preserve201 identities', async ({
+test('Jupiter115 models paginate, navigate via aliases/designations and preserve486 identities', async ({
   page,
 }) => {
   test.setTimeout(180000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/jupiter');
-  await expect.poll(async () => (await identities(page)).length).toBe(201);
+  await expect.poll(async () => (await identities(page)).length).toBe(486);
   const before = await identities(page);
   const button = page.getByRole('button', { name: 'Объекты', exact: true });
   if (await button.isVisible()) await button.click();

@@ -1,0 +1,167 @@
+{
+  "browser": "131.0.6778.33",
+  "method": "Production software Chromium, representative visual routes and bounded exact GPU allocation comparison after identical warmed journeys; not late heap or physical-device/VRAM qualification.",
+  "runnerSHA256": "84e12448c17b80c1fe2af599f4a79627831f88149ebb8264c095cca4f27ce06f",
+  "build": [
+    {
+      "file": "index-BI8b1f1V.css",
+      "sha256": "9ee18a53b00ae8beafac8e7b81b05b003cb8e3394b72af06b25551311815198f"
+    },
+    {
+      "file": "index-DfBRx_dg.js",
+      "sha256": "0deec75fd3c91c49b08954c64612efb730254dd0f490d0e768b68a3d082ceadd"
+    },
+    {
+      "file": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "file": "SatelliteParameters-CSs8gtms.js",
+      "sha256": "e79d0e5c897a8877c4acd836a36d6301546e177de63b81ad4a642398c45cb813"
+    },
+    {
+      "file": "three-AHgZOz8i.js",
+      "sha256": "816dc17056027adbc05ce80fce80878cbbd55a255360e950f99dc9a76d0f5e1d"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-overview.png",
+      "sha256": "9e636242033256a46021e3bef1be4d50853d420a32990733da333f92c955c557"
+    },
+    {
+      "file": "desktop-saturn.png",
+      "sha256": "45306e980ca4af0a7642e539b19407e9a6584e33a1e34e76059c2fe4033dee98"
+    },
+    {
+      "file": "desktop-saturn-iau-10.png",
+      "sha256": "62cae41e7bd42babf607215fccf495e682e5c6e614b87d46550b8d7b138d5ef3"
+    },
+    {
+      "file": "desktop-saturn-iau-9.png",
+      "sha256": "3c14e0030a03701f7c86f29272dc94eb620da18d7d74db5822ca3bdf7a171c5f"
+    },
+    {
+      "file": "desktop-saturn-iau-13.png",
+      "sha256": "748620736c98986fa6e3c6b769c3c0002bd217015cf96e8f4c5aa44d70c2ce07"
+    },
+    {
+      "file": "desktop-saturn-s-2009-s2.png",
+      "sha256": "3c202ef64dee37e49d04186bad30faeaea41ae89d064666180062a68f0e1ae79"
+    },
+    {
+      "file": "desktop-unknown-radius-note.png",
+      "sha256": "3c202ef64dee37e49d04186bad30faeaea41ae89d064666180062a68f0e1ae79"
+    },
+    {
+      "file": "desktop-saturn-s-2009-s1.png",
+      "sha256": "f7b099dbca1b584d9d1b3e0fa997e1aaaa676f4010be032dbb88a59ddcb99525"
+    },
+    {
+      "file": "desktop-saturn-iau-11.png",
+      "sha256": "49acc192b7a3a6e761f672cc5ba2d12f96655c07186dc8d23bd47b3108ab418c"
+    },
+    {
+      "file": "desktop-regression-sun.png",
+      "sha256": "2834e95927861a7da4e82776aa88a4939c67a19ac172b1cefc85693357d6149c"
+    },
+    {
+      "file": "desktop-regression-earth.png",
+      "sha256": "9eda1e2de6b936068779ff61191af296291dc50a9ac9b68f1c5f9c0c5993780c"
+    },
+    {
+      "file": "desktop-regression-moon.png",
+      "sha256": "520b3322091fcfe48c1d93cea10a8e7d85511179a4e2443ef58d1bf5fd0123f6"
+    },
+    {
+      "file": "mobile-overview.png",
+      "sha256": "bd75c7cedf8d4d2acc1201a46af4ff83020719bb7fe58e97dc0ec0d5d56a3c6a"
+    },
+    {
+      "file": "mobile-saturn.png",
+      "sha256": "b872136083e5935c933178c55a250c662819fb6cad86c96cb98f06a962709da3"
+    },
+    {
+      "file": "mobile-saturn-iau-10.png",
+      "sha256": "d30e14ba70fa0d0c197075f9d30c86a00f3cdd2b5a98bb445ff9da3c440f0084"
+    },
+    {
+      "file": "mobile-saturn-iau-9.png",
+      "sha256": "6c2c823f07d70f4c9cc75a658f93a97bedaa60988443b5cd178cddffe2ad44cb"
+    },
+    {
+      "file": "mobile-saturn-iau-13.png",
+      "sha256": "6227c4118c03a7f1ba5e1896168b3f0c2f9c5bafe773253f7fe9343126af2b64"
+    },
+    {
+      "file": "mobile-saturn-s-2009-s2.png",
+      "sha256": "cf1622acc6c4237c4df50589332e6fd446672fcd38c583ede26f5123e9fdb51e"
+    },
+    {
+      "file": "mobile-unknown-radius-note.png",
+      "sha256": "fc5a12019c247b1fed4a79a692d964464ea7d38ba68e46f508a26e32a9caf28c"
+    },
+    {
+      "file": "mobile-saturn-s-2009-s1.png",
+      "sha256": "a72b0432d42beb1cc17887f4ae299e9fab2feb6c53d1ae276e776d7725d3e55a"
+    },
+    {
+      "file": "mobile-saturn-iau-11.png",
+      "sha256": "dff55cc17bc594ec45b8272c41bfa7dfeda206ed4db5957ba97c679a099404e6"
+    },
+    {
+      "file": "mobile-regression-sun.png",
+      "sha256": "d48577286dca871e413b7c1ba85f8f01fb8b884296c8edb48e0afe8bbd95a779"
+    },
+    {
+      "file": "mobile-regression-earth.png",
+      "sha256": "711adbc4ea70c33cc566bb81730501c0ea16c7100b522d11722457caea4c9e6e"
+    },
+    {
+      "file": "mobile-regression-moon.png",
+      "sha256": "991e7752bcbf4479c13cda3c74b29f1943f83d130bb987c4e8de16bac4d52b4d"
+    }
+  ],
+  "resources": [
+    {
+      "label": "baseline",
+      "gpu": [
+        {
+          "buffers": 279,
+          "bytes": 1267632,
+          "programs": 13,
+          "shaders": 0,
+          "textures": 5,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "cycle-3",
+      "gpu": [
+        {
+          "buffers": 279,
+          "bytes": 1267632,
+          "programs": 13,
+          "shaders": 0,
+          "textures": 5,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    },
+    {
+      "label": "cycle-5",
+      "gpu": [
+        {
+          "buffers": 279,
+          "bytes": 1267632,
+          "programs": 13,
+          "shaders": 0,
+          "textures": 5,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

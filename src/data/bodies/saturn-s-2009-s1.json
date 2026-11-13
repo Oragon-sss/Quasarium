@@ -1,0 +1,43 @@
+{
+  "id": "saturn-s-2009-s1",
+  "kind": "moon",
+  "parentId": "saturn",
+  "names": {
+    "ru": "S/2009 S1",
+    "en": "S/2009 S1",
+    "designation": "S/2009 S1",
+    "aliases": [
+      "S/2009 S1"
+    ]
+  },
+  "physical": {
+    "radiusKm": null,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": null,
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "saturn-s-2009-s1"
+  },
+  "provenance": [],
+  "todo": [
+    "TODO(data): physical.radiusKm, physical.equatorialRadiusKm, physical.polarRadiusKm, physical.massKg, physical.densityGCm3, physical.surfaceGravityMs2, physical.rotationPeriodHours, physical.axialTiltDeg — no accepted measurement; no inferred mass, rotation or shape",
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK, atmosphere, hasRings — not established by selected sources",
+    "TODO(data): highlights — editorial citations pending",
+    "TODO(data): orbit — no accepted numerical orbit for S/2009 S1; static schematic placement only, no orbital path or physical location inferred from identity"
+  ]
+}

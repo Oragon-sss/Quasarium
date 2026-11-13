@@ -67,7 +67,7 @@ describe('full confirmed satellite catalogue', () => {
       discoveryRows: 460,
       smallBodyRows: 9,
       plutoCrossChecks: 5,
-      linkedRecords: 180,
+      linkedRecords: 465,
       unnamed: 293,
     });
     for (const link of links)

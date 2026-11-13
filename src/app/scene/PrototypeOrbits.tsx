@@ -28,23 +28,28 @@ export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) 
       if (!group) continue;
       group.position.set(p.x, p.y, p.z);
       // Large irregular families show a selected/hovered path, not a tangle of107 curves.
-      if (path.parent === 'jupiter') {
+      if (['jupiter', 'saturn'].includes(path.parent)) {
         const s = useEngineStore.getState();
-        const inner = [
-          'io',
-          'europa',
-          'ganymede',
-          'callisto',
-          'jupiter-iau-5',
-          'jupiter-iau-14',
-          'jupiter-iau-15',
-          'jupiter-iau-16',
-        ].includes(path.id);
+        const inner =
+          path.parent === 'saturn'
+            ? ['titan', 'enceladus', 'rhea', 'dione', 'iapetus', 'mimas', 'tethys', 'hyperion'].includes(
+                path.id,
+              )
+            : [
+                'io',
+                'europa',
+                'ganymede',
+                'callisto',
+                'jupiter-iau-5',
+                'jupiter-iau-14',
+                'jupiter-iau-15',
+                'jupiter-iau-16',
+              ].includes(path.id);
         const focus = s.focusedId ? objectRegistry.require(s.focusedId).body : null;
         group.visible =
           path.id === s.focusedId ||
           path.id === s.hoveredId ||
-          (inner && (focus?.id === 'jupiter' || focus?.parentId === 'jupiter'));
+          (inner && (focus?.id === path.parent || focus?.parentId === path.parent));
       }
     }
   });

@@ -1,0 +1,139 @@
+{
+  "id": "saturn-iau-34",
+  "kind": "moon",
+  "parentId": "saturn",
+  "names": {
+    "ru": "Полидевк",
+    "en": "Polydeuces",
+    "aliases": [
+      "S/2004 S5"
+    ]
+  },
+  "physical": {
+    "radiusKm": null,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": null,
+    "densityGCm3": null,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 377600,
+    "eccentricity": 0.019,
+    "inclinationDeg": 0.2,
+    "orbitalPeriodDays": 2.736916,
+    "longitudeOfAscendingNodeDeg": 167.5,
+    "argumentOfPeriapsisDeg": 94.1,
+    "meanAnomalyAtEpochDeg": 359,
+    "epoch": "2000-01-01.5",
+    "referenceFrame": "JPL local Laplace plane; node on ICRF equator",
+    "epochJdTdb": 2451545,
+    "framePoleRaDeg": 40.6,
+    "framePoleDecDeg": 83.5
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "saturn-iau-34"
+  },
+  "provenance": [
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "JPL mean elements SAT441",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Code 634; Gregorian TDB calendar to JD. Published oriented Laplace pole used directly, without IAU substitution. Rounded mean educational orbit, NOT a precise/current ephemeris. No precession, resonance or coorbital exchange simulation; e=0 is table precision, not proof of an exact circle."
+    }
+  ],
+  "todo": [
+    "TODO(data): physical.radiusKm, physical.equatorialRadiusKm, physical.polarRadiusKm, physical.massKg, physical.densityGCm3, physical.surfaceGravityMs2, physical.rotationPeriodHours, physical.axialTiltDeg — no accepted measurement; no inferred mass, rotation or shape",
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK, atmosphere, hasRings — not established by selected sources",
+    "TODO(data): highlights — editorial citations pending"
+  ]
+}

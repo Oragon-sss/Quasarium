@@ -292,7 +292,7 @@ export function App() {
             </div>
             <p id="catalog-search-hint" className="app-search-note">
               {continuous
-                ? '8 планет, 5 карликовых, 180 спутников и 7 малых тел. Новые модели условны; у четырёх спутников размещение схематично. Список неполный. Поиск по названию или номеру малого тела.'
+                ? '8 планет, 5 карликовых, 465 спутников и 7 малых тел. Новые модели условны; у пяти спутников размещение схематично. Список неполный. Поиск по названию или номеру малого тела.'
                 : `Русское или английское название. В каталоге ${objectRegistry.all.length} объектов; список спутников неполный.`}
             </p>
           </div>
@@ -365,6 +365,10 @@ export function App() {
                       >
                         {moons
                           .filter((moon) => moon.parentId === planet.id)
+                          .filter(
+                            (moon, index, family) =>
+                              family.length <= 32 || index < 8 || moon.id === focusedId,
+                          )
                           .map((moon) => (
                             <li key={moon.id}>
                               <button
@@ -379,6 +383,20 @@ export function App() {
                               </button>
                             </li>
                           ))}
+                        {objectRegistry.featuredMoons(planet.id).length > 32 && (
+                          <li>
+                            <button
+                              type="button"
+                              className="app-object app-moon-object"
+                              onClick={() => {
+                                setMobilePanel(null);
+                                catalogue.update({ ...INITIAL_CATALOGUE, host: planet.id }, true);
+                              }}
+                            >
+                              Все спутники · {objectRegistry.featuredMoons(planet.id).length}
+                            </button>
+                          </li>
+                        )}
                       </ul>
                     )}
                   </li>
@@ -730,10 +748,11 @@ function BodyCard({ id }: { id: string }) {
       {id === 'chariklo' && (
         <p className="app-card-note">У Харикло есть кольца; их визуализация ещё не добавлена.</p>
       )}
-      {['jupiter', 'uranus', 'neptune'].includes(id) && (
+      {['jupiter', 'uranus', 'neptune', 'saturn'].includes(id) && (
         <p className="app-card-note app-art-disclosure">
           Расстояния спутников сжаты логарифмически; орбиты учебные, не текущая эфемерида.
-          {id === 'jupiter' &&
+          {id === 'saturn' && ' Дополнительно сохранён условный зазор над кольцами в перицентре.'}
+          {['jupiter', 'saturn'].includes(id) &&
             ' Далёкие спутники показаны условными точками, отдельные траектории — при выборе.'}
           {' Неизвестный радиус не означает измеренный размер условной сферы.'}
         </p>
@@ -762,15 +781,20 @@ function BodyCard({ id }: { id: string }) {
             : ' Радиус — историческое среднее IAU2015 из PCK, не современная точная модель формы.'}
         </p>
       )}
-      {body.kind === 'moon' && body.parentId === 'jupiter' && body.id.startsWith('jupiter-') && (
-        <p className="app-card-note app-art-disclosure">
-          Семейство Юпитера: средние элементы задают учебную орбиту, не точное положение. Расстояния сжаты
-          логарифмически. Вдали спутники показаны условными точками; траектории нерегулярных — при выборе.
-          {body.physical.radiusKm === null
-            ? ' Радиус в этом наборе не принят; размер сферы условный.'
-            : ' Средний радиус по JPL не описывает форму; сфера увеличена для видимости.'}
-        </p>
-      )}
+      {body.kind === 'moon' &&
+        !isSchematicBody(id) &&
+        ['jupiter', 'saturn'].includes(body.parentId ?? '') &&
+        (body.id.startsWith('jupiter-') || body.id.startsWith('saturn-')) && (
+          <p className="app-card-note app-art-disclosure">
+            Средние элементы задают учебную орбиту, не точное положение. Расстояния сжаты логарифмически.
+            Вдали спутники показаны условными точками; траектории нерегулярных — при выборе.
+            {body.parentId === 'saturn' &&
+              ' Обмен орбитами Януса и Эпиметея и резонансы здесь не моделируются.'}
+            {body.physical.radiusKm === null
+              ? ' Радиус в этом наборе не принят; размер сферы условный.'
+              : ' Средний радиус по JPL не описывает форму; сфера увеличена для видимости.'}
+          </p>
+        )}
       {id === 'haumea' && (
         <p className="app-card-note">
           Хаумеа вытянута. Здесь показан условный эллипсоид: пропорции и ориентация художественные, не

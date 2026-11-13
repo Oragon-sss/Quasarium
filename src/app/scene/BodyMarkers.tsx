@@ -21,7 +21,7 @@ import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
 import { surfaceQuality } from '@core/assets/AssetManager';
 import { detailedSatelliteIds } from '@core/scale/satelliteRepresentation';
-import { DistantJupiterMoons } from './DistantJupiterMoons';
+import { DistantSatelliteMoons } from './DistantSatelliteMoons';
 
 /**
  * Scientific scene composition with procedural visual materials.
@@ -126,30 +126,31 @@ export function BodyMarkers({
       const scene = coordinateMapper.toScene(position, level);
       group.position.set(scene.x, scene.z, scene.y);
     }
-    if (continuous) {
-      const candidates = markers
-        .filter((m) => m.body.parentId === 'jupiter')
-        .map((m) => {
-          const group = groups.current.get(m.body.id)!;
-          projected.copy(group.position).project(camera);
-          return {
-            id: m.body.id,
-            diameter: projectedDiameterPx(
-              m.sceneRadius,
-              camera.position.distanceTo(group.position),
-              fovDeg,
-              size.height,
-            ),
-            inView:
-              projected.z >= -1 &&
-              projected.z <= 1 &&
-              Math.abs(projected.x) <= 1 &&
-              Math.abs(projected.y) <= 1,
-          };
-        });
-      const details = detailedSatelliteIds(candidates, useEngineStore.getState().focusedId);
-      for (const c of candidates) groups.current.get(c.id)!.userData.distantPoint = !details.has(c.id);
-    }
+    if (continuous)
+      for (const family of ['jupiter', 'saturn']) {
+        const candidates = markers
+          .filter((m) => m.body.parentId === family)
+          .map((m) => {
+            const group = groups.current.get(m.body.id)!;
+            projected.copy(group.position).project(camera);
+            return {
+              id: m.body.id,
+              diameter: projectedDiameterPx(
+                m.sceneRadius,
+                camera.position.distanceTo(group.position),
+                fovDeg,
+                size.height,
+              ),
+              inView:
+                projected.z >= -1 &&
+                projected.z <= 1 &&
+                Math.abs(projected.x) <= 1 &&
+                Math.abs(projected.y) <= 1,
+            };
+          });
+        const details = detailedSatelliteIds(candidates, useEngineStore.getState().focusedId);
+        for (const c of candidates) groups.current.get(c.id)!.userData.distantPoint = !details.has(c.id);
+      }
   });
 
   return (
@@ -160,7 +161,7 @@ export function BodyMarkers({
           marker={marker}
           unitGeometries={
             marker.body.kind === 'moon' &&
-            ['neptune', 'uranus', 'jupiter'].includes(marker.body.parentId ?? '')
+            ['neptune', 'uranus', 'jupiter', 'saturn'].includes(marker.body.parentId ?? '')
               ? satelliteGeometries
               : null
           }
@@ -183,7 +184,12 @@ export function BodyMarkers({
           }}
         />
       ))}
-      {continuous && <DistantJupiterMoons groups={groups} />}
+      {continuous && (
+        <>
+          <DistantSatelliteMoons groups={groups} parentId="jupiter" />
+          <DistantSatelliteMoons groups={groups} parentId="saturn" />
+        </>
+      )}
     </group>
   );
 }
@@ -324,7 +330,7 @@ function BodyMarker({
       );
       liveGeometryQuality.current = next;
       group.userData.geometryLOD = next;
-      if (surfaceRef.current && body.parentId === 'jupiter')
+      if (surfaceRef.current && ['jupiter', 'saturn'].includes(body.parentId ?? ''))
         surfaceRef.current.visible = !group.userData.distantPoint;
       if (surfaceRef.current && geometries.length)
         surfaceRef.current.geometry = geometries[next === 'high' ? 2 : next === 'medium' ? 1 : 0]!;
@@ -441,9 +447,12 @@ function BodyMarker({
         ref={hitRef}
         raycast={(raycaster, intersections) => {
           // At overview,115 enlarged moon collars must not intercept the planet.
-          if (continuous && body.parentId === 'jupiter') {
+          if (continuous && ['jupiter', 'saturn'].includes(body.parentId ?? '')) {
             const focus = useEngineStore.getState().focusedId;
-            if (focus !== 'jupiter' && (!focus || objectRegistry.require(focus).body.parentId !== 'jupiter'))
+            if (
+              focus !== body.parentId &&
+              (!focus || objectRegistry.require(focus).body.parentId !== body.parentId)
+            )
               return;
           }
           if (hitRef.current) Mesh.prototype.raycast.call(hitRef.current, raycaster, intersections);

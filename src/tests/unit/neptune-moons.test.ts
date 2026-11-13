@@ -22,7 +22,7 @@ describe('E5-C2 Neptune family', () => {
     ).toEqual(moons.map((b) => b.id).sort());
     expect(moons).toHaveLength(16);
     for (const b of moons) expect(objectRegistry.require(b.id).body).toEqual(b);
-    expect(objectRegistry.all.filter((b) => b.kind === 'moon')).toHaveLength(180);
+    expect(objectRegistry.all.filter((b) => b.kind === 'moon')).toHaveLength(465);
     expect(moons.filter((b) => b.physical.radiusKm === null)).toHaveLength(8);
     for (const b of moons.filter((b) => b.id !== 'triton')) expect(b.physical.rotationPeriodHours).toBeNull();
     const before = JSON.parse(readFileSync(`${NEPTUNE_ROOT}/triton-before.json`, 'utf8'));

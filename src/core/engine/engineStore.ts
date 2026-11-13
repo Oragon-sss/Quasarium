@@ -138,10 +138,10 @@ function computeCameraTarget(
   continuous = false,
 ): CameraTarget {
   if (continuous) {
-    const overview = coordinateMapper.prototypeOverview();
-    const p = focusedId ? coordinateMapper.prototypePosition(focusedId) : overview.centre;
+    const overview = focusedId ? null : coordinateMapper.prototypeOverview();
+    const p = focusedId ? coordinateMapper.prototypePosition(focusedId) : overview!.centre;
     const radius = !focusedId
-      ? overview.radius
+      ? overview!.radius
       : level === 'PLANET_SYSTEM'
         ? coordinateMapper.prototypeSystemRadius(focusedId)
         : coordinateMapper.prototypeVisualRadius(focusedId);

@@ -76,10 +76,12 @@ export function SceneDiagnostics() {
       positions: number[];
     }> = [];
     scene.traverse((object) => {
-      if (object.userData.distantMoonFamily === 'jupiter') {
+      if (['jupiter', 'saturn'].includes(object.userData.distantMoonFamily as string)) {
         const geometry = (object as Mesh).geometry;
         const active = geometry.getAttribute('aVisible');
-        gl.domElement.dataset.distantJupiter = JSON.stringify({
+        gl.domElement.dataset[
+          object.userData.distantMoonFamily === 'saturn' ? 'distantSaturn' : 'distantJupiter'
+        ] = JSON.stringify({
           count: active.count,
           active: Array.from(active.array).filter((v) => v > 0).length,
           geometry: geometry.uuid,

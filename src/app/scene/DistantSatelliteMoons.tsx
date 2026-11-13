@@ -4,8 +4,14 @@ import { BufferAttribute, BufferGeometry, type Group } from 'three';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 /** One persistent draw for far moons; exact same world centres as their logical groups. */
-export function DistantJupiterMoons({ groups }: { groups: MutableRefObject<Map<string, Group>> }) {
-  const ids = useMemo(() => objectRegistry.featuredMoons('jupiter').map((b) => b.id), []);
+export function DistantSatelliteMoons({
+  groups,
+  parentId,
+}: {
+  groups: MutableRefObject<Map<string, Group>>;
+  parentId: string;
+}) {
+  const ids = useMemo(() => objectRegistry.featuredMoons(parentId).map((b) => b.id), [parentId]);
   const geometry = useMemo(() => {
     const g = new BufferGeometry();
     g.setAttribute('position', new BufferAttribute(new Float32Array(ids.length * 3), 3));
@@ -28,7 +34,7 @@ export function DistantJupiterMoons({ groups }: { groups: MutableRefObject<Map<s
       geometry={geometry}
       frustumCulled={false}
       raycast={() => null}
-      userData={{ distantMoonFamily: 'jupiter' }}
+      userData={{ distantMoonFamily: parentId }}
     >
       <shaderMaterial
         depthWrite={false}
