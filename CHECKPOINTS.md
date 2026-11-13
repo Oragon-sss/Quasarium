@@ -967,3 +967,17 @@ Source SHA:e0f0946c4b8d2ac9db21035c43524491f53c55ea. Full ZIP SHA-256:81C57E30AA
 E5-C4: complete dated Jupiter family with bounded point/surface rendering and sourced mean orbits
 
 Source SHA:796e68b6709f1fb234f83935e803400030f467af. ZIP SHA-256:A60640A9280707589A5C37452792C9C6DBA135E6A45146EF645F98538E71A9B4. Audit PASS:1449 entries/0 failed,1373 tracked+10 originals exact bytes; archived HEAD/exclusions verified. Integrity only, not restore/rebuild. Verify305 app+11 diagnostic PASS,18 local context/Jupiter/Uranus/Neptune cases before final GLSL correction;4 Jupiter cases after correction enforce no shader/WebGL/page errors. Initial reserved GLSL attribute failure retained in report; all24 production frames reshot on corrected build. Build/runner/PNG hashes verified, bounded GPU baseline/3/5 identical360 buffers/1721024bytes/13programs/0shaders/5textures. Not final devices/VRAM/late heap. Full88-case CI must pass on final separate journal SHA; official result and ignored outputs proof are checked after synchronization.201 logical models/180 moons/285 Saturn catalogue-only; Jupiter115 with one far-point draw/max12 visible spheres. Five JPL means/106 unknown radii, new J2000/Laplace/ecliptic adapters; old4 Galileans not scientifically requalified. Final P1/E5-D/visual/owner gates open. Next E5-C5 Saturn. Concise project/daily memory saved/read back. Sites not published. Format:check reports3 unchanged pre-existing style files, lint and changed-file formatting pass.
+
+## cp/20261113-2308-e5c4-mobile-framing
+
+| | |
+|---|---|
+| Date | 2026-11-13 23:09 |
+| Branch | main |
+| Commit | 86781f0 |
+| Committed now | yes |
+| Archive | quasarium_full_20261113-230847_e5c4-mobile-framing.zip |
+
+E5-C4: fix short mobile framing and catalogue-only fixture after full CI; reshot production evidence
+
+Source SHA:86781f006e5a1b485d3c50e5a60737a2afc02a28. Full ZIP SHA-256:A32C0F5341710645B2C8CB9FF38DA999C2505404242DD344D2A0B52D7C9B391D. Audit PASS:1509 entries/0 failed,1379 tracked+10 originals exact bytes; archived HEAD/exclusions verified. Integrity only, not restore/rebuild. Previous CI43462780059/e35e6f5 failed: desktop43 passed/1 failed, mobile39 passed/5 failed. Official annotations preserved in E5-C4 report. Catalogue-only fixture moved from newly activated Jupiter51 to unmodeled SaturnS2009S1; no assertions weakened. Actual short-mobile framing regression fixed by shortening constant footer and preserving scientific explanations in cards, restoring water/Sun contrast and Earth/Moon LOD. All8 catalogue cases,4 addressed mobile cases,20 full mobile surface/prototype cases PASS; verify305 app+11 diagnostics repeated PASS. All24 production frames reshot/reviewed at1600×1000/393×727; SHA/build/runner checked. Bounded warmed GPU baseline/3/5 identical360 buffers/1721024bytes/13programs/0shaders/4textures. New final journal SHA requires successful full88-case CI; previous failed run not accepted/relabelled. Same201 logical bodies/180 moons/285 Saturn-only records; scientific JSON and intended next E5-C5 unchanged. Sites not published. Late heap/real devices/final owner acceptance remain open; concise memory state/queue already saved/read back. Logs may be verified via official Playwright summary annotations if raw Azure log redirect still times out.
