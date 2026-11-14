@@ -1009,3 +1009,17 @@ Source SHA:b8b07e5479d1e498f4e8bdb505de102323180571. ZIP SHA-256:95FAD627654F210
 E5-D: reconcile 486 bodies and all 465 dated satellites across 13 families; scientific dispositions and legacy-orbit priority; 313 app tests and production UI QA; local only
 
 Source SHA:b67a6e4cc4c9ab44dfe6b0df847158d290836c68. ZIP SHA-256:17C4C893505CDAB3B990740C976B0B05E8D616E618B5FBB368ADB6B70B34B5D8. Archive audit PASS; exact tracked/original bytes, archived main HEAD and exclusions checked; see outputs/e5d-archive-audit.json. Integrity only, not a fresh restore/rebuild. E5-D:486 bodies/465 moons/13 families match frozen2026-10-28 membership and all featured sets;5 schematic placements remain explicit. Cross-family offline audit and3 meaningful tests added;313 app(240unit+73integration)+11diagnostic PASS, build/typecheck/lint/source guards PASS; encoding965files PASS. Production4PNG1600×1000/393×727 reviewed and build/runner/frame SHA verified,0page/shader/overflow/DEV errors. Browser installed pinned131 from official current CDN at120s network timeout after stale-mirror failures; browser test thresholds unchanged. Initial mobile test hidden locator corrected to explicit schematic card; failed attempt not accepted. Current status/pointers/implemented-local component corrected; no scientific JSON changes. Memory concise state/next P1-02B saved and read back. Next16 legacy orbits/48 angles and15 plane adapters, then dated counts/other dispositions; P1 and P2–P9 open. Sites not published. Full92-case CI must pass for the separate final journal SHA; official check-runs/annotations and ignored outputs/e5d-final-proof.json record exact result.
+
+## cp/20261114-1720-p1-02b-legacy-orbits
+
+| | |
+|---|---|
+| Date | 2026-11-14 17:21 |
+| Branch | main |
+| Commit | d6b214b |
+| Committed now | yes |
+| Archive | quasarium_full_20261114-172013_p1-02b-legacy-orbits.zip |
+
+P1-02B-1: qualify16 legacy mean orbits and15 frame adapters; exact non-orbit preservation;16 independent normal checks;318 app tests and44 production frames; local only
+
+Source SHA:d6b214b5f00860741e1b334d11d7c28986eb0e1a. ZIP SHA-256:AD36B501BB2076DB3473FC5D7457334D8238616057BAEE0FD2FA4D617DA516A0. Archive audit PASS:2518 entries/0 failed;1809 tracked+10 originals exact bytes, archived HEAD/exclusions verified. Integrity only, not fresh restore/rebuild. P1-02B-1:16 full frozen source mean-orbit tuples/48 missing angles/16 epochs/15 plane adapters; all16 independent Horizons normal/sign gates accepted, no phase retuning. Physical/environment/names/non-orbit provenance/other TODO preserved from exact baselines. Stable epoch-delta arithmetic fixes clock cancellation; original strict10mm closure gate retained. Historical168-TODO and C5 byte guards use archived old records for intentional requalification. Verify318 app(245unit+73integration)+11diagnostic PASS; extra strict5legacy tests PASS, encoding990files PASS. Production44PNG1600x1000/393x727 reviewed, runner/build/frame hashes verified;0page/shader/overflow/DEV errors. Initial source-count/clock and test-route assumption failures retained in outputs, not accepted. Full catalogue486/465 unchanged,460 explicit mean orbits+5 schematic;1637 TODO/6609 missing-fields inventory/104 historical undeclared gaps remain. Concise memory state/nextcounts saved/readback. P1 overall/P2-P9/final visuals/devices/lateheap/owneracceptance open. Sites not published. Full92-case CI must pass exact final separate journal SHA; official check-runs/annotations and outputs/p1-legacy-final-proof.json record result.
