@@ -32,7 +32,7 @@ describe('Saturn satellite package', () => {
     expect(phoebe.physical.radiusKm).toBe(106.5);
   });
 
-  it('preserves eight existing scientific JSON byte-for-byte', () => {
+  it('preserves the eight-record C5 baseline; requalified legacy orbits retain archived originals', () => {
     const hashes = {
       titan: '5dad62955c2fb02a058dffc37a687e39a8e70d3786e35c192dfe8fa69efada7e',
       enceladus: '2840bc21248e463eb68ccffac559292eddc359c17e4ce00a90b21b42385ef625',
@@ -43,10 +43,17 @@ describe('Saturn satellite package', () => {
       tethys: 'd7cc55e8c6394f2aacf01887c6e010040ff069a3bbb0aae8f222173b3a89327b',
       hyperion: '9043f17504188360c6fb31a5e0cfc785415d57cdb692de11147e82e542963648',
     };
+    const requalified = new Set(['titan', 'enceladus', 'rhea', 'dione', 'iapetus']);
     for (const [id, hash] of Object.entries(hashes))
       expect(
         createHash('sha256')
-          .update(readFileSync(`src/data/bodies/${id}.json`))
+          .update(
+            readFileSync(
+              requalified.has(id)
+                ? `data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/${id}-before.json`
+                : `src/data/bodies/${id}.json`,
+            ),
+          )
           .digest('hex'),
         id,
       ).toBe(hash);

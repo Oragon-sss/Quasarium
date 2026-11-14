@@ -2,8 +2,8 @@
   "reviewedAt": "2026-11-14",
   "totals": {
     "bodies": 486,
-    "declaredTodos": 1653,
-    "missingFields": 6657,
+    "declaredTodos": 1637,
+    "missingFields": 6609,
     "undeclaredMissingFields": 104
   },
   "policies": {
@@ -589,29 +589,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "moon/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -659,21 +636,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -899,29 +861,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "phobos/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -969,21 +908,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -1073,29 +997,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "deimos/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -1143,21 +1044,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -1383,29 +1269,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "io/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -1453,21 +1316,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -1557,29 +1405,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "europa/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -1627,21 +1452,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -1731,29 +1541,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "ganymede/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -1801,21 +1588,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -1905,29 +1677,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "callisto/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -1975,21 +1724,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -2215,29 +1949,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "enceladus/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -2285,21 +1996,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -2389,29 +2085,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "titan/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -2459,21 +2132,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -2563,29 +2221,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "rhea/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -2633,21 +2268,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -2737,29 +2357,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "dione/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -2807,21 +2404,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -2911,29 +2493,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "iapetus/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -2981,21 +2540,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -3221,29 +2765,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "miranda/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -3291,21 +2812,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -3395,29 +2901,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "ariel/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -3465,21 +2948,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -3569,29 +3037,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "titania/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -3639,21 +3084,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",
@@ -3743,29 +3173,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "oberon/todo-7",
-          "note": "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P",
-          "fields": [
-            "orbit.longitudeOfAscendingNodeDeg",
-            "orbit.argumentOfPeriapsisDeg",
-            "orbit.meanAnomalyAtEpochDeg"
-          ],
-          "routes": [
-            {
-              "field": "orbit.longitudeOfAscendingNodeDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.argumentOfPeriapsisDeg",
-              "policy": "orbit"
-            },
-            {
-              "field": "orbit.meanAnomalyAtEpochDeg",
-              "policy": "orbit"
-            }
-          ]
         }
       ],
       "missing": [
@@ -3813,21 +3220,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "orbit.longitudeOfAscendingNodeDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.argumentOfPeriapsisDeg",
-          "declared": true,
-          "policy": "orbit"
-        },
-        {
-          "field": "orbit.meanAnomalyAtEpochDeg",
-          "declared": true,
-          "policy": "orbit"
         },
         {
           "field": "highlights",

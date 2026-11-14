@@ -46,7 +46,7 @@
       "storedKnownCount": null,
       "storedCountAsOf": null,
       "schematic": [],
-      "explicitFrameAdapter": 0,
+      "explicitFrameAdapter": 1,
       "unknownMeanRadius": 0
     },
     {
@@ -57,7 +57,7 @@
       "storedKnownCount": null,
       "storedCountAsOf": null,
       "schematic": [],
-      "explicitFrameAdapter": 0,
+      "explicitFrameAdapter": 2,
       "unknownMeanRadius": 0
     },
     {
@@ -68,7 +68,7 @@
       "storedKnownCount": null,
       "storedCountAsOf": null,
       "schematic": [],
-      "explicitFrameAdapter": 111,
+      "explicitFrameAdapter": 115,
       "unknownMeanRadius": 106
     },
     {
@@ -81,7 +81,7 @@
       "schematic": [
         "saturn-s-2009-s1"
       ],
-      "explicitFrameAdapter": 287,
+      "explicitFrameAdapter": 292,
       "unknownMeanRadius": 277
     },
     {
@@ -92,7 +92,7 @@
       "storedKnownCount": null,
       "storedCountAsOf": null,
       "schematic": [],
-      "explicitFrameAdapter": 25,
+      "explicitFrameAdapter": 29,
       "unknownMeanRadius": 14
     },
     {
@@ -171,44 +171,9 @@
   ],
   "orbitalDispositions": [
     {
-      "id": "ariel",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "callisto",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "deimos",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "dione",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "enceladus",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
       "id": "eris-iau-1",
       "disposition": "explicit-schematic-no-orbit",
       "alternatives": 0
-    },
-    {
-      "id": "europa",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "ganymede",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
     },
     {
       "id": "haumea-iau-1",
@@ -221,59 +186,14 @@
       "alternatives": 0
     },
     {
-      "id": "iapetus",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "io",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
       "id": "makemake-s-2015-136472-1",
       "disposition": "explicit-schematic-no-orbit",
       "alternatives": 0
     },
     {
-      "id": "miranda",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "moon",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "oberon",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "phobos",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "rhea",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
       "id": "saturn-s-2009-s1",
       "disposition": "explicit-schematic-no-orbit",
       "alternatives": 0
-    },
-    {
-      "id": "titan",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
-    },
-    {
-      "id": "titania",
-      "disposition": "historical-adapter-review",
-      "alternatives": 1
     }
   ],
   "errors": []

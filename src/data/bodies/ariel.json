@@ -21,11 +21,14 @@
     "eccentricity": 0.001,
     "inclinationDeg": 0,
     "orbitalPeriodDays": 2.520379,
-    "longitudeOfAscendingNodeDeg": null,
-    "argumentOfPeriapsisDeg": null,
-    "meanAnomalyAtEpochDeg": null,
+    "longitudeOfAscendingNodeDeg": 0,
+    "argumentOfPeriapsisDeg": 9.6,
+    "meanAnomalyAtEpochDeg": 193.5,
     "epoch": "2000-01-01.5",
-    "referenceFrame": "Equatorial plane"
+    "referenceFrame": "Uranus equatorial plane; oriented PCK00011 antipode; node on ICRF equator",
+    "epochJdTdb": 2451545,
+    "framePoleRaDeg": 77.311,
+    "framePoleDecDeg": 15.175
   },
   "environment": {
     "meanTemperatureK": null,
@@ -62,48 +65,95 @@
       "uncertainty": 0.026
     },
     {
-      "field": "orbit.semiMajorAxisKm",
-      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
-      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
-      "retrievedAt": "2026-08-20"
-    },
-    {
-      "field": "orbit.eccentricity",
-      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
-      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
-      "retrievedAt": "2026-08-20"
-    },
-    {
-      "field": "orbit.inclinationDeg",
-      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
-      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
-      "retrievedAt": "2026-08-20",
-      "note": "Measured with respect to the Equatorial plane."
-    },
-    {
-      "field": "orbit.orbitalPeriodDays",
-      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
-      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
-      "retrievedAt": "2026-08-20"
-    },
-    {
-      "field": "orbit.epoch",
-      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
-      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
-      "retrievedAt": "2026-08-20"
-    },
-    {
-      "field": "orbit.referenceFrame",
-      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
-      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
-      "retrievedAt": "2026-08-20"
-    },
-    {
       "field": "environment.hasRings",
       "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
       "retrievedAt": "2026-08-20",
       "note": "No ring system is attributed to this satellite by the sources consulted."
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean satellite elements URA182",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "NAIF PCK00011 + independent Horizons oriented-plane check",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-29",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "NAIF PCK00011 + independent Horizons oriented-plane check",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-29",
+      "note": "JPL code 701; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
     }
   ],
   "todo": [
@@ -112,7 +162,6 @@
     "TODO(data): physical.axialTiltDeg — needs a citable source",
     "TODO(data): highlights — editorial text, needs review before release",
     "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
-    "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
-    "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P"
+    "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
   ]
 }

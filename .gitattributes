@@ -59,3 +59,8 @@ docs/reports/codex/e5c4-jupiter/*.log -text -whitespace
 data/raw-snapshots/e5c5-saturn-2026-11-13/*.txt -text -whitespace
 data/raw-snapshots/e5c5-saturn-2026-11-13/*.tpc -text -whitespace
 docs/reports/codex/e5c5-saturn/*.log -text -whitespace
+
+data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*.txt -text -whitespace
+data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*.tpc -text -whitespace
+data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*-before.json -text -whitespace
+docs/reports/codex/p1-02b-legacy-orbits/*.log -text -whitespace

@@ -77,6 +77,9 @@ jobs:
       - name: Whole system membership and scientific dispositions
         run: pnpm check:system-audit
 
+      - name: Legacy satellite orbit qualification
+        run: pnpm check:legacy-orbits
+
       - name: Build
         run: pnpm build
 

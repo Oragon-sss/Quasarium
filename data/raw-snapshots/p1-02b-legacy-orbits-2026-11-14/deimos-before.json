@@ -1,0 +1,119 @@
+{
+  "id": "deimos",
+  "kind": "moon",
+  "parentId": "mars",
+  "names": {
+    "ru": "Деймос",
+    "en": "Deimos"
+  },
+  "physical": {
+    "radiusKm": 6.2,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": 1441349654645431,
+    "densityGCm3": 1.471,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 23457,
+    "eccentricity": 0,
+    "inclinationDeg": 1.8,
+    "orbitalPeriodDays": 1.2625,
+    "longitudeOfAscendingNodeDeg": null,
+    "argumentOfPeriapsisDeg": null,
+    "meanAnomalyAtEpochDeg": null,
+    "epoch": "2000-01-01.5",
+    "referenceFrame": "Laplace plane"
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": false
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "deimos"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.24
+    },
+    {
+      "field": "physical.massKg",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published GM of 0.0000962 km^3/s^2 using the CODATA 2018 gravitational constant G = 6.6743e-20 km^3 kg^-1 s^-2."
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.166
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as 0.000: below the precision of the published table, not exactly circular."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-08-20",
+      "note": "Measured with respect to the Laplace plane."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Mean Orbital Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "note": "No ring system is attributed to this satellite by the sources consulted."
+    }
+  ],
+  "todo": [
+    "TODO(data): environment.meanTemperatureK — no source consulted published it",
+    "TODO(data): environment.atmosphere — needs a citable source",
+    "TODO(data): physical.axialTiltDeg — needs a citable source",
+    "TODO(data): highlights — editorial text, needs review before release",
+    "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+    "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
+    "TODO(data): orbit.longitudeOfAscendingNodeDeg, argumentOfPeriapsisDeg, meanAnomalyAtEpochDeg — the mean-elements table publishes only a, e, i and P"
+  ]
+}

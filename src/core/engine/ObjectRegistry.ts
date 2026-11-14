@@ -2,7 +2,7 @@
  * The catalogue, in memory: every body, its parent, its children, and where it
  * sits right now.
  *
- * This is the layer that turns 26 JSON files into something the engine can
+ * This is the layer that turns the scientific JSON catalogue into something the engine can
  * navigate. It owns no rendering and no camera — it answers questions.
  */
 
@@ -133,10 +133,9 @@ export class ObjectRegistry {
   /**
    * Position at a moment in time, in kilometres, relative to the parent.
    *
-   * Bodies whose published elements are incomplete — most of the featured
-   * moons have only a, e, i and a period — are placed on a circular orbit of
-   * the right size and inclination. That is an approximation on top of an
-   * approximation, and `isApproximate` says so rather than hiding it.
+   * Incomplete input falls back to explicit defaults for missing angles and
+   * eccentricity. `isApproximate` reports missing elements or a static period;
+   * a complete mean-element row still does not qualify as a precise ephemeris.
    */
   positionOf(id: string, daysSinceEpoch: number): { position: Vector3Km; isApproximate: boolean } {
     const { body } = this.require(id);
@@ -182,7 +181,7 @@ export class ObjectRegistry {
   positionInEcliptic(id: string, daysSinceJ2000: number): { position: Vector3Km; isApproximate: boolean } {
     const orbit = this.require(id).body.orbit;
     const days =
-      orbit?.epochJdTdb === undefined ? daysSinceJ2000 : daysSinceJ2000 + J2000_JD_TDB - orbit.epochJdTdb;
+      orbit?.epochJdTdb === undefined ? daysSinceJ2000 : daysSinceJ2000 + (J2000_JD_TDB - orbit.epochJdTdb);
     const result = this.positionOf(id, days);
     if (orbit?.framePoleRaDeg !== undefined && orbit.framePoleDecDeg !== undefined)
       return {

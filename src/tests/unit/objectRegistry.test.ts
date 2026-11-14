@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { objectRegistry } from '@core/engine/ObjectRegistry';
+import { ObjectRegistry, objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('registry structure', () => {
   it('loads the whole shipped catalogue', () => {
@@ -103,17 +103,28 @@ describe('positions', () => {
   });
 
   it('admits when a position rests on incomplete elements', () => {
-    // Planets have full published elements; the featured moons publish only
-    // a, e, i and a period, so their orbital phase is a stand-in.
+    const bodies = structuredClone(objectRegistry.all);
+    bodies.find((body) => body.id === 'europa')!.orbit!.meanAnomalyAtEpochDeg = null;
+    const incomplete = new ObjectRegistry(bodies);
     expect(objectRegistry.positionOf('earth', 0).isApproximate).toBe(false);
-    expect(objectRegistry.positionOf('europa', 0).isApproximate).toBe(true);
+    expect(objectRegistry.positionOf('europa', 0).isApproximate).toBe(false);
+    expect(incomplete.positionOf('europa', 0).isApproximate).toBe(true);
   });
 
   it('spreads moons with unknown phase instead of stacking them', () => {
     // Without a published mean anomaly every moon would start at the same
     // angle, which reads as a bug rather than as missing data.
-    const angles = objectRegistry.featuredMoons('jupiter').map((moon) => {
-      const { position } = objectRegistry.positionOf(moon.id, 0);
+    const bodies = structuredClone(objectRegistry.all);
+    const ids = ['io', 'europa'];
+    for (const id of ids)
+      Object.assign(bodies.find((body) => body.id === id)!.orbit!, {
+        longitudeOfAscendingNodeDeg: null,
+        argumentOfPeriapsisDeg: null,
+        meanAnomalyAtEpochDeg: null,
+      });
+    const incomplete = new ObjectRegistry(bodies);
+    const angles = ids.map((id) => {
+      const { position } = incomplete.positionOf(id, 0);
       return Math.atan2(position.y, position.x);
     });
 

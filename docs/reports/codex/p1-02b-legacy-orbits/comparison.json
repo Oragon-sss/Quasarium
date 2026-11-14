@@ -1,0 +1,319 @@
+[
+  {
+    "id": "moon",
+    "code": "301",
+    "model": "DE405/LE405",
+    "frame": "ecliptic",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": null,
+    "normalDifferenceDeg": 0.12954977817108373,
+    "normalCosine": 0.9999974437819225,
+    "eclipticHzMean": 0.9959474294042336,
+    "eclipticHzObserved": 0.9958204472868638,
+    "positionDirectionDifferenceDeg": 0.5349647560991755,
+    "radiusRatio": 0.9941149893171264,
+    "target": "Target body name: Moon (301)                      {source: DE441}",
+    "center": "Center body name: Earth (399)                     {source: DE441}"
+  },
+  {
+    "id": "phobos",
+    "code": "401",
+    "model": "MAR099",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      317.7,
+      52.9
+    ],
+    "normalDifferenceDeg": 0.043709376752045094,
+    "normalCosine": 0.9999997090127593,
+    "eclipticHzMean": 0.8984400622477757,
+    "eclipticHzObserved": 0.8983597784269435,
+    "positionDirectionDifferenceDeg": 0.056194874521188494,
+    "radiusRatio": 0.9999132987109559,
+    "target": "Target body name: Phobos (401)                    {source: mar099}",
+    "center": "Center body name: Mars (499)                      {source: mar099}"
+  },
+  {
+    "id": "deimos",
+    "code": "402",
+    "model": "MAR099",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      316.6,
+      53.5
+    ],
+    "normalDifferenceDeg": 0.046640051326204926,
+    "normalCosine": 0.9999996686837365,
+    "eclipticHzMean": 0.88630140736071,
+    "eclipticHzObserved": 0.8864511296118723,
+    "positionDirectionDifferenceDeg": 0.1054090595423019,
+    "radiusRatio": 1.0002783405581845,
+    "target": "Target body name: Deimos (402)                    {source: mar099}",
+    "center": "Center body name: Mars (499)                      {source: mar099}"
+  },
+  {
+    "id": "io",
+    "code": "501",
+    "model": "JUP365",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      268.1,
+      64.5
+    ],
+    "normalDifferenceDeg": 0.05356219419829785,
+    "normalCosine": 0.999999563040257,
+    "eclipticHzMean": 0.9992591384298758,
+    "eclipticHzObserved": 0.999254438358203,
+    "positionDirectionDifferenceDeg": 0.11253860065906823,
+    "radiusRatio": 1.0002266520786034,
+    "target": "Target body name: Io (501)                        {source: jup365_merged}",
+    "center": "Center body name: Jupiter (599)                   {source: jup365_merged}"
+  },
+  {
+    "id": "europa",
+    "code": "502",
+    "model": "JUP365",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      268.1,
+      64.5
+    ],
+    "normalDifferenceDeg": 0.04418819881803186,
+    "normalCosine": 0.9999997026024977,
+    "eclipticHzMean": 0.9995278077141971,
+    "eclipticHzObserved": 0.9995114977297166,
+    "positionDirectionDifferenceDeg": 0.010879210293316503,
+    "radiusRatio": 1.0005722002549857,
+    "target": "Target body name: Europa (502)                    {source: jup365_merged}",
+    "center": "Center body name: Jupiter (599)                   {source: jup365_merged}"
+  },
+  {
+    "id": "ganymede",
+    "code": "503",
+    "model": "JUP365",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      268.2,
+      64.6
+    ],
+    "normalDifferenceDeg": 0.07046230230706944,
+    "normalCosine": 0.9999992437970914,
+    "eclipticHzMean": 0.9992987071928346,
+    "eclipticHzObserved": 0.9992534068476417,
+    "positionDirectionDifferenceDeg": 0.07487570102374047,
+    "radiusRatio": 0.9992688003621591,
+    "target": "Target body name: Ganymede (503)                  {source: jup365_merged}",
+    "center": "Center body name: Jupiter (599)                   {source: jup365_merged}"
+  },
+  {
+    "id": "callisto",
+    "code": "504",
+    "model": "JUP365",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      268.7,
+      64.8
+    ],
+    "normalDifferenceDeg": 0.07733304673557494,
+    "normalCosine": 0.9999990891331118,
+    "eclipticHzMean": 0.9993321351467855,
+    "eclipticHzObserved": 0.9993804796030458,
+    "positionDirectionDifferenceDeg": 0.1449840181179135,
+    "radiusRatio": 1.0002708141157088,
+    "target": "Target body name: Callisto (504)                  {source: jup365_merged}",
+    "center": "Center body name: Jupiter (599)                   {source: jup365_merged}"
+  },
+  {
+    "id": "titan",
+    "code": "606",
+    "model": "SAT441",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      36.4,
+      84
+    ],
+    "normalDifferenceDeg": 0.28413425062159686,
+    "normalCosine": 0.9999877037969471,
+    "eclipticHzMean": 0.8857845213300906,
+    "eclipticHzObserved": 0.8852447966825665,
+    "positionDirectionDifferenceDeg": 156.67456235961203,
+    "radiusRatio": 0.9456273553012834,
+    "target": "Target body name: Titan (606)                     {source: sat441l}",
+    "center": "Center body name: Saturn (699)                    {source: sat441l}"
+  },
+  {
+    "id": "enceladus",
+    "code": "602",
+    "model": "SAT441",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      40.6,
+      83.5
+    ],
+    "normalDifferenceDeg": 0.03205334457222535,
+    "normalCosine": 0.9999998435154618,
+    "eclipticHzMean": 0.8822802181555929,
+    "eclipticHzObserved": 0.8825209607616084,
+    "positionDirectionDifferenceDeg": 5.479240549519285,
+    "radiusRatio": 1.0035379391373545,
+    "target": "Target body name: Enceladus (602)                 {source: sat441l}",
+    "center": "Center body name: Saturn (699)                    {source: sat441l}"
+  },
+  {
+    "id": "rhea",
+    "code": "605",
+    "model": "SAT441",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      40.6,
+      83.5
+    ],
+    "normalDifferenceDeg": 0.5627296573644367,
+    "normalCosine": 0.9999517696007584,
+    "eclipticHzMean": 0.8824309605134042,
+    "eclipticHzObserved": 0.8809616292659399,
+    "positionDirectionDifferenceDeg": 157.43523771404824,
+    "radiusRatio": 0.9983871803881471,
+    "target": "Target body name: Rhea (605)                      {source: sat441l}",
+    "center": "Center body name: Saturn (699)                    {source: sat441l}"
+  },
+  {
+    "id": "dione",
+    "code": "604",
+    "model": "SAT441",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      40.6,
+      83.5
+    ],
+    "normalDifferenceDeg": 0.0401614590459022,
+    "normalCosine": 0.9999997543347742,
+    "eclipticHzMean": 0.8822802181556142,
+    "eclipticHzObserved": 0.8826081782169705,
+    "positionDirectionDifferenceDeg": 151.14054444874137,
+    "radiusRatio": 1.0044205414617318,
+    "target": "Target body name: Dione (604)                     {source: sat441l}",
+    "center": "Center body name: Saturn (699)                    {source: sat441l}"
+  },
+  {
+    "id": "iapetus",
+    "code": "608",
+    "model": "SAT441",
+    "frame": "Laplace",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      288.7,
+      78.9
+    ],
+    "normalDifferenceDeg": 1.5614048104365,
+    "normalCosine": 0.9996286966326178,
+    "eclipticHzMean": 0.9490340831448866,
+    "eclipticHzObserved": 0.9550809738703663,
+    "positionDirectionDifferenceDeg": 139.94474794495892,
+    "radiusRatio": 0.9691564191239859,
+    "target": "Target body name: Iapetus (608)                   {source: sat441l}",
+    "center": "Center body name: Saturn (699)                    {source: sat441l}"
+  },
+  {
+    "id": "miranda",
+    "code": "705",
+    "model": "URA182",
+    "frame": "equatorial",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      77.31099999999998,
+      15.175
+    ],
+    "normalDifferenceDeg": 0.02830289915023165,
+    "normalCosine": 0.9999998779924859,
+    "eclipticHzMean": -0.12622993345045272,
+    "eclipticHzObserved": -0.1262708887403492,
+    "positionDirectionDifferenceDeg": 1.0930836281048848,
+    "radiusRatio": 1.000216027714741,
+    "target": "Target body name: Miranda (705)                   {source: ura184_merged}",
+    "center": "Center body name: Uranus (799)                    {source: ura184_merged}"
+  },
+  {
+    "id": "ariel",
+    "code": "701",
+    "model": "URA182",
+    "frame": "equatorial",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      77.31099999999998,
+      15.175
+    ],
+    "normalDifferenceDeg": 0.002720689950700824,
+    "normalCosine": 0.9999999988725875,
+    "eclipticHzMean": -0.13436320055577675,
+    "eclipticHzObserved": -0.13432032161208377,
+    "positionDirectionDifferenceDeg": 0.21613691294504314,
+    "radiusRatio": 0.9995552499949898,
+    "target": "Target body name: Ariel (701)                     {source: ura184_merged}",
+    "center": "Center body name: Uranus (799)                    {source: ura184_merged}"
+  },
+  {
+    "id": "titania",
+    "code": "703",
+    "model": "URA182",
+    "frame": "equatorial",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      77.31099999999998,
+      15.175
+    ],
+    "normalDifferenceDeg": 0.07019099821260898,
+    "normalCosine": 0.9999992496091623,
+    "eclipticHzMean": -0.13593750868857943,
+    "eclipticHzObserved": -0.13603318809192577,
+    "positionDirectionDifferenceDeg": 0.057206124539271846,
+    "radiusRatio": 0.9999298657612967,
+    "target": "Target body name: Titania (703)                   {source: ura184_merged}",
+    "center": "Center body name: Uranus (799)                    {source: ura184_merged}"
+  },
+  {
+    "id": "oberon",
+    "code": "704",
+    "model": "URA182",
+    "frame": "equatorial",
+    "epoch": "2000-01-01.5",
+    "epochJd": 2451545,
+    "pole": [
+      77.31099999999998,
+      15.175
+    ],
+    "normalDifferenceDeg": 0.1234089989555585,
+    "normalCosine": 0.9999976803725972,
+    "eclipticHzMean": -0.1349048604903028,
+    "eclipticHzObserved": -0.13702708823952992,
+    "positionDirectionDifferenceDeg": 0.13147732546002883,
+    "radiusRatio": 1.001510310651181,
+    "target": "Target body name: Oberon (704)                    {source: ura184_merged}",
+    "center": "Center body name: Uranus (799)                    {source: ura184_merged}"
+  }
+]
