@@ -1,0 +1,47 @@
+{
+  "runnerSHA256": "6390b981d7f5654ba8515490c5cf9997b29bbdfbf28e457e99132ec4699c0365",
+  "build": [
+    {
+      "file": "index-BI8b1f1V.css",
+      "sha256": "9ee18a53b00ae8beafac8e7b81b05b003cb8e3394b72af06b25551311815198f"
+    },
+    {
+      "file": "index-DvNh2Bjr.js",
+      "sha256": "69d91c6e0458dba700ee88d63b34a666e748c1b6e98ec38e867adb6a982b7611"
+    },
+    {
+      "file": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "file": "SatelliteParameters-B2ESV37h.js",
+      "sha256": "da65b0523a098c7d88e99dc992f05622ee93d8e4fa2cf226c12065b5365c9cd2"
+    },
+    {
+      "file": "three-AHgZOz8i.js",
+      "sha256": "816dc17056027adbc05ce80fce80878cbbd55a255360e950f99dc9a76d0f5e1d"
+    }
+  ],
+  "browser": "131.0.6778.33",
+  "captures": [
+    {
+      "file": "desktop-search.png",
+      "sha256": "672f55bb3cf78c4a8850c0b61e9dd2d1b9f185692f092e5d20bc797acddfa11f"
+    },
+    {
+      "file": "desktop-schematic.png",
+      "sha256": "2746c54ea8bfdd3af5435978703f7c6cf2b6ff204c188a0592cb1045ad42543b"
+    },
+    {
+      "file": "mobile-search.png",
+      "sha256": "102ea9360021bedfb5ef0e0a7a42edafe8656991ccbaba01f8146d38e0cace5b"
+    },
+    {
+      "file": "mobile-schematic.png",
+      "sha256": "100565bd8d964695949419ce841f275600e7e41215ea5d5f10b64bf1364df0c1"
+    }
+  ],
+  "errors": [],
+  "accepted": true,
+  "limits": "Representative production UI copy/navigation checks in software Chromium; no new performance/device/visual acceptance qualification."
+}

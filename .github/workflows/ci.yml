@@ -74,6 +74,9 @@ jobs:
       - name: Saturn satellite records and sources
         run: pnpm check:saturn-moons
 
+      - name: Whole system membership and scientific dispositions
+        run: pnpm check:system-audit
+
       - name: Build
         run: pnpm build
 
@@ -95,6 +98,10 @@ jobs:
     needs: verify
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      # Keep pinned Playwright/browser versions; the old azureedge mirrors fail locally.
+      PLAYWRIGHT_DOWNLOAD_HOST: https://cdn.playwright.dev/dbazure/download/playwright
+      PLAYWRIGHT_DOWNLOAD_CONNECTION_TIMEOUT: 120000
     strategy:
       fail-fast: false
       matrix:

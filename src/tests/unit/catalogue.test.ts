@@ -35,7 +35,7 @@ describe('shipped catalogue', () => {
     expect(errors).toEqual([]);
   });
 
-  it('contains the Sun, eight planets, five dwarfs and180 featured moons', () => {
+  it('contains the Sun, eight planets, five dwarfs and465 featured moons', () => {
     expect(bodies.filter((body) => body.kind === 'star')).toHaveLength(1);
     expect(bodies.filter((body) => body.kind === 'planet')).toHaveLength(8);
     expect(bodies.filter((body) => body.kind === 'dwarf_planet')).toHaveLength(5);

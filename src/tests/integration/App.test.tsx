@@ -165,7 +165,7 @@ describe('application shell', () => {
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'несуществующий объект' } });
     expect(screen.getByText(/Ничего не найдено/)).toBeInTheDocument();
     expect(screen.getByRole('status')).toHaveTextContent('Солнечная система');
-    expect(screen.getByText(/список спутников неполный/)).toBeInTheDocument();
+    expect(screen.getByText(/спутники по срезу 2026-10-28/)).toBeInTheDocument();
   });
   it('opens a moon directly and closes the compact panel even on repeated selection', async () => {
     render(<App />);

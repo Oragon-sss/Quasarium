@@ -1,0 +1,280 @@
+{
+  "identityAsOf": "2026-10-28",
+  "interpretation": "Frozen source reconciliation; no current census, ephemeris or final-model qualification.",
+  "totals": {
+    "bodies": 486,
+    "moons": 465,
+    "kinds": {
+      "star": 1,
+      "planet": 8,
+      "dwarf_planet": 5,
+      "small_body": 7,
+      "moon": 465
+    },
+    "schematic": 5,
+    "parameterOrbits": 461,
+    "parameterPhysicalRows": 46
+  },
+  "families": [
+    {
+      "id": "mercury",
+      "confirmedInSnapshot": 0,
+      "models": 0,
+      "featured": 0,
+      "storedKnownCount": 0,
+      "storedCountAsOf": "2026-08-20",
+      "schematic": [],
+      "explicitFrameAdapter": 0,
+      "unknownMeanRadius": 0
+    },
+    {
+      "id": "venus",
+      "confirmedInSnapshot": 0,
+      "models": 0,
+      "featured": 0,
+      "storedKnownCount": 0,
+      "storedCountAsOf": "2026-08-20",
+      "schematic": [],
+      "explicitFrameAdapter": 0,
+      "unknownMeanRadius": 0
+    },
+    {
+      "id": "earth",
+      "confirmedInSnapshot": 1,
+      "models": 1,
+      "featured": 1,
+      "storedKnownCount": null,
+      "storedCountAsOf": null,
+      "schematic": [],
+      "explicitFrameAdapter": 0,
+      "unknownMeanRadius": 0
+    },
+    {
+      "id": "mars",
+      "confirmedInSnapshot": 2,
+      "models": 2,
+      "featured": 2,
+      "storedKnownCount": null,
+      "storedCountAsOf": null,
+      "schematic": [],
+      "explicitFrameAdapter": 0,
+      "unknownMeanRadius": 0
+    },
+    {
+      "id": "jupiter",
+      "confirmedInSnapshot": 115,
+      "models": 115,
+      "featured": 115,
+      "storedKnownCount": null,
+      "storedCountAsOf": null,
+      "schematic": [],
+      "explicitFrameAdapter": 111,
+      "unknownMeanRadius": 106
+    },
+    {
+      "id": "saturn",
+      "confirmedInSnapshot": 293,
+      "models": 293,
+      "featured": 293,
+      "storedKnownCount": null,
+      "storedCountAsOf": null,
+      "schematic": [
+        "saturn-s-2009-s1"
+      ],
+      "explicitFrameAdapter": 287,
+      "unknownMeanRadius": 277
+    },
+    {
+      "id": "uranus",
+      "confirmedInSnapshot": 29,
+      "models": 29,
+      "featured": 29,
+      "storedKnownCount": null,
+      "storedCountAsOf": null,
+      "schematic": [],
+      "explicitFrameAdapter": 25,
+      "unknownMeanRadius": 14
+    },
+    {
+      "id": "neptune",
+      "confirmedInSnapshot": 16,
+      "models": 16,
+      "featured": 16,
+      "storedKnownCount": null,
+      "storedCountAsOf": null,
+      "schematic": [],
+      "explicitFrameAdapter": 16,
+      "unknownMeanRadius": 8
+    },
+    {
+      "id": "ceres",
+      "confirmedInSnapshot": 0,
+      "models": 0,
+      "featured": 0,
+      "storedKnownCount": 0,
+      "storedCountAsOf": "2026-10-28",
+      "schematic": [],
+      "explicitFrameAdapter": 0,
+      "unknownMeanRadius": 0
+    },
+    {
+      "id": "pluto",
+      "confirmedInSnapshot": 5,
+      "models": 5,
+      "featured": 5,
+      "storedKnownCount": 5,
+      "storedCountAsOf": "2026-10-28",
+      "schematic": [],
+      "explicitFrameAdapter": 5,
+      "unknownMeanRadius": 0
+    },
+    {
+      "id": "eris",
+      "confirmedInSnapshot": 1,
+      "models": 1,
+      "featured": 1,
+      "storedKnownCount": 1,
+      "storedCountAsOf": "2026-10-28",
+      "schematic": [
+        "eris-iau-1"
+      ],
+      "explicitFrameAdapter": 0,
+      "unknownMeanRadius": 1
+    },
+    {
+      "id": "haumea",
+      "confirmedInSnapshot": 2,
+      "models": 2,
+      "featured": 2,
+      "storedKnownCount": 2,
+      "storedCountAsOf": "2026-10-28",
+      "schematic": [
+        "haumea-iau-1",
+        "haumea-iau-2"
+      ],
+      "explicitFrameAdapter": 0,
+      "unknownMeanRadius": 2
+    },
+    {
+      "id": "makemake",
+      "confirmedInSnapshot": 1,
+      "models": 1,
+      "featured": 1,
+      "storedKnownCount": 1,
+      "storedCountAsOf": "2026-10-28",
+      "schematic": [
+        "makemake-s-2015-136472-1"
+      ],
+      "explicitFrameAdapter": 0,
+      "unknownMeanRadius": 1
+    }
+  ],
+  "orbitalDispositions": [
+    {
+      "id": "ariel",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "callisto",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "deimos",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "dione",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "enceladus",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "eris-iau-1",
+      "disposition": "explicit-schematic-no-orbit",
+      "alternatives": 0
+    },
+    {
+      "id": "europa",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "ganymede",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "haumea-iau-1",
+      "disposition": "explicit-schematic-no-orbit",
+      "alternatives": 0
+    },
+    {
+      "id": "haumea-iau-2",
+      "disposition": "explicit-schematic-no-orbit",
+      "alternatives": 0
+    },
+    {
+      "id": "iapetus",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "io",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "makemake-s-2015-136472-1",
+      "disposition": "explicit-schematic-no-orbit",
+      "alternatives": 0
+    },
+    {
+      "id": "miranda",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "moon",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "oberon",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "phobos",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "rhea",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "saturn-s-2009-s1",
+      "disposition": "explicit-schematic-no-orbit",
+      "alternatives": 0
+    },
+    {
+      "id": "titan",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    },
+    {
+      "id": "titania",
+      "disposition": "historical-adapter-review",
+      "alternatives": 1
+    }
+  ],
+  "errors": []
+}
