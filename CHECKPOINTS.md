@@ -995,3 +995,17 @@ Source SHA:86781f006e5a1b485d3c50e5a60737a2afc02a28. Full ZIP SHA-256:A32C0F5341
 E5-C5: dated Saturn family293; full465 moon activation with bounded rendering and scientific frame checks
 
 Source SHA:b8b07e5479d1e498f4e8bdb505de102323180571. ZIP SHA-256:95FAD627654F2101E8474E09E394515B01C0CA0BF59B6E8FEB341ABF25D44571. Audit PASS:2238 entries/0 failed,1707 tracked+10 originals exact bytes; archived HEAD/exclusions verified. Integrity only, not restore/rebuild. Verify310 app+11 diagnostic PASS;486 bodies/465 moons, no catalogue-only identities in frozen2026-10-28 set. Added285 Saturn models/293 totalfamily;284 newmeanorbits+S2009S1 explicitly static/noorbit. Fiveindependentnormalchecks inclPhoebe+SAT480fractionalepoch,8oldscientificJSONbytepreserved,8JPLmeans/277unknownradii. Sharedgeometries+onepointdraw/family+12spherebudget, boundedstaticS1slot/pericenteraboverings, limitedsidebarwithfullsearch/catalogue; avoidunnecessarywholeworldcamerarecompute.24localcontext/catalogue/Earth/SuncasesPASS; final19mobileprototype/Jupiter/SaturnPASSsequentially after earlier shared-server ERR_CONNECTION_REFUSED (not accepted). Production24PNG1600×1000/393×727/build/runnerhashesreviewed; GPUbaseline/3/5 exactly279buffers/1267632bytes/13programs/0shaders/5textures, boundedsoftwareonly. Newfull92-caseCI mustpassonfinalseparatejournalSHA; officialjobannotations+ignoredoutputsproof verifyresult. Memoryproject/dailyconcise state/nextE5-D saved/readback. ScientificE5-D/P1/finalmaterials/effects/devices/lateheap/owneracceptanceopen. Sitesnotpublished.
+
+## cp/20261114-1352-e5d-system-audit
+
+| | |
+|---|---|
+| Date | 2026-11-14 13:53 |
+| Branch | main |
+| Commit | b67a6e4 |
+| Committed now | yes |
+| Archive | quasarium_full_20261114-135233_e5d-system-audit.zip |
+
+E5-D: reconcile 486 bodies and all 465 dated satellites across 13 families; scientific dispositions and legacy-orbit priority; 313 app tests and production UI QA; local only
+
+Source SHA:b67a6e4cc4c9ab44dfe6b0df847158d290836c68. ZIP SHA-256:17C4C893505CDAB3B990740C976B0B05E8D616E618B5FBB368ADB6B70B34B5D8. Archive audit PASS; exact tracked/original bytes, archived main HEAD and exclusions checked; see outputs/e5d-archive-audit.json. Integrity only, not a fresh restore/rebuild. E5-D:486 bodies/465 moons/13 families match frozen2026-10-28 membership and all featured sets;5 schematic placements remain explicit. Cross-family offline audit and3 meaningful tests added;313 app(240unit+73integration)+11diagnostic PASS, build/typecheck/lint/source guards PASS; encoding965files PASS. Production4PNG1600×1000/393×727 reviewed and build/runner/frame SHA verified,0page/shader/overflow/DEV errors. Browser installed pinned131 from official current CDN at120s network timeout after stale-mirror failures; browser test thresholds unchanged. Initial mobile test hidden locator corrected to explicit schematic card; failed attempt not accepted. Current status/pointers/implemented-local component corrected; no scientific JSON changes. Memory concise state/next P1-02B saved and read back. Next16 legacy orbits/48 angles and15 plane adapters, then dated counts/other dispositions; P1 and P2–P9 open. Sites not published. Full92-case CI must pass for the separate final journal SHA; official check-runs/annotations and ignored outputs/e5d-final-proof.json record exact result.
