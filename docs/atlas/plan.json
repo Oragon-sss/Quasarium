@@ -419,6 +419,18 @@
       "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-class=CEN&sort=spkid&limit=128&full-prec=1",
       "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
       "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "dated-moon-counts",
+      "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+      "scope": "P1-02B-2: explicit confirmed planetary counts in exact archived2026-10-28 discovery headers; reviewed offline, not live census.",
+      "reviewedAt": "2026-11-14"
+    },
+    {
+      "id": "earth-only-moon",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "scope": "P1-02B-2: exact archived2026-10-28 completeness statement that Moon is Earths only natural satellite; offline review.",
+      "reviewedAt": "2026-11-14"
     }
   ],
   "proposed": [],

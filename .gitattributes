@@ -64,3 +64,5 @@ data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*.txt -text -whitespace
 data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*.tpc -text -whitespace
 data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*-before.json -text -whitespace
 docs/reports/codex/p1-02b-legacy-orbits/*.log -text -whitespace
+data/raw-snapshots/p1-02b-counts-2026-11-14/*-before.json -text -whitespace
+docs/reports/codex/p1-02b-counts/*.log -text -whitespace

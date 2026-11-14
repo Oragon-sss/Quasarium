@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { isPlaceholderBody, PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
 import { validateCatalogue } from '@data/schema/celestialBody';
 import { LEGACY_ORBIT_IDS, LEGACY_ORBIT_ROOT } from '../../../scripts/legacy-moon-orbits';
+import { PARENT_COUNTS, PARENT_COUNT_ROOT } from '../../../scripts/parent-moon-counts';
 import {
   atlasPlanSchema,
   auditBody,
@@ -102,9 +103,11 @@ describe('body readiness registry', () => {
                 readFileSync('data/raw-snapshots/e5c2-neptune-2026-11-12/triton-before.json', 'utf8'),
               ),
             )
-          : LEGACY_ORBIT_IDS.some((id) => id === row.id)
-            ? auditBody(JSON.parse(readFileSync(`${LEGACY_ORBIT_ROOT}/${row.id}-before.json`, 'utf8')))
-            : row,
+          : Object.hasOwn(PARENT_COUNTS, row.id)
+            ? auditBody(JSON.parse(readFileSync(`${PARENT_COUNT_ROOT}/${row.id}-before.json`, 'utf8')))
+            : LEGACY_ORBIT_IDS.some((id) => id === row.id)
+              ? auditBody(JSON.parse(readFileSync(`${LEGACY_ORBIT_ROOT}/${row.id}-before.json`, 'utf8')))
+              : row,
       );
     expect(historical.flatMap((row) => row.declared)).toHaveLength(168);
     expect(audit.totals.declaredTodos).toBeGreaterThan(168);

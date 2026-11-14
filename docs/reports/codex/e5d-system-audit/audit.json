@@ -43,8 +43,8 @@
       "confirmedInSnapshot": 1,
       "models": 1,
       "featured": 1,
-      "storedKnownCount": null,
-      "storedCountAsOf": null,
+      "storedKnownCount": 1,
+      "storedCountAsOf": "2026-10-28",
       "schematic": [],
       "explicitFrameAdapter": 1,
       "unknownMeanRadius": 0
@@ -54,8 +54,8 @@
       "confirmedInSnapshot": 2,
       "models": 2,
       "featured": 2,
-      "storedKnownCount": null,
-      "storedCountAsOf": null,
+      "storedKnownCount": 2,
+      "storedCountAsOf": "2026-10-28",
       "schematic": [],
       "explicitFrameAdapter": 2,
       "unknownMeanRadius": 0
@@ -65,8 +65,8 @@
       "confirmedInSnapshot": 115,
       "models": 115,
       "featured": 115,
-      "storedKnownCount": null,
-      "storedCountAsOf": null,
+      "storedKnownCount": 115,
+      "storedCountAsOf": "2026-10-28",
       "schematic": [],
       "explicitFrameAdapter": 115,
       "unknownMeanRadius": 106
@@ -76,8 +76,8 @@
       "confirmedInSnapshot": 293,
       "models": 293,
       "featured": 293,
-      "storedKnownCount": null,
-      "storedCountAsOf": null,
+      "storedKnownCount": 293,
+      "storedCountAsOf": "2026-10-28",
       "schematic": [
         "saturn-s-2009-s1"
       ],
@@ -89,8 +89,8 @@
       "confirmedInSnapshot": 29,
       "models": 29,
       "featured": 29,
-      "storedKnownCount": null,
-      "storedCountAsOf": null,
+      "storedKnownCount": 29,
+      "storedCountAsOf": "2026-10-28",
       "schematic": [],
       "explicitFrameAdapter": 29,
       "unknownMeanRadius": 14
@@ -100,8 +100,8 @@
       "confirmedInSnapshot": 16,
       "models": 16,
       "featured": 16,
-      "storedKnownCount": null,
-      "storedCountAsOf": null,
+      "storedKnownCount": 16,
+      "storedCountAsOf": "2026-10-28",
       "schematic": [],
       "explicitFrameAdapter": 16,
       "unknownMeanRadius": 8

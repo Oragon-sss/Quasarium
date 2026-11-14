@@ -1,0 +1,162 @@
+{
+  "id": "earth",
+  "kind": "planet",
+  "parentId": "sun",
+  "names": {
+    "ru": "Земля",
+    "en": "Earth"
+  },
+  "physical": {
+    "radiusKm": 6371.0084,
+    "equatorialRadiusKm": 6378.1366,
+    "polarRadiusKm": null,
+    "massKg": 5.97217e+24,
+    "densityGCm3": 5.5134,
+    "surfaceGravityMs2": 9.8,
+    "rotationPeriodHours": 23.93447232,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 149598261.1504425,
+    "eccentricity": 0.01671123,
+    "inclinationDeg": 0.00001531,
+    "orbitalPeriodDays": 365.25636713062755,
+    "longitudeOfAscendingNodeDeg": 0,
+    "argumentOfPeriapsisDeg": 102.93768193,
+    "meanAnomalyAtEpochDeg": 357.52688973,
+    "epoch": "J2000",
+    "referenceFrame": "mean ecliptic and equinox of J2000"
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": null
+  },
+  "satellites": {
+    "knownCount": null,
+    "knownCountAsOf": null,
+    "featured": [
+      "moon"
+    ]
+  },
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "earth"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.0001
+    },
+    {
+      "field": "physical.equatorialRadiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.0001
+    },
+    {
+      "field": "physical.massKg",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as ×10^24 kg; converted to kg without rounding.",
+      "uncertainty": 279999999999999970000
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.0003
+    },
+    {
+      "field": "physical.surfaceGravityMs2",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as equatorial gravity."
+    },
+    {
+      "field": "physical.rotationPeriodHours",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published sidereal rotation period of 0.99726968 days. A negative value means retrograde rotation."
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as 1.00000261 au; converted using 1 au = 149597870.7 km (IAU 2012). Published for the Earth-Moon barycentre rather than for Earth itself."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published for the Earth-Moon barycentre rather than for Earth itself."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published as -0.00001531° with respect to the mean ecliptic of J2000. Stored as magnitude, since inclination is defined on [0, 180]. Published for the Earth-Moon barycentre rather than for Earth itself."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Published for the Earth-Moon barycentre rather than for Earth itself."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived: longitude of perihelion (102.93768193°) minus longitude of ascending node (0°), normalised to [0, 360). Published for the Earth-Moon barycentre rather than for Earth itself."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived: mean longitude (100.46457166°) minus longitude of perihelion (102.93768193°), normalised to [0, 360). Published for the Earth-Moon barycentre rather than for Earth itself."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published mean longitude rate of 35999.37244981°/century: one revolution is 360°, so the period is 360 × 36525 ÷ rate days. Published for the Earth-Moon barycentre rather than for Earth itself."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "retrievedAt": "2026-08-20"
+    }
+  ],
+  "todo": [
+    "TODO(data): environment.meanTemperatureK — no source consulted published it",
+    "TODO(data): environment.atmosphere — needs a citable source",
+    "TODO(data): physical.axialTiltDeg — needs a citable source",
+    "TODO(data): highlights — editorial text, needs review before release",
+    "TODO(data): environment.hasRings — needs a citable source, not assumed",
+    "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted"
+  ]
+}

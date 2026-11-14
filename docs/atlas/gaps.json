@@ -2,9 +2,9 @@
   "reviewedAt": "2026-11-14",
   "totals": {
     "bodies": 486,
-    "declaredTodos": 1637,
-    "missingFields": 6609,
-    "undeclaredMissingFields": 104
+    "declaredTodos": 1631,
+    "missingFields": 6597,
+    "undeclaredMissingFields": 98
   },
   "policies": {
     "editorial": {
@@ -440,19 +440,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "earth/todo-6",
-          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
-          "fields": [
-            "satellites.knownCount"
-          ],
-          "routes": [
-            {
-              "field": "satellites.knownCount",
-              "policy": "count"
-            }
-          ]
         }
       ],
       "missing": [
@@ -490,16 +477,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "satellites.knownCount",
-          "declared": true,
-          "policy": "count"
-        },
-        {
-          "field": "satellites.knownCountAsOf",
-          "declared": false,
-          "policy": "count"
         },
         {
           "field": "highlights",
@@ -712,19 +689,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "mars/todo-6",
-          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
-          "fields": [
-            "satellites.knownCount"
-          ],
-          "routes": [
-            {
-              "field": "satellites.knownCount",
-              "policy": "count"
-            }
-          ]
         }
       ],
       "missing": [
@@ -762,16 +726,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "satellites.knownCount",
-          "declared": true,
-          "policy": "count"
-        },
-        {
-          "field": "satellites.knownCountAsOf",
-          "declared": false,
-          "policy": "count"
         },
         {
           "field": "highlights",
@@ -1120,19 +1074,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "jupiter/todo-6",
-          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
-          "fields": [
-            "satellites.knownCount"
-          ],
-          "routes": [
-            {
-              "field": "satellites.knownCount",
-              "policy": "count"
-            }
-          ]
         }
       ],
       "missing": [
@@ -1170,16 +1111,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "satellites.knownCount",
-          "declared": true,
-          "policy": "count"
-        },
-        {
-          "field": "satellites.knownCountAsOf",
-          "declared": false,
-          "policy": "count"
         },
         {
           "field": "highlights",
@@ -1800,19 +1731,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "saturn/todo-6",
-          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
-          "fields": [
-            "satellites.knownCount"
-          ],
-          "routes": [
-            {
-              "field": "satellites.knownCount",
-              "policy": "count"
-            }
-          ]
         }
       ],
       "missing": [
@@ -1850,16 +1768,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "satellites.knownCount",
-          "declared": true,
-          "policy": "count"
-        },
-        {
-          "field": "satellites.knownCountAsOf",
-          "declared": false,
-          "policy": "count"
         },
         {
           "field": "highlights",
@@ -2616,19 +2524,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "uranus/todo-6",
-          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
-          "fields": [
-            "satellites.knownCount"
-          ],
-          "routes": [
-            {
-              "field": "satellites.knownCount",
-              "policy": "count"
-            }
-          ]
         }
       ],
       "missing": [
@@ -2666,16 +2561,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "satellites.knownCount",
-          "declared": true,
-          "policy": "count"
-        },
-        {
-          "field": "satellites.knownCountAsOf",
-          "declared": false,
-          "policy": "count"
         },
         {
           "field": "highlights",
@@ -3296,19 +3181,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "neptune/todo-6",
-          "note": "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted",
-          "fields": [
-            "satellites.knownCount"
-          ],
-          "routes": [
-            {
-              "field": "satellites.knownCount",
-              "policy": "count"
-            }
-          ]
         }
       ],
       "missing": [
@@ -3346,16 +3218,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "satellites.knownCount",
-          "declared": true,
-          "policy": "count"
-        },
-        {
-          "field": "satellites.knownCountAsOf",
-          "declared": false,
-          "policy": "count"
         },
         {
           "field": "highlights",

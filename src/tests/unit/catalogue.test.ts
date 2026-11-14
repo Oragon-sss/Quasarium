@@ -219,9 +219,10 @@ describe('honesty about gaps', () => {
     expect(need('sun').todo.join(' ')).toContain('massKg');
   });
 
-  it('leaves per-planet moon counts null where no source published them', () => {
-    expect(need('jupiter').satellites?.knownCount).toBeNull();
-    expect(need('jupiter').todo.join(' ')).toContain('knownCount');
+  it('dates an adopted confirmed count to its source census', () => {
+    expect(need('jupiter').satellites?.knownCount).toBe(115);
+    expect(need('jupiter').satellites?.knownCountAsOf).toBe('2026-10-28');
+    expect(need('jupiter').todo.join(' ')).not.toContain('satellites.knownCount');
   });
 
   it('records zero known moons for Mercury and Venus, which a source did state', () => {

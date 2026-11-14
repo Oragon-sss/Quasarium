@@ -80,6 +80,9 @@ jobs:
       - name: Legacy satellite orbit qualification
         run: pnpm check:legacy-orbits
 
+      - name: Dated parent satellite counts
+        run: pnpm check:parent-counts
+
       - name: Build
         run: pnpm build
 

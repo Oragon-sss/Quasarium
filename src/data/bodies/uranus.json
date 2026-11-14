@@ -35,8 +35,8 @@
     "hasRings": null
   },
   "satellites": {
-    "knownCount": null,
-    "knownCountAsOf": null,
+    "knownCount": 29,
+    "knownCountAsOf": "2026-10-28",
     "featured": [
       "ariel",
       "miranda",
@@ -175,6 +175,20 @@
       "source": "NASA/JPL Solar System Dynamics — Approximate Positions of the Planets, Table 1",
       "sourceUrl": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
       "retrievedAt": "2026-08-20"
+    },
+    {
+      "field": "satellites.knownCount",
+      "source": "JPL — Planetary Satellite Discovery Circumstances",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+      "retrievedAt": "2026-10-28",
+      "note": "Confirmed membership in frozen2026-10-28 census; 29 natural satellites. Count is independent of featured/visible models. Date is source snapshot, not current-world census or edit date; raw source SHA verified offline."
+    },
+    {
+      "field": "satellites.knownCountAsOf",
+      "source": "JPL — Planetary Satellite Discovery Circumstances",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+      "retrievedAt": "2026-10-28",
+      "note": "Confirmed membership in frozen2026-10-28 census; 29 natural satellites. Count is independent of featured/visible models. Date is source snapshot, not current-world census or edit date; raw source SHA verified offline."
     }
   ],
   "todo": [
@@ -182,7 +196,6 @@
     "TODO(data): environment.atmosphere — needs a citable source",
     "TODO(data): physical.axialTiltDeg — needs a citable source",
     "TODO(data): highlights — editorial text, needs review before release",
-    "TODO(data): environment.hasRings — needs a citable source, not assumed",
-    "TODO(data): satellites.knownCount — no per-planet confirmed count was published on the pages consulted"
+    "TODO(data): environment.hasRings — needs a citable source, not assumed"
   ]
 }
