@@ -1,0 +1,11 @@
+{
+    "archive":  "quasarium_full_20261114-135233_e5d-system-audit.zip",
+    "sha256":  "17C4C893505CDAB3B990740C976B0B05E8D616E618B5FBB368ADB6B70B34B5D8",
+    "entries":  2299,
+    "failedEntries":  0,
+    "trackedCompared":  1720,
+    "originalsCompared":  10,
+    "archivedHead":  "b67a6e4cc4c9ab44dfe6b0df847158d290836c68",
+    "exclusions":  "PASS",
+    "qualification":  "File integrity only; not a restore/rebuild test."
+}

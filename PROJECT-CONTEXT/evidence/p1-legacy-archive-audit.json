@@ -1,0 +1,11 @@
+{
+    "archive":  "quasarium_full_20261114-172013_p1-02b-legacy-orbits.zip",
+    "sha256":  "AD36B501BB2076DB3473FC5D7457334D8238616057BAEE0FD2FA4D617DA516A0",
+    "entries":  2518,
+    "failedEntries":  0,
+    "trackedCompared":  1809,
+    "originalsCompared":  10,
+    "archivedHead":  "d6b214b5f00860741e1b334d11d7c28986eb0e1a",
+    "exclusions":  "PASS",
+    "qualification":  "File integrity only; not a restore/rebuild test."
+}

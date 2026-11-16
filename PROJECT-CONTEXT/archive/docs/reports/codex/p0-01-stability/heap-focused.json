@@ -1,0 +1,91 @@
+{
+  "before": {
+    "native": {
+      "WebGLBuffer": 317,
+      "WebGLProgram": 10,
+      "WebGLShader": 20,
+      "WebGLTexture": 8
+    },
+    "objects": {
+      "Mesh": 65,
+      "Group": 55,
+      "SphereGeometry": 105,
+      "BufferGeometry": 86,
+      "Scene": 1,
+      "RingGeometry": 2,
+      "TubeGeometry": 4,
+      "PlaneGeometry": 1
+    }
+  },
+  "after": {
+    "native": {
+      "WebGLBuffer": 329,
+      "WebGLTexture": 8,
+      "WebGLProgram": 10,
+      "WebGLShader": 20
+    },
+    "objects": {
+      "SphereGeometry": 105,
+      "TubeGeometry": 4,
+      "Scene": 1,
+      "BufferGeometry": 86,
+      "Mesh": 65,
+      "Group": 55,
+      "RingGeometry": 2,
+      "PlaneGeometry": 1
+    }
+  },
+  "added": [
+    {
+      "type": "TubeGeometry",
+      "uuid": "b2b5c7a5-06d6-4b96-b8fd-c50978dff56f"
+    },
+    {
+      "type": "TubeGeometry",
+      "uuid": "aec888a9-5c81-40fa-b0ae-1de9bdb66da6"
+    },
+    {
+      "type": "TubeGeometry",
+      "uuid": "ddc66484-cd96-447f-8daa-f18d574be463"
+    },
+    {
+      "type": "TubeGeometry",
+      "uuid": "454fae9e-3792-43ce-b93c-d98aa63c08a8"
+    },
+    {
+      "type": "SphereGeometry",
+      "uuid": "01be97a6-e29f-49ce-b41a-7726b9e8ad49"
+    },
+    {
+      "type": "SphereGeometry",
+      "uuid": "c6011430-49a1-46d4-bfed-bb876a2f2d0e"
+    }
+  ],
+  "removed": [
+    {
+      "type": "SphereGeometry",
+      "uuid": "77291f6a-4d50-45bd-bc06-08177e8faf04"
+    },
+    {
+      "type": "SphereGeometry",
+      "uuid": "7df7ad98-30ee-42e4-b01f-e5a95edd99fc"
+    },
+    {
+      "type": "TubeGeometry",
+      "uuid": "d01dc4e7-1c84-43e0-a313-cbe24a6f5b11"
+    },
+    {
+      "type": "TubeGeometry",
+      "uuid": "36ae458b-f2d9-461e-913a-5cb77a6dda8a"
+    },
+    {
+      "type": "TubeGeometry",
+      "uuid": "dc8434ce-b6a0-4c01-9f2c-78c2e6168cea"
+    },
+    {
+      "type": "TubeGeometry",
+      "uuid": "aa0e3335-822a-4186-9dc3-480c7dd57345"
+    }
+  ],
+  "limitations": "Public type/uuid properties identify Three objects structurally; not a dominator/retained-size proof or direct VRAM accounting."
+}

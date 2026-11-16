@@ -1,0 +1,156 @@
+[
+  {
+    "code": "801",
+    "source": {
+      "sourceName": "Triton",
+      "code": "801",
+      "model": "NEP098",
+      "frame": "equatorial",
+      "epochTdb": "2000-01-01.5",
+      "aKm": 354800,
+      "e": 0,
+      "periapsisDeg": 0,
+      "meanAnomalyDeg": 63,
+      "inclinationDeg": 157.3,
+      "nodeDeg": 177.7,
+      "periodDays": 5.8792,
+      "apsisPeriodYears": 675.2,
+      "nodePeriodYears": 299.4,
+      "poleRaDeg": null,
+      "poleDecDeg": null,
+      "tiltDeg": null,
+      "reference": "53"
+    },
+    "checks": [
+      {
+        "mode": "mean-pole",
+        "planeNormalDifferenceDeg": 0.476572873962837,
+        "positionDirectionDifferenceDeg": 4.584267582888489,
+        "radiusRatio": 1.0002357571705094,
+        "pole": [
+          299.36,
+          43.46
+        ]
+      },
+      {
+        "mode": "pck-j2000-pole",
+        "planeNormalDifferenceDeg": 0.08093490206220808,
+        "positionDirectionDifferenceDeg": 4.579528882228132,
+        "radiusRatio": 1.0002357571705094,
+        "pole": [
+          299.33373895877264,
+          42.95035902184485
+        ]
+      }
+    ]
+  },
+  {
+    "code": "803",
+    "source": {
+      "sourceName": "Naiad",
+      "code": "803",
+      "model": "NEP098",
+      "frame": "equatorial",
+      "epochTdb": "2000-01-01.5",
+      "aKm": 48300,
+      "e": 0.001,
+      "periapsisDeg": 144.5,
+      "meanAnomalyDeg": 6.1,
+      "inclinationDeg": 4.7,
+      "nodeDeg": 38.7,
+      "periodDays": 0.2951,
+      "apsisPeriodYears": 0.3,
+      "nodePeriodYears": 0.6,
+      "poleRaDeg": null,
+      "poleDecDeg": null,
+      "tiltDeg": null,
+      "reference": "53"
+    },
+    "checks": [
+      {
+        "mode": "mean-pole",
+        "planeNormalDifferenceDeg": 0.5194730048374305,
+        "positionDirectionDifferenceDeg": 61.10416219550721,
+        "radiusRatio": 1.0006720038197392,
+        "pole": [
+          299.36,
+          43.46
+        ]
+      },
+      {
+        "mode": "pck-j2000-pole",
+        "planeNormalDifferenceDeg": 0.07357302057850347,
+        "positionDirectionDifferenceDeg": 61.11407402252794,
+        "radiusRatio": 1.0006720038197392,
+        "pole": [
+          299.33373895877264,
+          42.95035902184485
+        ]
+      }
+    ]
+  },
+  {
+    "code": "802",
+    "source": {
+      "sourceName": "Nereid",
+      "code": "802",
+      "model": "NEP105",
+      "frame": "ecliptic",
+      "epochTdb": "2020-01-01.0",
+      "aKm": 5513900,
+      "e": 0.751,
+      "periapsisDeg": 296.8,
+      "meanAnomalyDeg": 318.5,
+      "inclinationDeg": 5.1,
+      "nodeDeg": 319.5,
+      "periodDays": 360.133039,
+      "apsisPeriodYears": 7990.433,
+      "nodePeriodYears": 9426.334,
+      "poleRaDeg": null,
+      "poleDecDeg": null,
+      "tiltDeg": null,
+      "reference": "44"
+    },
+    "checks": [
+      {
+        "mode": "ecliptic-j2000",
+        "planeNormalDifferenceDeg": 0.0749320425433592,
+        "positionDirectionDifferenceDeg": 0.7402335720315233,
+        "radiusRatio": 1.004171007831338,
+        "pole": null
+      }
+    ]
+  },
+  {
+    "code": "810",
+    "source": {
+      "sourceName": "Psamathe",
+      "code": "810",
+      "model": "NEP104",
+      "frame": "ecliptic",
+      "epochTdb": "2020-01-01.0",
+      "aKm": 47646600,
+      "e": 0.413,
+      "periapsisDeg": 148.2,
+      "meanAnomalyDeg": 183.2,
+      "inclinationDeg": 127.8,
+      "nodeDeg": 302.9,
+      "periodDays": 9149,
+      "apsisPeriodYears": 1484,
+      "nodePeriodYears": 1333,
+      "poleRaDeg": null,
+      "poleDecDeg": null,
+      "tiltDeg": null,
+      "reference": "43"
+    },
+    "checks": [
+      {
+        "mode": "ecliptic-j2000",
+        "planeNormalDifferenceDeg": 14.110123382750634,
+        "positionDirectionDifferenceDeg": 85.14831806696529,
+        "radiusRatio": 1.3517349962329712,
+        "pole": null
+      }
+    ]
+  }
+]

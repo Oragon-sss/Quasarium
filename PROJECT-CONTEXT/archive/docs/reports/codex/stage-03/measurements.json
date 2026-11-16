@@ -1,0 +1,272 @@
+{
+  "measurements": [
+    {
+      "name": "solar-system",
+      "state": {
+        "level": "SOLAR_SYSTEM",
+        "path": [],
+        "focusedId": null,
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 58.27160493827162,
+        "calls": 23,
+        "triangles": 18436,
+        "geometries": 21,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "sun-closeup",
+      "state": {
+        "level": "SOLAR_SYSTEM",
+        "path": [],
+        "focusedId": "sun",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 59.95203837216102,
+        "calls": 3,
+        "triangles": 6020,
+        "geometries": 3,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "jupiter",
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "jupiter"
+        ],
+        "focusedId": "jupiter",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 60.00393468283438,
+        "calls": 10,
+        "triangles": 7362,
+        "geometries": 10,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "europa",
+      "state": {
+        "level": "BODY_DETAIL",
+        "path": [
+          "jupiter",
+          "europa"
+        ],
+        "focusedId": "europa",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 60.00393468283438,
+        "calls": 2,
+        "triangles": 1474,
+        "geometries": 2,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "moon",
+      "state": {
+        "level": "BODY_DETAIL",
+        "path": [
+          "earth",
+          "moon"
+        ],
+        "focusedId": "moon",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 59.958029383719925,
+        "calls": 2,
+        "triangles": 1474,
+        "geometries": 2,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "saturn",
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "saturn"
+        ],
+        "focusedId": "saturn",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 59.9101347978033,
+        "calls": 14,
+        "triangles": 9154,
+        "geometries": 13,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "titan",
+      "state": {
+        "level": "BODY_DETAIL",
+        "path": [
+          "saturn",
+          "titan"
+        ],
+        "focusedId": "titan",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 60.009837678307925,
+        "calls": 2,
+        "triangles": 1474,
+        "geometries": 2,
+        "textures": 0,
+        "lowQuality": false
+      },
+      "overflow": false
+    },
+    {
+      "name": "mobile-system",
+      "state": {
+        "level": "SOLAR_SYSTEM",
+        "path": [],
+        "focusedId": null,
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 59.90415335320666,
+        "calls": 23,
+        "triangles": 14580,
+        "geometries": 21,
+        "textures": 0,
+        "lowQuality": true
+      },
+      "overflow": false
+    },
+    {
+      "name": "mobile-sun",
+      "state": {
+        "level": "SOLAR_SYSTEM",
+        "path": [],
+        "focusedId": "sun",
+        "hoveredId": null,
+        "isTransitioning": false
+      },
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "diagnostics": {
+        "fps": 59.9820054012398,
+        "calls": 3,
+        "triangles": 2164,
+        "geometries": 3,
+        "textures": 0,
+        "lowQuality": true
+      },
+      "overflow": false
+    }
+  ],
+  "cycles": [
+    {
+      "fps": 59.92808629359011,
+      "calls": 4,
+      "triangles": 2946,
+      "geometries": 4,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    },
+    {
+      "fps": 59.93407251880039,
+      "calls": 4,
+      "triangles": 2946,
+      "geometries": 4,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    },
+    {
+      "fps": 59.92808629359013,
+      "calls": 4,
+      "triangles": 2946,
+      "geometries": 4,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    },
+    {
+      "fps": 59.904153353206645,
+      "calls": 4,
+      "triangles": 2946,
+      "geometries": 4,
+      "textures": 0,
+      "lowQuality": false,
+      "state": {
+        "level": "PLANET_SYSTEM",
+        "path": [
+          "earth"
+        ],
+        "focusedId": "earth",
+        "hoveredId": null,
+        "isTransitioning": false
+      }
+    }
+  ],
+  "frames": {
+    "p50": 16.69999999999709,
+    "p95": 17.099999999998545
+  },
+  "errors": []
+}

@@ -1,0 +1,11 @@
+{
+    "archive":  "quasarium_full_20261113-114621_e5c3-uranus-family.zip",
+    "sha256":  "81C57E30AA36D49F18186E4965C146E30233229B8F4560D2F331D4A0A4215FA1",
+    "entries":  2251,
+    "failedEntries":  0,
+    "trackedCompared":  1219,
+    "originalsCompared":  10,
+    "archivedHead":  "e0f0946c4b8d2ac9db21035c43524491f53c55ea",
+    "exclusions":  "PASS",
+    "qualification":  "File integrity only; not a restore/rebuild test."
+}

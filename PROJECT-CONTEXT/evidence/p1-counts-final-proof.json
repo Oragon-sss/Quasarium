@@ -1,0 +1,192 @@
+{
+  "stage": "P1-02B-2",
+  "headSha": "244e02317cf40a6e743aa8fbcb6f6fd86a3824e6",
+  "cleanTree": true,
+  "sourceSha": "1dd0d00c2fcb435b8e8a62789a31b55e41951911",
+  "checkpointTag": "cp/20261114-2221-p1-02b-parent-counts",
+  "archive": {
+    "archive": "quasarium_full_20261114-222132_p1-02b-parent-counts.zip",
+    "sha256": "4B7E8C3B68C9C2C7CE5F2B22188045F15F5E647152C05B823EEAF30DE03E7830",
+    "entries": 2600,
+    "failedEntries": 0,
+    "trackedCompared": 1829,
+    "originalsCompared": 10,
+    "archivedHead": "1dd0d00c2fcb435b8e8a62789a31b55e41951911",
+    "exclusions": "PASS",
+    "qualification": "File integrity only; not a restore/rebuild test."
+  },
+  "ci": {
+    "headSha": "244e02317cf40a6e743aa8fbcb6f6fd86a3824e6",
+    "runId": "43631805212",
+    "url": "https://github.com/Oragon-sss/Quasarium/actions/runs/43631805212",
+    "status": "completed",
+    "conclusion": "success",
+    "failed": false,
+    "statusSource": "Official check-runs matched by exact head_sha and Actions run URL; success requires all three expected jobs.",
+    "jobs": [
+      {
+        "id": 132560299366,
+        "name": "browser (mobile)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 132560299365,
+        "name": "browser (desktop)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 132559841565,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "browser": {
+      "passed": 92,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "retries": 0
+    }
+  },
+  "localVerify": {
+    "app": 320,
+    "unit": 247,
+    "integration": 73,
+    "diagnostic": 11,
+    "encodingFiles": 1004,
+    "result": "PASS",
+    "log": "docs/reports/codex/p1-02b-counts/verify.log"
+  },
+  "production": {
+    "accepted": true,
+    "browser": "131.0.6778.33",
+    "runnerSHA256": "cf96ae065076572ab862c592deab1a21c3b1f6a41697842645eab68af1ed3cb2",
+    "build": [
+      {
+        "file": "index-BI8b1f1V.css",
+        "sha256": "9ee18a53b00ae8beafac8e7b81b05b003cb8e3394b72af06b25551311815198f"
+      },
+      {
+        "file": "index-DGamBMoC.js",
+        "sha256": "9226d6d8926ac9f960dd646722c63edac5cc4986b7df941f49844f3e19127276"
+      },
+      {
+        "file": "react-DfHzj6yB.js",
+        "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+      },
+      {
+        "file": "SatelliteParameters-B1HfdEWX.js",
+        "sha256": "c08cf52259658dc990f485cedfa56514f28198e82b9e9ba6411a05201835423e"
+      },
+      {
+        "file": "three-AHgZOz8i.js",
+        "sha256": "816dc17056027adbc05ce80fce80878cbbd55a255360e950f99dc9a76d0f5e1d"
+      }
+    ],
+    "families": [
+      {
+        "viewport": "desktop",
+        "id": "earth",
+        "count": 1,
+        "status": "Найдено: 1. Страница 1 из 1."
+      },
+      {
+        "viewport": "desktop",
+        "id": "mars",
+        "count": 2,
+        "status": "Найдено: 2. Страница 1 из 1."
+      },
+      {
+        "viewport": "desktop",
+        "id": "jupiter",
+        "count": 115,
+        "status": "Найдено: 115. Страница 1 из 5."
+      },
+      {
+        "viewport": "desktop",
+        "id": "saturn",
+        "count": 293,
+        "status": "Найдено: 293. Страница 1 из 12."
+      },
+      {
+        "viewport": "desktop",
+        "id": "uranus",
+        "count": 29,
+        "status": "Найдено: 29. Страница 1 из 2."
+      },
+      {
+        "viewport": "desktop",
+        "id": "neptune",
+        "count": 16,
+        "status": "Найдено: 16. Страница 1 из 1."
+      },
+      {
+        "viewport": "mobile",
+        "id": "earth",
+        "count": 1,
+        "status": "Найдено: 1. Страница 1 из 1."
+      },
+      {
+        "viewport": "mobile",
+        "id": "mars",
+        "count": 2,
+        "status": "Найдено: 2. Страница 1 из 1."
+      },
+      {
+        "viewport": "mobile",
+        "id": "jupiter",
+        "count": 115,
+        "status": "Найдено: 115. Страница 1 из 5."
+      },
+      {
+        "viewport": "mobile",
+        "id": "saturn",
+        "count": 293,
+        "status": "Найдено: 293. Страница 1 из 12."
+      },
+      {
+        "viewport": "mobile",
+        "id": "uranus",
+        "count": 29,
+        "status": "Найдено: 29. Страница 1 из 2."
+      },
+      {
+        "viewport": "mobile",
+        "id": "neptune",
+        "count": 16,
+        "status": "Найдено: 16. Страница 1 из 1."
+      }
+    ],
+    "captures": [
+      {
+        "file": "desktop-earth-source.png",
+        "sha256": "277e808a2153502530f191d03fc7dc7fa267fe0d747c0da6613e738e7fbfaed7"
+      },
+      {
+        "file": "desktop-jupiter-catalogue.png",
+        "sha256": "14355aba5ab0974d664126e92687ed87d88fd8a13888bfe675d1156f19895a0f"
+      },
+      {
+        "file": "mobile-earth-source.png",
+        "sha256": "89e51814e6d654f85284d61d56cdcde8ae26a0529c2af0e3a6da2a431d522cb6"
+      },
+      {
+        "file": "mobile-jupiter-catalogue.png",
+        "sha256": "477645ce68210a5b18210c8dc3872fbc2ffda96fe302619f3b995478e9549308"
+      }
+    ],
+    "errors": [],
+    "limits": "Production scientific counts/source links and dated catalogue UI; no new renderer/performance/device qualification."
+  },
+  "memory": "Concise state and next P1-02B saved and read back.",
+  "publication": "None; Sites local-only instruction retained.",
+  "preview": "http://127.0.0.1:5173/",
+  "limits": [
+    "Frozen2026-10-28 census, not current discoveries or ephemerides.",
+    "Next P1-02B-3/4 physical values and dispositions remain open.",
+    "483 placeholder models; final surfaces/effects, devices, late memory, owner acceptance and restore/rebuild still open."
+  ]
+}

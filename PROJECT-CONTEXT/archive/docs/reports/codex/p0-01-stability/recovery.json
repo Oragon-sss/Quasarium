@@ -1,0 +1,491 @@
+{
+  "startedAt": "2026-10-21T18:09:13.354Z",
+  "mode": "recovery",
+  "cycles": 100,
+  "journey": [
+    {
+      "name": "Солнце",
+      "path": "/sun"
+    },
+    {
+      "name": "Меркурий",
+      "path": "/mercury/detail"
+    },
+    {
+      "name": "Венера",
+      "path": "/venus/detail"
+    },
+    {
+      "name": "Земля",
+      "path": "/earth/detail"
+    },
+    {
+      "name": "Луна",
+      "path": "/earth/moon"
+    },
+    {
+      "name": "Марс",
+      "path": "/mars/detail"
+    },
+    {
+      "name": "Деймос",
+      "path": "/mars/deimos"
+    },
+    {
+      "name": "Фобос",
+      "path": "/mars/phobos"
+    },
+    {
+      "name": "Юпитер",
+      "path": "/jupiter/detail"
+    },
+    {
+      "name": "Каллисто",
+      "path": "/jupiter/callisto"
+    },
+    {
+      "name": "Европа",
+      "path": "/jupiter/europa"
+    },
+    {
+      "name": "Ганимед",
+      "path": "/jupiter/ganymede"
+    },
+    {
+      "name": "Ио",
+      "path": "/jupiter/io"
+    },
+    {
+      "name": "Сатурн",
+      "path": "/saturn/detail"
+    },
+    {
+      "name": "Диона",
+      "path": "/saturn/dione"
+    },
+    {
+      "name": "Энцелад",
+      "path": "/saturn/enceladus"
+    },
+    {
+      "name": "Япет",
+      "path": "/saturn/iapetus"
+    },
+    {
+      "name": "Рея",
+      "path": "/saturn/rhea"
+    },
+    {
+      "name": "Титан",
+      "path": "/saturn/titan"
+    },
+    {
+      "name": "Уран",
+      "path": "/uranus/detail"
+    },
+    {
+      "name": "Ариэль",
+      "path": "/uranus/ariel"
+    },
+    {
+      "name": "Миранда",
+      "path": "/uranus/miranda"
+    },
+    {
+      "name": "Оберон",
+      "path": "/uranus/oberon"
+    },
+    {
+      "name": "Титания",
+      "path": "/uranus/titania"
+    },
+    {
+      "name": "Нептун",
+      "path": "/neptune/detail"
+    },
+    {
+      "name": "Тритон",
+      "path": "/neptune/triton"
+    }
+  ],
+  "runnerSHA256": "aacc825f25653e14a5bf7a86d9504f7a9ad5b1324d7ee94f539213a434d34048",
+  "sourceSHA": "213284bdb52c6a1205f6633eeca3537ebb3630bc",
+  "dirty": true,
+  "browser": "155.0.4283.62",
+  "buildFiles": [
+    {
+      "name": "index-DbRdsaMp.js",
+      "sha256": "02540c622059282f4bfdd079789261f1536881e70d4ea5ecca86dea30b56d72d"
+    },
+    {
+      "name": "index-sN3Y02q_.css",
+      "sha256": "4f8c66180120273d674723b9769ab5687dc8b904f7364f5031990768dd78268f"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "method": {
+    "input": "Programmatic DOM button activation invokes normal application handlers; not a manual usability test.",
+    "gpuProbe": true,
+    "weakResourceKeys": true,
+    "forcedGC": true,
+    "waitBetweenSelectionsMs": 100,
+    "viewport": [
+      1440,
+      960
+    ],
+    "limits": "Desktop only, Playwright/CDP attached; counts are not driver VRAM. No claim about all engines/devices."
+  },
+  "samples": [],
+  "idle": [],
+  "recovery": [
+    {
+      "label": 1,
+      "heap": {
+        "usedSize": 8743156,
+        "totalSize": 9691136,
+        "embedderHeapUsedSize": 1430504,
+        "backingStorageSize": 3854965
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 345,
+        "jsEventListeners": 231
+      },
+      "contexts": [
+        {
+          "draws": 0,
+          "epoch": 0,
+          "buffers": 0,
+          "bytes": 0,
+          "programs": 0,
+          "shaders": 0,
+          "textures": 0,
+          "creates": {},
+          "deletes": {},
+          "lost": 1,
+          "restored": 0,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        {
+          "draws": 65251,
+          "epoch": 1,
+          "buffers": 19,
+          "bytes": 60716,
+          "programs": 3,
+          "shaders": 0,
+          "textures": 4,
+          "creates": {
+            "textures": 18,
+            "buffers": 240,
+            "programs": 13,
+            "shaders": 26
+          },
+          "deletes": {
+            "shaders": 26,
+            "buffers": 24,
+            "textures": 6
+          },
+          "lost": 1,
+          "restored": 1,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ],
+      "history": 4,
+      "resources": 17,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 2,
+      "heap": {
+        "usedSize": 9003252,
+        "totalSize": 10215424,
+        "embedderHeapUsedSize": 1457520,
+        "backingStorageSize": 3855070
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 367,
+        "jsEventListeners": 231
+      },
+      "contexts": [
+        {
+          "draws": 0,
+          "epoch": 0,
+          "buffers": 0,
+          "bytes": 0,
+          "programs": 0,
+          "shaders": 0,
+          "textures": 0,
+          "creates": {},
+          "deletes": {},
+          "lost": 1,
+          "restored": 0,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        {
+          "draws": 80420,
+          "epoch": 2,
+          "buffers": 27,
+          "bytes": 481324,
+          "programs": 5,
+          "shaders": 0,
+          "textures": 7,
+          "creates": {
+            "textures": 25,
+            "buffers": 267,
+            "programs": 18,
+            "shaders": 36
+          },
+          "deletes": {
+            "shaders": 36,
+            "buffers": 24,
+            "textures": 6
+          },
+          "lost": 2,
+          "restored": 2,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ],
+      "history": 5,
+      "resources": 24,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 3,
+      "heap": {
+        "usedSize": 9134904,
+        "totalSize": 10215424,
+        "embedderHeapUsedSize": 1393216,
+        "backingStorageSize": 3855062
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 345,
+        "jsEventListeners": 231
+      },
+      "contexts": [
+        {
+          "draws": 0,
+          "epoch": 0,
+          "buffers": 0,
+          "bytes": 0,
+          "programs": 0,
+          "shaders": 0,
+          "textures": 0,
+          "creates": {},
+          "deletes": {},
+          "lost": 1,
+          "restored": 0,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        {
+          "draws": 97498,
+          "epoch": 3,
+          "buffers": 19,
+          "bytes": 60716,
+          "programs": 3,
+          "shaders": 0,
+          "textures": 4,
+          "creates": {
+            "textures": 29,
+            "buffers": 286,
+            "programs": 21,
+            "shaders": 42
+          },
+          "deletes": {
+            "shaders": 42,
+            "buffers": 24,
+            "textures": 6
+          },
+          "lost": 3,
+          "restored": 3,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ],
+      "history": 6,
+      "resources": 28,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 4,
+      "heap": {
+        "usedSize": 9289892,
+        "totalSize": 10215424,
+        "embedderHeapUsedSize": 1827192,
+        "backingStorageSize": 3855187
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 367,
+        "jsEventListeners": 231
+      },
+      "contexts": [
+        {
+          "draws": 0,
+          "epoch": 0,
+          "buffers": 0,
+          "bytes": 0,
+          "programs": 0,
+          "shaders": 0,
+          "textures": 0,
+          "creates": {},
+          "deletes": {},
+          "lost": 1,
+          "restored": 0,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        {
+          "draws": 114082,
+          "epoch": 4,
+          "buffers": 31,
+          "bytes": 490508,
+          "programs": 5,
+          "shaders": 0,
+          "textures": 8,
+          "creates": {
+            "textures": 37,
+            "buffers": 317,
+            "programs": 26,
+            "shaders": 52
+          },
+          "deletes": {
+            "shaders": 52,
+            "buffers": 24,
+            "textures": 6
+          },
+          "lost": 4,
+          "restored": 4,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ],
+      "history": 7,
+      "resources": 35,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 5,
+      "heap": {
+        "usedSize": 9401856,
+        "totalSize": 10477568,
+        "embedderHeapUsedSize": 1353056,
+        "backingStorageSize": 3855062
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 345,
+        "jsEventListeners": 231
+      },
+      "contexts": [
+        {
+          "draws": 0,
+          "epoch": 0,
+          "buffers": 0,
+          "bytes": 0,
+          "programs": 0,
+          "shaders": 0,
+          "textures": 0,
+          "creates": {},
+          "deletes": {},
+          "lost": 1,
+          "restored": 0,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        {
+          "draws": 134686,
+          "epoch": 5,
+          "buffers": 21,
+          "bytes": 65324,
+          "programs": 3,
+          "shaders": 0,
+          "textures": 4,
+          "creates": {
+            "textures": 41,
+            "buffers": 338,
+            "programs": 29,
+            "shaders": 58
+          },
+          "deletes": {
+            "shaders": 58,
+            "buffers": 24,
+            "textures": 6
+          },
+          "lost": 5,
+          "restored": 5,
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      ],
+      "history": 8,
+      "resources": 39,
+      "overflow": false,
+      "dev": false
+    }
+  ],
+  "errors": [],
+  "cold": {
+    "label": "cold",
+    "heap": {
+      "usedSize": 6830712,
+      "totalSize": 8122368,
+      "embedderHeapUsedSize": 1431872,
+      "backingStorageSize": 3618262
+    },
+    "dom": {
+      "documents": 1,
+      "nodes": 279,
+      "jsEventListeners": 215
+    },
+    "contexts": [
+      {
+        "draws": 0,
+        "epoch": 0,
+        "buffers": 0,
+        "bytes": 0,
+        "programs": 0,
+        "shaders": 0,
+        "textures": 0,
+        "creates": {},
+        "deletes": {},
+        "lost": 1,
+        "restored": 0,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      {
+        "draws": 40199,
+        "epoch": 0,
+        "buffers": 169,
+        "bytes": 717100,
+        "programs": 10,
+        "shaders": 0,
+        "textures": 8,
+        "creates": {
+          "textures": 8,
+          "buffers": 169,
+          "programs": 10,
+          "shaders": 20
+        },
+        "deletes": {
+          "shaders": 20
+        },
+        "lost": 0,
+        "restored": 0,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    ],
+    "history": 2,
+    "resources": 9,
+    "overflow": false,
+    "dev": false
+  },
+  "endedAt": "2026-10-21T18:10:22.414Z"
+}

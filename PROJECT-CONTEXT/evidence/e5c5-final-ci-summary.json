@@ -1,0 +1,27 @@
+{
+  "headSha": "b29ea3ee399ecd11c8f501dbf0204ae53b751d8d",
+  "status": "completed",
+  "conclusion": "success",
+  "url": "https://github.com/Oragon-sss/Quasarium/actions/runs/43510423240",
+  "statusSource": "Aggregate of all3 official GitHub check-runs, each head_sha and details_url matched to this workflow run; direct run endpoint suffered EOF.",
+  "jobs": [
+    {
+      "databaseId": 132179715405,
+      "name": "browser (mobile)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "databaseId": 132179715291,
+      "name": "browser (desktop)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "databaseId": 132178910859,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ]
+}

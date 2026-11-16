@@ -1,0 +1,11 @@
+{
+    "archive":  "quasarium_full_20261112-212204_e5c2-neptune-family.zip",
+    "sha256":  "A47B58676A5F5A15473E01FD865E1EC919130D4639350FDBEAC5F1F0A32E93F4",
+    "entries":  2022,
+    "failedEntries":  0,
+    "trackedCompared":  1145,
+    "originalsCompared":  10,
+    "archivedHead":  "1b906d07ab22589c1a9a4bebd732f32e7e5c6a2c",
+    "exclusions":  "PASS",
+    "qualification":  "File integrity only; not a restore/rebuild test."
+}

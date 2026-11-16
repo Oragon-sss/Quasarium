@@ -1,0 +1,21 @@
+{
+  "state": {
+    "native": {},
+    "markers": {
+      "utilityScript": 0,
+      "networkRecords": 0
+    },
+    "counts": {},
+    "pools": [],
+    "geometryAttributeUpperBound": 0,
+    "unsupportedInterleavedGeometries": [],
+    "uniquePoolGeometries": 0
+  },
+  "gate": {
+    "noSceneObjects": true,
+    "noSurfacePools": true,
+    "noNativeWrappers": true,
+    "noDiagnosticMarkers": true
+  },
+  "limitations": "Checks only the inspected target/isolate after document exit. Not React unmount instrumentation, process-wide BFCache eviction, or driver VRAM accounting."
+}

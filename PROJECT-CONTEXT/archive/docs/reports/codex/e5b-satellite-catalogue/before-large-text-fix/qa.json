@@ -1,0 +1,119 @@
+{
+  "startedAt": "2026-11-12T12:43:29.660Z",
+  "browser": "131.0.6778.33",
+  "method": "Production desktop/mobile capture and bounded modal/query/filter navigation soak. Software Chromium, not final device/VRAM/late-heap qualification.",
+  "runnerSHA256": "14b8375af5429525ae1b14049fa90a7a46d85ab603989d61888be0a28e7ac0e3",
+  "probeSHA256": "0ad9c31cc6ecccfb0cd53905a08e8f7c81c7b5efd524a79ac84498d55fef4817",
+  "buildFiles": [
+    {
+      "file": "index-BMDb1ny2.css",
+      "sha256": "e70d36d3cd69582c794440e43dad560eefe6c518fe226c4535f5552d384d9259"
+    },
+    {
+      "file": "index-BMY1bFOq.js",
+      "sha256": "ea3b1b5fee28068e706d744ed66f2d1057fcfa8dd2c957a2c47b57be76e5e1b7"
+    },
+    {
+      "file": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "file": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-overview.png",
+      "sha256": "a52cd5349eafbd069622a7ed84357825ef80d179038b1333914ea10f62c0bb31"
+    },
+    {
+      "file": "desktop-all.png",
+      "sha256": "747ff1289403832c7b93d06799dd9342515423705b307c9ffa29dd34ac8cb845"
+    },
+    {
+      "file": "desktop-available-models.png",
+      "sha256": "fba2453d30f920052257ff5dfc87a4738a1c312ce348845de3a58023c9ecbb23"
+    },
+    {
+      "file": "desktop-saturn-catalogue.png",
+      "sha256": "ab7828ff50dd0721e716af00262db2636bffa807969cd9090523d79df519bbe9"
+    },
+    {
+      "file": "desktop-saturn-page2.png",
+      "sha256": "f5bafc598c3000b72300dd89a1bd370a5185ff4e43737d3bc8f6de7529b20257"
+    },
+    {
+      "file": "desktop-search.png",
+      "sha256": "6308e345f718a5d1b73da2260a47ee2df43fe1c1e7297d9f6211f433fc639d9e"
+    },
+    {
+      "file": "desktop-catalogue-record.png",
+      "sha256": "bdd3ddebf324ef2ff83595e9af288744db73ef875133957abea3b0cc26cc5328"
+    },
+    {
+      "file": "desktop-model-record.png",
+      "sha256": "95523094d7d9b3051e007e41ab5dc0bb5542087e34d150727ab891defbcd8d78"
+    },
+    {
+      "file": "desktop-empty.png",
+      "sha256": "f2685bc8a845f3a978518d1475f2a66538bde72848604d2fa7a167f362cb3e41"
+    },
+    {
+      "file": "desktop-unknown.png",
+      "sha256": "0148a9f6922fb93469745d6cd482ebfae2d2b083ed41c37ea0fdc3ba56a92fe1"
+    },
+    {
+      "file": "desktop-last-page.png",
+      "sha256": "f3d7b8f77faf04b7f87b74b3ea522ad64e5cd81570d26eee7a3733fcbdce4e6a"
+    },
+    {
+      "file": "mobile-overview.png",
+      "sha256": "d3d9ad1742fdd7c8a3cfe94e50da5ae27bd8bc6b5f4a617922bc132b7b247d0c"
+    },
+    {
+      "file": "mobile-all.png",
+      "sha256": "2a1605839088101df5db631797df3579be7b490c1cee5f3e9276b41a854a834b"
+    },
+    {
+      "file": "mobile-available-models.png",
+      "sha256": "bb54cfba190bd2a95c37787681843e5f72ec7617581a5bf42d3e9045fe8ea0a5"
+    },
+    {
+      "file": "mobile-saturn-catalogue.png",
+      "sha256": "2afa9aa1fbec9ce383830ef5febcf2ef7224735941bf05f4da06856323dece5e"
+    },
+    {
+      "file": "mobile-saturn-page2.png",
+      "sha256": "2015ae3c2f70527f207035b683261e06c0e1f1c44109dfd574694858845cdd19"
+    },
+    {
+      "file": "mobile-search.png",
+      "sha256": "df1e71466684c74c871085364b39629a1ede09dcce2bdba84caa2b7d5be31386"
+    },
+    {
+      "file": "mobile-catalogue-record.png",
+      "sha256": "fea288901a60bec58f7278853e84eddc5265c6d9ff957b340e5e4adc8d8d630d"
+    },
+    {
+      "file": "mobile-model-record.png",
+      "sha256": "2bb31c319ee39ae1489da6f1f585f3744e98131723d2b1f84538f4fc5a21341c"
+    },
+    {
+      "file": "mobile-empty.png",
+      "sha256": "14adcc4eada86f470509ffcf8e819a4326483e3d609fae4baddbe0492f7884aa"
+    },
+    {
+      "file": "mobile-unknown.png",
+      "sha256": "b02bac1f4ca3519ce9016e4d3b7d582a819531a39107767a570909274d060ffb"
+    },
+    {
+      "file": "mobile-last-page.png",
+      "sha256": "2deb4e6250dd0a05aeb7eff31ffcc9680049049ae8132a4f272a45427c5fd403"
+    }
+  ],
+  "resources": [],
+  "errors": [],
+  "failure": "Invalid production view mobile-model-record-large.png{\"overflow\":true,\"dialogOverflow\":false,\"dev\":false}",
+  "endedAt": "2026-11-12T12:43:54.622Z"
+}

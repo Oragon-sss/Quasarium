@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-16",
+  "destination": "D:/Quasarium",
+  "changed": [
+    {
+      "source": "2. Проекты/Веб-проекты/Quasarium.md",
+      "beforeSha256": "1415b8ce67f5903494590f47986eaa9769da4748e8853c6419c6025365b8ec61",
+      "afterSha256": "c2f6e820d33ffe44a0761814a43cd696cfdc2fad7fd1eec516ce55f6ae1e9af6",
+      "mode": "project-note"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-09-13.md",
+      "beforeSha256": "21f933a2f46ed373b3e83b5ec4e1675321dc682093e89518e633d24a45fd26d5",
+      "afterSha256": "7df1441e73b34c8b713feba76a598923ead6f24414c8d05432dbb9d7cd2fbf03",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Hermes/2026-09-12.md",
+      "beforeSha256": "c1323b59ffc83d6f641d1de4e2a153dc7b43d847ce329a66f9dfa2c343e06025",
+      "afterSha256": "5de96ebc8d5ca0fdbb4f0f9a4037975d2551f54f4de16cdd8b25f2c8c2a074a0",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-05.md",
+      "beforeSha256": "8a1e452184ef54786240bffd67e9e5ebb548324925fbdc026ec9c070cd7438aa",
+      "afterSha256": "d88aabd56c2b18f54a24d89559d15f1aed8fa701bf8f3856c301ac3ab05f8a70",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-04.md",
+      "beforeSha256": "1fb49a35f6009146931558f51950e1079fc64d65a0e15dafa4d9520b65eff192",
+      "afterSha256": "cb48d51c35a91c86c5576cb3d246e6b4e6caf4091306dcd66cf2b81d1eca975c",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-07.md",
+      "beforeSha256": "6fe1aeb9ff28e8dd037572e4f33b794af33868af2075f5d55c26251d509a5393",
+      "afterSha256": "71548f1c7b69d32a2029ace52bb233d380faa3cccc5692da3585c373fbc6ecfb",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-08.md",
+      "beforeSha256": "3160d6183971f9904292e6b0768db09a1eb8b85ebca0682f33533a0f8ae08148",
+      "afterSha256": "fcc37d3e827bb003b9f95fac15742f71f6b7cc005e29b82ef5a7b70f2add2a27",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-09.md",
+      "beforeSha256": "09c5a10625f0dab7d00e06f71302e2934c035918c90563d812db785af56603c4",
+      "afterSha256": "df94c0fc70c12922e4b85f74c8b94bcf88ef2efaef24b7d90a1a39de2573cfb6",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-15.md",
+      "beforeSha256": "2a52073ce87f927cbdd581b76c24be5464d1b7025f97140f6a25ef6b240b5e81",
+      "afterSha256": "1e9de20b3acdcb380d4687a41aaceaa241261b187ab4e0dfadd2902c3e425952",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-16.md",
+      "beforeSha256": "0babe4fb6a3ad5fa3bae1028ae7e5b506467c8c9750ff844387481a43390b44f",
+      "afterSha256": "72b14981bfe0d3b731181e62a94c1b75c97138bbe5b308a768e02e388b320084",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "3. Библиотека/Знания/О пользователе/Рабочие процессы/Работа с Codex и Hermes.md",
+      "beforeSha256": "b0d3813504209b399d1ee74e1f037d5c2c20e23bfce9f165b5efd6f88ca9c768",
+      "afterSha256": "efaa004a4cbf422b8d80d7d44af13e224e76581994deb35b0a170b3e872322ca",
+      "mode": "shared-reference"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-21.md",
+      "beforeSha256": "b5da608f75686e9c4cbf4d0b2df12ee80eb2c6a6b8ce86e8bc520a0e7bc82a45",
+      "afterSha256": "422983bb3cb618c196e198ca6b06a7ff9098eecf47a0d00762046308df5a7c49",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-20.md",
+      "beforeSha256": "621b55421735592c74cd370c0394de0318ff9d6e7536a45294d3b61df88692d0",
+      "afterSha256": "5da67cf2febe25a14d1a05f5278e2953330ea9605264ed876532c1f6f852ed51",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-24.md",
+      "beforeSha256": "9bee9a2f82f61b86338439341062ef01a958d87405386eda12a2d13022d11350",
+      "afterSha256": "3bd355881e5fa930c9f92a51517c18cd63038b32072769dbf48e215b320b5450",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-25.md",
+      "beforeSha256": "488cb45fe46e95af51e30b5a898c2f61e69fc86a4f7ae0ccaa4c4e0eed0e70cc",
+      "afterSha256": "76b6d95423afe7fa5f6014b74f2f71d7ec9634591fc8f3d75b60e19fcd3e64ad",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-28.md",
+      "beforeSha256": "3489bd9b15f1e1023d5ce32a98f359574a380f39d59586ff2abba5029ea7ed37",
+      "afterSha256": "da9fa5edde1e31e317496d2e1826719183a5e792d7ded0aeb933334e5891983e",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-29.md",
+      "beforeSha256": "cd8ee080281428a991498e606bb8b50766c4ad02bd4b77e2b68db02afb817c60",
+      "afterSha256": "9245550883ccbaf51e90fba73778eef805b78f5e6bd7b2f69f180abf1915327b",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-11-12.md",
+      "beforeSha256": "5d99827cc285a150916d812c6151e8f44b7f7129cf3b393743369a0b1f7d9e38",
+      "afterSha256": "aa2b97d0aea764b47dfa802b349d08edb62f4b4c29289d7710ba666e8c32d6ae",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-11-13.md",
+      "beforeSha256": "a44818086c6e87ab2ed422f6406df6651a4ffd4d9392e9e62203e0ddbdc2a234",
+      "afterSha256": "07fd500f9384726a234eac251c5f4bc16be81c371ca8631f1a9e0bed582e2816",
+      "mode": "daily-sections"
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-11-14.md",
+      "beforeSha256": "32ea03e060918ba1f8332210c2953578aef4043b45062c8a409d096b06b40dc3",
+      "afterSha256": "dcd778221719ae06694379779a06062a7c00833bfc468db0af6c36fcfb71ba9c",
+      "mode": "daily-sections"
+    }
+  ],
+  "readback": "PASS",
+  "unrelatedContent": "Unrelated daily sections preserved; project index reference retained; canonical rules/profile/.obsidian unchanged."
+}

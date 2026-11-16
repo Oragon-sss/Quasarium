@@ -1,0 +1,36 @@
+{
+  "headSha": "de50496bd3708d2723d96e2ae547b75608c09046",
+  "runId": "43587466727",
+  "url": "https://github.com/Oragon-sss/Quasarium/actions/runs/43587466727",
+  "status": "completed",
+  "conclusion": "success",
+  "failed": false,
+  "statusSource": "Official check-runs matched by exact head_sha and Actions run URL; success requires all three expected jobs.",
+  "jobs": [
+    {
+      "id": 132425336841,
+      "name": "browser (desktop)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 132425336836,
+      "name": "browser (mobile)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 132424938747,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "browser": {
+    "passed": 92,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "retries": 0
+  }
+}

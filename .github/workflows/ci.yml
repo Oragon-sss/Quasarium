@@ -100,6 +100,9 @@ jobs:
       - name: Encoding check
         run: pnpm check:encoding
 
+      - name: Central project context integrity
+        run: node scripts/check-project-context.mjs
+
   browser:
     needs: verify
     runs-on: ubuntu-latest

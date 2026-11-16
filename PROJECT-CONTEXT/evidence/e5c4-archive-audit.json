@@ -1,0 +1,11 @@
+{
+    "archive":  "quasarium_full_20261113-230847_e5c4-mobile-framing.zip",
+    "sha256":  "A32C0F5341710645B2C8CB9FF38DA999C2505404242DD344D2A0B52D7C9B391D",
+    "entries":  1509,
+    "failedEntries":  0,
+    "trackedCompared":  1379,
+    "originalsCompared":  10,
+    "archivedHead":  "86781f006e5a1b485d3c50e5a60737a2afc02a28",
+    "exclusions":  "PASS",
+    "qualification":  "File integrity only; not a restore/rebuild test."
+}

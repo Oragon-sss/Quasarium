@@ -1,0 +1,134 @@
+[
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "sun",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "sun-rotated",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "sun-close",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "sources",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "overview",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "earth",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "sun",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "sun-rotated",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "sun-close",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "sources",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "overview",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "earth",
+    "errors": [],
+    "webgl": true,
+    "production": true
+  }
+]

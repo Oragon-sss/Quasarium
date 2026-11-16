@@ -1,0 +1,86 @@
+{
+  "handoffDate": "2026-11-16",
+  "lastFunctionalStage": "P1-02B-2",
+  "lastFunctionalSha": "244e02317cf40a6e743aa8fbcb6f6fd86a3824e6",
+  "identityAsOf": "2026-10-28",
+  "publication": "local-only; prior hosted Site private",
+  "counts": {
+    "total": 486,
+    "byKind": {
+      "small_body": 7,
+      "moon": 465,
+      "dwarf_planet": 5,
+      "planet": 8,
+      "star": 1
+    },
+    "placeholders": 483,
+    "fullMeanMoonOrbits": 460,
+    "schematic": [
+      "eris-iau-1",
+      "haumea-iau-1",
+      "haumea-iau-2",
+      "makemake-s-2015-136472-1",
+      "saturn-s-2009-s1"
+    ]
+  },
+  "gapInventory": {
+    "bodies": 486,
+    "declaredTodos": 1631,
+    "missingFields": 6597,
+    "undeclaredMissingFields": 98
+  },
+  "lastFunctionalChecks": {
+    "app": 320,
+    "unit": 247,
+    "integration": 73,
+    "diagnostic": 11,
+    "encodingFiles": 1004,
+    "result": "PASS",
+    "log": "docs/reports/codex/p1-02b-counts/verify.log"
+  },
+  "lastFunctionalCI": {
+    "headSha": "244e02317cf40a6e743aa8fbcb6f6fd86a3824e6",
+    "runId": "43631805212",
+    "url": "https://github.com/Oragon-sss/Quasarium/actions/runs/43631805212",
+    "status": "completed",
+    "conclusion": "success",
+    "failed": false,
+    "statusSource": "Official check-runs matched by exact head_sha and Actions run URL; success requires all three expected jobs.",
+    "jobs": [
+      {
+        "id": 132560299366,
+        "name": "browser (mobile)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 132560299365,
+        "name": "browser (desktop)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 132559841565,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "browser": {
+      "passed": 92,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "retries": 0
+    }
+  },
+  "next": [
+    "P1-02B-3/4 physical parameters and dispositions",
+    "P2 navigation",
+    "P3/P4 surfaces and forms",
+    "P5/P6 effects and UI",
+    "P7 devices/performance/a11y",
+    "P8 owner acceptance",
+    "P9 RC/restore"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "archive":  "quasarium_full_20261112-214037_e5c2-expected-identities.zip",
+    "sha256":  "C68141C932DB9790549A3A312AA9D90748B3F0A72A89AB98F69DD0A6D140F858",
+    "entries":  2044,
+    "failedEntries":  0,
+    "trackedCompared":  1148,
+    "originalsCompared":  10,
+    "archivedHead":  "68e082b532fcb011c7623bd8fc6ced99757f33d0",
+    "exclusions":  "PASS",
+    "qualification":  "File integrity only; not a restore/rebuild test."
+}

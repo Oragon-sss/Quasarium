@@ -1,0 +1,56 @@
+{
+  "snapshotDate": "2026-11-16",
+  "interpretation": "Local heavy originals are ignored by Git and included in full ZIP. Listed here for recovery; not assumed present in another clone.",
+  "files": [
+    {
+      "path": "assets/source/surfaces/earth-clouds.jpg",
+      "bytes": 829367,
+      "sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793"
+    },
+    {
+      "path": "assets/source/surfaces/earth.jpg",
+      "bytes": 1884678,
+      "sha256": "99f5faad74efe985fbf1714c8be7296ca9999759a1215b65f99b7f1df278dde5"
+    },
+    {
+      "path": "assets/source/surfaces/europa.tif",
+      "bytes": 192777263,
+      "sha256": "a323f0c9ccb47d5af9902ea8297fe81f9a9708795645b80801f103c3f7c9a624"
+    },
+    {
+      "path": "assets/source/surfaces/jupiter.tif",
+      "bytes": 19472820,
+      "sha256": "b352755811130a1ede851f9c62de48454cc249f2047a763782870ac8d8a158e2"
+    },
+    {
+      "path": "assets/source/surfaces/moon.tif",
+      "bytes": 13095388,
+      "sha256": "918649a7f8ed2f1329b2cd95bb0d25483befdcb60ae1a66db681a637cc21344f"
+    },
+    {
+      "path": "assets/source/surfaces/saturn.tif",
+      "bytes": 4885052,
+      "sha256": "c34a13a8253a39bcc1f8376b24c077b89f05ce0b5202706f535ded20314440d7"
+    },
+    {
+      "path": "assets/source/surfaces/sun.jpg",
+      "bytes": 1735897,
+      "sha256": "c3a2cd626d445b19312c9a92840093b5b64c8da97884c2d00b39162dd2048bb2"
+    },
+    {
+      "path": "assets/source/surfaces/titan.tif",
+      "bytes": 8169529,
+      "sha256": "ca0fe5f6f9bdba1b6d03245969a42336a010ddc17d636e5e06fffa939d10ca83"
+    },
+    {
+      "path": "assets/source/water/ne_10m_lakes.zip",
+      "bytes": 2349685,
+      "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
+    },
+    {
+      "path": "assets/source/water/ne_10m_land.zip",
+      "bytes": 3269070,
+      "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc"
+    }
+  ]
+}

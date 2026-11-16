@@ -1,0 +1,18 @@
+[
+  {
+    "profile": "desktop",
+    "loss": {
+      "overflow": false,
+      "alert": {
+        "x": 289.59375,
+        "y": 152,
+        "width": 774.40625,
+        "height": 280.1875
+      },
+      "dev": false
+    },
+    "restoredDraws": true,
+    "reloadPreservedRoute": true,
+    "errors": []
+  }
+]

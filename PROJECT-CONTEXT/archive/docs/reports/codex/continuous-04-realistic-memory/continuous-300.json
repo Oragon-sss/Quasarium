@@ -1,0 +1,323 @@
+{
+  "label": "continuous-300",
+  "count": 300,
+  "snapshots": true,
+  "snapshotCycles": [
+    120,
+    300
+  ],
+  "sourceSHA": "b70fdc781424e37494150e9a8774d0a44afd0757",
+  "workingTreeDirty": true,
+  "buildFiles": [
+    {
+      "name": "index-CeF4nrhv.js",
+      "sha256": "6b2a4986f227f09a4cb7a26068bae3eda1f70863051c9568340366f212b44eec"
+    },
+    {
+      "name": "index-CewLzlOG.css",
+      "sha256": "49008ea37544cb9aad748ccb71a3e2a03d1bef6d808897c98c4c1291ed1c6d52"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-C447uENq.js",
+      "sha256": "689d5c7288cd7d36262a21e2493b97e430bd93e501be688501efba2cfea4353a"
+    }
+  ],
+  "browser": "Edg/155.0.4283.45",
+  "startedAt": "2026-10-16T13:25:11.042Z",
+  "method": {
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "cache": "normal HTTP cache",
+    "forcedGC": true,
+    "cleanupWaitMs": 4500,
+    "inputDelayMs": 350,
+    "reducedMotion": "no-preference",
+    "input": "CDP Input mouse events at measured button coordinates",
+    "instrumentation": "No Playwright/UtilityScript, no Network domain, no PerformanceObserver/WebGL wrapper; CDP Runtime/Page/HeapProfiler remain attached"
+  },
+  "samples": [
+    {
+      "cycles": 0,
+      "usedSize": 4533536,
+      "totalSize": 5242880,
+      "embedderHeapUsedSize": 1260024,
+      "backingStorageSize": 1714750,
+      "documents": 1,
+      "nodes": 201,
+      "jsEventListeners": 177,
+      "historyEntries": 2,
+      "resourceEntries": 7,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 10,
+      "usedSize": 5586128,
+      "totalSize": 6553600,
+      "embedderHeapUsedSize": 1252472,
+      "backingStorageSize": 1715374,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 22,
+      "resourceEntries": 31,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 20,
+      "usedSize": 5662212,
+      "totalSize": 6553600,
+      "embedderHeapUsedSize": 1347272,
+      "backingStorageSize": 1715410,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 42,
+      "resourceEntries": 53,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 40,
+      "usedSize": 5891152,
+      "totalSize": 6815744,
+      "embedderHeapUsedSize": 1364104,
+      "backingStorageSize": 1715411,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 95,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 60,
+      "usedSize": 6070844,
+      "totalSize": 7077888,
+      "embedderHeapUsedSize": 1405696,
+      "backingStorageSize": 1715410,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 137,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 80,
+      "usedSize": 6219108,
+      "totalSize": 6815744,
+      "embedderHeapUsedSize": 1051496,
+      "backingStorageSize": 1715359,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 179,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 100,
+      "usedSize": 6318092,
+      "totalSize": 7602176,
+      "embedderHeapUsedSize": 1533584,
+      "backingStorageSize": 1715408,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 221,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 120,
+      "usedSize": 6443956,
+      "totalSize": 7340032,
+      "embedderHeapUsedSize": 1554520,
+      "backingStorageSize": 1715413,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 140,
+      "usedSize": 6570656,
+      "totalSize": 7602176,
+      "embedderHeapUsedSize": 1584072,
+      "backingStorageSize": 1715410,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 160,
+      "usedSize": 6586528,
+      "totalSize": 7602176,
+      "embedderHeapUsedSize": 1584000,
+      "backingStorageSize": 1715410,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 180,
+      "usedSize": 6615436,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1588784,
+      "backingStorageSize": 1715412,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 200,
+      "usedSize": 6663132,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1569112,
+      "backingStorageSize": 1715412,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 220,
+      "usedSize": 6629260,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1601272,
+      "backingStorageSize": 1715412,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 240,
+      "usedSize": 6670624,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1528648,
+      "backingStorageSize": 1715410,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 260,
+      "usedSize": 6815568,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1487272,
+      "backingStorageSize": 1715412,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 280,
+      "usedSize": 6851380,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1524008,
+      "backingStorageSize": 1715411,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    },
+    {
+      "cycles": 300,
+      "usedSize": 6684456,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1538384,
+      "backingStorageSize": 1715169,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177,
+      "historyEntries": 50,
+      "resourceEntries": 250,
+      "probePresent": false,
+      "devDiagnosticsPresent": false
+    }
+  ],
+  "idle": [
+    {
+      "seconds": 15,
+      "usedSize": 6738620,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1568928,
+      "backingStorageSize": 1715167,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177
+    },
+    {
+      "seconds": 30,
+      "usedSize": 6748272,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1607136,
+      "backingStorageSize": 1715168,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177
+    },
+    {
+      "seconds": 45,
+      "usedSize": 6748932,
+      "totalSize": 7864320,
+      "embedderHeapUsedSize": 1576416,
+      "backingStorageSize": 1715168,
+      "documents": 1,
+      "nodes": 203,
+      "jsEventListeners": 177
+    }
+  ],
+  "errors": [],
+  "enabledDomains": [
+    "Page",
+    "Runtime",
+    "HeapProfiler"
+  ],
+  "finishedAt": "2026-10-16T13:31:05.776Z"
+}

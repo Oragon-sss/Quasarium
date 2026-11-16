@@ -1,0 +1,11 @@
+{
+  "archive": "quasarium_full_20261112-161844_e5b-direct-focus.zip",
+  "sha256": "8291D20D5F43D704E00EE74516F31A6FDFB29C01FBB71207B9B63EA7DE0BC51D",
+  "entries": 1742,
+  "failedEntries": 0,
+  "trackedCompared": 1058,
+  "originalsCompared": 10,
+  "archivedHead": "a2f5ad2099dbd5859db48678d3102e92d9c6b029",
+  "exclusions": "PASS",
+  "qualification": "File integrity only; not a restore/rebuild test."
+}

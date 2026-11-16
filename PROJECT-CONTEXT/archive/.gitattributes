@@ -1,0 +1,71 @@
+# Единый LF в репозитории, CRLF в рабочей копии на Windows.
+* text=auto eol=lf
+
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+*.md    text diff=markdown
+*.ts    text diff=typescript
+*.tsx   text diff=typescript
+*.json  text
+*.glsl  text
+*.vert  text
+*.frag  text
+*.csv   text
+
+# Бинарные ассеты — без diff/merge.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.ktx2  binary
+*.glb   binary
+*.gltf  text
+*.mp4   binary
+*.zip   binary
+
+# Frozen external sources: preserve exact HTTP bytes, including line endings/whitespace.
+data/raw-snapshots/satellites-2026-10-28/*.html -text -whitespace
+data/raw-snapshots/satellites-2026-10-28/jpl-small-body-page.js -text -whitespace
+data/raw-snapshots/satellites-2026-10-28/jpl-small-body-satellites.json -text -whitespace
+data/raw-snapshots/structures-2026-10-28/*.html -text -whitespace
+docs/reports/codex/e2-structures/*.log -text -whitespace
+data/raw-snapshots/dwarfs-2026-10-28/* -text -whitespace
+docs/reports/codex/e3-dwarf-systems/*.log -text -whitespace
+data/raw-snapshots/small-bodies-2026-10-29/* -text -whitespace
+docs/reports/codex/e4-small-bodies/*.log -text -whitespace
+
+data/raw-snapshots/e5-moons-2026-10-29/* -text -whitespace
+docs/reports/codex/e5a-four-moons/*.log -text -whitespace
+
+docs/reports/codex/e5b-satellite-catalogue/*.log -text -whitespace
+
+data/raw-snapshots/e5c-parameters-2026-11-12/*.html -text -whitespace
+docs/reports/codex/e5c-satellite-parameters/*.log -text -whitespace
+
+data/raw-snapshots/e5c2-neptune-2026-11-12/*.txt -text -whitespace
+data/raw-snapshots/e5c2-neptune-2026-11-12/*.tpc -text -whitespace
+data/raw-snapshots/e5c2-neptune-2026-11-12/triton-before.json -text -whitespace
+docs/reports/codex/e5c2-neptune/*.log -text -whitespace
+
+data/raw-snapshots/e5c3-uranus-2026-11-13/*.txt -text -whitespace
+data/raw-snapshots/e5c3-uranus-2026-11-13/*.tpc -text -whitespace
+docs/reports/codex/e5c3-uranus/*.log -text -whitespace
+
+data/raw-snapshots/e5c4-jupiter-2026-11-13/*.txt -text -whitespace
+docs/reports/codex/e5c4-jupiter/*.log -text -whitespace
+
+data/raw-snapshots/e5c5-saturn-2026-11-13/*.txt -text -whitespace
+data/raw-snapshots/e5c5-saturn-2026-11-13/*.tpc -text -whitespace
+docs/reports/codex/e5c5-saturn/*.log -text -whitespace
+
+data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*.txt -text -whitespace
+data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*.tpc -text -whitespace
+data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*-before.json -text -whitespace
+docs/reports/codex/p1-02b-legacy-orbits/*.log -text -whitespace
+data/raw-snapshots/p1-02b-counts-2026-11-14/*-before.json -text -whitespace
+docs/reports/codex/p1-02b-counts/*.log -text -whitespace
+
+# Dated context snapshots have their own byte hashes; do not rewrite their EOLs.
+PROJECT-CONTEXT/** -text -whitespace

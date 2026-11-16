@@ -1,0 +1,765 @@
+{
+  "before": {
+    "native": {
+      "WebGLBuffer": 325,
+      "WebGLTexture": 8,
+      "WebGLProgram": 10,
+      "WebGLShader": 20
+    },
+    "markers": {
+      "utilityScript": 0,
+      "networkRecords": 0
+    },
+    "counts": {
+      "Group": 55,
+      "Scene": 1,
+      "LineLoop": 25,
+      "BufferGeometry": 86,
+      "LineBasicMaterial": 50,
+      "SphereGeometry": 105,
+      "Mesh": 65,
+      "ShaderMaterial": 38,
+      "MeshBasicMaterial": 90,
+      "RingGeometry": 2,
+      "TubeGeometry": 4,
+      "PlaneGeometry": 1,
+      "PerspectiveCamera": 5,
+      "AmbientLight": 1,
+      "PointLight": 1,
+      "MeshDepthMaterial": 1,
+      "MeshDistanceMaterial": 1,
+      "Object3D": 1,
+      "Camera": 1,
+      "OrthographicCamera": 1
+    },
+    "pools": [
+      {
+        "geometries": [
+          "bf16a1bc-adf8-4dcb-85e4-69b5621e9eb1",
+          "bf7321fd-8f11-4f1b-8458-fafe69b7861b",
+          "aacfb07e-5489-44b0-8cef-da1e83520cd8"
+        ],
+        "owners": [
+          {
+            "body": "io",
+            "meshUUID": "31beb8c0-8f16-47e4-9895-653b32f7f58e"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "8638ca24-b0a1-453e-982d-b752421dd80c",
+          "9c6e6cc6-b65a-4c98-9f30-9f98ae2990d2",
+          "ce234569-8ae4-4ebc-a0ad-9a630cf001c9"
+        ],
+        "owners": [
+          {
+            "body": "earth",
+            "meshUUID": "628bc299-98c4-4a9e-b216-b55275a51c41"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "ac247936-0f59-49ba-b76a-20d9628ac5a6",
+          "818f406b-0335-4415-9848-94ed02bb7959",
+          "3481351e-74f8-4742-a6fc-04820047ee00"
+        ],
+        "owners": [
+          {
+            "body": "iapetus",
+            "meshUUID": "33f06604-1521-495f-8ead-d481ee8eed8e"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "462e8f89-0464-487e-bc40-d0d422831658",
+          "726f0e1a-e58a-4650-92f6-b67ca80922bf",
+          "fb82c677-b677-46e1-9ebf-52e8dbe1b2db"
+        ],
+        "owners": [
+          {
+            "body": "uranus",
+            "meshUUID": "37b9740a-89c8-4444-b834-aba53165b197"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "9708d657-ddad-4317-a1cd-4803e93412fb",
+          "470af244-b3f4-4137-b299-1bcd6392e99f",
+          "2d25abd8-e205-4f06-b8cf-36860fcf80b2"
+        ],
+        "owners": [
+          {
+            "body": "miranda",
+            "meshUUID": "9c28bb28-e789-4b5a-b41a-909edd954250"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "3835ad97-26d1-4dc3-b845-468630c9a21e",
+          "15e9ee98-3ec6-48f2-b33d-53d3ad63ee00",
+          "c0239853-718e-445c-b6cd-fbe8d1a2a945"
+        ],
+        "owners": [
+          {
+            "body": "ariel",
+            "meshUUID": "f6c43a12-c19c-4bc4-895b-91c61d8a4a21"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "548d6268-8c00-45e4-8cae-e3220aec7104",
+          "4d1949c4-6101-45c3-ace6-9069116422f6",
+          "2e514512-9bcc-4536-abfa-8a3c1b64ebb7"
+        ],
+        "owners": [
+          {
+            "body": "titania",
+            "meshUUID": "9d1adfe7-279c-4bd9-a187-5eb058a455e3"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "d4baa155-33ef-4fa2-a318-7bf4720ddea7",
+          "680e2725-027c-44c3-8a1b-8af2500d9a30",
+          "267a19d8-cfd8-42cf-bdff-60032c9769ba"
+        ],
+        "owners": [
+          {
+            "body": "oberon",
+            "meshUUID": "e4b9baf1-02b3-4a45-83e8-8d4668d3dc80"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "94444994-d3f9-4da1-935f-b37f74342ef4",
+          "05bc691e-0741-4bec-9379-d5d018755060",
+          "461540a5-1780-47b1-8886-4c6aa785f085"
+        ],
+        "owners": [
+          {
+            "body": "neptune",
+            "meshUUID": "4d2466ee-6a98-4f1f-97a1-1c8abc230d20"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "f692fc1f-68ab-46be-9ebf-c0229ee68ba9",
+          "c3abb037-a335-4b5e-8aaf-280920b72bf8",
+          "84cc4a5a-00be-40fd-9ff0-b1498c22864c"
+        ],
+        "owners": [
+          {
+            "body": "callisto",
+            "meshUUID": "c0232e55-862f-422e-a329-b0f9750eacf6"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "932ada33-2361-4703-9087-b481651effeb",
+          "d1fdc1c9-befd-450a-88e3-0c2acb087a3f",
+          "51442892-6f65-4bf8-b090-4e8b325607eb"
+        ],
+        "owners": [
+          {
+            "body": "deimos",
+            "meshUUID": "89271622-eae8-47b9-a133-fe5f70736df1"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "573ef4dd-3a83-44d3-b66b-0faa180d217d",
+          "199998ef-375d-4f02-a25c-dfa54b00edbe",
+          "d98152a9-6152-4408-aa3d-a983873c2a4a"
+        ],
+        "owners": [
+          {
+            "body": "mars",
+            "meshUUID": "c0914c20-2d29-4d3b-8111-0b3b2ee631ef"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "a55f68aa-be1a-4e89-be50-6dbcb258e9d1",
+          "c5e1f055-01cc-40a6-bff2-1d39d7542694",
+          "6089e9da-2896-4b94-828b-6d502a4e77c8"
+        ],
+        "owners": [
+          {
+            "body": "phobos",
+            "meshUUID": "52314d25-35c3-446d-9120-bab161b59e0b"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "96761600-2c6b-4e64-976f-baaf089751d4",
+          "1dd06010-7894-43b8-8910-84aaa389d65e",
+          "d69ac6cf-340b-417e-bb51-5e439cbafd22"
+        ],
+        "owners": [
+          {
+            "body": "mercury",
+            "meshUUID": "2e80629e-991f-4817-9273-87942d6223c9"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "e3dc7ecb-e7c6-45bb-adce-bd7cdb6ae14d",
+          "33ca0d16-2139-4356-8d7a-05520e9e8a6a",
+          "9f92a70b-106c-4598-bd44-e2bc1c6cb00b"
+        ],
+        "owners": [
+          {
+            "body": "venus",
+            "meshUUID": "3ba199b6-7538-446e-8edb-5156ec630c42"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "8f7903f9-db77-4a61-b04b-a921f184ffd2",
+          "6589119b-8fbc-4d40-bfc4-e274979c26fc",
+          "6cd50827-c38a-428e-ba09-4cb165cf9e9c"
+        ],
+        "owners": [
+          {
+            "body": "moon",
+            "meshUUID": "34bcc691-65ae-40b1-9d85-75227250bda5"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "e84c6ff2-404d-4e5d-bfff-30f788a5c33a",
+          "d7d2e541-c7b0-4cc2-8241-7d6dc0bb5b46",
+          "aaf02f98-fa7d-4672-ad91-8d4190baccd0"
+        ],
+        "owners": [
+          {
+            "body": "jupiter",
+            "meshUUID": "33c67934-8945-4118-91bd-6f193f06fe45"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "751ad2b7-0722-4358-bb9b-cd6395b838ff",
+          "b280e29c-e76d-4d50-ade9-e80ce113b0c8",
+          "2d319094-034d-47bb-9bd4-e4a177255e60"
+        ],
+        "owners": [
+          {
+            "body": "europa",
+            "meshUUID": "5085bc2e-e07d-4857-b294-b450954543e7"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "29448c2d-51ec-4f9a-8678-09a1cead521f",
+          "d0838c82-a094-487b-87d5-0ee22b09a4d6",
+          "1540a380-e9db-4f13-936d-57a0186c5597"
+        ],
+        "owners": [
+          {
+            "body": "ganymede",
+            "meshUUID": "b6fa35e3-56dc-4e0e-b35a-36cefd609fb2"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "bc54aa26-1d83-4500-ad0b-2c7b4142f9ed",
+          "8adfa667-b786-4b5a-9f2c-ceb5e8488b2f",
+          "0990bd49-9850-42d6-8075-258315c1c161"
+        ],
+        "owners": [
+          {
+            "body": "saturn",
+            "meshUUID": "8259b623-5b2e-4668-9014-8683f7fef6ec"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "a247e138-64e0-4a68-a7e0-c04cf473c817",
+          "faa853e7-6ab8-4cd5-8b4b-796b5bf86a50",
+          "4d93e41e-5b32-4adc-8845-38d73c8557cd"
+        ],
+        "owners": [
+          {
+            "body": "titan",
+            "meshUUID": "967ebd4c-3aa7-44a5-a09b-e9d4506f9b12"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "5de969b1-6752-4f63-ba9f-f942123873ab",
+          "f3ece66d-7fbb-4f8c-9d5a-a39805beab4b",
+          "49bdde03-855a-409d-8d96-32ed928413a3"
+        ],
+        "owners": [
+          {
+            "body": "enceladus",
+            "meshUUID": "c3c2bfe1-6a74-4312-8757-32d2fc396532"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "9065748e-d0a9-41a9-8850-c770a9d524be",
+          "e538e014-bdfc-447f-b0e8-54f832a45a17",
+          "dfbed135-fa1d-4df5-ade4-3a2fec5cde3b"
+        ],
+        "owners": [
+          {
+            "body": "rhea",
+            "meshUUID": "bd891f93-6d28-49bb-ad9d-c5414b91f1ba"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "2b9aef0c-e8a1-4d45-ac2b-2a0dbb7181cb",
+          "e34750a0-7100-48b2-aa9f-dd3f714e46d3",
+          "6dd2f4f6-9bb4-41dc-b199-68aebfda3a20"
+        ],
+        "owners": [
+          {
+            "body": "dione",
+            "meshUUID": "b87980e1-fdf7-41c9-8958-d48cdd232dc4"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "76bf9ba8-13a4-4a09-8065-5db52bbd8eb5",
+          "3deeb980-9155-4235-90a5-f1536fec90d5",
+          "489227ec-8508-42fe-af00-91e7bf24d9ab"
+        ],
+        "owners": [
+          {
+            "body": "triton",
+            "meshUUID": "8ec9ab90-ee92-4ddd-a0f7-df441d5c69df"
+          }
+        ]
+      }
+    ],
+    "geometryAttributeUpperBound": 475,
+    "unsupportedInterleavedGeometries": [],
+    "uniquePoolGeometries": 75
+  },
+  "after": {
+    "native": {
+      "WebGLBuffer": 325,
+      "WebGLProgram": 10,
+      "WebGLShader": 20,
+      "WebGLTexture": 8
+    },
+    "markers": {
+      "utilityScript": 0,
+      "networkRecords": 0
+    },
+    "counts": {
+      "Group": 55,
+      "Scene": 1,
+      "LineLoop": 25,
+      "BufferGeometry": 86,
+      "LineBasicMaterial": 50,
+      "SphereGeometry": 105,
+      "Mesh": 65,
+      "ShaderMaterial": 38,
+      "MeshBasicMaterial": 90,
+      "RingGeometry": 2,
+      "PlaneGeometry": 1,
+      "PerspectiveCamera": 5,
+      "AmbientLight": 1,
+      "PointLight": 1,
+      "TubeGeometry": 4,
+      "Object3D": 1,
+      "Camera": 1,
+      "OrthographicCamera": 1,
+      "MeshDepthMaterial": 1,
+      "MeshDistanceMaterial": 1
+    },
+    "pools": [
+      {
+        "geometries": [
+          "bc54aa26-1d83-4500-ad0b-2c7b4142f9ed",
+          "8adfa667-b786-4b5a-9f2c-ceb5e8488b2f",
+          "0990bd49-9850-42d6-8075-258315c1c161"
+        ],
+        "owners": [
+          {
+            "body": "saturn",
+            "meshUUID": "8259b623-5b2e-4668-9014-8683f7fef6ec"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "f692fc1f-68ab-46be-9ebf-c0229ee68ba9",
+          "c3abb037-a335-4b5e-8aaf-280920b72bf8",
+          "84cc4a5a-00be-40fd-9ff0-b1498c22864c"
+        ],
+        "owners": [
+          {
+            "body": "callisto",
+            "meshUUID": "c0232e55-862f-422e-a329-b0f9750eacf6"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "8638ca24-b0a1-453e-982d-b752421dd80c",
+          "9c6e6cc6-b65a-4c98-9f30-9f98ae2990d2",
+          "ce234569-8ae4-4ebc-a0ad-9a630cf001c9"
+        ],
+        "owners": [
+          {
+            "body": "earth",
+            "meshUUID": "628bc299-98c4-4a9e-b216-b55275a51c41"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "ac247936-0f59-49ba-b76a-20d9628ac5a6",
+          "818f406b-0335-4415-9848-94ed02bb7959",
+          "3481351e-74f8-4742-a6fc-04820047ee00"
+        ],
+        "owners": [
+          {
+            "body": "iapetus",
+            "meshUUID": "33f06604-1521-495f-8ead-d481ee8eed8e"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "462e8f89-0464-487e-bc40-d0d422831658",
+          "726f0e1a-e58a-4650-92f6-b67ca80922bf",
+          "fb82c677-b677-46e1-9ebf-52e8dbe1b2db"
+        ],
+        "owners": [
+          {
+            "body": "uranus",
+            "meshUUID": "37b9740a-89c8-4444-b834-aba53165b197"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "9708d657-ddad-4317-a1cd-4803e93412fb",
+          "470af244-b3f4-4137-b299-1bcd6392e99f",
+          "2d25abd8-e205-4f06-b8cf-36860fcf80b2"
+        ],
+        "owners": [
+          {
+            "body": "miranda",
+            "meshUUID": "9c28bb28-e789-4b5a-b41a-909edd954250"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "3835ad97-26d1-4dc3-b845-468630c9a21e",
+          "15e9ee98-3ec6-48f2-b33d-53d3ad63ee00",
+          "c0239853-718e-445c-b6cd-fbe8d1a2a945"
+        ],
+        "owners": [
+          {
+            "body": "ariel",
+            "meshUUID": "f6c43a12-c19c-4bc4-895b-91c61d8a4a21"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "548d6268-8c00-45e4-8cae-e3220aec7104",
+          "4d1949c4-6101-45c3-ace6-9069116422f6",
+          "2e514512-9bcc-4536-abfa-8a3c1b64ebb7"
+        ],
+        "owners": [
+          {
+            "body": "titania",
+            "meshUUID": "9d1adfe7-279c-4bd9-a187-5eb058a455e3"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "d4baa155-33ef-4fa2-a318-7bf4720ddea7",
+          "680e2725-027c-44c3-8a1b-8af2500d9a30",
+          "267a19d8-cfd8-42cf-bdff-60032c9769ba"
+        ],
+        "owners": [
+          {
+            "body": "oberon",
+            "meshUUID": "e4b9baf1-02b3-4a45-83e8-8d4668d3dc80"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "94444994-d3f9-4da1-935f-b37f74342ef4",
+          "05bc691e-0741-4bec-9379-d5d018755060",
+          "461540a5-1780-47b1-8886-4c6aa785f085"
+        ],
+        "owners": [
+          {
+            "body": "neptune",
+            "meshUUID": "4d2466ee-6a98-4f1f-97a1-1c8abc230d20"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "96761600-2c6b-4e64-976f-baaf089751d4",
+          "1dd06010-7894-43b8-8910-84aaa389d65e",
+          "d69ac6cf-340b-417e-bb51-5e439cbafd22"
+        ],
+        "owners": [
+          {
+            "body": "mercury",
+            "meshUUID": "2e80629e-991f-4817-9273-87942d6223c9"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "e3dc7ecb-e7c6-45bb-adce-bd7cdb6ae14d",
+          "33ca0d16-2139-4356-8d7a-05520e9e8a6a",
+          "9f92a70b-106c-4598-bd44-e2bc1c6cb00b"
+        ],
+        "owners": [
+          {
+            "body": "venus",
+            "meshUUID": "3ba199b6-7538-446e-8edb-5156ec630c42"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "8f7903f9-db77-4a61-b04b-a921f184ffd2",
+          "6589119b-8fbc-4d40-bfc4-e274979c26fc",
+          "6cd50827-c38a-428e-ba09-4cb165cf9e9c"
+        ],
+        "owners": [
+          {
+            "body": "moon",
+            "meshUUID": "34bcc691-65ae-40b1-9d85-75227250bda5"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "573ef4dd-3a83-44d3-b66b-0faa180d217d",
+          "199998ef-375d-4f02-a25c-dfa54b00edbe",
+          "d98152a9-6152-4408-aa3d-a983873c2a4a"
+        ],
+        "owners": [
+          {
+            "body": "mars",
+            "meshUUID": "c0914c20-2d29-4d3b-8111-0b3b2ee631ef"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "76bf9ba8-13a4-4a09-8065-5db52bbd8eb5",
+          "3deeb980-9155-4235-90a5-f1536fec90d5",
+          "489227ec-8508-42fe-af00-91e7bf24d9ab"
+        ],
+        "owners": [
+          {
+            "body": "triton",
+            "meshUUID": "8ec9ab90-ee92-4ddd-a0f7-df441d5c69df"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "a55f68aa-be1a-4e89-be50-6dbcb258e9d1",
+          "c5e1f055-01cc-40a6-bff2-1d39d7542694",
+          "6089e9da-2896-4b94-828b-6d502a4e77c8"
+        ],
+        "owners": [
+          {
+            "body": "phobos",
+            "meshUUID": "52314d25-35c3-446d-9120-bab161b59e0b"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "932ada33-2361-4703-9087-b481651effeb",
+          "d1fdc1c9-befd-450a-88e3-0c2acb087a3f",
+          "51442892-6f65-4bf8-b090-4e8b325607eb"
+        ],
+        "owners": [
+          {
+            "body": "deimos",
+            "meshUUID": "89271622-eae8-47b9-a133-fe5f70736df1"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "e84c6ff2-404d-4e5d-bfff-30f788a5c33a",
+          "d7d2e541-c7b0-4cc2-8241-7d6dc0bb5b46",
+          "aaf02f98-fa7d-4672-ad91-8d4190baccd0"
+        ],
+        "owners": [
+          {
+            "body": "jupiter",
+            "meshUUID": "33c67934-8945-4118-91bd-6f193f06fe45"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "bf16a1bc-adf8-4dcb-85e4-69b5621e9eb1",
+          "bf7321fd-8f11-4f1b-8458-fafe69b7861b",
+          "aacfb07e-5489-44b0-8cef-da1e83520cd8"
+        ],
+        "owners": [
+          {
+            "body": "io",
+            "meshUUID": "31beb8c0-8f16-47e4-9895-653b32f7f58e"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "751ad2b7-0722-4358-bb9b-cd6395b838ff",
+          "b280e29c-e76d-4d50-ade9-e80ce113b0c8",
+          "2d319094-034d-47bb-9bd4-e4a177255e60"
+        ],
+        "owners": [
+          {
+            "body": "europa",
+            "meshUUID": "5085bc2e-e07d-4857-b294-b450954543e7"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "29448c2d-51ec-4f9a-8678-09a1cead521f",
+          "d0838c82-a094-487b-87d5-0ee22b09a4d6",
+          "1540a380-e9db-4f13-936d-57a0186c5597"
+        ],
+        "owners": [
+          {
+            "body": "ganymede",
+            "meshUUID": "b6fa35e3-56dc-4e0e-b35a-36cefd609fb2"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "a247e138-64e0-4a68-a7e0-c04cf473c817",
+          "faa853e7-6ab8-4cd5-8b4b-796b5bf86a50",
+          "4d93e41e-5b32-4adc-8845-38d73c8557cd"
+        ],
+        "owners": [
+          {
+            "body": "titan",
+            "meshUUID": "967ebd4c-3aa7-44a5-a09b-e9d4506f9b12"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "5de969b1-6752-4f63-ba9f-f942123873ab",
+          "f3ece66d-7fbb-4f8c-9d5a-a39805beab4b",
+          "49bdde03-855a-409d-8d96-32ed928413a3"
+        ],
+        "owners": [
+          {
+            "body": "enceladus",
+            "meshUUID": "c3c2bfe1-6a74-4312-8757-32d2fc396532"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "9065748e-d0a9-41a9-8850-c770a9d524be",
+          "e538e014-bdfc-447f-b0e8-54f832a45a17",
+          "dfbed135-fa1d-4df5-ade4-3a2fec5cde3b"
+        ],
+        "owners": [
+          {
+            "body": "rhea",
+            "meshUUID": "bd891f93-6d28-49bb-ad9d-c5414b91f1ba"
+          }
+        ]
+      },
+      {
+        "geometries": [
+          "2b9aef0c-e8a1-4d45-ac2b-2a0dbb7181cb",
+          "e34750a0-7100-48b2-aa9f-dd3f714e46d3",
+          "6dd2f4f6-9bb4-41dc-b199-68aebfda3a20"
+        ],
+        "owners": [
+          {
+            "body": "dione",
+            "meshUUID": "b87980e1-fdf7-41c9-8958-d48cdd232dc4"
+          }
+        ]
+      }
+    ],
+    "geometryAttributeUpperBound": 475,
+    "unsupportedInterleavedGeometries": [],
+    "uniquePoolGeometries": 75
+  },
+  "expectedBodies": [
+    "ariel",
+    "callisto",
+    "deimos",
+    "dione",
+    "earth",
+    "enceladus",
+    "europa",
+    "ganymede",
+    "iapetus",
+    "io",
+    "jupiter",
+    "mars",
+    "mercury",
+    "miranda",
+    "moon",
+    "neptune",
+    "oberon",
+    "phobos",
+    "rhea",
+    "saturn",
+    "titan",
+    "titania",
+    "triton",
+    "uranus",
+    "venus"
+  ],
+  "gate": {
+    "validOwnership": true,
+    "samePools": true,
+    "sameMeshes": true,
+    "geometrySlotsStable": true,
+    "nativeBuffersWithinSlots": true
+  },
+  "limitations": "Structural ownership and fixed UUID pools, not dominator retained bytes, driver VRAM, or proof about unvisited devices."
+}

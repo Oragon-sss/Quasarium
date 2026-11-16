@@ -1,0 +1,7342 @@
+[
+  {
+    "path": ".eslintrc.cjs",
+    "bytes": 3944
+  },
+  {
+    "path": ".gitattributes",
+    "bytes": 2855
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "bytes": 3755
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 1123
+  },
+  {
+    "path": ".openai/hosting.json",
+    "bytes": 100
+  },
+  {
+    "path": ".prettierignore",
+    "bytes": 70
+  },
+  {
+    "path": ".prettierrc.json",
+    "bytes": 154
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 3630
+  },
+  {
+    "path": "CHECKPOINTS.md",
+    "bytes": 82923
+  },
+  {
+    "path": "CLAUDE.md",
+    "bytes": 9254
+  },
+  {
+    "path": "PROJECT-HANDBOOK.md",
+    "bytes": 28586
+  },
+  {
+    "path": "README.md",
+    "bytes": 10462
+  },
+  {
+    "path": "START-HERE.md",
+    "bytes": 3259
+  },
+  {
+    "path": "STATUS.md",
+    "bytes": 66039
+  },
+  {
+    "path": "assets/inbox/codex/stage-02/comparison.md",
+    "bytes": 5758
+  },
+  {
+    "path": "assets/inbox/codex/stage-02/prompts.md",
+    "bytes": 1668
+  },
+  {
+    "path": "assets/inbox/codex/stage-02/sun-concepts-unlabeled.png",
+    "bytes": 2501980
+  },
+  {
+    "path": "assets/inbox/codex/stage-02/wallpaper-concepts-unlabeled.png",
+    "bytes": 1938050
+  },
+  {
+    "path": "assets/inbox/kimi/.gitkeep",
+    "bytes": 0
+  },
+  {
+    "path": "assets/inbox/kimi/tokens/contrast-report.md",
+    "bytes": 15202
+  },
+  {
+    "path": "assets/inbox/kimi/tokens/palette-preview.png",
+    "bytes": 199101
+  },
+  {
+    "path": "assets/inbox/kimi/tokens/tokens.css",
+    "bytes": 2483
+  },
+  {
+    "path": "assets/inbox/kimi/tokens/tokens.json",
+    "bytes": 2358
+  },
+  {
+    "path": "assets/inbox/reference/.gitkeep",
+    "bytes": 0
+  },
+  {
+    "path": "assets/licenses/README.md",
+    "bytes": 4496
+  },
+  {
+    "path": "assets/licenses/asset-registry.csv",
+    "bytes": 12919
+  },
+  {
+    "path": "assets/licenses/surface-provenance.json",
+    "bytes": 18194
+  },
+  {
+    "path": "data/catalogues/satellite-parameters-2026-11-12.json",
+    "bytes": 407396
+  },
+  {
+    "path": "data/catalogues/satellites-2026-10-28.json",
+    "bytes": 229074
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/README.md",
+    "bytes": 5025
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/jpl-dwarf-physical.html",
+    "bytes": 58244
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/jpl-moon-elements.html",
+    "bytes": 582924
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/jpl-moon-physical.html",
+    "bytes": 96641
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/manifest.json",
+    "bytes": 3538
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/nasa-ceres.html",
+    "bytes": 286357
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/nasa-eris.html",
+    "bytes": 285310
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/nasa-haumea.html",
+    "bytes": 280304
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/nasa-makemake.html",
+    "bytes": 280166
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/nasa-pluto.html",
+    "bytes": 289063
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/pck00011.tpc",
+    "bytes": 131226
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/sbdb-ceres.json",
+    "bytes": 5097
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/sbdb-docs.html",
+    "bytes": 97329
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/sbdb-eris.json",
+    "bytes": 2956
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/sbdb-haumea.json",
+    "bytes": 3943
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/sbdb-makemake.json",
+    "bytes": 2999
+  },
+  {
+    "path": "data/raw-snapshots/dwarfs-2026-10-28/sbdb-pluto.json",
+    "bytes": 3691
+  },
+  {
+    "path": "data/raw-snapshots/e5-moons-2026-10-29/README.md",
+    "bytes": 4440
+  },
+  {
+    "path": "data/raw-snapshots/e5-moons-2026-10-29/jpl-moon-elements.html",
+    "bytes": 582924
+  },
+  {
+    "path": "data/raw-snapshots/e5-moons-2026-10-29/jpl-moon-physical.html",
+    "bytes": 96641
+  },
+  {
+    "path": "data/raw-snapshots/e5-moons-2026-10-29/manifest.json",
+    "bytes": 1294
+  },
+  {
+    "path": "data/raw-snapshots/e5-moons-2026-10-29/pck00011.tpc",
+    "bytes": 131226
+  },
+  {
+    "path": "data/raw-snapshots/e5-moons-2026-10-29/umbriel-horizons-check.txt",
+    "bytes": 5121
+  },
+  {
+    "path": "data/raw-snapshots/e5c-parameters-2026-11-12/README.md",
+    "bytes": 3462
+  },
+  {
+    "path": "data/raw-snapshots/e5c-parameters-2026-11-12/elements.html",
+    "bytes": 582924
+  },
+  {
+    "path": "data/raw-snapshots/e5c-parameters-2026-11-12/manifest.json",
+    "bytes": 415
+  },
+  {
+    "path": "data/raw-snapshots/e5c-parameters-2026-11-12/physical.html",
+    "bytes": 96641
+  },
+  {
+    "path": "data/raw-snapshots/e5c2-neptune-2026-11-12/801.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c2-neptune-2026-11-12/802.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c2-neptune-2026-11-12/803.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c2-neptune-2026-11-12/810.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c2-neptune-2026-11-12/README.md",
+    "bytes": 4310
+  },
+  {
+    "path": "data/raw-snapshots/e5c2-neptune-2026-11-12/manifest.json",
+    "bytes": 2885
+  },
+  {
+    "path": "data/raw-snapshots/e5c2-neptune-2026-11-12/pck00011.tpc",
+    "bytes": 131226
+  },
+  {
+    "path": "data/raw-snapshots/e5c2-neptune-2026-11-12/triton-before.json",
+    "bytes": 4619
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/706-2025.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/706-j2000.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/715-2025.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/715-j2000.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/716-2020.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/723-2020.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/75051-2020.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/README.md",
+    "bytes": 3064
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/manifest.json",
+    "bytes": 3889
+  },
+  {
+    "path": "data/raw-snapshots/e5c3-uranus-2026-11-13/pck00011.tpc",
+    "bytes": 131226
+  },
+  {
+    "path": "data/raw-snapshots/e5c4-jupiter-2026-11-13/505.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/e5c4-jupiter-2026-11-13/506.txt",
+    "bytes": 4946
+  },
+  {
+    "path": "data/raw-snapshots/e5c4-jupiter-2026-11-13/508.txt",
+    "bytes": 4946
+  },
+  {
+    "path": "data/raw-snapshots/e5c4-jupiter-2026-11-13/README.md",
+    "bytes": 3389
+  },
+  {
+    "path": "data/raw-snapshots/e5c4-jupiter-2026-11-13/manifest.json",
+    "bytes": 1633
+  },
+  {
+    "path": "data/raw-snapshots/e5c5-saturn-2026-11-13/609.txt",
+    "bytes": 4922
+  },
+  {
+    "path": "data/raw-snapshots/e5c5-saturn-2026-11-13/610.txt",
+    "bytes": 4946
+  },
+  {
+    "path": "data/raw-snapshots/e5c5-saturn-2026-11-13/619.txt",
+    "bytes": 4946
+  },
+  {
+    "path": "data/raw-snapshots/e5c5-saturn-2026-11-13/620.txt",
+    "bytes": 4946
+  },
+  {
+    "path": "data/raw-snapshots/e5c5-saturn-2026-11-13/65304.txt",
+    "bytes": 4920
+  },
+  {
+    "path": "data/raw-snapshots/e5c5-saturn-2026-11-13/README.md",
+    "bytes": 3075
+  },
+  {
+    "path": "data/raw-snapshots/e5c5-saturn-2026-11-13/manifest.json",
+    "bytes": 3399
+  },
+  {
+    "path": "data/raw-snapshots/e5c5-saturn-2026-11-13/pck00011.tpc",
+    "bytes": 131226
+  },
+  {
+    "path": "data/raw-snapshots/jpl-2026-08-20.raw.json",
+    "bytes": 12914
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-counts-2026-11-14/README.md",
+    "bytes": 560
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-counts-2026-11-14/earth-before.json",
+    "bytes": 7001
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-counts-2026-11-14/jupiter-before.json",
+    "bytes": 9259
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-counts-2026-11-14/manifest.json",
+    "bytes": 1008
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-counts-2026-11-14/mars-before.json",
+    "bytes": 6436
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-counts-2026-11-14/neptune-before.json",
+    "bytes": 6761
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-counts-2026-11-14/saturn-before.json",
+    "bytes": 13930
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-counts-2026-11-14/uranus-before.json",
+    "bytes": 7020
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/301.txt",
+    "bytes": 5035
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/401.txt",
+    "bytes": 4920
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/402.txt",
+    "bytes": 4920
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/501.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/502.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/503.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/504.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/602.txt",
+    "bytes": 4922
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/604.txt",
+    "bytes": 4922
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/605.txt",
+    "bytes": 4922
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/606.txt",
+    "bytes": 4922
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/608.txt",
+    "bytes": 4922
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/701.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/703.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/704.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/705.txt",
+    "bytes": 4934
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/README.md",
+    "bytes": 5096
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/ariel-before.json",
+    "bytes": 4458
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/callisto-before.json",
+    "bytes": 4475
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/deimos-before.json",
+    "bytes": 4549
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/dione-before.json",
+    "bytes": 4455
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/enceladus-before.json",
+    "bytes": 4470
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/europa-before.json",
+    "bytes": 4465
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/ganymede-before.json",
+    "bytes": 4476
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/iapetus-before.json",
+    "bytes": 4464
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/io-before.json",
+    "bytes": 4445
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/manifest.json",
+    "bytes": 16799
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/miranda-before.json",
+    "bytes": 4465
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/moon-before.json",
+    "bytes": 4450
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/oberon-before.json",
+    "bytes": 4463
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/pck00011.tpc",
+    "bytes": 131226
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/phobos-before.json",
+    "bytes": 4450
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/rhea-before.json",
+    "bytes": 4452
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/titan-before.json",
+    "bytes": 4464
+  },
+  {
+    "path": "data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/titania-before.json",
+    "bytes": 4469
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/README.md",
+    "bytes": 7079
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/jpl-discovery.html",
+    "bytes": 116148
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/jpl-small-body-page.html",
+    "bytes": 22151
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/jpl-small-body-page.js",
+    "bytes": 8998
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/jpl-small-body-satellites.json",
+    "bytes": 187757
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/manifest.json",
+    "bytes": 2377
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/nasa-ceres.html",
+    "bytes": 286415
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/nasa-mercury.html",
+    "bytes": 276936
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/nasa-moon.html",
+    "bytes": 314070
+  },
+  {
+    "path": "data/raw-snapshots/satellites-2026-10-28/nasa-venus.html",
+    "bytes": 289461
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/README.md",
+    "bytes": 8229
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/manifest.json",
+    "bytes": 5118
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/nasa-asteroid-groups.html",
+    "bytes": 304686
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/nasa-centaurs.html",
+    "bytes": 291190
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/nasa-chariklo.html",
+    "bytes": 265597
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/nasa-chiron.html",
+    "bytes": 1893
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/nasa-nea.html",
+    "bytes": 23504
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/nasa-trojans.html",
+    "bytes": 279030
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/orbit-classes.html",
+    "bytes": 50557
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sample-centaur.json",
+    "bytes": 25718
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sample-near-earth.json",
+    "bytes": 25888
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sample-trojan.json",
+    "bytes": 26317
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-achilles.json",
+    "bytes": 4303
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-bennu.json",
+    "bytes": 5734
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-chariklo.json",
+    "bytes": 3524
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-chiron.json",
+    "bytes": 4310
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-docs.html",
+    "bytes": 97329
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-eros.json",
+    "bytes": 6533
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-priamus.json",
+    "bytes": 4645
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-query-docs.html",
+    "bytes": 36332
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-query-fields.json",
+    "bytes": 8193
+  },
+  {
+    "path": "data/raw-snapshots/small-bodies-2026-10-29/sbdb-vesta.json",
+    "bytes": 5195
+  },
+  {
+    "path": "data/raw-snapshots/structures-2026-10-28/README.md",
+    "bytes": 3901
+  },
+  {
+    "path": "data/raw-snapshots/structures-2026-10-28/manifest.json",
+    "bytes": 999
+  },
+  {
+    "path": "data/raw-snapshots/structures-2026-10-28/nasa-dawn-faq.html",
+    "bytes": 299279
+  },
+  {
+    "path": "data/raw-snapshots/structures-2026-10-28/nasa-neptune-factsheet.html",
+    "bytes": 4329
+  },
+  {
+    "path": "data/raw-snapshots/structures-2026-10-28/pds-neptune.html",
+    "bytes": 22696
+  },
+  {
+    "path": "data/raw-snapshots/structures-2026-10-28/usgs-rings.html",
+    "bytes": 37647
+  },
+  {
+    "path": "docs/01-master-brief.md",
+    "bytes": 15241
+  },
+  {
+    "path": "docs/02-product-scope.md",
+    "bytes": 10982
+  },
+  {
+    "path": "docs/03-art-direction.md",
+    "bytes": 13500
+  },
+  {
+    "path": "docs/04-architecture.md",
+    "bytes": 15664
+  },
+  {
+    "path": "docs/05-data-model.md",
+    "bytes": 12502
+  },
+  {
+    "path": "docs/06-assets-licensing.md",
+    "bytes": 8724
+  },
+  {
+    "path": "docs/07-performance.md",
+    "bytes": 7287
+  },
+  {
+    "path": "docs/08-accessibility.md",
+    "bytes": 5407
+  },
+  {
+    "path": "docs/09-roles-workflow.md",
+    "bytes": 8207
+  },
+  {
+    "path": "docs/10-git-workflow.md",
+    "bytes": 6935
+  },
+  {
+    "path": "docs/11-backup-checkpoints.md",
+    "bytes": 12954
+  },
+  {
+    "path": "docs/12-roadmap.md",
+    "bytes": 48203
+  },
+  {
+    "path": "docs/13-review-protocol.md",
+    "bytes": 10433
+  },
+  {
+    "path": "docs/14-open-questions.md",
+    "bytes": 14764
+  },
+  {
+    "path": "docs/15-glossary.md",
+    "bytes": 7654
+  },
+  {
+    "path": "docs/16-visual-reference.md",
+    "bytes": 15208
+  },
+  {
+    "path": "docs/17-user-testing.md",
+    "bytes": 13592
+  },
+  {
+    "path": "docs/DECISION-LOG.md",
+    "bytes": 77307
+  },
+  {
+    "path": "docs/DEV-SETUP.md",
+    "bytes": 6686
+  },
+  {
+    "path": "docs/INDEX.md",
+    "bytes": 6757
+  },
+  {
+    "path": "docs/USER-TESTING.md",
+    "bytes": 11685
+  },
+  {
+    "path": "docs/adr/0001-scientific-vs-presentation-space.md",
+    "bytes": 7578
+  },
+  {
+    "path": "docs/adr/0002-stack-choice.md",
+    "bytes": 5000
+  },
+  {
+    "path": "docs/adr/0003-screen-space-lod.md",
+    "bytes": 6473
+  },
+  {
+    "path": "docs/adr/0004-offline-ephemeris-sync.md",
+    "bytes": 6520
+  },
+  {
+    "path": "docs/adr/0005-sun-custom-shader.md",
+    "bytes": 7592
+  },
+  {
+    "path": "docs/adr/0006-backup-strategy.md",
+    "bytes": 9249
+  },
+  {
+    "path": "docs/adr/0007-continuous-three-body-prototype.md",
+    "bytes": 1534
+  },
+  {
+    "path": "docs/adr/ADR-TEMPLATE.md",
+    "bytes": 1348
+  },
+  {
+    "path": "docs/adr/README.md",
+    "bytes": 2459
+  },
+  {
+    "path": "docs/assets/.genoffice-assets.json",
+    "bytes": 274
+  },
+  {
+    "path": "docs/assets/image.png",
+    "bytes": 460809
+  },
+  {
+    "path": "docs/atlas/README.md",
+    "bytes": 403733
+  },
+  {
+    "path": "docs/atlas/drafts/README.md",
+    "bytes": 6662
+  },
+  {
+    "path": "docs/atlas/drafts/audit.json",
+    "bytes": 20497
+  },
+  {
+    "path": "docs/atlas/drafts/hyperion.json",
+    "bytes": 5665
+  },
+  {
+    "path": "docs/atlas/drafts/mimas.json",
+    "bytes": 5653
+  },
+  {
+    "path": "docs/atlas/drafts/source-2026-10-25.json",
+    "bytes": 3095
+  },
+  {
+    "path": "docs/atlas/drafts/tethys.json",
+    "bytes": 5654
+  },
+  {
+    "path": "docs/atlas/drafts/umbriel.json",
+    "bytes": 5693
+  },
+  {
+    "path": "docs/atlas/gaps.json",
+    "bytes": 2371338
+  },
+  {
+    "path": "docs/atlas/plan.json",
+    "bytes": 228181
+  },
+  {
+    "path": "docs/atlas/satellites/README.md",
+    "bytes": 58796
+  },
+  {
+    "path": "docs/atlas/satellites/audit.json",
+    "bytes": 163
+  },
+  {
+    "path": "docs/atlas/scope-2026-10-24.md",
+    "bytes": 5315
+  },
+  {
+    "path": "docs/atlas/scope-2026-10-28.md",
+    "bytes": 17371
+  },
+  {
+    "path": "docs/reports/README.md",
+    "bytes": 4908
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/browser-qa.mjs",
+    "bytes": 3194
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/browser-results.json",
+    "bytes": 3717
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/desktop-earth.png",
+    "bytes": 436005
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/desktop-moon.png",
+    "bytes": 531462
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/desktop-overview.png",
+    "bytes": 259606
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/desktop-sun.png",
+    "bytes": 542378
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/narrow-earth.png",
+    "bytes": 151206
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/narrow-moon.png",
+    "bytes": 169315
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/narrow-overview.png",
+    "bytes": 109604
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/narrow-sun.png",
+    "bytes": 189044
+  },
+  {
+    "path": "docs/reports/codex/continuous-01-sun-earth-moon/report.md",
+    "bytes": 6083
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/browser-qa.mjs",
+    "bytes": 4308
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/browser-results.json",
+    "bytes": 4497
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/desktop-earth.png",
+    "bytes": 434517
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/desktop-moon.png",
+    "bytes": 520939
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/desktop-overview.png",
+    "bytes": 260323
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/desktop-sun.png",
+    "bytes": 540326
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/narrow-earth.png",
+    "bytes": 149997
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/narrow-moon.png",
+    "bytes": 166385
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/narrow-overview.png",
+    "bytes": 111500
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/narrow-sun.png",
+    "bytes": 187932
+  },
+  {
+    "path": "docs/reports/codex/continuous-02-labels/report.md",
+    "bytes": 6585
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/browser-qa.mjs",
+    "bytes": 5780
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/browser-results.json",
+    "bytes": 5637
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/desktop-earth.png",
+    "bytes": 396877
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/desktop-moon.png",
+    "bytes": 466639
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/desktop-overview.png",
+    "bytes": 258104
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/desktop-sun.png",
+    "bytes": 539367
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/desktop-system.png",
+    "bytes": 306519
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/narrow-earth.png",
+    "bytes": 144732
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/narrow-menu.png",
+    "bytes": 77528
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/narrow-moon.png",
+    "bytes": 159336
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/narrow-overview.png",
+    "bytes": 111508
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/narrow-sun.png",
+    "bytes": 188461
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/narrow-system.png",
+    "bytes": 109276
+  },
+  {
+    "path": "docs/reports/codex/continuous-03-navigation/report.md",
+    "bytes": 10058
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/cold-cache-first-run.json",
+    "bytes": 28517
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/continuous-300.json",
+    "bytes": 8302
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/desktop-earth-detail.png",
+    "bytes": 396422
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/desktop-earth-moon.png",
+    "bytes": 460546
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/desktop-earth.png",
+    "bytes": 306153
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/desktop-solar.png",
+    "bytes": 257797
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/desktop-sun.png",
+    "bytes": 539499
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/focused-heap-diff.mjs",
+    "bytes": 5881
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/heap-diff.json",
+    "bytes": 107120
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/heap-focused.json",
+    "bytes": 113818
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/heap-soak.mjs",
+    "bytes": 8954
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/measurements.json",
+    "bytes": 52011
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/narrow-earth-detail.png",
+    "bytes": 605446
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/narrow-earth-moon.png",
+    "bytes": 683215
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/narrow-earth.png",
+    "bytes": 389057
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/narrow-solar.png",
+    "bytes": 388682
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/narrow-sun.png",
+    "bytes": 817008
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/performance-qa.mjs",
+    "bytes": 13989
+  },
+  {
+    "path": "docs/reports/codex/continuous-04-realistic-memory/report.md",
+    "bytes": 10795
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/browser-qa.mjs",
+    "bytes": 2271
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/browser-results.json",
+    "bytes": 4085
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/cold-lod-first-run.json",
+    "bytes": 24933
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-earth-detail.png",
+    "bytes": 493966
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-jupiter.png",
+    "bytes": 344957
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-mars.png",
+    "bytes": 304607
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-mercury-detail.png",
+    "bytes": 303691
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-neptune.png",
+    "bytes": 299725
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-overview.png",
+    "bytes": 279063
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-saturn-titan.png",
+    "bytes": 286123
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-saturn.png",
+    "bytes": 350935
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-sun.png",
+    "bytes": 538575
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-uranus.png",
+    "bytes": 328738
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/desktop-venus-detail.png",
+    "bytes": 303998
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/measurements.json",
+    "bytes": 52432
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-earth-detail.png",
+    "bytes": 156445
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-jupiter.png",
+    "bytes": 122351
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-mars.png",
+    "bytes": 108404
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-mercury-detail.png",
+    "bytes": 104782
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-neptune.png",
+    "bytes": 104874
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-overview.png",
+    "bytes": 121063
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-saturn-titan.png",
+    "bytes": 101824
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-saturn.png",
+    "bytes": 123618
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-sun.png",
+    "bytes": 180850
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-uranus.png",
+    "bytes": 114343
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/narrow-venus-detail.png",
+    "bytes": 105027
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/perf-desktop-earth-detail.png",
+    "bytes": 493462
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/perf-desktop-jupiter.png",
+    "bytes": 344685
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/perf-desktop-saturn-detail.png",
+    "bytes": 372025
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/perf-desktop-solar.png",
+    "bytes": 279058
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/perf-narrow-earth-detail.png",
+    "bytes": 698206
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/perf-narrow-jupiter.png",
+    "bytes": 484310
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/perf-narrow-saturn-detail.png",
+    "bytes": 515743
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/perf-narrow-solar.png",
+    "bytes": 453772
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/performance-qa.mjs",
+    "bytes": 14626
+  },
+  {
+    "path": "docs/reports/codex/continuous-05-placeholders/report.md",
+    "bytes": 10021
+  },
+  {
+    "path": "docs/reports/codex/e0-expanded-scope/report.md",
+    "bytes": 8247
+  },
+  {
+    "path": "docs/reports/codex/e1-satellite-catalogue/report.md",
+    "bytes": 9531
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-belt-off.png",
+    "bytes": 314230
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-earth.png",
+    "bytes": 557464
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-jupiter-sunlight.png",
+    "bytes": 393780
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-jupiter.png",
+    "bytes": 397958
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-moon.png",
+    "bytes": 522676
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-neptune-sunlight.png",
+    "bytes": 381170
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-neptune.png",
+    "bytes": 382679
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-overview.png",
+    "bytes": 321594
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-saturn.png",
+    "bytes": 415786
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-sun.png",
+    "bytes": 614176
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/desktop-uranus.png",
+    "bytes": 403916
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/final-e2e.log",
+    "bytes": 8228
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/final-gpu-path.log",
+    "bytes": 2241
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/final-verify.log",
+    "bytes": 5688
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/initial-format-check.log",
+    "bytes": 554
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/initial-gpu-path.log",
+    "bytes": 1486
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/initial-mobile-regressions.log",
+    "bytes": 14257
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-belt-off.png",
+    "bytes": 124079
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-earth.png",
+    "bytes": 161725
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-jupiter-sunlight.png",
+    "bytes": 126229
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-jupiter.png",
+    "bytes": 127507
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-moon.png",
+    "bytes": 150444
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-neptune-sunlight.png",
+    "bytes": 120652
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-neptune.png",
+    "bytes": 121209
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-overview.png",
+    "bytes": 127439
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-saturn.png",
+    "bytes": 130021
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-sun.png",
+    "bytes": 185430
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/mobile-uranus.png",
+    "bytes": 129429
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/qa-initial.json",
+    "bytes": 6398
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/qa-second.json",
+    "bytes": 6414
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/qa-third.json",
+    "bytes": 7694
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/qa.json",
+    "bytes": 9262
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/report.md",
+    "bytes": 15688
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/review.html",
+    "bytes": 4141
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/runner-initial.txt",
+    "bytes": 10573
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/runner-second.txt",
+    "bytes": 11199
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/runner-third.txt",
+    "bytes": 11319
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/second-gpu-path.log",
+    "bytes": 1500
+  },
+  {
+    "path": "docs/reports/codex/e2-structures/third-gpu-path.log",
+    "bytes": 1500
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-belt-off.png",
+    "bytes": 326377
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-ceres.png",
+    "bytes": 345367
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-earth.png",
+    "bytes": 561993
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-eris-iau-1.png",
+    "bytes": 325383
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-eris.png",
+    "bytes": 327530
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-haumea-iau-1.png",
+    "bytes": 338149
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-haumea-iau-2.png",
+    "bytes": 332711
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-haumea.png",
+    "bytes": 353022
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-jupiter-sunlight.png",
+    "bytes": 403277
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-jupiter.png",
+    "bytes": 407622
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-makemake-s-2015-136472-1.png",
+    "bytes": 349004
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-makemake.png",
+    "bytes": 343460
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-moon.png",
+    "bytes": 528532
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-neptune-sunlight.png",
+    "bytes": 393549
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-neptune.png",
+    "bytes": 395095
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-overview.png",
+    "bytes": 329047
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-pluto-iau-1.png",
+    "bytes": 350632
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-pluto-iau-2.png",
+    "bytes": 358945
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-pluto-iau-3.png",
+    "bytes": 347100
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-pluto-iau-4.png",
+    "bytes": 354065
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-pluto-iau-5.png",
+    "bytes": 347581
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-pluto.png",
+    "bytes": 363372
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-saturn.png",
+    "bytes": 421599
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-sun.png",
+    "bytes": 620844
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/desktop-uranus.png",
+    "bytes": 415461
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/e2e-final.log",
+    "bytes": 11744
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/e2e-initial.log",
+    "bytes": 37407
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/fifth-gpu-path.log",
+    "bytes": 17050
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/fourth-gpu-path.log",
+    "bytes": 31751
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/gpu-final.log",
+    "bytes": 75822
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/initial-gpu-path.log",
+    "bytes": 1908
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-belt-off.png",
+    "bytes": 133053
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-ceres.png",
+    "bytes": 110185
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-earth.png",
+    "bytes": 162679
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-eris-iau-1.png",
+    "bytes": 107178
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-eris.png",
+    "bytes": 109327
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-haumea-iau-1.png",
+    "bytes": 111056
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-haumea-iau-2.png",
+    "bytes": 109994
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-haumea.png",
+    "bytes": 112820
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-jupiter-sunlight.png",
+    "bytes": 128873
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-jupiter.png",
+    "bytes": 130090
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-makemake-s-2015-136472-1.png",
+    "bytes": 112538
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-makemake.png",
+    "bytes": 115101
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-moon.png",
+    "bytes": 151447
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-neptune-sunlight.png",
+    "bytes": 124824
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-neptune.png",
+    "bytes": 125406
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-overview.png",
+    "bytes": 133737
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-pluto-iau-1.png",
+    "bytes": 113657
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-pluto-iau-2.png",
+    "bytes": 117487
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-pluto-iau-3.png",
+    "bytes": 112897
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-pluto-iau-4.png",
+    "bytes": 115836
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-pluto-iau-5.png",
+    "bytes": 112919
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-pluto.png",
+    "bytes": 118065
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-saturn.png",
+    "bytes": 130996
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-sun.png",
+    "bytes": 186418
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/mobile-uranus.png",
+    "bytes": 132222
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/qa-fifth.json",
+    "bytes": 37812
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/qa-fourth.json",
+    "bytes": 60852
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/qa-initial.json",
+    "bytes": 13448
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/qa-second.json",
+    "bytes": 13680
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/qa.json",
+    "bytes": 128300
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/report.md",
+    "bytes": 13871
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/review.html",
+    "bytes": 8703
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/runner-fifth.txt",
+    "bytes": 14845
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/runner-fourth.txt",
+    "bytes": 14386
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/runner-initial.txt",
+    "bytes": 12446
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/runner-second.txt",
+    "bytes": 13371
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/runner-third-interrupted.txt",
+    "bytes": 14386
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/second-gpu-path.log",
+    "bytes": 2060
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/third-interrupted-gpu-path.log",
+    "bytes": 15874
+  },
+  {
+    "path": "docs/reports/codex/e3-dwarf-systems/verify-final.log",
+    "bytes": 5918
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/before-format-recheck.log",
+    "bytes": 1999
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-achilles.png",
+    "bytes": 356872
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-bennu.png",
+    "bytes": 356660
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-chariklo.png",
+    "bytes": 364274
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-chiron.png",
+    "bytes": 360576
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-earth.png",
+    "bytes": 594497
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-eros.png",
+    "bytes": 360096
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-group-0.png",
+    "bytes": 357261
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-group-1.png",
+    "bytes": 357727
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-group-2.png",
+    "bytes": 358273
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-layers.png",
+    "bytes": 378909
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-overview.png",
+    "bytes": 364288
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-pluto.png",
+    "bytes": 382257
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-priamus.png",
+    "bytes": 354934
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-sun.png",
+    "bytes": 651698
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/desktop-vesta.png",
+    "bytes": 365596
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/e2e-after-panel-fix.log",
+    "bytes": 3070
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/e2e-final.log",
+    "bytes": 9333
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/e2e-native-new.log",
+    "bytes": 1945
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/e2e-parallel-cdp-failure.log",
+    "bytes": 327639
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/edge-pipe-launch-failure.log",
+    "bytes": 16183
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/gpu-final.log",
+    "bytes": 1999
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-achilles.png",
+    "bytes": 114907
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-bennu-card.png",
+    "bytes": 85502
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-bennu.png",
+    "bytes": 113589
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-chariklo-card.png",
+    "bytes": 87405
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-chariklo.png",
+    "bytes": 114992
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-chiron.png",
+    "bytes": 116016
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-earth.png",
+    "bytes": 176937
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-eros.png",
+    "bytes": 115793
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-group-0.png",
+    "bytes": 145251
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-group-1.png",
+    "bytes": 145445
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-group-2.png",
+    "bytes": 145864
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-layers-before-footer-fix.png",
+    "bytes": 118072
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-layers.png",
+    "bytes": 118889
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-overview.png",
+    "bytes": 146955
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-pluto.png",
+    "bytes": 122956
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-priamus.png",
+    "bytes": 112906
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-sun.png",
+    "bytes": 199336
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/mobile-vesta.png",
+    "bytes": 118483
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/qa-before-footer-fix.json",
+    "bytes": 8478
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/qa-before-format-recheck.json",
+    "bytes": 8478
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/qa.json",
+    "bytes": 8478
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/report.md",
+    "bytes": 11059
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/review.html",
+    "bytes": 5396
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/unit-initial.log",
+    "bytes": 25747
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/verify-final.log",
+    "bytes": 6725
+  },
+  {
+    "path": "docs/reports/codex/e4-small-bodies/vite-profile-watch-failure.log",
+    "bytes": 2585
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-earth.png",
+    "bytes": 594446
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-group-0.png",
+    "bytes": 357342
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-group-1.png",
+    "bytes": 357919
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-group-2.png",
+    "bytes": 358482
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-hyperion.png",
+    "bytes": 354166
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-layers.png",
+    "bytes": 379077
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-mimas.png",
+    "bytes": 370806
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-overview.png",
+    "bytes": 364462
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-saturn.png",
+    "bytes": 473750
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-sun.png",
+    "bytes": 651683
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-tethys.png",
+    "bytes": 348507
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-umbriel.png",
+    "bytes": 361137
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/desktop-uranus.png",
+    "bytes": 451731
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/e2e-final.log",
+    "bytes": 10018
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/e2e-interrupted-20261029.log",
+    "bytes": 3730
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/e2e-search-selector-failure.log",
+    "bytes": 2717
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/gpu-final.log",
+    "bytes": 2001
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-earth.png",
+    "bytes": 176954
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-group-0.png",
+    "bytes": 145308
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-group-1.png",
+    "bytes": 145515
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-group-2.png",
+    "bytes": 145924
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-hyperion-card.png",
+    "bytes": 75443
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-hyperion.png",
+    "bytes": 116066
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-layers.png",
+    "bytes": 118914
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-mimas.png",
+    "bytes": 123332
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-overview.png",
+    "bytes": 147022
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-saturn.png",
+    "bytes": 146655
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-sun.png",
+    "bytes": 199361
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-tethys.png",
+    "bytes": 112460
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-umbriel-card.png",
+    "bytes": 76978
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-umbriel.png",
+    "bytes": 115994
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/mobile-uranus.png",
+    "bytes": 142777
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/qa-interrupted-20261029.log",
+    "bytes": 1098
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/qa.json",
+    "bytes": 7960
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/report.md",
+    "bytes": 8813
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/review.html",
+    "bytes": 4844
+  },
+  {
+    "path": "docs/reports/codex/e5a-four-moons/verify-final.log",
+    "bytes": 6613
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/README.md",
+    "bytes": 1121
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-all.png",
+    "bytes": 131716
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-available-models.png",
+    "bytes": 131993
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-catalogue-record.png",
+    "bytes": 116353
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-empty.png",
+    "bytes": 114968
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-last-page.png",
+    "bytes": 138435
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-model-record.png",
+    "bytes": 113041
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-overview.png",
+    "bytes": 365331
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-saturn-catalogue.png",
+    "bytes": 138337
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-saturn-page2.png",
+    "bytes": 134109
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-search.png",
+    "bytes": 109789
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/desktop-unknown.png",
+    "bytes": 87969
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-all.png",
+    "bytes": 40347
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-available-models.png",
+    "bytes": 40541
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-catalogue-record.png",
+    "bytes": 34076
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-empty.png",
+    "bytes": 42481
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-last-page.png",
+    "bytes": 43273
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-model-record.png",
+    "bytes": 32767
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-overview.png",
+    "bytes": 147022
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-saturn-catalogue.png",
+    "bytes": 41187
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-saturn-page2.png",
+    "bytes": 42503
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-search.png",
+    "bytes": 41225
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/mobile-unknown.png",
+    "bytes": 21046
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/qa.json",
+    "bytes": 4162
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/before-large-text-fix/runner.txt",
+    "bytes": 8236
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-all.png",
+    "bytes": 133320
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-available-models.png",
+    "bytes": 133595
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-catalogue-record.png",
+    "bytes": 116353
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-direct-link-list.png",
+    "bytes": 133320
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-empty.png",
+    "bytes": 115236
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-last-page.png",
+    "bytes": 138888
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-model-record.png",
+    "bytes": 113041
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-overview.png",
+    "bytes": 365331
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-saturn-catalogue.png",
+    "bytes": 139858
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-saturn-page2.png",
+    "bytes": 134108
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-search.png",
+    "bytes": 109789
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/desktop-unknown.png",
+    "bytes": 88103
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/e2e-direct-focus-final.log",
+    "bytes": 2570
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/e2e-final-targeted.log",
+    "bytes": 3816
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/e2e-first-failures.log",
+    "bytes": 12139
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/e2e-focus-cycle-failure.log",
+    "bytes": 15175
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/e2e-search-escape-failure.log",
+    "bytes": 6501
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/gpu-final.log",
+    "bytes": 942
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/large-text-failure.log",
+    "bytes": 423
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-all.png",
+    "bytes": 42203
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-available-models.png",
+    "bytes": 42424
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-catalogue-record.png",
+    "bytes": 34372
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-direct-link-list.png",
+    "bytes": 42203
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-empty.png",
+    "bytes": 43690
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-large-before-fix.png",
+    "bytes": 55010
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-last-page.png",
+    "bytes": 44240
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-model-record-large.png",
+    "bytes": 55932
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-model-record.png",
+    "bytes": 33495
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-overview.png",
+    "bytes": 147022
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-saturn-catalogue.png",
+    "bytes": 44148
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-saturn-page2.png",
+    "bytes": 42515
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-search.png",
+    "bytes": 40294
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-unknown.png",
+    "bytes": 20170
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/mobile-webgl-fallback.png",
+    "bytes": 32848
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/qa.json",
+    "bytes": 6149
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/report.md",
+    "bytes": 12475
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/review.html",
+    "bytes": 4950
+  },
+  {
+    "path": "docs/reports/codex/e5b-satellite-catalogue/verify-final.log",
+    "bytes": 6437
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/desktop-kerberos.png",
+    "bytes": 115571
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/desktop-missing-large-text.png",
+    "bytes": 220598
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/desktop-missing.png",
+    "bytes": 122172
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/desktop-puck-second-solution.png",
+    "bytes": 110348
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/desktop-puck.png",
+    "bytes": 117067
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/e2e-first.log",
+    "bytes": 6290
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/e2e-parameters.log",
+    "bytes": 1441
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/mobile-kerberos.png",
+    "bytes": 32353
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/mobile-missing-large-text.png",
+    "bytes": 57180
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/mobile-missing.png",
+    "bytes": 37578
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/mobile-puck-second-solution.png",
+    "bytes": 27503
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/mobile-puck.png",
+    "bytes": 35688
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/qa.json",
+    "bytes": 2125
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/report.md",
+    "bytes": 7248
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/review.html",
+    "bytes": 2392
+  },
+  {
+    "path": "docs/reports/codex/e5c-satellite-parameters/verify.log",
+    "bytes": 6891
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/ci-desktop-first.log",
+    "bytes": 113285
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/ci-mobile-first.log",
+    "bytes": 113086
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/context-and-legacy.log",
+    "bytes": 2381
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-neptune-iau-10.png",
+    "bytes": 370931
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-neptune-iau-14.png",
+    "bytes": 384280
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-neptune-iau-2.png",
+    "bytes": 370660
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-neptune-iau-3.png",
+    "bytes": 404652
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-neptune-s-2021-n1.png",
+    "bytes": 384701
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-neptune.png",
+    "bytes": 502622
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-overview.png",
+    "bytes": 367681
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-regression-earth.png",
+    "bytes": 587137
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-regression-moon.png",
+    "bytes": 557269
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-regression-sun.png",
+    "bytes": 634940
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-triton.png",
+    "bytes": 379951
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/desktop-unknown-radius-note.png",
+    "bytes": 384280
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/e2e-first.log",
+    "bytes": 8490
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/e2e-fixture-final.log",
+    "bytes": 2342
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/e2e-neptune.log",
+    "bytes": 1867
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mean-vs-horizons.json",
+    "bytes": 3961
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-neptune-iau-10.png",
+    "bytes": 115261
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-neptune-iau-14.png",
+    "bytes": 124369
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-neptune-iau-2.png",
+    "bytes": 115768
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-neptune-iau-3.png",
+    "bytes": 125274
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-neptune-s-2021-n1.png",
+    "bytes": 123325
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-neptune.png",
+    "bytes": 164778
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-overview.png",
+    "bytes": 148172
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-regression-earth.png",
+    "bytes": 163739
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-regression-moon.png",
+    "bytes": 153307
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-regression-sun.png",
+    "bytes": 199391
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-triton.png",
+    "bytes": 119230
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/mobile-unknown-radius-note.png",
+    "bytes": 87673
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/qa.json",
+    "bytes": 5377
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/report.md",
+    "bytes": 10699
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/review.html",
+    "bytes": 4853
+  },
+  {
+    "path": "docs/reports/codex/e5c2-neptune/verify.log",
+    "bytes": 7846
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-overview.png",
+    "bytes": 364443
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-regression-earth.png",
+    "bytes": 573842
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-regression-moon.png",
+    "bytes": 545895
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-regression-sun.png",
+    "bytes": 612820
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-umbriel.png",
+    "bytes": 370858
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-unknown-radius-note.png",
+    "bytes": 382756
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-uranus-iau-15.png",
+    "bytes": 455103
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-uranus-iau-23.png",
+    "bytes": 373379
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-uranus-iau-26.png",
+    "bytes": 382756
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-uranus-iau-6.png",
+    "bytes": 431254
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-uranus-s-2023-u1.png",
+    "bytes": 364696
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/desktop-uranus.png",
+    "bytes": 536447
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/e2e-pagination-first.log",
+    "bytes": 7620
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/e2e-regression.log",
+    "bytes": 3009
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/e2e-server-interruption.log",
+    "bytes": 16759
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/e2e-uranus.log",
+    "bytes": 1930
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-overview.png",
+    "bytes": 143593
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-regression-earth.png",
+    "bytes": 155317
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-regression-moon.png",
+    "bytes": 146343
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-regression-sun.png",
+    "bytes": 188038
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-umbriel.png",
+    "bytes": 115180
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-unknown-radius-note.png",
+    "bytes": 83009
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-uranus-iau-15.png",
+    "bytes": 155037
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-uranus-iau-23.png",
+    "bytes": 117995
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-uranus-iau-26.png",
+    "bytes": 122655
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-uranus-iau-6.png",
+    "bytes": 145181
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-uranus-s-2023-u1.png",
+    "bytes": 114597
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/mobile-uranus.png",
+    "bytes": 174404
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/qa.json",
+    "bytes": 5368
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/report.md",
+    "bytes": 6323
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/review.html",
+    "bytes": 4813
+  },
+  {
+    "path": "docs/reports/codex/e5c3-uranus/verify.log",
+    "bytes": 8236
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/ci-initial-desktop.json",
+    "bytes": 9439
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/ci-initial-mobile.json",
+    "bytes": 18264
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/ci-initial-summary.json",
+    "bytes": 9579
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-jupiter-iau-16.png",
+    "bytes": 375527
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-jupiter-iau-5.png",
+    "bytes": 367510
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-jupiter-iau-6.png",
+    "bytes": 385030
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-jupiter-iau-62.png",
+    "bytes": 421511
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-jupiter-iau-8.png",
+    "bytes": 373166
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-jupiter-s-2024-j1.png",
+    "bytes": 362952
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-jupiter.png",
+    "bytes": 466814
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-overview.png",
+    "bytes": 369187
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-regression-earth.png",
+    "bytes": 597374
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-regression-moon.png",
+    "bytes": 565360
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-regression-sun.png",
+    "bytes": 653740
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/desktop-unknown-radius-note.png",
+    "bytes": 362952
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/e2e-catalogue.log",
+    "bytes": 2170
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/e2e-jupiter.log",
+    "bytes": 1519
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/e2e-mobile-addressed.log",
+    "bytes": 891
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/e2e-mobile-surfaces.log",
+    "bytes": 3192
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/e2e-regression.log",
+    "bytes": 3699
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-jupiter-iau-16.png",
+    "bytes": 103284
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-jupiter-iau-5.png",
+    "bytes": 101238
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-jupiter-iau-6.png",
+    "bytes": 109464
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-jupiter-iau-62.png",
+    "bytes": 128421
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-jupiter-iau-8.png",
+    "bytes": 105187
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-jupiter-s-2024-j1.png",
+    "bytes": 101559
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-jupiter.png",
+    "bytes": 125802
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-overview.png",
+    "bytes": 127331
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-regression-earth.png",
+    "bytes": 122737
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-regression-moon.png",
+    "bytes": 118438
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-regression-sun.png",
+    "bytes": 139335
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/mobile-unknown-radius-note.png",
+    "bytes": 75550
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/qa.json",
+    "bytes": 5390
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/report.md",
+    "bytes": 11529
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/review.html",
+    "bytes": 4909
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/shader-initial.log",
+    "bytes": 1390
+  },
+  {
+    "path": "docs/reports/codex/e5c4-jupiter/verify.log",
+    "bytes": 7883
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-overview.png",
+    "bytes": 366272
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-regression-earth.png",
+    "bytes": 584387
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-regression-moon.png",
+    "bytes": 554611
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-regression-sun.png",
+    "bytes": 632141
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-saturn-iau-10.png",
+    "bytes": 374507
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-saturn-iau-11.png",
+    "bytes": 412867
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-saturn-iau-13.png",
+    "bytes": 377125
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-saturn-iau-9.png",
+    "bytes": 376397
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-saturn-s-2009-s1.png",
+    "bytes": 369681
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-saturn-s-2009-s2.png",
+    "bytes": 399261
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-saturn.png",
+    "bytes": 485127
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/desktop-unknown-radius-note.png",
+    "bytes": 399261
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/e2e-mobile.log",
+    "bytes": 3574
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/e2e-regression.log",
+    "bytes": 4488
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-overview.png",
+    "bytes": 128034
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-regression-earth.png",
+    "bytes": 123481
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-regression-moon.png",
+    "bytes": 119185
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-regression-sun.png",
+    "bytes": 140067
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-saturn-iau-10.png",
+    "bytes": 102538
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-saturn-iau-11.png",
+    "bytes": 118851
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-saturn-iau-13.png",
+    "bytes": 105865
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-saturn-iau-9.png",
+    "bytes": 104188
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-saturn-s-2009-s1.png",
+    "bytes": 100899
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-saturn-s-2009-s2.png",
+    "bytes": 108424
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-saturn.png",
+    "bytes": 122974
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/mobile-unknown-radius-note.png",
+    "bytes": 78810
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/qa.json",
+    "bytes": 5386
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/report.md",
+    "bytes": 9634
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/review.html",
+    "bytes": 4893
+  },
+  {
+    "path": "docs/reports/codex/e5c5-saturn/verify.log",
+    "bytes": 8528
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/audit.json",
+    "bytes": 4643
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/desktop-schematic.png",
+    "bytes": 370275
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/desktop-search.png",
+    "bytes": 498375
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/mobile-schematic.png",
+    "bytes": 72594
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/mobile-search.png",
+    "bytes": 62507
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/qa.json",
+    "bytes": 1542
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/report.md",
+    "bytes": 12800
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/review.html",
+    "bytes": 1336
+  },
+  {
+    "path": "docs/reports/codex/e5d-system-audit/verify.log",
+    "bytes": 8640
+  },
+  {
+    "path": "docs/reports/codex/handoff-2026-11-16/report.md",
+    "bytes": 4952
+  },
+  {
+    "path": "docs/reports/codex/memory-2026-10-16/README.md",
+    "bytes": 2013
+  },
+  {
+    "path": "docs/reports/codex/memory-2026-10-16/daily-note-before.md",
+    "bytes": 2546
+  },
+  {
+    "path": "docs/reports/codex/memory-2026-10-16/quasarium-note-before.md",
+    "bytes": 72857
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/browser-final-results.json",
+    "bytes": 590
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/browser-qa.mjs",
+    "bytes": 3871
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/browser-results.json",
+    "bytes": 304
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/desktop-earth-final.png",
+    "bytes": 493445
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/desktop-earth.png",
+    "bytes": 493570
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/desktop-lost-final.png",
+    "bytes": 354533
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/desktop-lost.png",
+    "bytes": 357068
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/desktop-restored-final.png",
+    "bytes": 493414
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/desktop-restored.png",
+    "bytes": 493526
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/final-build.json",
+    "bytes": 792
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/gpu.json",
+    "bytes": 25892
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/heap-diff.json",
+    "bytes": 112832
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/heap-focused.json",
+    "bytes": 2052
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/heap-focused.mjs",
+    "bytes": 2543
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/narrow-earth-final.png",
+    "bytes": 698497
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/narrow-earth.png",
+    "bytes": 698398
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/narrow-lost-final.png",
+    "bytes": 469547
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/narrow-lost.png",
+    "bytes": 444175
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/narrow-restored-final.png",
+    "bytes": 698742
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/narrow-restored.png",
+    "bytes": 698769
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/native.json",
+    "bytes": 9802
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/recovery.json",
+    "bytes": 11619
+  },
+  {
+    "path": "docs/reports/codex/p0-01-stability/report.md",
+    "bytes": 17214
+  },
+  {
+    "path": "docs/reports/codex/p0-02-lod-bound/catalogue-100.json",
+    "bytes": 7049
+  },
+  {
+    "path": "docs/reports/codex/p0-02-lod-bound/catalogue-diff.json",
+    "bytes": 118947
+  },
+  {
+    "path": "docs/reports/codex/p0-02-lod-bound/catalogue-pools.json",
+    "bytes": 19852
+  },
+  {
+    "path": "docs/reports/codex/p0-02-lod-bound/previous-pools.json",
+    "bytes": 19857
+  },
+  {
+    "path": "docs/reports/codex/p0-02-lod-bound/report.md",
+    "bytes": 10922
+  },
+  {
+    "path": "docs/reports/codex/p0-03-late-memory/early-code-owners.json",
+    "bytes": 10391
+  },
+  {
+    "path": "docs/reports/codex/p0-03-late-memory/environment.json",
+    "bytes": 671
+  },
+  {
+    "path": "docs/reports/codex/p0-03-late-memory/late-200.json",
+    "bytes": 9380
+  },
+  {
+    "path": "docs/reports/codex/p0-03-late-memory/late-code-owners.json",
+    "bytes": 10375
+  },
+  {
+    "path": "docs/reports/codex/p0-03-late-memory/late-diff.json",
+    "bytes": 123232
+  },
+  {
+    "path": "docs/reports/codex/p0-03-late-memory/late-pools.json",
+    "bytes": 19852
+  },
+  {
+    "path": "docs/reports/codex/p0-03-late-memory/released.json",
+    "bytes": 572
+  },
+  {
+    "path": "docs/reports/codex/p0-03-late-memory/report.md",
+    "bytes": 12312
+  },
+  {
+    "path": "docs/reports/codex/p1-01-readiness/report.md",
+    "bytes": 10612
+  },
+  {
+    "path": "docs/reports/codex/p1-02a-moon-data/report.md",
+    "bytes": 9414
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-counts/desktop-earth-source.png",
+    "bytes": 585647
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-counts/desktop-jupiter-catalogue.png",
+    "bytes": 205294
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-counts/mobile-earth-source.png",
+    "bytes": 70912
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-counts/mobile-jupiter-catalogue.png",
+    "bytes": 36246
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-counts/qa.json",
+    "bytes": 3343
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-counts/report.md",
+    "bytes": 6669
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-counts/review.html",
+    "bytes": 1355
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-counts/verify.log",
+    "bytes": 9704
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/closure-tests.log",
+    "bytes": 293
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/comparison.json",
+    "bytes": 10623
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-ariel.png",
+    "bytes": 413977
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-callisto.png",
+    "bytes": 363906
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-deimos.png",
+    "bytes": 353269
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-dione.png",
+    "bytes": 357646
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-earth.png",
+    "bytes": 430273
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-enceladus.png",
+    "bytes": 371310
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-europa.png",
+    "bytes": 363906
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-ganymede.png",
+    "bytes": 362161
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-iapetus.png",
+    "bytes": 354460
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-io.png",
+    "bytes": 350866
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-jupiter.png",
+    "bytes": 498099
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-mars.png",
+    "bytes": 375176
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-miranda.png",
+    "bytes": 373649
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-moon.png",
+    "bytes": 550239
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-oberon.png",
+    "bytes": 365510
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-phobos.png",
+    "bytes": 353346
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-rhea.png",
+    "bytes": 359241
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-saturn.png",
+    "bytes": 498367
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-sun.png",
+    "bytes": 633178
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-titan.png",
+    "bytes": 371746
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-titania.png",
+    "bytes": 370306
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/desktop-uranus.png",
+    "bytes": 510797
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-ariel.png",
+    "bytes": 112645
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-callisto.png",
+    "bytes": 106853
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-deimos.png",
+    "bytes": 101940
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-dione.png",
+    "bytes": 104295
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-earth.png",
+    "bytes": 110407
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-enceladus.png",
+    "bytes": 103788
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-europa.png",
+    "bytes": 106310
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-ganymede.png",
+    "bytes": 104364
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-iapetus.png",
+    "bytes": 101712
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-io.png",
+    "bytes": 100918
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-jupiter.png",
+    "bytes": 145737
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-mars.png",
+    "bytes": 105888
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-miranda.png",
+    "bytes": 104769
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-moon.png",
+    "bytes": 118406
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-oberon.png",
+    "bytes": 102937
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-phobos.png",
+    "bytes": 102145
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-rhea.png",
+    "bytes": 102440
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-saturn.png",
+    "bytes": 140620
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-sun.png",
+    "bytes": 140067
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-titan.png",
+    "bytes": 104076
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-titania.png",
+    "bytes": 105053
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/mobile-uranus.png",
+    "bytes": 140794
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/qa.json",
+    "bytes": 6793
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/report.md",
+    "bytes": 8252
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/review.html",
+    "bytes": 7000
+  },
+  {
+    "path": "docs/reports/codex/p1-02b-legacy-orbits/verify.log",
+    "bytes": 10076
+  },
+  {
+    "path": "docs/reports/codex/roadmap-01-full-system/report.md",
+    "bytes": 5198
+  },
+  {
+    "path": "docs/reports/codex/stage-01-visual-foundation-2026-09-13.md",
+    "bytes": 4564
+  },
+  {
+    "path": "docs/reports/codex/stage-02-concept-selection-2026-09-15.md",
+    "bytes": 4538
+  },
+  {
+    "path": "docs/reports/codex/stage-02/review.html",
+    "bytes": 18513
+  },
+  {
+    "path": "docs/reports/codex/stage-02/review.png",
+    "bytes": 5013018
+  },
+  {
+    "path": "docs/reports/codex/stage-03/europa.png",
+    "bytes": 413903
+  },
+  {
+    "path": "docs/reports/codex/stage-03/jupiter.png",
+    "bytes": 283371
+  },
+  {
+    "path": "docs/reports/codex/stage-03/measurements.json",
+    "bytes": 6530
+  },
+  {
+    "path": "docs/reports/codex/stage-03/mobile-sun.png",
+    "bytes": 184072
+  },
+  {
+    "path": "docs/reports/codex/stage-03/mobile-system.png",
+    "bytes": 114438
+  },
+  {
+    "path": "docs/reports/codex/stage-03/moon.png",
+    "bytes": 396506
+  },
+  {
+    "path": "docs/reports/codex/stage-03/report.md",
+    "bytes": 8630
+  },
+  {
+    "path": "docs/reports/codex/stage-03/saturn.png",
+    "bytes": 279719
+  },
+  {
+    "path": "docs/reports/codex/stage-03/solar-system.png",
+    "bytes": 253296
+  },
+  {
+    "path": "docs/reports/codex/stage-03/sun-closeup.png",
+    "bytes": 475080
+  },
+  {
+    "path": "docs/reports/codex/stage-03/titan.png",
+    "bytes": 305374
+  },
+  {
+    "path": "docs/reports/codex/stage-04-detail/earth-1440.png",
+    "bytes": 394898
+  },
+  {
+    "path": "docs/reports/codex/stage-04-detail/earth-390.png",
+    "bytes": 145188
+  },
+  {
+    "path": "docs/reports/codex/stage-04-detail/jupiter-1440.png",
+    "bytes": 422356
+  },
+  {
+    "path": "docs/reports/codex/stage-04-detail/jupiter-390.png",
+    "bytes": 153472
+  },
+  {
+    "path": "docs/reports/codex/stage-04-detail/measurements.json",
+    "bytes": 4981
+  },
+  {
+    "path": "docs/reports/codex/stage-04-detail/report.md",
+    "bytes": 7177
+  },
+  {
+    "path": "docs/reports/codex/stage-04-detail/saturn-1440.png",
+    "bytes": 317581
+  },
+  {
+    "path": "docs/reports/codex/stage-04-detail/saturn-390.png",
+    "bytes": 115199
+  },
+  {
+    "path": "docs/reports/codex/stage-04-moon/credits-1440.png",
+    "bytes": 456128
+  },
+  {
+    "path": "docs/reports/codex/stage-04-moon/credits-390.png",
+    "bytes": 77893
+  },
+  {
+    "path": "docs/reports/codex/stage-04-moon/measurements.json",
+    "bytes": 2962
+  },
+  {
+    "path": "docs/reports/codex/stage-04-moon/moon-1440-0.png",
+    "bytes": 458905
+  },
+  {
+    "path": "docs/reports/codex/stage-04-moon/moon-1440-180.png",
+    "bytes": 456128
+  },
+  {
+    "path": "docs/reports/codex/stage-04-moon/moon-390-0.png",
+    "bytes": 157633
+  },
+  {
+    "path": "docs/reports/codex/stage-04-moon/moon-390-180.png",
+    "bytes": 154546
+  },
+  {
+    "path": "docs/reports/codex/stage-04-moon/report.md",
+    "bytes": 6466
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/measurements.json",
+    "bytes": 8610
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/report.md",
+    "bytes": 9066
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/saturn-1440-directional.png",
+    "bytes": 362223
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/saturn-1440-study.png",
+    "bytes": 370547
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/saturn-390-directional.png",
+    "bytes": 123325
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/saturn-390-study.png",
+    "bytes": 126873
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/saturn-credits-1440.png",
+    "bytes": 362223
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/saturn-credits-390.png",
+    "bytes": 74369
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/uranus-1440-directional.png",
+    "bytes": 349706
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/uranus-1440-study.png",
+    "bytes": 351297
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/uranus-390-directional.png",
+    "bytes": 125879
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/uranus-390-study.png",
+    "bytes": 126803
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/uranus-credits-1440.png",
+    "bytes": 349706
+  },
+  {
+    "path": "docs/reports/codex/stage-04-rings/uranus-credits-390.png",
+    "bytes": 68810
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/europa-1440-0.png",
+    "bytes": 410091
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/europa-1440-180.png",
+    "bytes": 388494
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/europa-390-0.png",
+    "bytes": 139329
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/europa-390-180.png",
+    "bytes": 132047
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/europa-credits-1440.png",
+    "bytes": 388494
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/europa-credits-390.png",
+    "bytes": 78987
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/measurements.json",
+    "bytes": 6482
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/report.md",
+    "bytes": 8942
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/titan-1440-0.png",
+    "bytes": 393164
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/titan-1440-180.png",
+    "bytes": 388658
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/titan-390-0.png",
+    "bytes": 134108
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/titan-390-180.png",
+    "bytes": 133032
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/titan-credits-1440.png",
+    "bytes": 388658
+  },
+  {
+    "path": "docs/reports/codex/stage-04-satellites/titan-credits-390.png",
+    "bytes": 81202
+  },
+  {
+    "path": "docs/reports/codex/stage-04-search/measurements.json",
+    "bytes": 422
+  },
+  {
+    "path": "docs/reports/codex/stage-04-search/report.md",
+    "bytes": 6108
+  },
+  {
+    "path": "docs/reports/codex/stage-04-search/search-1440.png",
+    "bytes": 255658
+  },
+  {
+    "path": "docs/reports/codex/stage-04-search/search-390.png",
+    "bytes": 97244
+  },
+  {
+    "path": "docs/reports/codex/stage-04/earth-loaded.png",
+    "bytes": 297959
+  },
+  {
+    "path": "docs/reports/codex/stage-04/earth.png",
+    "bytes": 298295
+  },
+  {
+    "path": "docs/reports/codex/stage-04/europa.png",
+    "bytes": 421109
+  },
+  {
+    "path": "docs/reports/codex/stage-04/jupiter.png",
+    "bytes": 310806
+  },
+  {
+    "path": "docs/reports/codex/stage-04/measurements.json",
+    "bytes": 10253
+  },
+  {
+    "path": "docs/reports/codex/stage-04/mobile-earth.png",
+    "bytes": 68291
+  },
+  {
+    "path": "docs/reports/codex/stage-04/mobile-sun.png",
+    "bytes": 181595
+  },
+  {
+    "path": "docs/reports/codex/stage-04/mobile-system.png",
+    "bytes": 114765
+  },
+  {
+    "path": "docs/reports/codex/stage-04/moon.png",
+    "bytes": 403470
+  },
+  {
+    "path": "docs/reports/codex/stage-04/report.md",
+    "bytes": 11733
+  },
+  {
+    "path": "docs/reports/codex/stage-04/saturn.png",
+    "bytes": 308744
+  },
+  {
+    "path": "docs/reports/codex/stage-04/solar-system.png",
+    "bytes": 253246
+  },
+  {
+    "path": "docs/reports/codex/stage-04/sun-closeup.png",
+    "bytes": 482460
+  },
+  {
+    "path": "docs/reports/codex/stage-04/titan.png",
+    "bytes": 312174
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/before-fix.json",
+    "bytes": 21311
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-earth-detail.png",
+    "bytes": 358596
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-earth-moon.png",
+    "bytes": 458933
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-earth.png",
+    "bytes": 304190
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-jupiter-europa.png",
+    "bytes": 410257
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-jupiter.png",
+    "bytes": 317057
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-saturn-detail.png",
+    "bytes": 370542
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-saturn-titan.png",
+    "bytes": 393063
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-solar.png",
+    "bytes": 260656
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/desktop-uranus-detail.png",
+    "bytes": 351482
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/initial-after-fix.json",
+    "bytes": 39490
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/measurements.json",
+    "bytes": 71440
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-earth-detail.png",
+    "bytes": 474529
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-earth-moon.png",
+    "bytes": 646127
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-earth.png",
+    "bytes": 365493
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-jupiter-europa.png",
+    "bytes": 555299
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-jupiter.png",
+    "bytes": 388313
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-saturn-detail.png",
+    "bytes": 483523
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-saturn-titan.png",
+    "bytes": 500899
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-solar.png",
+    "bytes": 400059
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/narrow-uranus-detail.png",
+    "bytes": 442070
+  },
+  {
+    "path": "docs/reports/codex/stage-05-baseline/report.md",
+    "bytes": 13183
+  },
+  {
+    "path": "docs/reports/codex/stage-05-heap/late-300.json",
+    "bytes": 7483
+  },
+  {
+    "path": "docs/reports/codex/stage-05-heap/late-diff.json",
+    "bytes": 107003
+  },
+  {
+    "path": "docs/reports/codex/stage-05-heap/minimal-120.json",
+    "bytes": 3843
+  },
+  {
+    "path": "docs/reports/codex/stage-05-heap/minimal-300-no-snapshots.json",
+    "bytes": 7114
+  },
+  {
+    "path": "docs/reports/codex/stage-05-heap/minimal-diff.json",
+    "bytes": 103466
+  },
+  {
+    "path": "docs/reports/codex/stage-05-heap/report.md",
+    "bytes": 11723
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/browser-minified-results.json",
+    "bytes": 6056
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/browser-qa.mjs",
+    "bytes": 2522
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/browser-results.json",
+    "bytes": 6069
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/codec-results.json",
+    "bytes": 8033
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/earth-high-etc1s.png",
+    "bytes": 230305
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/earth-high-uastc.png",
+    "bytes": 404421
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/earth-high-webp.png",
+    "bytes": 418949
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/earth-medium-etc1s.png",
+    "bytes": 241299
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/earth-medium-uastc.png",
+    "bytes": 408861
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/earth-medium-webp.png",
+    "bytes": 421102
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/europa-medium-etc1s.png",
+    "bytes": 424409
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/europa-medium-uastc.png",
+    "bytes": 569715
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/europa-medium-webp.png",
+    "bytes": 595466
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/lab.html",
+    "bytes": 3122
+  },
+  {
+    "path": "docs/reports/codex/stage-05-ktx-pilot/report.md",
+    "bytes": 10576
+  },
+  {
+    "path": "docs/reports/codex/stage-05-lod/desktop.png",
+    "bytes": 357879
+  },
+  {
+    "path": "docs/reports/codex/stage-05-lod/narrow-before.png",
+    "bytes": 123624
+  },
+  {
+    "path": "docs/reports/codex/stage-05-lod/narrow-pending.png",
+    "bytes": 127303
+  },
+  {
+    "path": "docs/reports/codex/stage-05-lod/narrow.png",
+    "bytes": 127263
+  },
+  {
+    "path": "docs/reports/codex/stage-05-lod/production-qa.json",
+    "bytes": 2662
+  },
+  {
+    "path": "docs/reports/codex/stage-05-lod/report.md",
+    "bytes": 9779
+  },
+  {
+    "path": "docs/reports/codex/stage-05-native-heap/control-markers.json",
+    "bytes": 500
+  },
+  {
+    "path": "docs/reports/codex/stage-05-native-heap/native-300.json",
+    "bytes": 7659
+  },
+  {
+    "path": "docs/reports/codex/stage-05-native-heap/native-600-fast.json",
+    "bytes": 13136
+  },
+  {
+    "path": "docs/reports/codex/stage-05-native-heap/native-diff.json",
+    "bytes": 113017
+  },
+  {
+    "path": "docs/reports/codex/stage-05-native-heap/report.md",
+    "bytes": 11480
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/browser-qa.mjs",
+    "bytes": 2907
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/browser-results.json",
+    "bytes": 2755
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/desktop-earth-illustrated.png",
+    "bytes": 445627
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/desktop-earth-map.png",
+    "bytes": 388523
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/desktop-moon-illustrated.png",
+    "bytes": 434272
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/desktop-moon-map.png",
+    "bytes": 452329
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/narrow-earth-illustrated.png",
+    "bytes": 162885
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/narrow-earth-map.png",
+    "bytes": 138475
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/narrow-moon-illustrated.png",
+    "bytes": 145513
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/narrow-moon-map.png",
+    "bytes": 151547
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/references/README.md",
+    "bytes": 1528
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/references/cratered-body.png",
+    "bytes": 1998277
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/references/earth.png",
+    "bytes": 2228381
+  },
+  {
+    "path": "docs/reports/codex/style-01-illustrated/report.md",
+    "bytes": 7851
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/browser-qa.mjs",
+    "bytes": 4011
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/browser-results.json",
+    "bytes": 2180
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/desktop-earth-before.png",
+    "bytes": 377111
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/desktop-earth-orbit.png",
+    "bytes": 338237
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/desktop-sun-before.png",
+    "bytes": 483277
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/desktop-sun-orbit.png",
+    "bytes": 482998
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/narrow-earth-before.png",
+    "bytes": 132737
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/narrow-earth-orbit.png",
+    "bytes": 118419
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/narrow-sun-before.png",
+    "bytes": 172545
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/narrow-sun-orbit.png",
+    "bytes": 175905
+  },
+  {
+    "path": "docs/reports/codex/user-fixes-01-camera/report.md",
+    "bytes": 16406
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/browser-qa.mjs",
+    "bytes": 3058
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/browser-results.json",
+    "bytes": 2095
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/desktop-earth-detail.png",
+    "bytes": 403706
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/desktop-earth-light-off.png",
+    "bytes": 387278
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/desktop-earth-light-on.png",
+    "bytes": 404013
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/desktop-earth-rotated.png",
+    "bytes": 367504
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/desktop-sun-rotated.png",
+    "bytes": 538690
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/desktop-sun.png",
+    "bytes": 523724
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/measurements.json",
+    "bytes": 27708
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/narrow-earth-detail.png",
+    "bytes": 621565
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/narrow-earth-light-off.png",
+    "bytes": 139344
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/narrow-earth-light-on.png",
+    "bytes": 146571
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/narrow-earth-rotated.png",
+    "bytes": 128973
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/narrow-sun-rotated.png",
+    "bytes": 183523
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/narrow-sun.png",
+    "bytes": 788231
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/performance-qa.mjs",
+    "bytes": 14892
+  },
+  {
+    "path": "docs/reports/codex/visual-02-earth-sun/report.md",
+    "bytes": 8459
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/browser-qa.mjs",
+    "bytes": 3058
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/browser-results.json",
+    "bytes": 2095
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/desktop-earth-light-off.png",
+    "bytes": 417921
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/desktop-earth-light-on.png",
+    "bytes": 487779
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/desktop-earth-rotated.png",
+    "bytes": 476300
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/desktop-sun-rotated.png",
+    "bytes": 538690
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/desktop-sun.png",
+    "bytes": 525590
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/measurements.json",
+    "bytes": 31559
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/narrow-earth-light-off.png",
+    "bytes": 148321
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/narrow-earth-light-on.png",
+    "bytes": 173457
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/narrow-earth-rotated.png",
+    "bytes": 167354
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/narrow-sun-rotated.png",
+    "bytes": 183523
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/narrow-sun.png",
+    "bytes": 180006
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/perf-desktop-earth-detail.png",
+    "bytes": 487187
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/perf-desktop-sun.png",
+    "bytes": 523676
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/perf-narrow-earth-detail.png",
+    "bytes": 780326
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/perf-narrow-sun.png",
+    "bytes": 788150
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/performance-qa.mjs",
+    "bytes": 14899
+  },
+  {
+    "path": "docs/reports/codex/visual-03-earth-depth/report.md",
+    "bytes": 9058
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/browser-qa.mjs",
+    "bytes": 3856
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/browser-results.json",
+    "bytes": 3379
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/desktop-earth-eurasia-close.png",
+    "bytes": 623682
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/desktop-earth-eurasia.png",
+    "bytes": 518269
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/desktop-earth-light-off.png",
+    "bytes": 428878
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/desktop-earth-light-on.png",
+    "bytes": 497752
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/desktop-earth-north-pole.png",
+    "bytes": 621696
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/desktop-earth-rotated.png",
+    "bytes": 487317
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/desktop-sun-rotated.png",
+    "bytes": 538690
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/desktop-sun.png",
+    "bytes": 525590
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/measurements.json",
+    "bytes": 35279
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/narrow-earth-eurasia-close.png",
+    "bytes": 215976
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/narrow-earth-eurasia.png",
+    "bytes": 180869
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/narrow-earth-light-off.png",
+    "bytes": 148534
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/narrow-earth-light-on.png",
+    "bytes": 173162
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/narrow-earth-north-pole.png",
+    "bytes": 213995
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/narrow-earth-rotated.png",
+    "bytes": 167158
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/narrow-sun-rotated.png",
+    "bytes": 183523
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/narrow-sun.png",
+    "bytes": 180006
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/owner-pole.png",
+    "bytes": 946647
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/owner-water.png",
+    "bytes": 1120447
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/perf-desktop-earth-detail.png",
+    "bytes": 497553
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/perf-desktop-sun.png",
+    "bytes": 523839
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/perf-narrow-earth-detail.png",
+    "bytes": 777746
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/perf-narrow-sun.png",
+    "bytes": 788604
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/performance-qa.mjs",
+    "bytes": 14899
+  },
+  {
+    "path": "docs/reports/codex/visual-04-water-poles/report.md",
+    "bytes": 9683
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/browser-qa.mjs",
+    "bytes": 3135
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/browser-results.json",
+    "bytes": 2201
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/desktop-earth.png",
+    "bytes": 497737
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/desktop-overview.png",
+    "bytes": 252001
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/desktop-sources.png",
+    "bytes": 578956
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/desktop-sun-close.png",
+    "bytes": 711287
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/desktop-sun-rotated.png",
+    "bytes": 545781
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/desktop-sun.png",
+    "bytes": 545100
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/measurements.json",
+    "bytes": 29686
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/narrow-earth.png",
+    "bytes": 173187
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/narrow-overview.png",
+    "bytes": 109746
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/narrow-sources.png",
+    "bytes": 81854
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/narrow-sun-close.png",
+    "bytes": 231295
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/narrow-sun-rotated.png",
+    "bytes": 183016
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/narrow-sun.png",
+    "bytes": 182064
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/perf-desktop-earth-detail.png",
+    "bytes": 497776
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/perf-desktop-sun.png",
+    "bytes": 543330
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/perf-narrow-earth-detail.png",
+    "bytes": 777653
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/perf-narrow-sun.png",
+    "bytes": 897178
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/performance-qa.mjs",
+    "bytes": 14903
+  },
+  {
+    "path": "docs/reports/codex/visual-05-sun-photosphere/report.md",
+    "bytes": 9834
+  },
+  {
+    "path": "docs/reports/codex/visual-foundation/design-system.html",
+    "bytes": 7501
+  },
+  {
+    "path": "docs/reports/codex/visual-foundation/design-system.png",
+    "bytes": 172852
+  },
+  {
+    "path": "docs/reports/codex/visual-foundation/desktop.png",
+    "bytes": 303812
+  },
+  {
+    "path": "docs/reports/codex/visual-foundation/measurements.json",
+    "bytes": 935
+  },
+  {
+    "path": "docs/reports/codex/visual-foundation/mobile.png",
+    "bytes": 62526
+  },
+  {
+    "path": "docs/reports/codex/visual-foundation/text-200.png",
+    "bytes": 278629
+  },
+  {
+    "path": "docs/reports/kimi/.gitkeep",
+    "bytes": 0
+  },
+  {
+    "path": "docs/reports/opus/.gitkeep",
+    "bytes": 0
+  },
+  {
+    "path": "docs/reports/opus/phase-01-bootstrap-2026-08-20.md",
+    "bytes": 12718
+  },
+  {
+    "path": "docs/reports/opus/phase-03-data-2026-08-21.md",
+    "bytes": 12355
+  },
+  {
+    "path": "docs/reports/opus/phase-04-engine-2026-08-21.md",
+    "bytes": 11187
+  },
+  {
+    "path": "docs/reports/opus/screenshots/jupiter-system.png",
+    "bytes": 241631
+  },
+  {
+    "path": "docs/reports/opus/screenshots/moon-detail.png",
+    "bytes": 193676
+  },
+  {
+    "path": "docs/reports/opus/screenshots/solar-system.png",
+    "bytes": 185331
+  },
+  {
+    "path": "docs/reports/templates/kimi-visual-report.md",
+    "bytes": 4010
+  },
+  {
+    "path": "docs/reports/templates/opus-phase-report.md",
+    "bytes": 2960
+  },
+  {
+    "path": "docs/reports/templates/review-verdict.md",
+    "bytes": 2574
+  },
+  {
+    "path": "docs/research/2026-08-19-research-brief-A.md",
+    "bytes": 21586
+  },
+  {
+    "path": "docs/research/2026-08-19-research-brief-B.md",
+    "bytes": 39447
+  },
+  {
+    "path": "docs/tasks/README.md",
+    "bytes": 4066
+  },
+  {
+    "path": "docs/tasks/TASK-TEMPLATE.md",
+    "bytes": 1814
+  },
+  {
+    "path": "docs/tasks/kimi/K-001-visual-direction-tokens.md",
+    "bytes": 8371
+  },
+  {
+    "path": "docs/tasks/kimi/K-002-sun-concepts.md",
+    "bytes": 12573
+  },
+  {
+    "path": "docs/tasks/kimi/K-003-menu-wallpapers.md",
+    "bytes": 10650
+  },
+  {
+    "path": "docs/tasks/kimi/K-004-ui-compositions.md",
+    "bytes": 9529
+  },
+  {
+    "path": "docs/tasks/kimi/K-005-sun-shader.md",
+    "bytes": 4994
+  },
+  {
+    "path": "docs/tasks/kimi/KIMI-ONBOARDING.md",
+    "bytes": 10331
+  },
+  {
+    "path": "docs/tasks/opus/O-001-documentation-foundation.md",
+    "bytes": 3419
+  },
+  {
+    "path": "docs/tasks/opus/O-002-repository-bootstrap.md",
+    "bytes": 3990
+  },
+  {
+    "path": "docs/tasks/opus/O-003-data-foundation.md",
+    "bytes": 5131
+  },
+  {
+    "path": "docs/tasks/opus/O-004-engine-scale-camera.md",
+    "bytes": 4968
+  },
+  {
+    "path": "docs/visual-direction.md",
+    "bytes": 7089
+  },
+  {
+    "path": "docs/Мои замечания — Quasarium.md",
+    "bytes": 3960
+  },
+  {
+    "path": "index.html",
+    "bytes": 1035
+  },
+  {
+    "path": "package.json",
+    "bytes": 4713
+  },
+  {
+    "path": "playwright.config.ts",
+    "bytes": 1655
+  },
+  {
+    "path": "pnpm-lock.yaml",
+    "bytes": 134097
+  },
+  {
+    "path": "pnpm-workspace.yaml",
+    "bytes": 253
+  },
+  {
+    "path": "public/assets/surfaces/earth-clouds-high.webp",
+    "bytes": 649108
+  },
+  {
+    "path": "public/assets/surfaces/earth-clouds-low.webp",
+    "bytes": 183946
+  },
+  {
+    "path": "public/assets/surfaces/earth-clouds-medium.webp",
+    "bytes": 649108
+  },
+  {
+    "path": "public/assets/surfaces/earth-high.webp",
+    "bytes": 793748
+  },
+  {
+    "path": "public/assets/surfaces/earth-low.webp",
+    "bytes": 73008
+  },
+  {
+    "path": "public/assets/surfaces/earth-medium.webp",
+    "bytes": 234944
+  },
+  {
+    "path": "public/assets/surfaces/earth-water-high.webp",
+    "bytes": 54238
+  },
+  {
+    "path": "public/assets/surfaces/earth-water-low.webp",
+    "bytes": 69734
+  },
+  {
+    "path": "public/assets/surfaces/earth-water-medium.webp",
+    "bytes": 166342
+  },
+  {
+    "path": "public/assets/surfaces/europa-high.webp",
+    "bytes": 1737510
+  },
+  {
+    "path": "public/assets/surfaces/europa-low.webp",
+    "bytes": 132920
+  },
+  {
+    "path": "public/assets/surfaces/europa-medium.webp",
+    "bytes": 524966
+  },
+  {
+    "path": "public/assets/surfaces/jupiter-high.webp",
+    "bytes": 352258
+  },
+  {
+    "path": "public/assets/surfaces/jupiter-low.webp",
+    "bytes": 57804
+  },
+  {
+    "path": "public/assets/surfaces/jupiter-medium.webp",
+    "bytes": 158658
+  },
+  {
+    "path": "public/assets/surfaces/moon-high.webp",
+    "bytes": 1761958
+  },
+  {
+    "path": "public/assets/surfaces/moon-low.webp",
+    "bytes": 111012
+  },
+  {
+    "path": "public/assets/surfaces/moon-medium.webp",
+    "bytes": 409116
+  },
+  {
+    "path": "public/assets/surfaces/saturn-high.webp",
+    "bytes": 60686
+  },
+  {
+    "path": "public/assets/surfaces/saturn-low.webp",
+    "bytes": 23174
+  },
+  {
+    "path": "public/assets/surfaces/saturn-medium.webp",
+    "bytes": 60686
+  },
+  {
+    "path": "public/assets/surfaces/sun-high.webp",
+    "bytes": 1041620
+  },
+  {
+    "path": "public/assets/surfaces/sun-low.webp",
+    "bytes": 136360
+  },
+  {
+    "path": "public/assets/surfaces/sun-medium.webp",
+    "bytes": 380948
+  },
+  {
+    "path": "public/assets/surfaces/titan-high.webp",
+    "bytes": 1039668
+  },
+  {
+    "path": "public/assets/surfaces/titan-low.webp",
+    "bytes": 86470
+  },
+  {
+    "path": "public/assets/surfaces/titan-medium.webp",
+    "bytes": 290658
+  },
+  {
+    "path": "public/favicon.svg",
+    "bytes": 282
+  },
+  {
+    "path": "scripts/README.md",
+    "bytes": 5320
+  },
+  {
+    "path": "scripts/atlas-audit.ts",
+    "bytes": 23130
+  },
+  {
+    "path": "scripts/backup.ps1",
+    "bytes": 11729
+  },
+  {
+    "path": "scripts/build-project-context.mjs",
+    "bytes": 7041
+  },
+  {
+    "path": "scripts/catalog-search-qa.mjs",
+    "bytes": 3521
+  },
+  {
+    "path": "scripts/check-asset-licenses.ts",
+    "bytes": 7156
+  },
+  {
+    "path": "scripts/check-atlas.ts",
+    "bytes": 1783
+  },
+  {
+    "path": "scripts/check-dwarfs.ts",
+    "bytes": 1297
+  },
+  {
+    "path": "scripts/check-e5-moons.ts",
+    "bytes": 523
+  },
+  {
+    "path": "scripts/check-encoding.ts",
+    "bytes": 3674
+  },
+  {
+    "path": "scripts/check-jupiter-moons.ts",
+    "bytes": 510
+  },
+  {
+    "path": "scripts/check-legacy-moon-orbits.ts",
+    "bytes": 561
+  },
+  {
+    "path": "scripts/check-moon-drafts.ts",
+    "bytes": 2142
+  },
+  {
+    "path": "scripts/check-neptune-moons.ts",
+    "bytes": 551
+  },
+  {
+    "path": "scripts/check-parent-moon-counts.ts",
+    "bytes": 557
+  },
+  {
+    "path": "scripts/check-project-context.mjs",
+    "bytes": 2468
+  },
+  {
+    "path": "scripts/check-satellite-parameters.ts",
+    "bytes": 798
+  },
+  {
+    "path": "scripts/check-satellites.ts",
+    "bytes": 9154
+  },
+  {
+    "path": "scripts/check-saturn-moons.ts",
+    "bytes": 550
+  },
+  {
+    "path": "scripts/check-small-bodies.ts",
+    "bytes": 1384
+  },
+  {
+    "path": "scripts/check-system-audit.ts",
+    "bytes": 1615
+  },
+  {
+    "path": "scripts/check-uranus-moons.ts",
+    "bytes": 506
+  },
+  {
+    "path": "scripts/checkpoint.ps1",
+    "bytes": 7506
+  },
+  {
+    "path": "scripts/design-tokens.mjs",
+    "bytes": 4560
+  },
+  {
+    "path": "scripts/dwarf-systems.ts",
+    "bytes": 15302
+  },
+  {
+    "path": "scripts/e2-structures-qa.mjs",
+    "bytes": 12041
+  },
+  {
+    "path": "scripts/e3-dwarfs-qa.mjs",
+    "bytes": 14894
+  },
+  {
+    "path": "scripts/e4-small-bodies-qa.mjs",
+    "bytes": 7987
+  },
+  {
+    "path": "scripts/e5-moons.ts",
+    "bytes": 3520
+  },
+  {
+    "path": "scripts/e5a-four-moons-qa.mjs",
+    "bytes": 8120
+  },
+  {
+    "path": "scripts/e5b-catalogue-qa.mjs",
+    "bytes": 8451
+  },
+  {
+    "path": "scripts/e5c-parameters-qa.mjs",
+    "bytes": 3453
+  },
+  {
+    "path": "scripts/e5c2-neptune-qa.mjs",
+    "bytes": 5137
+  },
+  {
+    "path": "scripts/e5c3-uranus-qa.mjs",
+    "bytes": 5106
+  },
+  {
+    "path": "scripts/e5c4-jupiter-qa.mjs",
+    "bytes": 5211
+  },
+  {
+    "path": "scripts/e5c5-saturn-qa.mjs",
+    "bytes": 5191
+  },
+  {
+    "path": "scripts/e5d-system-qa.mjs",
+    "bytes": 3525
+  },
+  {
+    "path": "scripts/gpu-resource-probe.mjs",
+    "bytes": 3056
+  },
+  {
+    "path": "scripts/heap-code-owners.mjs",
+    "bytes": 7881
+  },
+  {
+    "path": "scripts/heap-code-owners.test.mjs",
+    "bytes": 4532
+  },
+  {
+    "path": "scripts/heap-diff.mjs",
+    "bytes": 5707
+  },
+  {
+    "path": "scripts/heap-diff.test.mjs",
+    "bytes": 3852
+  },
+  {
+    "path": "scripts/heap-native-soak.mjs",
+    "bytes": 12085
+  },
+  {
+    "path": "scripts/heap-soak.mjs",
+    "bytes": 4601
+  },
+  {
+    "path": "scripts/jupiter-moons.ts",
+    "bytes": 6827
+  },
+  {
+    "path": "scripts/ktx-pilot.py",
+    "bytes": 4254
+  },
+  {
+    "path": "scripts/legacy-moon-orbits.ts",
+    "bytes": 7835
+  },
+  {
+    "path": "scripts/lod-inventory.mjs",
+    "bytes": 7756
+  },
+  {
+    "path": "scripts/lod-inventory.test.mjs",
+    "bytes": 4435
+  },
+  {
+    "path": "scripts/moon-drafts.ts",
+    "bytes": 8398
+  },
+  {
+    "path": "scripts/moon-map-qa.mjs",
+    "bytes": 3366
+  },
+  {
+    "path": "scripts/neptune-moons.ts",
+    "bytes": 8242
+  },
+  {
+    "path": "scripts/p0-stability.mjs",
+    "bytes": 10302
+  },
+  {
+    "path": "scripts/p1-legacy-orbits-qa.mjs",
+    "bytes": 4893
+  },
+  {
+    "path": "scripts/p1-parent-counts-qa.mjs",
+    "bytes": 3865
+  },
+  {
+    "path": "scripts/parent-moon-counts.ts",
+    "bytes": 3776
+  },
+  {
+    "path": "scripts/performance-baseline.mjs",
+    "bytes": 13290
+  },
+  {
+    "path": "scripts/planet-detail-qa.mjs",
+    "bytes": 3070
+  },
+  {
+    "path": "scripts/prepare-earth-water.py",
+    "bytes": 6126
+  },
+  {
+    "path": "scripts/prepare-surface-maps.py",
+    "bytes": 8615
+  },
+  {
+    "path": "scripts/restore.ps1",
+    "bytes": 6786
+  },
+  {
+    "path": "scripts/rings-light-qa.mjs",
+    "bytes": 3465
+  },
+  {
+    "path": "scripts/satellite-catalogue.ts",
+    "bytes": 15913
+  },
+  {
+    "path": "scripts/satellite-maps-qa.mjs",
+    "bytes": 3782
+  },
+  {
+    "path": "scripts/satellite-parameters.ts",
+    "bytes": 8732
+  },
+  {
+    "path": "scripts/saturn-moons.ts",
+    "bytes": 11970
+  },
+  {
+    "path": "scripts/small-bodies.ts",
+    "bytes": 11568
+  },
+  {
+    "path": "scripts/stage-02-review.mjs",
+    "bytes": 14376
+  },
+  {
+    "path": "scripts/stage-03-scene-qa.mjs",
+    "bytes": 5191
+  },
+  {
+    "path": "scripts/stage-04-scene-qa.mjs",
+    "bytes": 6149
+  },
+  {
+    "path": "scripts/sync-github.ps1",
+    "bytes": 1766
+  },
+  {
+    "path": "scripts/system-audit.ts",
+    "bytes": 4471
+  },
+  {
+    "path": "scripts/uranus-moons.ts",
+    "bytes": 6400
+  },
+  {
+    "path": "scripts/validate-data.ts",
+    "bytes": 5445
+  },
+  {
+    "path": "scripts/verify-backups.ps1",
+    "bytes": 6193
+  },
+  {
+    "path": "scripts/visual-foundation-qa.mjs",
+    "bytes": 6008
+  },
+  {
+    "path": "src/app/App.css",
+    "bytes": 12129
+  },
+  {
+    "path": "src/app/App.tsx",
+    "bytes": 43604
+  },
+  {
+    "path": "src/app/README.md",
+    "bytes": 380
+  },
+  {
+    "path": "src/app/SatelliteCatalogue.css",
+    "bytes": 5626
+  },
+  {
+    "path": "src/app/SatelliteCatalogue.tsx",
+    "bytes": 14713
+  },
+  {
+    "path": "src/app/SatelliteParameters.tsx",
+    "bytes": 5550
+  },
+  {
+    "path": "src/app/providers/ErrorBoundary.tsx",
+    "bytes": 804
+  },
+  {
+    "path": "src/app/providers/WebGLFallback.tsx",
+    "bytes": 1137
+  },
+  {
+    "path": "src/app/routes/useRouteSync.ts",
+    "bytes": 1651
+  },
+  {
+    "path": "src/app/routes/useSatelliteCatalogueRoute.ts",
+    "bytes": 2909
+  },
+  {
+    "path": "src/app/scene/BodyMarkers.tsx",
+    "bytes": 18034
+  },
+  {
+    "path": "src/app/scene/CameraRig.tsx",
+    "bytes": 5906
+  },
+  {
+    "path": "src/app/scene/DistantSatelliteMoons.tsx",
+    "bytes": 2064
+  },
+  {
+    "path": "src/app/scene/GraphicsContextMonitor.tsx",
+    "bytes": 406
+  },
+  {
+    "path": "src/app/scene/PrototypeOrbits.tsx",
+    "bytes": 3083
+  },
+  {
+    "path": "src/app/scene/SceneLabels.tsx",
+    "bytes": 4731
+  },
+  {
+    "path": "src/app/scene/SceneRoot.tsx",
+    "bytes": 2167
+  },
+  {
+    "path": "src/app/scene/useCameraGestures.ts",
+    "bytes": 6066
+  },
+  {
+    "path": "src/app/useKeyboardNavigation.ts",
+    "bytes": 3340
+  },
+  {
+    "path": "src/app/usePrefersReducedMotion.ts",
+    "bytes": 967
+  },
+  {
+    "path": "src/app/useSceneTools.ts",
+    "bytes": 2481
+  },
+  {
+    "path": "src/components/README.md",
+    "bytes": 896
+  },
+  {
+    "path": "src/core/README.md",
+    "bytes": 1288
+  },
+  {
+    "path": "src/core/assets/AssetManager.ts",
+    "bytes": 2215
+  },
+  {
+    "path": "src/core/assets/ProgressiveAsset.ts",
+    "bytes": 2594
+  },
+  {
+    "path": "src/core/camera/framing.ts",
+    "bytes": 5544
+  },
+  {
+    "path": "src/core/camera/gestures.ts",
+    "bytes": 1240
+  },
+  {
+    "path": "src/core/camera/labelLayout.ts",
+    "bytes": 2151
+  },
+  {
+    "path": "src/core/engine/EngineFacade.ts",
+    "bytes": 1919
+  },
+  {
+    "path": "src/core/engine/ObjectRegistry.ts",
+    "bytes": 8418
+  },
+  {
+    "path": "src/core/engine/engineStore.ts",
+    "bytes": 20156
+  },
+  {
+    "path": "src/core/performance/graphicsContext.ts",
+    "bytes": 649
+  },
+  {
+    "path": "src/core/performance/webglSupport.ts",
+    "bytes": 620
+  },
+  {
+    "path": "src/core/scale/CoordinateMapper.ts",
+    "bytes": 18076
+  },
+  {
+    "path": "src/core/scale/mainBelt.ts",
+    "bytes": 1487
+  },
+  {
+    "path": "src/core/scale/ringLayout.ts",
+    "bytes": 1925
+  },
+  {
+    "path": "src/core/scale/satelliteRepresentation.ts",
+    "bytes": 673
+  },
+  {
+    "path": "src/core/scale/scaleLevel.ts",
+    "bytes": 3413
+  },
+  {
+    "path": "src/core/scale/smallBodyPopulations.ts",
+    "bytes": 2234
+  },
+  {
+    "path": "src/data/README.md",
+    "bytes": 1484
+  },
+  {
+    "path": "src/data/bodies/achilles.json",
+    "bytes": 7495
+  },
+  {
+    "path": "src/data/bodies/ariel.json",
+    "bytes": 11438
+  },
+  {
+    "path": "src/data/bodies/bennu.json",
+    "bytes": 7481
+  },
+  {
+    "path": "src/data/bodies/callisto.json",
+    "bytes": 10856
+  },
+  {
+    "path": "src/data/bodies/ceres.json",
+    "bytes": 9178
+  },
+  {
+    "path": "src/data/bodies/chariklo.json",
+    "bytes": 7683
+  },
+  {
+    "path": "src/data/bodies/chiron.json",
+    "bytes": 7419
+  },
+  {
+    "path": "src/data/bodies/deimos.json",
+    "bytes": 10822
+  },
+  {
+    "path": "src/data/bodies/dione.json",
+    "bytes": 10829
+  },
+  {
+    "path": "src/data/bodies/earth.json",
+    "bytes": 7752
+  },
+  {
+    "path": "src/data/bodies/enceladus.json",
+    "bytes": 10845
+  },
+  {
+    "path": "src/data/bodies/eris-iau-1.json",
+    "bytes": 1971
+  },
+  {
+    "path": "src/data/bodies/eris.json",
+    "bytes": 9004
+  },
+  {
+    "path": "src/data/bodies/eros.json",
+    "bytes": 7481
+  },
+  {
+    "path": "src/data/bodies/europa.json",
+    "bytes": 10843
+  },
+  {
+    "path": "src/data/bodies/ganymede.json",
+    "bytes": 10858
+  },
+  {
+    "path": "src/data/bodies/haumea-iau-1.json",
+    "bytes": 1972
+  },
+  {
+    "path": "src/data/bodies/haumea-iau-2.json",
+    "bytes": 1971
+  },
+  {
+    "path": "src/data/bodies/haumea.json",
+    "bytes": 8953
+  },
+  {
+    "path": "src/data/bodies/hyperion.json",
+    "bytes": 6835
+  },
+  {
+    "path": "src/data/bodies/iapetus.json",
+    "bytes": 10845
+  },
+  {
+    "path": "src/data/bodies/io.json",
+    "bytes": 10823
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-10.json",
+    "bytes": 6226
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-11.json",
+    "bytes": 6221
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-12.json",
+    "bytes": 6224
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-13.json",
+    "bytes": 6219
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-14.json",
+    "bytes": 7801
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-15.json",
+    "bytes": 7800
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-16.json",
+    "bytes": 7793
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-17.json",
+    "bytes": 6254
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-18.json",
+    "bytes": 6270
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-19.json",
+    "bytes": 6258
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-20.json",
+    "bytes": 6252
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-21.json",
+    "bytes": 6254
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-22.json",
+    "bytes": 6257
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-23.json",
+    "bytes": 6248
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-24.json",
+    "bytes": 6249
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-25.json",
+    "bytes": 6252
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-26.json",
+    "bytes": 6247
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-27.json",
+    "bytes": 6258
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-28.json",
+    "bytes": 6249
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-29.json",
+    "bytes": 6247
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-30.json",
+    "bytes": 6254
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-31.json",
+    "bytes": 6244
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-32.json",
+    "bytes": 6255
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-33.json",
+    "bytes": 6250
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-34.json",
+    "bytes": 6251
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-35.json",
+    "bytes": 6253
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-36.json",
+    "bytes": 6248
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-37.json",
+    "bytes": 6240
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-38.json",
+    "bytes": 6250
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-39.json",
+    "bytes": 6255
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-40.json",
+    "bytes": 6243
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-41.json",
+    "bytes": 6245
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-42.json",
+    "bytes": 6257
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-43.json",
+    "bytes": 6241
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-44.json",
+    "bytes": 6258
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-45.json",
+    "bytes": 6247
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-46.json",
+    "bytes": 6241
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-47.json",
+    "bytes": 6255
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-48.json",
+    "bytes": 6253
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-49.json",
+    "bytes": 6243
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-5.json",
+    "bytes": 7791
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-50.json",
+    "bytes": 6247
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-51.json",
+    "bytes": 6281
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-52.json",
+    "bytes": 6278
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-53.json",
+    "bytes": 6240
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-54.json",
+    "bytes": 6281
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-55.json",
+    "bytes": 6284
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-56.json",
+    "bytes": 6280
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-57.json",
+    "bytes": 6245
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-58.json",
+    "bytes": 6264
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-59.json",
+    "bytes": 6280
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-6.json",
+    "bytes": 6787
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-60.json",
+    "bytes": 6248
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-61.json",
+    "bytes": 6284
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-62.json",
+    "bytes": 6253
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-63.json",
+    "bytes": 6278
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-64.json",
+    "bytes": 6280
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-65.json",
+    "bytes": 6248
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-66.json",
+    "bytes": 6279
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-67.json",
+    "bytes": 6278
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-68.json",
+    "bytes": 6279
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-69.json",
+    "bytes": 6280
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-7.json",
+    "bytes": 6220
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-70.json",
+    "bytes": 6281
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-71.json",
+    "bytes": 6240
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-72.json",
+    "bytes": 6280
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-73.json",
+    "bytes": 6300
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-8.json",
+    "bytes": 6226
+  },
+  {
+    "path": "src/data/bodies/jupiter-iau-9.json",
+    "bytes": 6222
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2003-j10.json",
+    "bytes": 6313
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2003-j12.json",
+    "bytes": 6309
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2003-j16.json",
+    "bytes": 6310
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2003-j23.json",
+    "bytes": 6312
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2003-j24.json",
+    "bytes": 6312
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2003-j4.json",
+    "bytes": 6307
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2003-j9.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2010-j3.json",
+    "bytes": 6305
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2010-j4.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2010-j5.json",
+    "bytes": 6307
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2010-j6.json",
+    "bytes": 6305
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2011-j3.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2011-j4.json",
+    "bytes": 6305
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2011-j5.json",
+    "bytes": 6304
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2011-j6.json",
+    "bytes": 6305
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2016-j3.json",
+    "bytes": 6304
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2016-j4.json",
+    "bytes": 6307
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j10.json",
+    "bytes": 6313
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j11.json",
+    "bytes": 6312
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j12.json",
+    "bytes": 6313
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j13.json",
+    "bytes": 6312
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j14.json",
+    "bytes": 6313
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j15.json",
+    "bytes": 6312
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j16.json",
+    "bytes": 6311
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j17.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2017-j18.json",
+    "bytes": 6311
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2018-j2.json",
+    "bytes": 6304
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2018-j3.json",
+    "bytes": 6305
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2018-j4.json",
+    "bytes": 6303
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2018-j5.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2021-j1.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2021-j2.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2021-j3.json",
+    "bytes": 6307
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2021-j4.json",
+    "bytes": 6307
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2021-j5.json",
+    "bytes": 6307
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2021-j6.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2021-j7.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2021-j8.json",
+    "bytes": 6301
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2022-j1.json",
+    "bytes": 6306
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2022-j2.json",
+    "bytes": 6303
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2022-j3.json",
+    "bytes": 6307
+  },
+  {
+    "path": "src/data/bodies/jupiter-s-2024-j1.json",
+    "bytes": 6307
+  },
+  {
+    "path": "src/data/bodies/jupiter.json",
+    "bytes": 10080
+  },
+  {
+    "path": "src/data/bodies/makemake-s-2015-136472-1.json",
+    "bytes": 2475
+  },
+  {
+    "path": "src/data/bodies/makemake.json",
+    "bytes": 8944
+  },
+  {
+    "path": "src/data/bodies/mars.json",
+    "bytes": 7251
+  },
+  {
+    "path": "src/data/bodies/mercury.json",
+    "bytes": 6630
+  },
+  {
+    "path": "src/data/bodies/mimas.json",
+    "bytes": 6823
+  },
+  {
+    "path": "src/data/bodies/miranda.json",
+    "bytes": 11448
+  },
+  {
+    "path": "src/data/bodies/moon.json",
+    "bytes": 9166
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-10.json",
+    "bytes": 5782
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-11.json",
+    "bytes": 5766
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-12.json",
+    "bytes": 5783
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-13.json",
+    "bytes": 5769
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-14.json",
+    "bytes": 6682
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-2.json",
+    "bytes": 6036
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-3.json",
+    "bytes": 7224
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-4.json",
+    "bytes": 7230
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-5.json",
+    "bytes": 7228
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-6.json",
+    "bytes": 7225
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-7.json",
+    "bytes": 7231
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-8.json",
+    "bytes": 7233
+  },
+  {
+    "path": "src/data/bodies/neptune-iau-9.json",
+    "bytes": 5782
+  },
+  {
+    "path": "src/data/bodies/neptune-s-2002-n5.json",
+    "bytes": 5834
+  },
+  {
+    "path": "src/data/bodies/neptune-s-2021-n1.json",
+    "bytes": 5836
+  },
+  {
+    "path": "src/data/bodies/neptune.json",
+    "bytes": 7579
+  },
+  {
+    "path": "src/data/bodies/oberon.json",
+    "bytes": 11448
+  },
+  {
+    "path": "src/data/bodies/phobos.json",
+    "bytes": 10833
+  },
+  {
+    "path": "src/data/bodies/pluto-iau-1.json",
+    "bytes": 6788
+  },
+  {
+    "path": "src/data/bodies/pluto-iau-2.json",
+    "bytes": 6785
+  },
+  {
+    "path": "src/data/bodies/pluto-iau-3.json",
+    "bytes": 6793
+  },
+  {
+    "path": "src/data/bodies/pluto-iau-4.json",
+    "bytes": 6795
+  },
+  {
+    "path": "src/data/bodies/pluto-iau-5.json",
+    "bytes": 6787
+  },
+  {
+    "path": "src/data/bodies/pluto.json",
+    "bytes": 9123
+  },
+  {
+    "path": "src/data/bodies/priamus.json",
+    "bytes": 7490
+  },
+  {
+    "path": "src/data/bodies/rhea.json",
+    "bytes": 10832
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-10.json",
+    "bytes": 8161
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-11.json",
+    "bytes": 8173
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-12.json",
+    "bytes": 8163
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-13.json",
+    "bytes": 7602
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-14.json",
+    "bytes": 7601
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-15.json",
+    "bytes": 8157
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-16.json",
+    "bytes": 8168
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-17.json",
+    "bytes": 8165
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-18.json",
+    "bytes": 8142
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-19.json",
+    "bytes": 6838
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-20.json",
+    "bytes": 6844
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-21.json",
+    "bytes": 6840
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-22.json",
+    "bytes": 6843
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-23.json",
+    "bytes": 6845
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-24.json",
+    "bytes": 6840
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-25.json",
+    "bytes": 6855
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-26.json",
+    "bytes": 6851
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-27.json",
+    "bytes": 6842
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-28.json",
+    "bytes": 6845
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-29.json",
+    "bytes": 6841
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-30.json",
+    "bytes": 6838
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-31.json",
+    "bytes": 6839
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-32.json",
+    "bytes": 7592
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-33.json",
+    "bytes": 7600
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-34.json",
+    "bytes": 7606
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-35.json",
+    "bytes": 7587
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-36.json",
+    "bytes": 6840
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-37.json",
+    "bytes": 6844
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-38.json",
+    "bytes": 6856
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-39.json",
+    "bytes": 6842
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-40.json",
+    "bytes": 6845
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-41.json",
+    "bytes": 6845
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-42.json",
+    "bytes": 6845
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-43.json",
+    "bytes": 6839
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-44.json",
+    "bytes": 6853
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-45.json",
+    "bytes": 6836
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-46.json",
+    "bytes": 6835
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-47.json",
+    "bytes": 6841
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-48.json",
+    "bytes": 6839
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-49.json",
+    "bytes": 7590
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-50.json",
+    "bytes": 6846
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-51.json",
+    "bytes": 6841
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-52.json",
+    "bytes": 6841
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-53.json",
+    "bytes": 7584
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-54.json",
+    "bytes": 6838
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-55.json",
+    "bytes": 6850
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-56.json",
+    "bytes": 6847
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-57.json",
+    "bytes": 6839
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-58.json",
+    "bytes": 6881
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-59.json",
+    "bytes": 6844
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-60.json",
+    "bytes": 6879
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-61.json",
+    "bytes": 6840
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-62.json",
+    "bytes": 6848
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-63.json",
+    "bytes": 6846
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-64.json",
+    "bytes": 6879
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-65.json",
+    "bytes": 6852
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-66.json",
+    "bytes": 6849
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-67.json",
+    "bytes": 6896
+  },
+  {
+    "path": "src/data/bodies/saturn-iau-9.json",
+    "bytes": 8141
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s12.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s13.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s17.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s21.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s24.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s28.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s31.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s36.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s37.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s39.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s40.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s41.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s42.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s43.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s44.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s45.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s46.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s47.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s48.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s49.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s50.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s51.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s52.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s53.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s54.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s55.json",
+    "bytes": 6902
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s56.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s57.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s58.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s59.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s60.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2004-s61.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2005-s4.json",
+    "bytes": 6898
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2005-s5.json",
+    "bytes": 6900
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2005-s6.json",
+    "bytes": 6900
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2005-s7.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s1.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s10.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s11.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s12.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s13.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s14.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s15.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s16.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s17.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s18.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s19.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s20.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s21.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s22.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s23.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s24.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s25.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s26.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s27.json",
+    "bytes": 6902
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s28.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s29.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s3.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2006-s9.json",
+    "bytes": 6896
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s10.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s11.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s2.json",
+    "bytes": 6896
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s3.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s5.json",
+    "bytes": 6900
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s6.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s7.json",
+    "bytes": 6899
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s8.json",
+    "bytes": 6898
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2007-s9.json",
+    "bytes": 6902
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2009-s1.json",
+    "bytes": 1413
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2009-s2.json",
+    "bytes": 8242
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s1.json",
+    "bytes": 6899
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s10.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s11.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s12.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s13.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s14.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s15.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s16.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s17.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s18.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s19.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s2.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s20.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s21.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s22.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s23.json",
+    "bytes": 6902
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s24.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s25.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s26.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s27.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s28.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s29.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s3.json",
+    "bytes": 6902
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s30.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s31.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s32.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s33.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s34.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s35.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s36.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s37.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s38.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s39.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s4.json",
+    "bytes": 6900
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s40.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s41.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s42.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s43.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s44.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s5.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s6.json",
+    "bytes": 6900
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s7.json",
+    "bytes": 6899
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s8.json",
+    "bytes": 6902
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2019-s9.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s1.json",
+    "bytes": 6898
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s10.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s11.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s12.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s13.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s14.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s15.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s16.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s17.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s18.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s19.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s2.json",
+    "bytes": 6900
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s20.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s21.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s22.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s23.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s24.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s25.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s26.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s27.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s28.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s29.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s3.json",
+    "bytes": 6898
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s30.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s31.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s32.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s33.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s34.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s35.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s36.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s37.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s38.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s39.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s4.json",
+    "bytes": 6900
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s40.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s41.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s42.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s43.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s44.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s45.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s46.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s47.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s48.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s49.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s5.json",
+    "bytes": 6898
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s6.json",
+    "bytes": 6897
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s7.json",
+    "bytes": 6899
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s8.json",
+    "bytes": 6899
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2020-s9.json",
+    "bytes": 6896
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s1.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s10.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s11.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s12.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s13.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s14.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s15.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s16.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s17.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s18.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s19.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s2.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s20.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s21.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s22.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s23.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s24.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s25.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s26.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s27.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s28.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s29.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s3.json",
+    "bytes": 6898
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s30.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s31.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s32.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s33.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s34.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s35.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s36.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s37.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s38.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s39.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s4.json",
+    "bytes": 6898
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s40.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s41.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s42.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s43.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s44.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s45.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s46.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s47.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s48.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s49.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s5.json",
+    "bytes": 6900
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s50.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s51.json",
+    "bytes": 6909
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s52.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s53.json",
+    "bytes": 6903
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s54.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s55.json",
+    "bytes": 6905
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s56.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s57.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s58.json",
+    "bytes": 6907
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s59.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s6.json",
+    "bytes": 6899
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s60.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s61.json",
+    "bytes": 6904
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s62.json",
+    "bytes": 6908
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s63.json",
+    "bytes": 6906
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s7.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s8.json",
+    "bytes": 6901
+  },
+  {
+    "path": "src/data/bodies/saturn-s-2023-s9.json",
+    "bytes": 6902
+  },
+  {
+    "path": "src/data/bodies/saturn.json",
+    "bytes": 14751
+  },
+  {
+    "path": "src/data/bodies/sun.json",
+    "bytes": 2237
+  },
+  {
+    "path": "src/data/bodies/tethys.json",
+    "bytes": 6824
+  },
+  {
+    "path": "src/data/bodies/titan.json",
+    "bytes": 10841
+  },
+  {
+    "path": "src/data/bodies/titania.json",
+    "bytes": 11451
+  },
+  {
+    "path": "src/data/bodies/triton.json",
+    "bytes": 7816
+  },
+  {
+    "path": "src/data/bodies/umbriel.json",
+    "bytes": 7231
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-10.json",
+    "bytes": 7981
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-11.json",
+    "bytes": 7978
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-12.json",
+    "bytes": 7975
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-13.json",
+    "bytes": 7982
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-14.json",
+    "bytes": 7977
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-15.json",
+    "bytes": 7966
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-16.json",
+    "bytes": 6511
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-17.json",
+    "bytes": 6515
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-18.json",
+    "bytes": 6518
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-19.json",
+    "bytes": 6513
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-20.json",
+    "bytes": 6513
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-21.json",
+    "bytes": 6514
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-22.json",
+    "bytes": 6519
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-23.json",
+    "bytes": 6516
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-24.json",
+    "bytes": 6521
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-25.json",
+    "bytes": 7566
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-26.json",
+    "bytes": 7555
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-27.json",
+    "bytes": 7558
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-28.json",
+    "bytes": 7617
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-6.json",
+    "bytes": 7970
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-7.json",
+    "bytes": 7974
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-8.json",
+    "bytes": 7972
+  },
+  {
+    "path": "src/data/bodies/uranus-iau-9.json",
+    "bytes": 7977
+  },
+  {
+    "path": "src/data/bodies/uranus-s-2023-u1.json",
+    "bytes": 6567
+  },
+  {
+    "path": "src/data/bodies/uranus.json",
+    "bytes": 7838
+  },
+  {
+    "path": "src/data/bodies/venus.json",
+    "bytes": 6614
+  },
+  {
+    "path": "src/data/bodies/vesta.json",
+    "bytes": 7410
+  },
+  {
+    "path": "src/data/ephemeris/kepler.ts",
+    "bytes": 6137
+  },
+  {
+    "path": "src/data/ephemeris/referenceFrame.ts",
+    "bytes": 1289
+  },
+  {
+    "path": "src/data/ingestion/normalize.ts",
+    "bytes": 16718
+  },
+  {
+    "path": "src/data/satelliteBrowser.ts",
+    "bytes": 2114
+  },
+  {
+    "path": "src/data/schema/celestialBody.ts",
+    "bytes": 10025
+  },
+  {
+    "path": "src/data/schema/satelliteCatalogue.ts",
+    "bytes": 5129
+  },
+  {
+    "path": "src/data/smallBodySamples.json",
+    "bytes": 178119
+  },
+  {
+    "path": "src/data/structures.ts",
+    "bytes": 1262
+  },
+  {
+    "path": "src/main.tsx",
+    "bytes": 481
+  },
+  {
+    "path": "src/styles/README.md",
+    "bytes": 924
+  },
+  {
+    "path": "src/styles/global.css",
+    "bytes": 903
+  },
+  {
+    "path": "src/styles/tokens.css",
+    "bytes": 2483
+  },
+  {
+    "path": "src/styles/tokens.json",
+    "bytes": 2358
+  },
+  {
+    "path": "src/tests/README.md",
+    "bytes": 721
+  },
+  {
+    "path": "src/tests/e2e-continuous/context.spec.ts",
+    "bytes": 5408
+  },
+  {
+    "path": "src/tests/e2e-continuous/dwarfs.spec.ts",
+    "bytes": 4631
+  },
+  {
+    "path": "src/tests/e2e-continuous/e5Moons.spec.ts",
+    "bytes": 1895
+  },
+  {
+    "path": "src/tests/e2e-continuous/earthSun.spec.ts",
+    "bytes": 10697
+  },
+  {
+    "path": "src/tests/e2e-continuous/jupiterMoons.spec.ts",
+    "bytes": 5246
+  },
+  {
+    "path": "src/tests/e2e-continuous/neptuneMoons.spec.ts",
+    "bytes": 3875
+  },
+  {
+    "path": "src/tests/e2e-continuous/prototype.spec.ts",
+    "bytes": 33330
+  },
+  {
+    "path": "src/tests/e2e-continuous/satelliteCatalogue.spec.ts",
+    "bytes": 8580
+  },
+  {
+    "path": "src/tests/e2e-continuous/satelliteParameters.spec.ts",
+    "bytes": 1706
+  },
+  {
+    "path": "src/tests/e2e-continuous/saturnMoons.spec.ts",
+    "bytes": 5325
+  },
+  {
+    "path": "src/tests/e2e-continuous/smallBodies.spec.ts",
+    "bytes": 5267
+  },
+  {
+    "path": "src/tests/e2e-continuous/structures.spec.ts",
+    "bytes": 4201
+  },
+  {
+    "path": "src/tests/e2e-continuous/uranusMoons.spec.ts",
+    "bytes": 4102
+  },
+  {
+    "path": "src/tests/e2e/camera.spec.ts",
+    "bytes": 7974
+  },
+  {
+    "path": "src/tests/e2e/fixtures.ts",
+    "bytes": 811
+  },
+  {
+    "path": "src/tests/e2e/journey.spec.ts",
+    "bytes": 7370
+  },
+  {
+    "path": "src/tests/e2e/planet-detail.spec.ts",
+    "bytes": 2178
+  },
+  {
+    "path": "src/tests/e2e/rings.spec.ts",
+    "bytes": 1664
+  },
+  {
+    "path": "src/tests/e2e/search.spec.ts",
+    "bytes": 1809
+  },
+  {
+    "path": "src/tests/e2e/surfaces.spec.ts",
+    "bytes": 8476
+  },
+  {
+    "path": "src/tests/integration/App.test.tsx",
+    "bytes": 11762
+  },
+  {
+    "path": "src/tests/integration/cameraNavigation.test.ts",
+    "bytes": 4154
+  },
+  {
+    "path": "src/tests/integration/continuousCamera.test.ts",
+    "bytes": 7877
+  },
+  {
+    "path": "src/tests/integration/engine.test.ts",
+    "bytes": 8986
+  },
+  {
+    "path": "src/tests/integration/surfaceStyle.test.ts",
+    "bytes": 2471
+  },
+  {
+    "path": "src/tests/integration/surfaceTexture.test.tsx",
+    "bytes": 4912
+  },
+  {
+    "path": "src/tests/setup.ts",
+    "bytes": 482
+  },
+  {
+    "path": "src/tests/unit/AssetManager.test.ts",
+    "bytes": 3378
+  },
+  {
+    "path": "src/tests/unit/ProgressiveAsset.test.ts",
+    "bytes": 4428
+  },
+  {
+    "path": "src/tests/unit/atlas-audit.test.ts",
+    "bytes": 10631
+  },
+  {
+    "path": "src/tests/unit/cameraGestures.test.ts",
+    "bytes": 1148
+  },
+  {
+    "path": "src/tests/unit/catalogue.test.ts",
+    "bytes": 9428
+  },
+  {
+    "path": "src/tests/unit/continuousWorld.test.ts",
+    "bytes": 2844
+  },
+  {
+    "path": "src/tests/unit/coordinateMapper.test.ts",
+    "bytes": 6615
+  },
+  {
+    "path": "src/tests/unit/dwarf-systems.test.ts",
+    "bytes": 6700
+  },
+  {
+    "path": "src/tests/unit/e5-moons.test.ts",
+    "bytes": 2623
+  },
+  {
+    "path": "src/tests/unit/framing.test.ts",
+    "bytes": 6193
+  },
+  {
+    "path": "src/tests/unit/graphicsContext.test.ts",
+    "bytes": 1613
+  },
+  {
+    "path": "src/tests/unit/jupiter-moons.test.ts",
+    "bytes": 3464
+  },
+  {
+    "path": "src/tests/unit/kepler.test.ts",
+    "bytes": 6657
+  },
+  {
+    "path": "src/tests/unit/labelLayout.test.ts",
+    "bytes": 1768
+  },
+  {
+    "path": "src/tests/unit/legacy-moon-orbits.test.ts",
+    "bytes": 6680
+  },
+  {
+    "path": "src/tests/unit/main-belt.test.ts",
+    "bytes": 4538
+  },
+  {
+    "path": "src/tests/unit/moon-drafts.test.ts",
+    "bytes": 6148
+  },
+  {
+    "path": "src/tests/unit/neptune-moons.test.ts",
+    "bytes": 4065
+  },
+  {
+    "path": "src/tests/unit/objectRegistry.test.ts",
+    "bytes": 6107
+  },
+  {
+    "path": "src/tests/unit/oceanAndSun.test.ts",
+    "bytes": 4619
+  },
+  {
+    "path": "src/tests/unit/orbitGeometry.test.ts",
+    "bytes": 1162
+  },
+  {
+    "path": "src/tests/unit/parent-moon-counts.test.ts",
+    "bytes": 2308
+  },
+  {
+    "path": "src/tests/unit/rings.test.ts",
+    "bytes": 2372
+  },
+  {
+    "path": "src/tests/unit/satellite-catalogue.test.ts",
+    "bytes": 12508
+  },
+  {
+    "path": "src/tests/unit/satellite-parameters.test.ts",
+    "bytes": 3318
+  },
+  {
+    "path": "src/tests/unit/satelliteBrowser.test.ts",
+    "bytes": 3685
+  },
+  {
+    "path": "src/tests/unit/saturn-moons.test.ts",
+    "bytes": 7438
+  },
+  {
+    "path": "src/tests/unit/scaleLevel.test.ts",
+    "bytes": 3008
+  },
+  {
+    "path": "src/tests/unit/small-bodies.test.ts",
+    "bytes": 5853
+  },
+  {
+    "path": "src/tests/unit/solarSystemLayout.test.ts",
+    "bytes": 1841
+  },
+  {
+    "path": "src/tests/unit/surfaceMaps.test.ts",
+    "bytes": 5327
+  },
+  {
+    "path": "src/tests/unit/system-audit.test.ts",
+    "bytes": 3461
+  },
+  {
+    "path": "src/tests/unit/uranus-moons.test.ts",
+    "bytes": 2415
+  },
+  {
+    "path": "src/visual/README.md",
+    "bytes": 1385
+  },
+  {
+    "path": "src/visual/SceneDiagnostics.tsx",
+    "bytes": 8514
+  },
+  {
+    "path": "src/visual/bodies/EarthLayers.tsx",
+    "bytes": 3524
+  },
+  {
+    "path": "src/visual/bodies/IllustratedAtmosphere.tsx",
+    "bytes": 1119
+  },
+  {
+    "path": "src/visual/bodies/PlaceholderMaterial.tsx",
+    "bytes": 2847
+  },
+  {
+    "path": "src/visual/bodies/PlanetMaterial.tsx",
+    "bytes": 5828
+  },
+  {
+    "path": "src/visual/bodies/PlanetRings.tsx",
+    "bytes": 2435
+  },
+  {
+    "path": "src/visual/bodies/earthOptics.ts",
+    "bytes": 3511
+  },
+  {
+    "path": "src/visual/bodies/illustratedStyle.ts",
+    "bytes": 2247
+  },
+  {
+    "path": "src/visual/bodies/rings.ts",
+    "bytes": 5445
+  },
+  {
+    "path": "src/visual/bodies/surfaceMaps.ts",
+    "bytes": 7924
+  },
+  {
+    "path": "src/visual/bodies/useSurfaceTexture.ts",
+    "bytes": 1893
+  },
+  {
+    "path": "src/visual/environment/CosmicEnvironment.tsx",
+    "bytes": 1504
+  },
+  {
+    "path": "src/visual/environment/MainBelt.tsx",
+    "bytes": 2460
+  },
+  {
+    "path": "src/visual/environment/SmallBodyPopulations.tsx",
+    "bytes": 2873
+  },
+  {
+    "path": "src/visual/orbits/OrbitPaths.tsx",
+    "bytes": 1896
+  },
+  {
+    "path": "src/visual/orbits/orbitGeometry.ts",
+    "bytes": 397
+  },
+  {
+    "path": "src/visual/shaders/noise.ts",
+    "bytes": 964
+  },
+  {
+    "path": "src/visual/sun/README.md",
+    "bytes": 4722
+  },
+  {
+    "path": "src/visual/sun/SolarActivity.tsx",
+    "bytes": 4318
+  },
+  {
+    "path": "src/visual/sun/Sun.tsx",
+    "bytes": 1814
+  },
+  {
+    "path": "src/visual/sun/approved-preset.json",
+    "bytes": 318
+  },
+  {
+    "path": "src/visual/sun/photosphere.ts",
+    "bytes": 2961
+  },
+  {
+    "path": "tsconfig.json",
+    "bytes": 1014
+  },
+  {
+    "path": "vite.config.ts",
+    "bytes": 994
+  },
+  {
+    "path": "vitest.config.ts",
+    "bytes": 1492
+  }
+]

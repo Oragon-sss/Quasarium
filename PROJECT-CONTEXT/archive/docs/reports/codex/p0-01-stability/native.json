@@ -1,0 +1,456 @@
+{
+  "startedAt": "2026-10-21T17:59:17.204Z",
+  "mode": "native",
+  "cycles": 100,
+  "journey": [
+    {
+      "name": "Солнце",
+      "path": "/sun"
+    },
+    {
+      "name": "Меркурий",
+      "path": "/mercury/detail"
+    },
+    {
+      "name": "Венера",
+      "path": "/venus/detail"
+    },
+    {
+      "name": "Земля",
+      "path": "/earth/detail"
+    },
+    {
+      "name": "Луна",
+      "path": "/earth/moon"
+    },
+    {
+      "name": "Марс",
+      "path": "/mars/detail"
+    },
+    {
+      "name": "Деймос",
+      "path": "/mars/deimos"
+    },
+    {
+      "name": "Фобос",
+      "path": "/mars/phobos"
+    },
+    {
+      "name": "Юпитер",
+      "path": "/jupiter/detail"
+    },
+    {
+      "name": "Каллисто",
+      "path": "/jupiter/callisto"
+    },
+    {
+      "name": "Европа",
+      "path": "/jupiter/europa"
+    },
+    {
+      "name": "Ганимед",
+      "path": "/jupiter/ganymede"
+    },
+    {
+      "name": "Ио",
+      "path": "/jupiter/io"
+    },
+    {
+      "name": "Сатурн",
+      "path": "/saturn/detail"
+    },
+    {
+      "name": "Диона",
+      "path": "/saturn/dione"
+    },
+    {
+      "name": "Энцелад",
+      "path": "/saturn/enceladus"
+    },
+    {
+      "name": "Япет",
+      "path": "/saturn/iapetus"
+    },
+    {
+      "name": "Рея",
+      "path": "/saturn/rhea"
+    },
+    {
+      "name": "Титан",
+      "path": "/saturn/titan"
+    },
+    {
+      "name": "Уран",
+      "path": "/uranus/detail"
+    },
+    {
+      "name": "Ариэль",
+      "path": "/uranus/ariel"
+    },
+    {
+      "name": "Миранда",
+      "path": "/uranus/miranda"
+    },
+    {
+      "name": "Оберон",
+      "path": "/uranus/oberon"
+    },
+    {
+      "name": "Титания",
+      "path": "/uranus/titania"
+    },
+    {
+      "name": "Нептун",
+      "path": "/neptune/detail"
+    },
+    {
+      "name": "Тритон",
+      "path": "/neptune/triton"
+    }
+  ],
+  "runnerSHA256": "aacc825f25653e14a5bf7a86d9504f7a9ad5b1324d7ee94f539213a434d34048",
+  "sourceSHA": "213284bdb52c6a1205f6633eeca3537ebb3630bc",
+  "dirty": true,
+  "browser": "155.0.4283.62",
+  "buildFiles": [
+    {
+      "name": "index-DbRdsaMp.js",
+      "sha256": "02540c622059282f4bfdd079789261f1536881e70d4ea5ecca86dea30b56d72d"
+    },
+    {
+      "name": "index-sN3Y02q_.css",
+      "sha256": "4f8c66180120273d674723b9769ab5687dc8b904f7364f5031990768dd78268f"
+    },
+    {
+      "name": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "name": "three-CsOoxFpC.js",
+      "sha256": "d242b3f61123879e0f20c131903a2fd9fd9a8023e7750549d5aa3b04fb44efdd"
+    }
+  ],
+  "method": {
+    "input": "Programmatic DOM button activation invokes normal application handlers; not a manual usability test.",
+    "gpuProbe": false,
+    "weakResourceKeys": true,
+    "forcedGC": true,
+    "waitBetweenSelectionsMs": 100,
+    "viewport": [
+      1440,
+      960
+    ],
+    "limits": "Desktop only, Playwright/CDP attached; counts are not driver VRAM. No claim about all engines/devices."
+  },
+  "samples": [
+    {
+      "label": 0,
+      "heap": {
+        "usedSize": 9127940,
+        "totalSize": 10219520,
+        "embedderHeapUsedSize": 1752360,
+        "backingStorageSize": 3622477
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 192,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 10,
+      "heap": {
+        "usedSize": 9498572,
+        "totalSize": 10743808,
+        "embedderHeapUsedSize": 1953064,
+        "backingStorageSize": 3622472
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 20,
+      "heap": {
+        "usedSize": 9639640,
+        "totalSize": 10743808,
+        "embedderHeapUsedSize": 2162024,
+        "backingStorageSize": 3622477
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 30,
+      "heap": {
+        "usedSize": 9554044,
+        "totalSize": 10743808,
+        "embedderHeapUsedSize": 2205808,
+        "backingStorageSize": 3622238
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 40,
+      "heap": {
+        "usedSize": 9627188,
+        "totalSize": 11005952,
+        "embedderHeapUsedSize": 2351456,
+        "backingStorageSize": 3622242
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 50,
+      "heap": {
+        "usedSize": 9688884,
+        "totalSize": 11005952,
+        "embedderHeapUsedSize": 2433432,
+        "backingStorageSize": 3622241
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 60,
+      "heap": {
+        "usedSize": 9745636,
+        "totalSize": 11530240,
+        "embedderHeapUsedSize": 2494328,
+        "backingStorageSize": 3622241
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 70,
+      "heap": {
+        "usedSize": 9771400,
+        "totalSize": 11005952,
+        "embedderHeapUsedSize": 2666528,
+        "backingStorageSize": 3622228
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 80,
+      "heap": {
+        "usedSize": 9840808,
+        "totalSize": 11268096,
+        "embedderHeapUsedSize": 2828056,
+        "backingStorageSize": 3622215
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 90,
+      "heap": {
+        "usedSize": 9934452,
+        "totalSize": 11530240,
+        "embedderHeapUsedSize": 2851352,
+        "backingStorageSize": 3622224
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": 100,
+      "heap": {
+        "usedSize": 9950940,
+        "totalSize": 11005952,
+        "embedderHeapUsedSize": 2992120,
+        "backingStorageSize": 3622220
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    }
+  ],
+  "idle": [
+    {
+      "label": "idle-15",
+      "heap": {
+        "usedSize": 9951112,
+        "totalSize": 11005952,
+        "embedderHeapUsedSize": 3004200,
+        "backingStorageSize": 3622220
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": "idle-30",
+      "heap": {
+        "usedSize": 9951860,
+        "totalSize": 11005952,
+        "embedderHeapUsedSize": 2982024,
+        "backingStorageSize": 3622224
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    },
+    {
+      "label": "idle-45",
+      "heap": {
+        "usedSize": 9951640,
+        "totalSize": 11005952,
+        "embedderHeapUsedSize": 3117056,
+        "backingStorageSize": 3622225
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 280,
+        "jsEventListeners": 213
+      },
+      "contexts": null,
+      "history": 50,
+      "resources": 250,
+      "overflow": false,
+      "dev": false
+    }
+  ],
+  "recovery": [],
+  "errors": [],
+  "cold": {
+    "label": "cold",
+    "heap": {
+      "usedSize": 6806884,
+      "totalSize": 7860224,
+      "embedderHeapUsedSize": 1482032,
+      "backingStorageSize": 3618130
+    },
+    "dom": {
+      "documents": 1,
+      "nodes": 279,
+      "jsEventListeners": 213
+    },
+    "contexts": null,
+    "history": 2,
+    "resources": 9,
+    "overflow": false,
+    "dev": false
+  },
+  "slowWarm": {
+    "label": "slow-warm",
+    "heap": {
+      "usedSize": 8504844,
+      "totalSize": 9695232,
+      "embedderHeapUsedSize": 1577216,
+      "backingStorageSize": 3622476
+    },
+    "dom": {
+      "documents": 1,
+      "nodes": 280,
+      "jsEventListeners": 213
+    },
+    "contexts": null,
+    "history": 29,
+    "resources": 47,
+    "overflow": false,
+    "dev": false
+  },
+  "endedAt": "2026-10-21T18:08:55.123Z"
+}

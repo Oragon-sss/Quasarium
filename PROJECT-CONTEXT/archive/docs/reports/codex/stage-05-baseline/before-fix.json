@@ -1,0 +1,837 @@
+{
+  "failure": "Retained WebGL allocation growth: +20 orbit buffers / +46080 bytes in 20 Earth–Moon–Earth cycles; narrow samples not reached.",
+  "measuredAt": "2026-10-08T05:41:09.886Z",
+  "sourceSHA": "1350b92dc669c87f4d0ab5b129ab22f7dc790364",
+  "browser": "154.0.4258.62",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "baseURL": "http://127.0.0.1:4173",
+  "limitations": [
+    "Local production HTTP, not hosted latency or field Web Vitals.",
+    "Narrow DPR=3 viewport on desktop GPU is NOT a physical phone.",
+    "WebGL wrappers add small unquantified overhead; no true GPU timing.",
+    "Texture bytes are logical RGBA8+mip allocation estimates, not driver VRAM.",
+    "CDP heap samples use forced GC for comparability, not normal visitor behavior."
+  ],
+  "samples": [
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/",
+      "repeat": false,
+      "transferBytes": 456431,
+      "mainThreadTaskMs": 530.4820000000001,
+      "frames": 300,
+      "durationMs": 5009.299999928475,
+      "cadenceFPS": 59.95203836930455,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 16.900000000000546,
+      "over33ms": 0,
+      "callsP50": 21,
+      "callsP95": 21,
+      "trianglesP50": 18308,
+      "trianglesP95": 18308,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 5724496,
+      "textures": 7,
+      "textureRGBA8EstimateBytes": 8388616,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 60,
+      "bufferBytes": 458168,
+      "programs": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 300.40000009536743,
+      "lastMapUploadMs": 521.4000000953674,
+      "labVitals": {
+        "lcpMs": 232,
+        "cls": 0,
+        "longTasks": [
+          {
+            "start": 64.5,
+            "duration": 163
+          },
+          {
+            "start": 257.8000000715256,
+            "duration": 224
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 3.9000000953674316
+        },
+        {
+          "path": "/assets/surfaces/jupiter-low.webp",
+          "bytes": 57804,
+          "durationMs": 6.900000095367432
+        },
+        {
+          "path": "/assets/surfaces/saturn-low.webp",
+          "bytes": 23174,
+          "durationMs": 3.899999976158142
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/earth",
+      "repeat": false,
+      "transferBytes": 486181,
+      "mainThreadTaskMs": 454.171,
+      "frames": 300,
+      "durationMs": 5010.799999976158,
+      "cadenceFPS": 59.95203836930455,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17,
+      "over33ms": 0,
+      "callsP50": 4,
+      "callsP95": 4,
+      "trianglesP50": 2946,
+      "trianglesP95": 2946,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 9984196,
+      "textures": 6,
+      "textureRGBA8EstimateBytes": 5592412,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 13,
+      "bufferBytes": 72908,
+      "programs": 3,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 153.60000002384186,
+      "lastMapUploadMs": 209.80000007152557,
+      "labVitals": {
+        "lcpMs": 88,
+        "cls": 0.004308207947530864,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 3.3000000715255737
+        },
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 11
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/earth/detail",
+      "repeat": false,
+      "transferBytes": 1404149,
+      "mainThreadTaskMs": 275.90000000000003,
+      "frames": 300,
+      "durationMs": 5014.600000023842,
+      "cadenceFPS": 59.95683108162123,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17,
+      "over33ms": 0,
+      "callsP50": 2,
+      "callsP95": 2,
+      "trianglesP50": 6018,
+      "trianglesP95": 6018,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 13986792,
+      "textures": 5,
+      "textureRGBA8EstimateBytes": 44739248,
+      "textureSizes": [
+        [
+          4096,
+          2048
+        ]
+      ],
+      "buffers": 8,
+      "bufferBytes": 138156,
+      "programs": 2,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 171.29999995231628,
+      "lastMapUploadMs": 371.10000002384186,
+      "labVitals": {
+        "lcpMs": 144,
+        "cls": 0.0048177083333333336,
+        "longTasks": [
+          {
+            "start": 81,
+            "duration": 52
+          },
+          {
+            "start": 259.1999999284744,
+            "duration": 112
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 2
+        },
+        {
+          "path": "/assets/surfaces/earth-medium.webp",
+          "bytes": 234944,
+          "durationMs": 8.299999952316284
+        },
+        {
+          "path": "/assets/surfaces/earth-high.webp",
+          "bytes": 793748,
+          "durationMs": 9.199999928474426
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/earth/moon",
+      "repeat": false,
+      "transferBytes": 2584539,
+      "mainThreadTaskMs": 315.9860000000001,
+      "frames": 299,
+      "durationMs": 5000.100000047683,
+      "cadenceFPS": 59.94867270831663,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17,
+      "over33ms": 0,
+      "callsP50": 2,
+      "callsP95": 2,
+      "trianglesP50": 6018,
+      "trianglesP95": 6018,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 17987196,
+      "textures": 5,
+      "textureRGBA8EstimateBytes": 44739248,
+      "textureSizes": [
+        [
+          4096,
+          2048
+        ]
+      ],
+      "buffers": 8,
+      "bufferBytes": 138156,
+      "programs": 2,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 127.39999997615814,
+      "lastMapUploadMs": 407.89999997615814,
+      "labVitals": {
+        "lcpMs": 100,
+        "cls": 0.0048177083333333336,
+        "longTasks": [
+          {
+            "start": 231,
+            "duration": 177
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/moon-low.webp",
+          "bytes": 111012,
+          "durationMs": 2.200000047683716
+        },
+        {
+          "path": "/assets/surfaces/moon-medium.webp",
+          "bytes": 409116,
+          "durationMs": 12.299999952316284
+        },
+        {
+          "path": "/assets/surfaces/moon-high.webp",
+          "bytes": 1761958,
+          "durationMs": 12.200000047683716
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/jupiter",
+      "repeat": false,
+      "transferBytes": 492885,
+      "mainThreadTaskMs": 641.222,
+      "frames": 300,
+      "durationMs": 5004.799999976158,
+      "cadenceFPS": 59.953236475549076,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17,
+      "over33ms": 0,
+      "callsP50": 10,
+      "callsP95": 10,
+      "trianglesP50": 7362,
+      "trianglesP95": 7362,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 22505024,
+      "textures": 6,
+      "textureRGBA8EstimateBytes": 5592412,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 28,
+      "bufferBytes": 185516,
+      "programs": 3,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 150,
+      "lastMapUploadMs": 211.39999997615814,
+      "labVitals": {
+        "lcpMs": 92,
+        "cls": 0.004308207947530864,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/jupiter-low.webp",
+          "bytes": 57804,
+          "durationMs": 2.200000047683716
+        },
+        {
+          "path": "/assets/surfaces/europa-low.webp",
+          "bytes": 132920,
+          "durationMs": 8.899999976158142
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/jupiter/europa",
+      "repeat": false,
+      "transferBytes": 2697849,
+      "mainThreadTaskMs": 319.01599999999996,
+      "frames": 300,
+      "durationMs": 5012.999999928474,
+      "cadenceFPS": 59.94964230046762,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17,
+      "over33ms": 0,
+      "callsP50": 2,
+      "callsP95": 2,
+      "trianglesP50": 6018,
+      "trianglesP95": 6018,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 26483092,
+      "textures": 5,
+      "textureRGBA8EstimateBytes": 44739248,
+      "textureSizes": [
+        [
+          4096,
+          2048
+        ]
+      ],
+      "buffers": 8,
+      "bufferBytes": 138156,
+      "programs": 2,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 126.80000007152557,
+      "lastMapUploadMs": 411.10000002384186,
+      "labVitals": {
+        "lcpMs": 104,
+        "cls": 0.0048177083333333336,
+        "longTasks": [
+          {
+            "start": 233.80000007152557,
+            "duration": 177
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/europa-low.webp",
+          "bytes": 132920,
+          "durationMs": 2
+        },
+        {
+          "path": "/assets/surfaces/europa-medium.webp",
+          "bytes": 524966,
+          "durationMs": 12.100000023841858
+        },
+        {
+          "path": "/assets/surfaces/europa-high.webp",
+          "bytes": 1737510,
+          "durationMs": 11.799999952316284
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/saturn/detail",
+      "repeat": false,
+      "transferBytes": 386019,
+      "mainThreadTaskMs": 208.20699999999997,
+      "frames": 300,
+      "durationMs": 5012.999999928474,
+      "cadenceFPS": 59.95563283170455,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 16.900000000000546,
+      "over33ms": 0,
+      "callsP50": 3,
+      "callsP95": 3,
+      "trianglesP50": 6274,
+      "trianglesP95": 6274,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 30531540,
+      "textures": 5,
+      "textureRGBA8EstimateBytes": 8639224,
+      "textureSizes": [
+        [
+          1800,
+          900
+        ]
+      ],
+      "buffers": 12,
+      "bufferBytes": 147948,
+      "programs": 3,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 130.70000004768372,
+      "lastMapUploadMs": 189.90000009536743,
+      "labVitals": {
+        "lcpMs": 108,
+        "cls": 0.0048177083333333336,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/saturn-low.webp",
+          "bytes": 23174,
+          "durationMs": 2.399999976158142
+        },
+        {
+          "path": "/assets/surfaces/saturn-medium.webp",
+          "bytes": 60686,
+          "durationMs": 8.199999928474426
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/saturn/titan",
+      "repeat": false,
+      "transferBytes": 1719247,
+      "mainThreadTaskMs": 297.07300000000004,
+      "frames": 300,
+      "durationMs": 5012.300000071526,
+      "cadenceFPS": 59.95563283170454,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17,
+      "over33ms": 0,
+      "callsP50": 2,
+      "callsP95": 2,
+      "trianglesP50": 6018,
+      "trianglesP95": 6018,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 29775380,
+      "textures": 5,
+      "textureRGBA8EstimateBytes": 43522196,
+      "textureSizes": [
+        [
+          4040,
+          2020
+        ]
+      ],
+      "buffers": 8,
+      "bufferBytes": 138156,
+      "programs": 2,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 138.59999990463257,
+      "lastMapUploadMs": 361.39999997615814,
+      "labVitals": {
+        "lcpMs": 100,
+        "cls": 0.0048177083333333336,
+        "longTasks": [
+          {
+            "start": 230.19999992847443,
+            "duration": 131
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/titan-low.webp",
+          "bytes": 86470,
+          "durationMs": 7
+        },
+        {
+          "path": "/assets/surfaces/titan-medium.webp",
+          "bytes": 290658,
+          "durationMs": 10.100000023841858
+        },
+        {
+          "path": "/assets/surfaces/titan-high.webp",
+          "bytes": 1039668,
+          "durationMs": 10.399999976158142
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/uranus/detail",
+      "repeat": false,
+      "transferBytes": 301587,
+      "mainThreadTaskMs": 292.307,
+      "frames": 300,
+      "durationMs": 5011.399999976158,
+      "cadenceFPS": 59.95563283170454,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17,
+      "over33ms": 0,
+      "callsP50": 3,
+      "callsP95": 3,
+      "trianglesP50": 6274,
+      "trianglesP95": 6274,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 29597672,
+      "textures": 4,
+      "textureRGBA8EstimateBytes": 4,
+      "textureSizes": [],
+      "buffers": 12,
+      "bufferBytes": 147948,
+      "programs": 3,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 126,
+      "lastMapUploadMs": null,
+      "labVitals": {
+        "lcpMs": 96,
+        "cls": 0.0048177083333333336,
+        "longTasks": [
+          {
+            "start": 100.10000002384186,
+            "duration": 52
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": []
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/earth/detail",
+      "repeat": true,
+      "transferBytes": 1404149,
+      "mainThreadTaskMs": 246.86299999999994,
+      "frames": 300,
+      "durationMs": 5011.199999952316,
+      "cadenceFPS": 59.95802937943439,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17,
+      "over33ms": 0,
+      "callsP50": 2,
+      "callsP95": 2,
+      "trianglesP50": 6018,
+      "trianglesP95": 6018,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 29604724,
+      "textures": 5,
+      "textureRGBA8EstimateBytes": 44739248,
+      "textureSizes": [
+        [
+          4096,
+          2048
+        ]
+      ],
+      "buffers": 8,
+      "bufferBytes": 138156,
+      "programs": 2,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 132.5,
+      "lastMapUploadMs": 311.90000009536743,
+      "labVitals": {
+        "lcpMs": 108,
+        "cls": 0.0048177083333333336,
+        "longTasks": [
+          {
+            "start": 200.40000009536743,
+            "duration": 112
+          }
+        ]
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/earth-low.webp",
+          "bytes": 73008,
+          "durationMs": 2.0999999046325684
+        },
+        {
+          "path": "/assets/surfaces/earth-medium.webp",
+          "bytes": 234944,
+          "durationMs": 3.5
+        },
+        {
+          "path": "/assets/surfaces/earth-high.webp",
+          "bytes": 793748,
+          "durationMs": 4.899999976158142
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "deviceScaleFactor": 1,
+      "route": "/saturn/detail",
+      "repeat": true,
+      "transferBytes": 386019,
+      "mainThreadTaskMs": 343.416,
+      "frames": 300,
+      "durationMs": 5010.500000071526,
+      "cadenceFPS": 59.95683108162123,
+      "frameMsP50": 16.699999999999818,
+      "frameMsP95": 17.100000000000364,
+      "over33ms": 0,
+      "callsP50": 3,
+      "callsP95": 3,
+      "trianglesP50": 6274,
+      "trianglesP95": 6274,
+      "zeroDrawCallbacks": 0,
+      "heapUsedBytes": 29620028,
+      "textures": 5,
+      "textureRGBA8EstimateBytes": 8639224,
+      "textureSizes": [
+        [
+          1800,
+          900
+        ]
+      ],
+      "buffers": 12,
+      "bufferBytes": 147948,
+      "programs": 3,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstDrawMs": 122.19999992847443,
+      "lastMapUploadMs": 202.29999995231628,
+      "labVitals": {
+        "lcpMs": 84,
+        "cls": 0.0048177083333333336,
+        "longTasks": []
+      },
+      "canvas": {
+        "cssWidth": 806,
+        "cssHeight": 896,
+        "width": 806,
+        "height": 896
+      },
+      "devDiagnosticsPresent": false,
+      "overflow": false,
+      "surfaceRequests": [
+        {
+          "path": "/assets/surfaces/saturn-low.webp",
+          "bytes": 23174,
+          "durationMs": 2.3000000715255737
+        },
+        {
+          "path": "/assets/surfaces/saturn-medium.webp",
+          "bytes": 60686,
+          "durationMs": 3.200000047683716
+        }
+      ]
+    }
+  ],
+  "cycles": [
+    {
+      "count": 0,
+      "heapUsedBytes": 28743144,
+      "textures": 6,
+      "textureRGBA8EstimateBytes": 5592412,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 13,
+      "bufferBytes": 72908,
+      "programs": 3
+    },
+    {
+      "count": 5,
+      "heapUsedBytes": 30535868,
+      "textures": 6,
+      "textureRGBA8EstimateBytes": 5592412,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 18,
+      "bufferBytes": 84428,
+      "programs": 3
+    },
+    {
+      "count": 10,
+      "heapUsedBytes": 30708152,
+      "textures": 6,
+      "textureRGBA8EstimateBytes": 5592412,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 23,
+      "bufferBytes": 95948,
+      "programs": 3
+    },
+    {
+      "count": 15,
+      "heapUsedBytes": 30833728,
+      "textures": 6,
+      "textureRGBA8EstimateBytes": 5592412,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 28,
+      "bufferBytes": 107468,
+      "programs": 3
+    },
+    {
+      "count": 20,
+      "heapUsedBytes": 30928280,
+      "textures": 6,
+      "textureRGBA8EstimateBytes": 5592412,
+      "textureSizes": [
+        [
+          1024,
+          512
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "buffers": 33,
+      "bufferBytes": 118988,
+      "programs": 3
+    }
+  ],
+  "errors": []
+}

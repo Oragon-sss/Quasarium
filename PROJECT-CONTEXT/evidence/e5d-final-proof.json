@@ -1,0 +1,118 @@
+{
+  "stage": "E5-D",
+  "headSha": "de50496bd3708d2723d96e2ae547b75608c09046",
+  "cleanTree": true,
+  "sourceSha": "b67a6e4cc4c9ab44dfe6b0df847158d290836c68",
+  "checkpointTag": "cp/20261114-1352-e5d-system-audit",
+  "archive": {
+    "archive": "quasarium_full_20261114-135233_e5d-system-audit.zip",
+    "sha256": "17C4C893505CDAB3B990740C976B0B05E8D616E618B5FBB368ADB6B70B34B5D8",
+    "entries": 2299,
+    "failedEntries": 0,
+    "trackedCompared": 1720,
+    "originalsCompared": 10,
+    "archivedHead": "b67a6e4cc4c9ab44dfe6b0df847158d290836c68",
+    "exclusions": "PASS",
+    "qualification": "File integrity only; not a restore/rebuild test."
+  },
+  "ci": {
+    "headSha": "de50496bd3708d2723d96e2ae547b75608c09046",
+    "runId": "43587466727",
+    "url": "https://github.com/Oragon-sss/Quasarium/actions/runs/43587466727",
+    "status": "completed",
+    "conclusion": "success",
+    "failed": false,
+    "statusSource": "Official check-runs matched by exact head_sha and Actions run URL; success requires all three expected jobs.",
+    "jobs": [
+      {
+        "id": 132425336841,
+        "name": "browser (desktop)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 132425336836,
+        "name": "browser (mobile)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 132424938747,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "browser": {
+      "passed": 92,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "retries": 0
+    }
+  },
+  "localVerify": {
+    "app": 313,
+    "unit": 240,
+    "integration": 73,
+    "diagnostic": 11,
+    "encodingFiles": 965,
+    "result": "PASS",
+    "log": "docs/reports/codex/e5d-system-audit/verify.log"
+  },
+  "production": {
+    "runnerSHA256": "6390b981d7f5654ba8515490c5cf9997b29bbdfbf28e457e99132ec4699c0365",
+    "build": [
+      {
+        "file": "index-BI8b1f1V.css",
+        "sha256": "9ee18a53b00ae8beafac8e7b81b05b003cb8e3394b72af06b25551311815198f"
+      },
+      {
+        "file": "index-DvNh2Bjr.js",
+        "sha256": "69d91c6e0458dba700ee88d63b34a666e748c1b6e98ec38e867adb6a982b7611"
+      },
+      {
+        "file": "react-DfHzj6yB.js",
+        "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+      },
+      {
+        "file": "SatelliteParameters-B2ESV37h.js",
+        "sha256": "da65b0523a098c7d88e99dc992f05622ee93d8e4fa2cf226c12065b5365c9cd2"
+      },
+      {
+        "file": "three-AHgZOz8i.js",
+        "sha256": "816dc17056027adbc05ce80fce80878cbbd55a255360e950f99dc9a76d0f5e1d"
+      }
+    ],
+    "browser": "131.0.6778.33",
+    "captures": [
+      {
+        "file": "desktop-search.png",
+        "sha256": "672f55bb3cf78c4a8850c0b61e9dd2d1b9f185692f092e5d20bc797acddfa11f"
+      },
+      {
+        "file": "desktop-schematic.png",
+        "sha256": "2746c54ea8bfdd3af5435978703f7c6cf2b6ff204c188a0592cb1045ad42543b"
+      },
+      {
+        "file": "mobile-search.png",
+        "sha256": "102ea9360021bedfb5ef0e0a7a42edafe8656991ccbaba01f8146d38e0cace5b"
+      },
+      {
+        "file": "mobile-schematic.png",
+        "sha256": "100565bd8d964695949419ce841f275600e7e41215ea5d5f10b64bf1364df0c1"
+      }
+    ],
+    "errors": [],
+    "accepted": true,
+    "limits": "Representative production UI copy/navigation checks in software Chromium; no new performance/device/visual acceptance qualification."
+  },
+  "memory": "Concise state and next P1-02B saved and read back.",
+  "publication": "None; Sites local-only instruction retained.",
+  "preview": "http://127.0.0.1:5173/",
+  "limits": [
+    "Frozen2026-10-28 census, not current discoveries or ephemerides.",
+    "16 historical orbits/15 frame adapters remain P1-02B.",
+    "483 placeholder models; final surfaces/effects, devices, late memory, owner acceptance and restore/rebuild still open."
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "migratedAt": "2026-11-16",
+  "scope": "Project-specific sections and references only; unrelated notes and system memory not exported.",
+  "fragments": [
+    {
+      "source": "2. Проекты/Веб-проекты/Quasarium.md",
+      "kind": "project-note",
+      "target": "PROJECT-CONTEXT/memory/01-project-note-before.md",
+      "sha256": "3b3d2eb9a49f47451f49b7231388e7a778de033a559709000f92ce0bf737bc85",
+      "sectionCount": null
+    },
+    {
+      "source": "2. Проекты/Проекты.md",
+      "kind": "shared-reference",
+      "target": "PROJECT-CONTEXT/memory/02-Проекты.md",
+      "sha256": "fa6912ee525ff22465e1d8eb00f97ba9cfbd9e88aba3a7a78151c5388fabc5df",
+      "sectionCount": null
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-09-13.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/03-2026-09-13.md",
+      "sha256": "96ccccb0d0ca8b7b01e3bce15708abd9d558d9d4dfd49e3812f4b4e70f1b45c8",
+      "sectionCount": 2
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Hermes/2026-09-12.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/04-2026-09-12.md",
+      "sha256": "a8104743d19738e569c784a6369ecf93daf57f9884ffd6fe7edb4de9cc961d2f",
+      "sectionCount": 1
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-05.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/05-2026-10-05.md",
+      "sha256": "ac70d7328993687ab8ac41e69e8f1c65c9a6d9e38f038bb36661c68aa9c078c5",
+      "sectionCount": 1
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-04.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/06-2026-10-04.md",
+      "sha256": "227fca5530980e46b65093443d6430c6363f022f22a89de9661efa62aaa8e30f",
+      "sectionCount": 2
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-07.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/07-2026-10-07.md",
+      "sha256": "6c814f8bdfbac69b26fb02af5e996b371c9fc4478c1587f344e5934cecd1bec8",
+      "sectionCount": 4
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-08.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/08-2026-10-08.md",
+      "sha256": "2a1f0ffbd79bdc62d5f31dd1f57ed41a7dfcc0dcc396bc39be4a496ef5224fbf",
+      "sectionCount": 5
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-09.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/09-2026-10-09.md",
+      "sha256": "02e95da72dc084b24f00a03c86518b1a724e78a6e410914802083ab2c7eaa69d",
+      "sectionCount": 7
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-15.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/10-2026-10-15.md",
+      "sha256": "ad0d043e936d00ea197f9e5e801cc011babc757c3f12faedf13b66b6b08e79f1",
+      "sectionCount": 1
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-16.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/11-2026-10-16.md",
+      "sha256": "100100bfe5901dad0ca3892a25e173979f0826676d9d373402b459ef6d7b891e",
+      "sectionCount": 4
+    },
+    {
+      "source": "3. Библиотека/Знания/О пользователе/Рабочие процессы/Работа с Codex и Hermes.md",
+      "kind": "shared-reference",
+      "target": "PROJECT-CONTEXT/memory/12-Работа с Codex и Hermes.md",
+      "sha256": "258819cba2c8be2692c513e9119e8c8ab71350c146f8d3fe9a800677de81f32b",
+      "sectionCount": null
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-21.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/13-2026-10-21.md",
+      "sha256": "648aab78d38de092c85eb7f9e783302ae55443d85aa56f11096fe755c2f65e08",
+      "sectionCount": 1
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-20.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/14-2026-10-20.md",
+      "sha256": "4e5671a576fe13399f464c1b1abedb4195a9961355c7d762f9d02ae39fa4b2a9",
+      "sectionCount": 4
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-24.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/15-2026-10-24.md",
+      "sha256": "397e5bd6df2c0f002514f83743cb3b97d07dbdae6025b40e8306ea2e537d0260",
+      "sectionCount": 4
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-25.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/16-2026-10-25.md",
+      "sha256": "14641e7d64830f345feeb4c7c6aa06a2832f9bae24224fce8235519d1728a0f5",
+      "sectionCount": 2
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-28.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/17-2026-10-28.md",
+      "sha256": "3125b1bac6ce4f5a16a5f29f77baf672b6c5090b79a622bb7c02bf945c520166",
+      "sectionCount": 5
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-10-29.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/18-2026-10-29.md",
+      "sha256": "cbd721b1448b5c5f3c2c9633ee73c270bcb81a21f0bd05b17b40fa8706022716",
+      "sectionCount": 1
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-11-12.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/19-2026-11-12.md",
+      "sha256": "89dbbd1c4923321d4563d1e44437b8a71fe45a838c9e769329d4efc87e049b13",
+      "sectionCount": 4
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-11-13.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/20-2026-11-13.md",
+      "sha256": "edb883ff22f9bc9f36a51f26524d938c85392af2c2c98032a7043ebf963af26f",
+      "sectionCount": 2
+    },
+    {
+      "source": "1. Входящие/Из разговоров/Codex/2026-11-14.md",
+      "kind": "daily-sections",
+      "target": "PROJECT-CONTEXT/memory/21-2026-11-14.md",
+      "sha256": "44dc600471114f3597956b54a8c6a957db2bc13e165ae4750301bbe6b6296c67",
+      "sectionCount": 4
+    }
+  ]
+}

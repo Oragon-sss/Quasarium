@@ -1,0 +1,11 @@
+{
+    "archive":  "quasarium_full_20261114-222132_p1-02b-parent-counts.zip",
+    "sha256":  "4B7E8C3B68C9C2C7CE5F2B22188045F15F5E647152C05B823EEAF30DE03E7830",
+    "entries":  2600,
+    "failedEntries":  0,
+    "trackedCompared":  1829,
+    "originalsCompared":  10,
+    "archivedHead":  "1dd0d00c2fcb435b8e8a62789a31b55e41951911",
+    "exclusions":  "PASS",
+    "qualification":  "File integrity only; not a restore/rebuild test."
+}

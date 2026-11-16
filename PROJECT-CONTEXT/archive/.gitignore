@@ -1,0 +1,54 @@
+# --- dependencies ---
+node_modules/
+.pnpm-store/
+.npm/
+
+# --- build output ---
+dist/
+build/
+.vite/
+.turbo/
+*.tsbuildinfo
+
+# --- test / tooling output ---
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.playwright/
+
+# --- local env ---
+.env
+.env.local
+.env.*.local
+
+# --- OS / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+
+# --- Quasarium local runtime ---
+/.quasarium/cache/
+/.quasarium/tmp/
+/.sites-runtime/
+/outputs/
+# Raw snapshots ARE versioned: without them the normalisation step cannot be
+# re-checked without going back to the service. See docs/05-data-model.md.
+
+# --- backups and restores live inside the project folder but never in git ---
+# They are also excluded from the archives themselves (see scripts/backup.ps1),
+# which is what stops archives from nesting inside each other.
+/backups/
+/restores/
+*.zip
+*.7z
+*.bak
+
+# --- heavy source-of-truth assets (см. docs/06-assets-licensing.md) ---
+# Исходники 4K/8K хранятся вне git до подключения Git LFS.
+/assets/source/**
+!/assets/source/.gitkeep

@@ -1,0 +1,11 @@
+{
+  "archive": "quasarium_full_20261112-142943_e5a-four-moons.zip",
+  "sha256": "211CEDD51D89D29D4C24711A07BC70DF8D7EDF1797E6217FD1023C822C0668CA",
+  "entries": 1532,
+  "failedEntries": 0,
+  "trackedCompared": 988,
+  "originalsCompared": 10,
+  "archivedHead": "b0f2bc4decd2cbe59892da8cb6416e7ecc6b1ad0",
+  "exclusions": "PASS",
+  "qualification": "File integrity only; not a restore/rebuild test."
+}

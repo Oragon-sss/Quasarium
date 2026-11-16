@@ -1,0 +1,26 @@
+{
+  "sha": "15c47563b0252258ff41e360c239817d7cc2976e",
+  "ci": "https://github.com/Oragon-sss/Quasarium/actions/runs/43499130032",
+  "status": "success",
+  "appTests": 305,
+  "diagnosticTests": 11,
+  "browserPassed": 88,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "retries": 0,
+  "browserEvidence": "Official GitHub Playwright summary annotations:44 passed per viewport, no failure/flaky/skipped/retry annotations; full raw log download unavailable over Azure TLS.",
+  "clean": true,
+  "productionFrames": 24,
+  "archiveAudit": {
+    "archive": "quasarium_full_20261113-230847_e5c4-mobile-framing.zip",
+    "sha256": "A32C0F5341710645B2C8CB9FF38DA999C2505404242DD344D2A0B52D7C9B391D",
+    "entries": 1509,
+    "failedEntries": 0,
+    "trackedCompared": 1379,
+    "originalsCompared": 10,
+    "archivedHead": "86781f006e5a1b485d3c50e5a60737a2afc02a28",
+    "exclusions": "PASS",
+    "qualification": "File integrity only; not a restore/rebuild test."
+  }
+}

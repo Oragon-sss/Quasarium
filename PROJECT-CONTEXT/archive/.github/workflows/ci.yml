@@ -1,0 +1,138 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Cheap checks first: no point spending minutes on e2e when typecheck is red.
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    # E5-A's browser pass alone took23.6m. E5-B keeps checks separate and
+    # runs desktop/mobile in isolated jobs, with one worker per runner.
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.10.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Memory diagnostic tooling
+        run: |
+          pnpm lint:diagnostics
+          pnpm test:diagnostics
+
+      - name: Unit tests
+        run: pnpm test:unit
+
+      - name: Integration tests
+        run: pnpm test:integration
+
+      - name: Historical satellite drafts (preserved source records)
+        run: pnpm check:drafts
+
+      - name: Confirmed satellite catalogue (not active scene)
+        run: pnpm check:satellites
+
+      - name: Dwarf systems and source snapshots
+        run: pnpm check:dwarfs
+
+      - name: Small bodies and bounded source samples
+        run: pnpm check:small-bodies
+
+      - name: Satellite parameter source integrity and offline generation
+        run: pnpm check:satellite-parameters
+
+      - name: Activated E5 satellite records
+        run: pnpm check:e5-moons
+
+      - name: Neptune satellite adapters and source records
+        run: pnpm check:neptune-moons
+
+      - name: Uranus satellite records and sources
+        run: pnpm check:uranus-moons
+
+      - name: Jupiter satellite records and sources
+        run: pnpm check:jupiter-moons
+
+      - name: Saturn satellite records and sources
+        run: pnpm check:saturn-moons
+
+      - name: Whole system membership and scientific dispositions
+        run: pnpm check:system-audit
+
+      - name: Legacy satellite orbit qualification
+        run: pnpm check:legacy-orbits
+
+      - name: Dated parent satellite counts
+        run: pnpm check:parent-counts
+
+      - name: Build
+        run: pnpm build
+
+      - name: Asset licence check
+        run: pnpm check:assets
+        env:
+          CI_RELEASE: 'true'
+
+      - name: Data validation
+        run: pnpm check:data
+
+      - name: Body readiness and gap registry
+        run: pnpm check:atlas
+
+      - name: Encoding check
+        run: pnpm check:encoding
+
+      - name: Central project context integrity
+        run: node scripts/check-project-context.mjs
+
+  browser:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      # Keep pinned Playwright/browser versions; the old azureedge mirrors fail locally.
+      PLAYWRIGHT_DOWNLOAD_HOST: https://cdn.playwright.dev/dbazure/download/playwright
+      PLAYWRIGHT_DOWNLOAD_CONNECTION_TIMEOUT: 120000
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [desktop, mobile]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.10.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Install Playwright browsers
+        run: pnpm exec playwright install --with-deps chromium
+      - name: End-to-end and visual regression
+        run: pnpm exec playwright test --project=${{ matrix.project }}
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-${{ matrix.project }}
+          path: playwright-report/
+          retention-days: 7

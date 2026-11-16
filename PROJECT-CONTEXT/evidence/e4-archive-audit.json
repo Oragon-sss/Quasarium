@@ -1,0 +1,11 @@
+{
+  "archive": "quasarium_full_20261029-192542_e4-small-bodies.zip",
+  "sha256": "564C9ED421F6D2C664C142705E4F86BB8B1524823A6E39CF16BDFD367D0D86FC",
+  "entries": 1347,
+  "failedEntries": 0,
+  "trackedCompared": 936,
+  "originalsCompared": 10,
+  "archivedHead": "f138af49285524211698bc3ea2d3ee3a79a89f9b",
+  "exclusions": "PASS",
+  "qualification": "File integrity only; not a restore/rebuild test."
+}

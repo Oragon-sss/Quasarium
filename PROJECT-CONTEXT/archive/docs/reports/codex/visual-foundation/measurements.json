@@ -1,0 +1,59 @@
+[
+  {
+    "name": "desktop",
+    "scene": {
+      "width": 806.40625,
+      "height": 896
+    },
+    "viewport": {
+      "width": 806.40625,
+      "height": 896
+    },
+    "insets": {
+      "left": 0,
+      "right": 0,
+      "top": 55.6875,
+      "bottom": 73.6875
+    },
+    "canvas": true,
+    "overflow": false
+  },
+  {
+    "name": "mobile",
+    "scene": {
+      "width": 390,
+      "height": 788
+    },
+    "viewport": {
+      "width": 390,
+      "height": 788
+    },
+    "insets": {
+      "left": 0,
+      "right": 0,
+      "top": 55.6875,
+      "bottom": 73.6875
+    },
+    "canvas": true,
+    "overflow": false
+  },
+  {
+    "name": "text-200",
+    "scene": {
+      "width": 512,
+      "height": 896
+    },
+    "viewport": {
+      "width": 512,
+      "height": 896
+    },
+    "insets": {
+      "left": 0,
+      "right": 0,
+      "top": 109.390625,
+      "bottom": 236.78125
+    },
+    "canvas": true,
+    "overflow": false
+  }
+]

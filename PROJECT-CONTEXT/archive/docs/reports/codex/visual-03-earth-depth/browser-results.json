@@ -1,0 +1,122 @@
+[
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "earth-light-on",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "earth-light-off",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "earth-rotated",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "sun",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "name": "sun-rotated",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "earth-light-on",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "earth-light-off",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "earth-rotated",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "sun",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "name": "sun-rotated",
+    "errors": [],
+    "webgl": true,
+    "controls": true,
+    "production": true
+  }
+]

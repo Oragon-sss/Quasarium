@@ -1,0 +1,11 @@
+{
+  "archive": "quasarium_full_20261028-072349_e3-dwarf-systems.zip",
+  "sha256": "93BDA53C3FC099E42C5AE0E2814D7C6D2B535482D314E89FC85E034A076809DB",
+  "entries": 1110,
+  "failedEntries": 0,
+  "trackedCompared": 850,
+  "originalsCompared": 10,
+  "archivedHead": "92aef17439f9358e5769366e8ef13698416248d8",
+  "exclusions": "PASS",
+  "qualification": "File integrity only; not a restore/rebuild test."
+}

@@ -1,0 +1,207 @@
+{
+  "accepted": true,
+  "runnerSHA256": "030cb0c31a8b99eed812822aa58f750b54652b7dbefba4dcb3f7cf7fa293053e",
+  "build": [
+    {
+      "file": "index-1A_MzZIJ.js",
+      "sha256": "4fb2b290a18d64d9e180872b1bac42b487d026da583f8fb977593d97a2e4afa9"
+    },
+    {
+      "file": "index-BI8b1f1V.css",
+      "sha256": "9ee18a53b00ae8beafac8e7b81b05b003cb8e3394b72af06b25551311815198f"
+    },
+    {
+      "file": "react-DfHzj6yB.js",
+      "sha256": "dc97a6ad46950d21a395ebfad426b76d53c117cf8edbb1abcd88baa6de585840"
+    },
+    {
+      "file": "SatelliteParameters-I7_QtvrG.js",
+      "sha256": "1e4897cfc144f4df04b2ee88774f94b8a8bf046a024263d8740e93a57bea54ec"
+    },
+    {
+      "file": "three-AHgZOz8i.js",
+      "sha256": "816dc17056027adbc05ce80fce80878cbbd55a255360e950f99dc9a76d0f5e1d"
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-moon.png",
+      "sha256": "a4832be0404c18be56a227214da663270b8aa11f889888855166b10804bb2547"
+    },
+    {
+      "file": "desktop-phobos.png",
+      "sha256": "2c9ee6dc21c0f936bfefe27e3f0e4b3744db82e56b90f0e462e0124dc28ecbb6"
+    },
+    {
+      "file": "desktop-deimos.png",
+      "sha256": "2224f5c8a2584b6140c237bf5f94d1d996a4fa6447d65bcf7fef333bd77a19b3"
+    },
+    {
+      "file": "desktop-io.png",
+      "sha256": "beaacc24bacfac5ac25369be4d97ef64b1a2d096f661f3f22132d821559fc11b"
+    },
+    {
+      "file": "desktop-europa.png",
+      "sha256": "47028b76a3110ac24923c4ec41f251eeeacf9a11f432997542da30cbd5097073"
+    },
+    {
+      "file": "desktop-ganymede.png",
+      "sha256": "ba55ad77b24368f4717f9fd07cf2d7ddc843012837134a40de2987c8a67e6f2d"
+    },
+    {
+      "file": "desktop-callisto.png",
+      "sha256": "a9e46c1f1dc9f3fceb15fdd0578e9a065a9a43d7db50c3c86c606d83ddefd6b0"
+    },
+    {
+      "file": "desktop-titan.png",
+      "sha256": "f9b1a8f4e9ba5582c849a1b828acaa37bad89f2c3b9195f5f1c4060b554493a3"
+    },
+    {
+      "file": "desktop-enceladus.png",
+      "sha256": "ca899bc3d0618ca372613d356c63a614d0fea92154e7a2dd5ce2297b412e3969"
+    },
+    {
+      "file": "desktop-rhea.png",
+      "sha256": "7cb9b3610943d902ac3dc3f8b84dd58f53d19db1847a0973cb67b20f5ed6215c"
+    },
+    {
+      "file": "desktop-dione.png",
+      "sha256": "23f772d7aef0a046fbd6a039d576664a61153a3654669db161aebea4afaaa645"
+    },
+    {
+      "file": "desktop-iapetus.png",
+      "sha256": "e0eef91d7e35ad03806b710475eda0c5b92db21c830b582d7099fdbacfe46e7a"
+    },
+    {
+      "file": "desktop-miranda.png",
+      "sha256": "8be0901e52ce22fc2c3bffaf8299123572bea667aa9f9700002a9270bf9eb773"
+    },
+    {
+      "file": "desktop-ariel.png",
+      "sha256": "76d1c1efac160177c2a0a01f759b7d1371f23c4b72b74c2b99f21c036da3d371"
+    },
+    {
+      "file": "desktop-titania.png",
+      "sha256": "e29fdfa5a022866e0409f8eba37f9494b499a2dfed170882c18daa744e7fda5a"
+    },
+    {
+      "file": "desktop-oberon.png",
+      "sha256": "7d00268f94c0ff403b98487c891ab3ba33f1b73bfc0ee4e845759913cca9ae06"
+    },
+    {
+      "file": "desktop-earth.png",
+      "sha256": "7f72fadeb14b95168f46d2afd405c548b564574112ef1fbb77faa0c72b2e1f12"
+    },
+    {
+      "file": "desktop-mars.png",
+      "sha256": "1b4da752aebf0d035cbea9a3a77d8e49edaaa5c040b355261a15b1e85f164be1"
+    },
+    {
+      "file": "desktop-jupiter.png",
+      "sha256": "6549866b964c9efa03dc9293787748c3f628824ab67b04c96b0517d4a2d24d6e"
+    },
+    {
+      "file": "desktop-saturn.png",
+      "sha256": "2af7c33763a67c36c18d5ba5c8660a8b0665f076db5e11be713057e4f01fd883"
+    },
+    {
+      "file": "desktop-uranus.png",
+      "sha256": "fbc2df8c06aab5986f48b836a43631128eafaa31017b49be561d3a2ff10a4abb"
+    },
+    {
+      "file": "desktop-sun.png",
+      "sha256": "1f6ce233c0a45bbbc3a5d4e2176c9f000806ae71833f326c670cc00423a432eb"
+    },
+    {
+      "file": "mobile-moon.png",
+      "sha256": "8bb6ea40416adaa83fd17e52fbbb03a0646076d29e978fec6da2aad454993c05"
+    },
+    {
+      "file": "mobile-phobos.png",
+      "sha256": "0ba789616e58f4c1605352d54e844b7c4f5529fcf117637e31f53d4203c4ca3e"
+    },
+    {
+      "file": "mobile-deimos.png",
+      "sha256": "a73b96da472503315b63528a6b8661115e1971e2a2058f4e450b6e2ba712423b"
+    },
+    {
+      "file": "mobile-io.png",
+      "sha256": "ce3ab78d46ba9001a74552dbd698a2687ee02428b8cbd06fa9c09c6e2b4f01b2"
+    },
+    {
+      "file": "mobile-europa.png",
+      "sha256": "4e0fee04bd4a0812f5f26f4ffc35b828ec5760e1200bc8ed00c561cd9f2b4d95"
+    },
+    {
+      "file": "mobile-ganymede.png",
+      "sha256": "5ae187087f66468e2ef711d5ad1162b6697e1bb241aab9007aabf6fbe9f69f66"
+    },
+    {
+      "file": "mobile-callisto.png",
+      "sha256": "4a261545c12c265de98b1d7779fc63998939e4d386314eaf13f817470290665f"
+    },
+    {
+      "file": "mobile-titan.png",
+      "sha256": "f966e6062e4082f83c88806ca5cbb37c9d99635130d5bc2aab09955c2a3a2fc3"
+    },
+    {
+      "file": "mobile-enceladus.png",
+      "sha256": "cf91c31a4295455bae565deba3a532c41aab63432417f7a6c1a39776ab043410"
+    },
+    {
+      "file": "mobile-rhea.png",
+      "sha256": "44c281cd7a7be19fd009f1f3541f3f2fe365f5877a06920cb2bd31613d22c909"
+    },
+    {
+      "file": "mobile-dione.png",
+      "sha256": "e9bf9da8b98b5832d774e5f1ec84c96c3ccc0dc6140adfa830dbbd5b41011d12"
+    },
+    {
+      "file": "mobile-iapetus.png",
+      "sha256": "7beb89c3a71a6d313b77b146d8dc23c13960d5b3e6191104b5ca0084d83bc42e"
+    },
+    {
+      "file": "mobile-miranda.png",
+      "sha256": "2b9800bf6988dd3f4edb9ee18154b31cec15a6323d3ef03a5c29c8b3869aec95"
+    },
+    {
+      "file": "mobile-ariel.png",
+      "sha256": "8a585812e5331b8b1af1136c593cef4ab25cda006c2715bbd768c898109cbdad"
+    },
+    {
+      "file": "mobile-titania.png",
+      "sha256": "33194b822003a8f28b31ff430e66a25bc7ea4872c3046f548d06c6b36cf1dba9"
+    },
+    {
+      "file": "mobile-oberon.png",
+      "sha256": "0c6e523e2817d3077d3819d1510f6e2945f271c69f56ffa6d7c1919160443800"
+    },
+    {
+      "file": "mobile-earth.png",
+      "sha256": "2a082cd00475df1a472574560c876f360f98ed350c4f51f273b5362ca93ed8fa"
+    },
+    {
+      "file": "mobile-mars.png",
+      "sha256": "7277ca43d5b9bb22822ba5c079b6b864db91b985d2e6333efc06e2ff5329ddb6"
+    },
+    {
+      "file": "mobile-jupiter.png",
+      "sha256": "2b911b170cee6eaba0c91f324fcbdfb62d3ac708d9b8d9ea3e8afb9b1b091f1c"
+    },
+    {
+      "file": "mobile-saturn.png",
+      "sha256": "402cbff0cca92fa4135ef3cc5442a0466c36580071f261982ea726cc17f312da"
+    },
+    {
+      "file": "mobile-uranus.png",
+      "sha256": "b01403e3096c3e93d03d21efa0bcde19c5e27352976e483e51fe4dd4dbb3c163"
+    },
+    {
+      "file": "mobile-sun.png",
+      "sha256": "d48577286dca871e413b7c1ba85f8f01fb8b884296c8edb48e0afe8bbd95a779"
+    }
+  ],
+  "errors": [],
+  "browser": "131.0.6778.33",
+  "limits": "Production software Chromium: representative family framing and all16 changed moons; no new late heap/VRAM/device or ephemeris qualification."
+}

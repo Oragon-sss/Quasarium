@@ -1,0 +1,11 @@
+{
+    "archive":  "quasarium_full_20261113-192457_e5c4-jupiter-family.zip",
+    "sha256":  "A60640A9280707589A5C37452792C9C6DBA135E6A45146EF645F98538E71A9B4",
+    "entries":  1449,
+    "failedEntries":  0,
+    "trackedCompared":  1373,
+    "originalsCompared":  10,
+    "archivedHead":  "796e68b6709f1fb234f83935e803400030f467af",
+    "exclusions":  "PASS",
+    "qualification":  "File integrity only; not a restore/rebuild test."
+}

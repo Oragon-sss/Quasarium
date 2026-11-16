@@ -1,0 +1,114 @@
+[
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth/detail",
+    "style": "illustrated",
+    "errors": [],
+    "webglAlive": true,
+    "controlsVisible": true,
+    "devBridgeAbsent": true,
+    "screenshotSha256": "7ba8159382f7361122cf659ddaf7e0073d305b9ea3d623446b63c45fd2b20127"
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth/detail",
+    "style": "map",
+    "errors": [],
+    "webglAlive": true,
+    "controlsVisible": true,
+    "devBridgeAbsent": true,
+    "screenshotSha256": "6b9b1edfe50196321c10a767f8d12b547fc8d117741dab6e3bbe7cd7d568ba42"
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth/moon",
+    "style": "illustrated",
+    "errors": [],
+    "webglAlive": true,
+    "controlsVisible": true,
+    "devBridgeAbsent": true,
+    "screenshotSha256": "e86e40ce4af0c33353bd4e425482e9f9cf78cd69968dbd700ef44bdae9813f3c"
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth/moon",
+    "style": "map",
+    "errors": [],
+    "webglAlive": true,
+    "controlsVisible": true,
+    "devBridgeAbsent": true,
+    "screenshotSha256": "c01acb0e7dff0b8ee86e7403a521717d760122d872a9e0f0f9cea8b95d39bcf7"
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth/detail",
+    "style": "illustrated",
+    "errors": [],
+    "webglAlive": true,
+    "controlsVisible": true,
+    "devBridgeAbsent": true,
+    "screenshotSha256": "f81dd903d8c11552175f9321235d5a4e2d32220dcd22e39a1c9e7d0a46486872"
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth/detail",
+    "style": "map",
+    "errors": [],
+    "webglAlive": true,
+    "controlsVisible": true,
+    "devBridgeAbsent": true,
+    "screenshotSha256": "25191ecf7089fe03b6a36522516a6bf681ff9a18d9bbb2f9e85d118d5d6af6df"
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth/moon",
+    "style": "illustrated",
+    "errors": [],
+    "webglAlive": true,
+    "controlsVisible": true,
+    "devBridgeAbsent": true,
+    "screenshotSha256": "3957e57e41b38d2e83761d6bcd7da746f01458302e4f29695c8648586791a9de"
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth/moon",
+    "style": "map",
+    "errors": [],
+    "webglAlive": true,
+    "controlsVisible": true,
+    "devBridgeAbsent": true,
+    "screenshotSha256": "efb45f4419f8cf3b566153ba780d6e606db750d97fa7c9ea80a1caffaa153653"
+  }
+]

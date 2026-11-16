@@ -1,0 +1,21 @@
+{
+  "sha": "87793ba6d2195b780d8f598ba992839581b36f5f",
+  "ci": "https://github.com/Oragon-sss/Quasarium/actions/runs/43261901426",
+  "status": "success",
+  "browserPassed": 76,
+  "flaky": 0,
+  "skipped": 0,
+  "retries": 0,
+  "clean": true,
+  "archiveAudit": {
+    "archive": "quasarium_full_20261112-194243_e5c1-report-final.zip",
+    "sha256": "0D7707C83ACB75CAC7D073B5B40318D7E7BF83BBD69933CBC37B82CCADCB67AD",
+    "entries": 1840,
+    "failedEntries": 0,
+    "trackedCompared": 1085,
+    "originalsCompared": 10,
+    "archivedHead": "0f91d00dac14153511b8b2b9aaed748c9842ec99",
+    "exclusions": "PASS",
+    "qualification": "File integrity only; not a restore/rebuild test."
+  }
+}

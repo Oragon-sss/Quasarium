@@ -1,0 +1,733 @@
+{
+  "state": "prepared-not-active",
+  "bodies": [
+    {
+      "id": "mimas",
+      "declared": [
+        {
+          "id": "mimas/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm, polarRadiusKm — a mean radius does not specify a shape",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "mimas/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — source/definition and shape dependence need review",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "mimas/todo-3",
+          "note": "TODO(data): physical.rotationPeriodHours — do not assume synchronous or uniform rotation",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mimas/todo-4",
+          "note": "TODO(data): physical.axialTiltDeg — source and reference convention need review",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mimas/todo-5",
+          "note": "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK — source, layer and range need review",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mimas/todo-6",
+          "note": "TODO(data): environment.atmosphere — not established by the consulted numerical tables",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mimas/todo-7",
+          "note": "TODO(data): environment.hasRings — absence is not inferred from an omitted column",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "mimas/todo-8",
+          "note": "TODO(data): highlights — editorial claims and citations pending",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "tethys",
+      "declared": [
+        {
+          "id": "tethys/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm, polarRadiusKm — a mean radius does not specify a shape",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "tethys/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — source/definition and shape dependence need review",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "tethys/todo-3",
+          "note": "TODO(data): physical.rotationPeriodHours — do not assume synchronous or uniform rotation",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "tethys/todo-4",
+          "note": "TODO(data): physical.axialTiltDeg — source and reference convention need review",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "tethys/todo-5",
+          "note": "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK — source, layer and range need review",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "tethys/todo-6",
+          "note": "TODO(data): environment.atmosphere — not established by the consulted numerical tables",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "tethys/todo-7",
+          "note": "TODO(data): environment.hasRings — absence is not inferred from an omitted column",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "tethys/todo-8",
+          "note": "TODO(data): highlights — editorial claims and citations pending",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "hyperion",
+      "declared": [
+        {
+          "id": "hyperion/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm, polarRadiusKm — a mean radius does not specify a shape",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "hyperion/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — source/definition and shape dependence need review",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "hyperion/todo-3",
+          "note": "TODO(data): physical.rotationPeriodHours — do not assume synchronous or uniform rotation",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "hyperion/todo-4",
+          "note": "TODO(data): physical.axialTiltDeg — source and reference convention need review",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "hyperion/todo-5",
+          "note": "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK — source, layer and range need review",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "hyperion/todo-6",
+          "note": "TODO(data): environment.atmosphere — not established by the consulted numerical tables",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "hyperion/todo-7",
+          "note": "TODO(data): environment.hasRings — absence is not inferred from an omitted column",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "hyperion/todo-8",
+          "note": "TODO(data): highlights — editorial claims and citations pending",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    },
+    {
+      "id": "umbriel",
+      "declared": [
+        {
+          "id": "umbriel/todo-1",
+          "note": "TODO(data): physical.equatorialRadiusKm, polarRadiusKm — a mean radius does not specify a shape",
+          "fields": [
+            "physical.equatorialRadiusKm",
+            "physical.polarRadiusKm"
+          ],
+          "routes": [
+            {
+              "field": "physical.equatorialRadiusKm",
+              "policy": "physical"
+            },
+            {
+              "field": "physical.polarRadiusKm",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "umbriel/todo-2",
+          "note": "TODO(data): physical.surfaceGravityMs2 — source/definition and shape dependence need review",
+          "fields": [
+            "physical.surfaceGravityMs2"
+          ],
+          "routes": [
+            {
+              "field": "physical.surfaceGravityMs2",
+              "policy": "physical"
+            }
+          ]
+        },
+        {
+          "id": "umbriel/todo-3",
+          "note": "TODO(data): physical.rotationPeriodHours — do not assume synchronous or uniform rotation",
+          "fields": [
+            "physical.rotationPeriodHours"
+          ],
+          "routes": [
+            {
+              "field": "physical.rotationPeriodHours",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "umbriel/todo-4",
+          "note": "TODO(data): physical.axialTiltDeg — source and reference convention need review",
+          "fields": [
+            "physical.axialTiltDeg"
+          ],
+          "routes": [
+            {
+              "field": "physical.axialTiltDeg",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "umbriel/todo-5",
+          "note": "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK — source, layer and range need review",
+          "fields": [
+            "environment.meanTemperatureK",
+            "environment.minTemperatureK",
+            "environment.maxTemperatureK"
+          ],
+          "routes": [
+            {
+              "field": "environment.meanTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.minTemperatureK",
+              "policy": "environment"
+            },
+            {
+              "field": "environment.maxTemperatureK",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "umbriel/todo-6",
+          "note": "TODO(data): environment.atmosphere — not established by the consulted numerical tables",
+          "fields": [
+            "environment.atmosphere"
+          ],
+          "routes": [
+            {
+              "field": "environment.atmosphere",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "umbriel/todo-7",
+          "note": "TODO(data): environment.hasRings — absence is not inferred from an omitted column",
+          "fields": [
+            "environment.hasRings"
+          ],
+          "routes": [
+            {
+              "field": "environment.hasRings",
+              "policy": "environment"
+            }
+          ]
+        },
+        {
+          "id": "umbriel/todo-8",
+          "note": "TODO(data): highlights — editorial claims and citations pending",
+          "fields": [
+            "highlights"
+          ],
+          "routes": [
+            {
+              "field": "highlights",
+              "policy": "editorial"
+            }
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "field": "physical.equatorialRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.polarRadiusKm",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.surfaceGravityMs2",
+          "declared": true,
+          "policy": "physical"
+        },
+        {
+          "field": "physical.rotationPeriodHours",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "physical.axialTiltDeg",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.meanTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.minTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.maxTemperatureK",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.atmosphere",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "environment.hasRings",
+          "declared": true,
+          "policy": "environment"
+        },
+        {
+          "field": "highlights",
+          "declared": true,
+          "policy": "editorial"
+        }
+      ],
+      "declaredButPopulated": []
+    }
+  ]
+}

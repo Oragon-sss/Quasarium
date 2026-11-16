@@ -1,0 +1,11 @@
+{
+  "archive": "quasarium_full_20261112-155744_e5b-satellite-catalogue.zip",
+  "sha256": "A6A03B861D61700A7F583629B46CC4A856945E6DD1745247C96341AE9C72C93D",
+  "entries": 1699,
+  "failedEntries": 0,
+  "trackedCompared": 1055,
+  "originalsCompared": 10,
+  "archivedHead": "0aa6d9a3481a0cfa104e9b0baefe09b15af497de",
+  "exclusions": "PASS",
+  "qualification": "File integrity only; not a restore/rebuild test."
+}

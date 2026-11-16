@@ -1,0 +1,244 @@
+[
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/",
+    "name": "overview",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "9b9cbdfd992a8c01151a56f6fb744009c2aa2d10068ca9deae03a06bff2ba2bf",
+    "labels": {
+      "ids": [
+        "sun",
+        "earth",
+        "moon"
+      ],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth/detail",
+    "name": "earth",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "0274fa8dd17fc1756058181e94dc6973b65ec6147a18600d0923203339dabdf2",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth",
+    "name": "system",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "70c13a8f93191a87b4ab0c769f4737756b4c1b6b2a005f3b0be6e6d70611febe",
+    "labels": {
+      "ids": [
+        "moon"
+      ],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/earth/moon",
+    "name": "moon",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "280caec8f540fdcb11534db95ab55b197f8cf20c4f63a09fffac6e3230741858",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "route": "/sun",
+    "name": "sun",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "9eef630470dbe2c806693aace442551a8b4f3a973eb87aa12d89d85bcf07a99e",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/",
+    "name": "overview",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "e01b82a85c37ac6cd07ea4978e5c3a7c4684f1227c941e96c6a28659fb0a4a1b",
+    "labels": {
+      "ids": [
+        "sun",
+        "earth",
+        "moon"
+      ],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth/detail",
+    "name": "earth",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "7ae92643bb70a703582646d72e7653fc24dbfac216002798c2531bd97c688f6f",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth",
+    "name": "system",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "92c5162b90e9b831f3789b27b76d9aaddf2f9bb3b6ccfab049ac68b39e017bc2",
+    "labels": {
+      "ids": [
+        "moon"
+      ],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/earth/moon",
+    "name": "moon",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "289ffe84232c094212c2ea5ebb4825edb962611c9c6a77d81ca4833a014b3de1",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  },
+  {
+    "profile": "narrow",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/sun",
+    "name": "sun",
+    "webglAlive": true,
+    "errors": [],
+    "devBridgeAbsent": true,
+    "diagnosticsAbsent": true,
+    "threeControlsOnly": true,
+    "legacySliderAbsent": true,
+    "resetFullyVisible": true,
+    "footerFullyVisible": true,
+    "screenshotSha256": "52cc4c711d9a7b8b5d040fa64d0cc58819fe75d594cc9ced723a0fbd42e13ba3",
+    "labels": {
+      "ids": [],
+      "safe": true,
+      "separated": true
+    }
+  }
+]

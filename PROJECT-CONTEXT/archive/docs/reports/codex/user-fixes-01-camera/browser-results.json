@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-09",
+  "browserVersion": "154.0.4258.62",
+  "source": "local production preview :5174",
+  "physicalMobile": false,
+  "results": [
+    {
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "body": "earth",
+      "webglAlive": true,
+      "devBridgeAbsent": true,
+      "diagnosticsAbsent": true,
+      "beforeSha256": "c53dab3eaccd944b136bb29b642ab07cdabd2968bfb5389914bfcf5a9a7d777e",
+      "orbitSha256": "de808a5d699e7c490f1dd3ef6cefee4c3c9815c92cc7104cd52f222e52e1ff10",
+      "route": "/earth/detail",
+      "resetButtonFullyVisible": true,
+      "legacyMapSliderAbsent": true
+    },
+    {
+      "profile": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "body": "sun",
+      "webglAlive": true,
+      "devBridgeAbsent": true,
+      "diagnosticsAbsent": true,
+      "beforeSha256": "f2365b48e58edd6d360e3f828160f7673b055e4714a2b539a05ca3bf8ee26e41",
+      "orbitSha256": "ad3543b957b85e1084a50ad9c1350994a67bad05c8af46dafd457c19ae1f4636",
+      "route": "/",
+      "resetButtonFullyVisible": true,
+      "legacyMapSliderAbsent": true
+    },
+    {
+      "profile": "narrow",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "body": "earth",
+      "webglAlive": true,
+      "devBridgeAbsent": true,
+      "diagnosticsAbsent": true,
+      "beforeSha256": "f343dacf827380b1c8f2e633e992643e6eef0a4121dfb83b2dc841c03661c3c8",
+      "orbitSha256": "72ef8a6a3b3918f31a5d4f7c5f1eddb2640c547750b480b50f7717015004e73c",
+      "route": "/earth/detail",
+      "resetButtonFullyVisible": true,
+      "legacyMapSliderAbsent": true
+    },
+    {
+      "profile": "narrow",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "body": "sun",
+      "webglAlive": true,
+      "devBridgeAbsent": true,
+      "diagnosticsAbsent": true,
+      "beforeSha256": "10b73afea4bc2421eead30e57240997db4b4644c70ba9e986ef0d3e720057760",
+      "orbitSha256": "4c64e05d557b5bc553f320b932dae80ea5ea848862820a84a296cfe1689708cd",
+      "route": "/",
+      "resetButtonFullyVisible": true,
+      "legacyMapSliderAbsent": true
+    }
+  ]
+}

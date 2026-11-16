@@ -1,0 +1,515 @@
+[
+  {
+    "body": "earth",
+    "tier": "low",
+    "file": "public/assets/surfaces/earth-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 73008,
+    "sha256": "8951d1f472bba385b95d117a71e5458c753555c8d2f25f3c6e4a53a4cb157a16",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/january/world.200401.3x5400x2700.jpg",
+    "source_sha256": "99f5faad74efe985fbf1714c8be7296ca9999759a1215b65f99b7f1df278dde5",
+    "source_size": [
+      5400,
+      2700
+    ]
+  },
+  {
+    "body": "earth",
+    "tier": "medium",
+    "file": "public/assets/surfaces/earth-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 234944,
+    "sha256": "21ed75b69769755827b792e74957c5c8909fcea79301a77af91651be8d3a668a",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/january/world.200401.3x5400x2700.jpg",
+    "source_sha256": "99f5faad74efe985fbf1714c8be7296ca9999759a1215b65f99b7f1df278dde5",
+    "source_size": [
+      5400,
+      2700
+    ]
+  },
+  {
+    "body": "earth",
+    "tier": "high",
+    "file": "public/assets/surfaces/earth-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 793748,
+    "sha256": "6016c2b5d865b5f7ac7199b55bce253c15f59c163c04bc7142c2982a4aabc2ed",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/january/world.200401.3x5400x2700.jpg",
+    "source_sha256": "99f5faad74efe985fbf1714c8be7296ca9999759a1215b65f99b7f1df278dde5",
+    "source_size": [
+      5400,
+      2700
+    ]
+  },
+  {
+    "body": "jupiter",
+    "tier": "low",
+    "file": "public/assets/surfaces/jupiter-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 57804,
+    "sha256": "fa23a85b33d4c63cb3a3a7bf6ebf85e46bd77a25ce53b63ccb4d50e30438fd45",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/jupiter/hlsp_opal_hst_wfc3-uvis_jupiter-2024c_f395n-f467m-f658n_v1_globalmap.tif",
+    "source_sha256": "b352755811130a1ede851f9c62de48454cc249f2047a763782870ac8d8a158e2",
+    "source_size": [
+      3600,
+      1800
+    ]
+  },
+  {
+    "body": "jupiter",
+    "tier": "medium",
+    "file": "public/assets/surfaces/jupiter-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 158658,
+    "sha256": "36e8c0cd4eba418ba43ab9527ac10ba59d8a411f39cf05a060a2df551741ba0d",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/jupiter/hlsp_opal_hst_wfc3-uvis_jupiter-2024c_f395n-f467m-f658n_v1_globalmap.tif",
+    "source_sha256": "b352755811130a1ede851f9c62de48454cc249f2047a763782870ac8d8a158e2",
+    "source_size": [
+      3600,
+      1800
+    ]
+  },
+  {
+    "body": "jupiter",
+    "tier": "high",
+    "file": "public/assets/surfaces/jupiter-high.webp",
+    "width": 3600,
+    "height": 1800,
+    "bytes": 352258,
+    "sha256": "47834e519e3fc066a51a22d1dcced63164c1e1bbf8adf31b0703fecdf224931d",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle31/jupiter/hlsp_opal_hst_wfc3-uvis_jupiter-2024c_f395n-f467m-f658n_v1_globalmap.tif",
+    "source_sha256": "b352755811130a1ede851f9c62de48454cc249f2047a763782870ac8d8a158e2",
+    "source_size": [
+      3600,
+      1800
+    ]
+  },
+  {
+    "body": "saturn",
+    "tier": "low",
+    "file": "public/assets/surfaces/saturn-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 23174,
+    "sha256": "b5ff76994e1f4b510d2ce70fcc7095dad5cacc5cfab4db8cff21b11a3f403617",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/saturn/hlsp_opal_hst_wfc3-uvis_saturn-2025a_f395n-f502n-f631n_v1_globalmap.tif",
+    "source_sha256": "c34a13a8253a39bcc1f8376b24c077b89f05ce0b5202706f535ded20314440d7",
+    "source_size": [
+      1800,
+      900
+    ]
+  },
+  {
+    "body": "saturn",
+    "tier": "medium",
+    "file": "public/assets/surfaces/saturn-medium.webp",
+    "width": 1800,
+    "height": 900,
+    "bytes": 60686,
+    "sha256": "4d7aa2517dbc5a7990b4429f0dae28721802cb912fe8e7e33d5ce596a5fee694",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/saturn/hlsp_opal_hst_wfc3-uvis_saturn-2025a_f395n-f502n-f631n_v1_globalmap.tif",
+    "source_sha256": "c34a13a8253a39bcc1f8376b24c077b89f05ce0b5202706f535ded20314440d7",
+    "source_size": [
+      1800,
+      900
+    ]
+  },
+  {
+    "body": "saturn",
+    "tier": "high",
+    "file": "public/assets/surfaces/saturn-high.webp",
+    "width": 1800,
+    "height": 900,
+    "bytes": 60686,
+    "sha256": "4d7aa2517dbc5a7990b4429f0dae28721802cb912fe8e7e33d5ce596a5fee694",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/opal/cycle32/saturn/hlsp_opal_hst_wfc3-uvis_saturn-2025a_f395n-f502n-f631n_v1_globalmap.tif",
+    "source_sha256": "c34a13a8253a39bcc1f8376b24c077b89f05ce0b5202706f535ded20314440d7",
+    "source_size": [
+      1800,
+      900
+    ]
+  },
+  {
+    "body": "moon",
+    "tier": "low",
+    "file": "public/assets/surfaces/moon-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 111012,
+    "sha256": "4eb79862d2736349a8924fd48a21372e110401e6877f732eb1dd4e29f965bdfc",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif",
+    "source_sha256": "918649a7f8ed2f1329b2cd95bb0d25483befdcb60ae1a66db681a637cc21344f",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "moon",
+    "tier": "medium",
+    "file": "public/assets/surfaces/moon-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 409116,
+    "sha256": "e3398a8661abdf433dc46e8794bd945a7f72324530142be06fd5a6905a012a17",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif",
+    "source_sha256": "918649a7f8ed2f1329b2cd95bb0d25483befdcb60ae1a66db681a637cc21344f",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "moon",
+    "tier": "high",
+    "file": "public/assets/surfaces/moon-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1761958,
+    "sha256": "d28a295805c797a104bab69c87d8341b7baa64d9e4884db495c9b9c643b10aa4",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif",
+    "source_sha256": "918649a7f8ed2f1329b2cd95bb0d25483befdcb60ae1a66db681a637cc21344f",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "europa",
+    "tier": "low",
+    "file": "public/assets/surfaces/europa-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 132920,
+    "sha256": "da5acb4a06c32a9cde459e6db180e109f62fbe8b4fd13bb144470c3a634d4ec0",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Europa_Voyager_GalileoSSI_global_mosaic_500m.tif",
+    "source_sha256": "a323f0c9ccb47d5af9902ea8297fe81f9a9708795645b80801f103c3f7c9a624",
+    "source_size": [
+      19631,
+      9816
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "europa",
+    "tier": "medium",
+    "file": "public/assets/surfaces/europa-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 524966,
+    "sha256": "d5f7a1e8c6c15dffb54c6520a41e8371ca02d44c9ab5bad0d4693dc584560088",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Europa_Voyager_GalileoSSI_global_mosaic_500m.tif",
+    "source_sha256": "a323f0c9ccb47d5af9902ea8297fe81f9a9708795645b80801f103c3f7c9a624",
+    "source_size": [
+      19631,
+      9816
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "europa",
+    "tier": "high",
+    "file": "public/assets/surfaces/europa-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1737510,
+    "sha256": "13fd5550c6d4d8b2acde01b78b1f9bc03fb2a6b0d919139ed57576a1ecbced5a",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Europa_Voyager_GalileoSSI_global_mosaic_500m.tif",
+    "source_sha256": "a323f0c9ccb47d5af9902ea8297fe81f9a9708795645b80801f103c3f7c9a624",
+    "source_size": [
+      19631,
+      9816
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "titan",
+    "tier": "low",
+    "file": "public/assets/surfaces/titan-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 86470,
+    "sha256": "0db18ebe02e00a74d68af07a2cfc6c3086c1405d89dd622e17797baa229daea1",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Titan_ISS_P19658_Mosaic_Global_4km.tif",
+    "source_sha256": "ca0fe5f6f9bdba1b6d03245969a42336a010ddc17d636e5e06fffa939d10ca83",
+    "source_size": [
+      4040,
+      2020
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "titan",
+    "tier": "medium",
+    "file": "public/assets/surfaces/titan-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 290658,
+    "sha256": "0b2dba9f5ed092dc29ebc331ed8f2c35d3c8f4e74621e52158b99106f479c5d9",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Titan_ISS_P19658_Mosaic_Global_4km.tif",
+    "source_sha256": "ca0fe5f6f9bdba1b6d03245969a42336a010ddc17d636e5e06fffa939d10ca83",
+    "source_size": [
+      4040,
+      2020
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "titan",
+    "tier": "high",
+    "file": "public/assets/surfaces/titan-high.webp",
+    "width": 4040,
+    "height": 2020,
+    "bytes": 1039668,
+    "sha256": "ffdc2a8093af7715e15a169b69250e91626d5975827b38413b82c81af6451122",
+    "source_url": "https://planetarymaps.usgs.gov/mosaic/Titan_ISS_P19658_Mosaic_Global_4km.tif",
+    "source_sha256": "ca0fe5f6f9bdba1b6d03245969a42336a010ddc17d636e5e06fffa939d10ca83",
+    "source_size": [
+      4040,
+      2020
+    ],
+    "source_mapping": {
+      "projection": "equirectangular",
+      "latitude_type": "planetocentric",
+      "longitude_direction": "positive-west",
+      "central_meridian_degrees": 180,
+      "raster_order": "west-to-east; north-to-south",
+      "mirrored": false,
+      "color": "8-bit monochrome expanded to equal RGB channels"
+    }
+  },
+  {
+    "body": "sun",
+    "tier": "low",
+    "file": "public/assets/surfaces/sun-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 136360,
+    "sha256": "276d7ff3d36c77229f43991bc58c9141c9a8f1a2be027d010a07987eaa955d26",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003851/solarSphere304A.0200.jpg",
+    "source_sha256": "c3a2cd626d445b19312c9a92840093b5b64c8da97884c2d00b39162dd2048bb2",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "sun",
+    "tier": "medium",
+    "file": "public/assets/surfaces/sun-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 380948,
+    "sha256": "ef5ff035ff47565a3205c59fa721d778c860d78a24f07f6290964c18c39de72e",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003851/solarSphere304A.0200.jpg",
+    "source_sha256": "c3a2cd626d445b19312c9a92840093b5b64c8da97884c2d00b39162dd2048bb2",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "sun",
+    "tier": "high",
+    "file": "public/assets/surfaces/sun-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1041620,
+    "sha256": "0fc58b8fd4c72a4ef1973cb40a979d5cf7174c03a3ab08bbce26dfb451cd3ba7",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003851/solarSphere304A.0200.jpg",
+    "source_sha256": "c3a2cd626d445b19312c9a92840093b5b64c8da97884c2d00b39162dd2048bb2",
+    "source_size": [
+      4096,
+      2048
+    ]
+  },
+  {
+    "body": "earth-clouds",
+    "tier": "low",
+    "file": "public/assets/surfaces/earth-clouds-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 183946,
+    "sha256": "b17ee8c298d70a60c83e35cec9e240f610770bc4bd3dd87d0b8c12ebb8873e94",
+    "source_url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg",
+    "source_sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793",
+    "source_size": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "body": "earth-clouds",
+    "tier": "medium",
+    "file": "public/assets/surfaces/earth-clouds-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 649108,
+    "sha256": "5e0187e67ecf5bd32f4cd3a593e7d67c4956d9259330f16c3751ea0e17a7efac",
+    "source_url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg",
+    "source_sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793",
+    "source_size": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "body": "earth-clouds",
+    "tier": "high",
+    "file": "public/assets/surfaces/earth-clouds-high.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 649108,
+    "sha256": "5e0187e67ecf5bd32f4cd3a593e7d67c4956d9259330f16c3751ea0e17a7efac",
+    "source_url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg",
+    "source_sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793",
+    "source_size": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "body": "earth-water",
+    "tier": "low",
+    "file": "public/assets/surfaces/earth-water-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 69734,
+    "sha256": "3eff9e687d346bb4c72e56cdb0ba9ff8b2fe0b08bf097aa5c4466f718c0035b6",
+    "source_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+    "source_sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "sources": [
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+        "rings": 6838
+      },
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+        "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "rings": 1597
+      }
+    ],
+    "processing": "WGS84 polygon rasterization: ocean minus land plus lakes; grayscale coverage, no sRGB transform",
+    "geography_probes": [
+      "Caspian",
+      "Persian Gulf",
+      "Baltic",
+      "Mediterranean",
+      "Pacific",
+      "Africa",
+      "Siberia"
+    ]
+  },
+  {
+    "body": "earth-water",
+    "tier": "medium",
+    "file": "public/assets/surfaces/earth-water-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 166342,
+    "sha256": "e2d520db612b8a62d1816b1ec61736a48c9ab1700df5f9f7b21b20d8e214db07",
+    "source_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+    "source_sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "sources": [
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+        "rings": 6838
+      },
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+        "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "rings": 1597
+      }
+    ],
+    "processing": "WGS84 polygon rasterization: ocean minus land plus lakes; grayscale coverage, no sRGB transform",
+    "geography_probes": [
+      "Caspian",
+      "Persian Gulf",
+      "Baltic",
+      "Mediterranean",
+      "Pacific",
+      "Africa",
+      "Siberia"
+    ]
+  },
+  {
+    "body": "earth-water",
+    "tier": "high",
+    "file": "public/assets/surfaces/earth-water-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 54238,
+    "sha256": "c23a15cf77dbcda71e46ce404afba5564ab8ed52928dce2aad458d635660c7e5",
+    "source_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+    "source_sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "sources": [
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+        "rings": 6838
+      },
+      {
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+        "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "rings": 1597
+      }
+    ],
+    "processing": "WGS84 polygon rasterization: ocean minus land plus lakes; grayscale coverage, no sRGB transform",
+    "geography_probes": [
+      "Caspian",
+      "Persian Gulf",
+      "Baltic",
+      "Mediterranean",
+      "Pacific",
+      "Africa",
+      "Siberia"
+    ]
+  }
+]

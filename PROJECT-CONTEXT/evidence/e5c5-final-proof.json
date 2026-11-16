@@ -1,0 +1,26 @@
+{
+  "sha": "b29ea3ee399ecd11c8f501dbf0204ae53b751d8d",
+  "ci": "https://github.com/Oragon-sss/Quasarium/actions/runs/43510423240",
+  "status": "success",
+  "appTests": 310,
+  "diagnosticTests": 11,
+  "browserPassed": 92,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "retries": 0,
+  "browserEvidence": "Official GitHub Playwright summary annotations:46 passed per viewport, no failure/flaky/skipped/retry annotations; counts validated against official final-job annotations.",
+  "clean": true,
+  "productionFrames": 24,
+  "archiveAudit": {
+    "archive": "quasarium_full_20261114-002249_e5c5-saturn-family.zip",
+    "sha256": "95FAD627654F2101E8474E09E394515B01C0CA0BF59B6E8FEB341ABF25D44571",
+    "entries": 2238,
+    "failedEntries": 0,
+    "trackedCompared": 1707,
+    "originalsCompared": 10,
+    "archivedHead": "b8b07e5479d1e498f4e8bdb505de102323180571",
+    "exclusions": "PASS",
+    "qualification": "File integrity only; not a restore/rebuild test."
+  }
+}

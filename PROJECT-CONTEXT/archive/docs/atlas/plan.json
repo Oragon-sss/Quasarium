@@ -1,0 +1,3841 @@
+{
+  "reviewedAt": "2026-11-14",
+  "scopeDecision": "solar-system-expansion-approved",
+  "expansion": {
+    "approvedAt": "2026-10-28",
+    "dwarfs": [
+      {
+        "id": "ceres",
+        "name": "Церера"
+      },
+      {
+        "id": "pluto",
+        "name": "Плутон"
+      },
+      {
+        "id": "eris",
+        "name": "Эрида"
+      },
+      {
+        "id": "haumea",
+        "name": "Хаумеа"
+      },
+      {
+        "id": "makemake",
+        "name": "Макемаке"
+      }
+    ],
+    "satellites": {
+      "coverage": "all-confirmed",
+      "detailing": "staged",
+      "hosts": [
+        "mercury",
+        "venus",
+        "earth",
+        "mars",
+        "jupiter",
+        "saturn",
+        "uranus",
+        "neptune",
+        "ceres",
+        "pluto",
+        "eris",
+        "haumea",
+        "makemake"
+      ],
+      "census": "dated-source-snapshot-required"
+    },
+    "components": [
+      {
+        "id": "main-belt",
+        "name": "Главный пояс астероидов",
+        "state": "implemented-local",
+        "implementation": "docs/reports/codex/e2-structures/report.md",
+        "package": "E2",
+        "deliverable": "Локальный статистический слой, выключатель и источник; точки/высота условны. Церера и выбранные малые тела подключены E3/E4; слой не полный каталог."
+      },
+      {
+        "id": "dwarf-planets",
+        "name": "Пять карликовых планет",
+        "state": "implemented-local",
+        "package": "E3",
+        "deliverable": "Локальные пять карликовых и девять подтверждённых спутников с сохранёнными ID, навигацией и условными моделями. Четыре спутника размещены схематично; карты, полная научная доводка и приёмка открыты.",
+        "implementation": "docs/reports/codex/e3-dwarf-systems/report.md"
+      },
+      {
+        "id": "confirmed-moons",
+        "name": "Полный каталог подтверждённых спутников",
+        "state": "implemented-local",
+        "package": "E1 → E5 / P4",
+        "deliverable": "Датированный каталог 2026-10-28: все 465 спутников представлены условными моделями, 486 тел в сцене. Пять размещены схематично. Научная доводка старых записей, конечные поверхности и приёмка остаются открыты.",
+        "implementation": "docs/reports/codex/e5d-system-audit/report.md"
+      },
+      {
+        "id": "trojans",
+        "name": "Троянские группы",
+        "state": "implemented-local",
+        "package": "E4",
+        "deliverable": "Популяции и выбранные представители с источниками принадлежности; начать с Юпитера. Не рисовать сплошные кольца вокруг планеты. E4: ограниченная реальная выборка JPL, отдельный выключатель, выбранные модели с источниками и условной формой. Не полный каталог/текущая эфемерида.",
+        "implementation": "docs/reports/codex/e4-small-bodies/report.md"
+      },
+      {
+        "id": "near-earth",
+        "name": "Околоземные астероиды",
+        "state": "implemented-local",
+        "package": "E4",
+        "deliverable": "Фильтруемая группа с отдельными проверенными представителями; не пояс вокруг Земли и не обещание всех малых тел. E4: ограниченная реальная выборка JPL, отдельный выключатель, выбранные модели с источниками и условной формой. Не полный каталог/текущая эфемерида.",
+        "implementation": "docs/reports/codex/e4-small-bodies/report.md"
+      },
+      {
+        "id": "centaurs",
+        "name": "Кентавры",
+        "state": "implemented-local",
+        "package": "E4",
+        "deliverable": "Группа малых тел и выбранные представители; классификация и орбиты из источника, не произвольная геометрическая полоса. E4: ограниченная реальная выборка JPL, отдельный выключатель, выбранные модели с источниками и условной формой. Не полный каталог/текущая эфемерида.",
+        "implementation": "docs/reports/codex/e4-small-bodies/report.md"
+      },
+      {
+        "id": "jupiter-rings",
+        "name": "Кольца Юпитера",
+        "state": "implemented-local",
+        "implementation": "docs/reports/codex/e2-structures/report.md",
+        "package": "E2 / P3B",
+        "deliverable": "Радиальные размеры из USGS, слабые учебные профили halo/main/gossamer, тени/видимость/кадрирование; ориентация и фотометрия условны, объёмная оптика/P3 открыты."
+      },
+      {
+        "id": "neptune-rings",
+        "name": "Кольца Нептуна",
+        "state": "implemented-local",
+        "implementation": "docs/reports/codex/e2-structures/report.md",
+        "package": "E2 / P3C",
+        "deliverable": "Шесть радиальных компонентов PDS и иллюстративные дуги, тени/выключатель/кадрирование; экранная ширина и полюс условны, не текущие долготы дуг. Финальная оптика/P3 открыты."
+      },
+      {
+        "id": "kuiper-belt",
+        "name": "Пояс Койпера как регион",
+        "state": "deferred",
+        "package": "F1",
+        "deliverable": "Будущий региональный слой. Наличие Плутона и других отдельных тел не означает готовность региона."
+      },
+      {
+        "id": "scattered-disk",
+        "name": "Рассеянный диск",
+        "state": "deferred",
+        "package": "F1",
+        "deliverable": "Будущая популяция с отдельным определением и раскрытием научной неопределённости."
+      },
+      {
+        "id": "comets",
+        "name": "Кометы",
+        "state": "deferred",
+        "package": "F2",
+        "deliverable": "Кома и хвосты в зависимости от Солнца, источники формы/орбиты; не включены автоматически через группы малых тел."
+      },
+      {
+        "id": "heliosphere",
+        "name": "Гелиосфера и солнечный ветер",
+        "state": "deferred",
+        "package": "F3",
+        "deliverable": "Поясняющий слой, не постоянно видимый туман; масштаб и границы из источников."
+      },
+      {
+        "id": "dust",
+        "name": "Межпланетная пыль",
+        "state": "deferred",
+        "package": "F3",
+        "deliverable": "Отдельная учебная визуализация с регулируемой заметностью."
+      },
+      {
+        "id": "oort-cloud",
+        "name": "Облако Оорта",
+        "state": "deferred",
+        "package": "F4",
+        "deliverable": "Подписанная научная модель предполагаемой области; не выдавать за наблюдённую карту."
+      }
+    ]
+  },
+  "evidence": {
+    "scopeDecision": "docs/atlas/scope-2026-10-28.md",
+    "preparedMoons": "docs/atlas/drafts/README.md",
+    "satelliteCatalogue": "docs/atlas/satellites/README.md",
+    "scene": "src/app/scene/BodyMarkers.tsx",
+    "placeholder": "src/visual/bodies/PlaceholderMaterial.tsx",
+    "maps": "src/visual/bodies/surfaceMaps.ts",
+    "licences": "assets/licenses/asset-registry.csv",
+    "scaffold": "docs/reports/codex/p0-03-late-memory/report.md",
+    "earth": "docs/reports/codex/visual-04-water-poles/report.md",
+    "sun": "docs/reports/codex/visual-05-sun-photosphere/report.md",
+    "satelliteBrowser": "docs/reports/codex/e5b-satellite-catalogue/report.md"
+  },
+  "sources": [
+    {
+      "id": "codata-g",
+      "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "scope": "CODATA 2022 G и его опубликованная неопределённость; для производной GM/G в новых черновиках, не причина менять старые массы и даты источников.",
+      "reviewedAt": "2026-10-25"
+    },
+    {
+      "id": "planet-physical",
+      "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "scope": "Физические параметры планет; определения радиусов, единиц и производных величин. Не источник всех температур и атмосфер.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "planet-elements",
+      "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "scope": "Приближённые элементы с интервалами применимости; Земля представлена барицентром Земля–Луна. Не текущие точные эфемериды.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "moon-physical",
+      "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "scope": "GM, средний радиус, плотность и неопределённости спутников. Масса из GM/G должна сохранять формулу и источник G.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "moon-elements",
+      "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "scope": "Средние элементы, эпохи и плоскости отсчёта. Нынешняя таблица содержит также угловые колонки: старые TODO об их отсутствии требуют пересмотра. Не использовать как точную эфемериду.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "moon-index",
+      "url": "https://ssd.jpl.nasa.gov/sats/",
+      "scope": "Индекс и ссылки по спутникам; общий индекс сам по себе не подтверждает свежий knownCount каждого родителя.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "sun-facts",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "scope": "Строение Солнца и приближённые справочные величины; температура фотосферы не средняя температура всей звезды.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "titan-facts",
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "scope": "Кандидат для заполнения атмосферы и температур Титана; каждое конкретное поле ещё должно пройти импорт с provenance.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "saturn-selection",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html",
+      "scope": "Восемь major satellites — основание предложения Мимаса, Тефии, Гипериона. Не свежий общий счёт спутников Сатурна.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "uranus-selection",
+      "url": "https://science.nasa.gov/uranus/moons/",
+      "scope": "Пять крупных спутников — основание включить Умбриэль в предложение. Отбор не означает полноту всех известных спутников.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "nasa-media",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "scope": "Проверять credit и сторонние права каждого файла: размещение на NASA не является универсальной лицензией. Новые карты не разрешены этим реестром автоматически.",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "id": "sbdb-ceres",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=1&phys-par=1&full-prec=1&sat=1",
+      "scope": "E3 dated osculating elements/units or API frame contract; not current ephemeris",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "sbdb-pluto",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=134340&phys-par=1&full-prec=1&sat=1",
+      "scope": "E3 dated osculating elements/units or API frame contract; not current ephemeris",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "sbdb-eris",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136199&phys-par=1&full-prec=1&sat=1",
+      "scope": "E3 dated osculating elements/units or API frame contract; not current ephemeris",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "sbdb-haumea",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136108&phys-par=1&full-prec=1&sat=1",
+      "scope": "E3 dated osculating elements/units or API frame contract; not current ephemeris",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "sbdb-makemake",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136472&phys-par=1&full-prec=1&sat=1",
+      "scope": "E3 dated osculating elements/units or API frame contract; not current ephemeris",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "nasa-pluto",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "scope": "E3 scientific reference/context; selected fields only",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "nasa-ceres",
+      "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+      "scope": "E3 scientific reference/context; selected fields only",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "nasa-eris",
+      "url": "https://science.nasa.gov/dwarf-planets/eris/",
+      "scope": "E3 scientific reference/context; selected fields only",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "nasa-haumea",
+      "url": "https://science.nasa.gov/dwarf-planets/haumea/",
+      "scope": "E3 scientific reference/context; selected fields only",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "nasa-makemake",
+      "url": "https://science.nasa.gov/dwarf-planets/makemake/",
+      "scope": "E3 scientific reference/context; selected fields only",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "sbdb-docs",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb.html",
+      "scope": "E3 dated osculating elements/units or API frame contract; not current ephemeris",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "pluto-pole",
+      "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "scope": "E3 Pluto equatorial-plane pole at J2000 (NAIF PCK00011)",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "id": "e4-sbdb-vesta",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=4&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-eros",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=433&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-bennu",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=101955&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-achilles",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=588&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-priamus",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=884&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-chiron",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2060&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-chariklo",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=10199&phys-par=1&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-orbit-classes",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-trojans",
+      "url": "https://www.nasa.gov/solar-system/how-the-sun-affects-asteroids-in-our-neighborhood/",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-nea",
+      "url": "https://cneos.jpl.nasa.gov/about/neo_groups.html",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-asteroid-groups",
+      "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-chariklo",
+      "url": "https://science.nasa.gov/solar-system/asteroids/10199-chariklo/",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-centaurs",
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-nasa-chiron",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/chironfact.html",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-query-docs",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sbdb-query-fields",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?info=field",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sample-trojan",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-class=TJN&sort=spkid&limit=128&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sample-near-earth",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-group=neo&sort=spkid&limit=128&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "e4-sample-centaur",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,pdes,full_name,class,a,e,i,om,w,ma,per,epoch&sb-kind=a&sb-class=CEN&sort=spkid&limit=128&full-prec=1",
+      "scope": "E4: источник параметров/классификации/ограниченной выборки, не карта поверхности.",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "dated-moon-counts",
+      "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+      "scope": "P1-02B-2: explicit confirmed planetary counts in exact archived2026-10-28 discovery headers; reviewed offline, not live census.",
+      "reviewedAt": "2026-11-14"
+    },
+    {
+      "id": "earth-only-moon",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "scope": "P1-02B-2: exact archived2026-10-28 completeness statement that Moon is Earths only natural satellite; offline review.",
+      "reviewedAt": "2026-11-14"
+    }
+  ],
+  "proposed": [],
+  "bodies": [
+    {
+      "id": "sun",
+      "package": "P5 / регрессия в каждом пакете",
+      "liveMaterial": "procedural",
+      "visualPlan": "Сохранить процедурную фотосферу; наблюдаемую УФ-мозаику не выдавать за видимую поверхность. Корона и протуберанцы — учебная модель.",
+      "open": "Оценка владельца нового диска; научная семантика температуры и дифференциального вращения."
+    },
+    {
+      "id": "mercury",
+      "package": "P3-A",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Искать наблюдённую мозаику MESSENGER с правами/покрытием; при пробелах подписанная нейтральная реконструкция, не выдуманная карта.",
+      "open": "Цвет, полюса, разрешение и ориентация будущей карты."
+    },
+    {
+      "id": "venus",
+      "package": "P3-A",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Видимый облачный диск по умолчанию; радарную поверхность только отдельно и с обозначением диапазона. Нет карты — подписанная модель облаков.",
+      "open": "Не смешать облака, УФ и радар в якобы видимую поверхность."
+    },
+    {
+      "id": "earth",
+      "package": "P5 / регрессия в каждом пакете",
+      "liveMaterial": "mapped",
+      "visualPlan": "Сохранить BMNG, облака и географическую маску воды; исторические слои и художественное полярное заполнение раскрыты.",
+      "open": "Владелец ещё не перепроверил водоёмы/полюс; движение облаков отложено до P5."
+    },
+    {
+      "id": "moon",
+      "package": "P4-A / регрессия",
+      "liveMaterial": "mapped",
+      "visualPlan": "Сохранить LRO CGI Kit с раскрытием обработки/полярного заполнения; рельеф не обещать без отдельного слоя.",
+      "open": "Полный комплект полюсов/ночной стороны и личная приёмка."
+    },
+    {
+      "id": "mars",
+      "package": "P3-A",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Наблюдённая глобальная мозаика с датой/сезоном; рельеф только из отдельного проверенного набора. Пробелы явно обозначать.",
+      "open": "Лёд, пыль и сезон не должны выглядеть текущей погодой."
+    },
+    {
+      "id": "phobos",
+      "package": "P4-A",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверенная несферическая модель формы и наблюдённое покрытие; иначе подписанная упрощённая форма без фиктивного фотопокрытия.",
+      "open": "Радиус каталога не задаёт реальную трёхосную форму."
+    },
+    {
+      "id": "deimos",
+      "package": "P4-A",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Несферическая форма с происхождением; отсутствующая сторона остаётся ограничением, не додуманной научной картой.",
+      "open": "Покрытие мало; малый hit target и форма требуют отдельного прохода."
+    },
+    {
+      "id": "jupiter",
+      "package": "P3-B",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверить сохранённый OPAL и включать через общий контракт: это датированный облачный слой, не твёрдая поверхность.",
+      "open": "Фильтры/составной цвет, шов, полюса и масштаб штормов; старая карта пока не активна."
+    },
+    {
+      "id": "io",
+      "package": "P4-B",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверенная Voyager/Galileo мозаика; области без наблюдений маркировать. Вулканические эффекты позже как модель, не live-активность.",
+      "open": "Диапазон/составной цвет и изменяемая поверхность."
+    },
+    {
+      "id": "europa",
+      "package": "P4-B",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверить сохранённую монохромную USGS мозаику; не перекрашивать её в истинный цвет, не скрывать пробел южного полюса.",
+      "open": "Карта на диске не означает включение в постоянную сцену; рельеф отсутствует."
+    },
+    {
+      "id": "ganymede",
+      "package": "P4-B",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Наблюдённая мозаика и карта покрытия; неопределённые области — честное ограничение или явно подписанная реконструкция.",
+      "open": "Неравномерная детализация и диапазон будущего продукта."
+    },
+    {
+      "id": "callisto",
+      "package": "P4-B",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверенная мозаика, нейтральное освещение без ложного displacement; сохранить границы наблюдаемого покрытия.",
+      "open": "Цвет/ориентация и заполнение пробелов будущей карты."
+    },
+    {
+      "id": "saturn",
+      "package": "P3-B",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверить сохранённый OPAL облачного слоя; кольца отдельны, их оптика/тени требуют источников и раскрытия упрощений.",
+      "open": "Старая карта не активна; кольца художественные, не готовая физическая модель."
+    },
+    {
+      "id": "enceladus",
+      "package": "P4-C",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Cassini мозаика с покрытием; струи отдельной подписанной моделью после материалов, не наблюдения в реальном времени.",
+      "open": "Южный полюс и слабый контраст льда без пересвета."
+    },
+    {
+      "id": "titan",
+      "package": "P4-C",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Видимая дымка по умолчанию; сохранённая ИК-карта 938 нм отдельно, с обозначением диапазона и пробелов, не видимая поверхность.",
+      "open": "Атмосфера в JSON пока null, хотя источники доступны; разделить оболочку и ИК-слой."
+    },
+    {
+      "id": "rhea",
+      "package": "P4-C",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверенная Cassini мозаика; неодинаковое покрытие раскрывать, при отсутствии карты — подписанная модель.",
+      "open": "Не подменить непокрытую сторону повторённой фотографией."
+    },
+    {
+      "id": "dione",
+      "package": "P4-C",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Наблюдённая Cassini мозаика с проверенными правами, ориентацией и пробелами; без вымышленной топографии.",
+      "open": "Трещины/альбедо не являются картой высот."
+    },
+    {
+      "id": "iapetus",
+      "package": "P4-C",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Подтверждённый контраст полушарий по мозаике; экваториальный хребет только по проверенной геометрии.",
+      "open": "Граница светлого/тёмного и форма, а не произвольная двухцветная сфера."
+    },
+    {
+      "id": "uranus",
+      "package": "P3-C",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Датированный видимый атмосферный продукт либо подписанная модель; ИК/усиленный контраст не называть истинным цветом. Кольца отдельны.",
+      "open": "Наклон/север и плоскость колец должны быть согласованы, не добавлены на глаз."
+    },
+    {
+      "id": "miranda",
+      "package": "P4-D",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Voyager покрывает ограниченную часть: мозаика с явной маской покрытия, неизвестную сторону не выдавать за наблюдённую.",
+      "open": "Ограниченное покрытие и большие структуры рельефа."
+    },
+    {
+      "id": "ariel",
+      "package": "P4-D",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверить Voyager мозаику и покрытие; недостающие области нейтральны или подписаны как реконструкция.",
+      "open": "Глобальность будущей карты нельзя предполагать."
+    },
+    {
+      "id": "titania",
+      "package": "P4-D",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Наблюдённая часть с картой покрытия; повторение одной стороны на всю сферу запрещено без раскрытия реконструкции.",
+      "open": "Полюса/неизвестная сторона и разрешение."
+    },
+    {
+      "id": "oberon",
+      "package": "P4-D",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Проверить Voyager продукт; наблюдённые и восстановленные области должны различаться в описании.",
+      "open": "Неравномерная съёмка, ориентация и ограниченная детализация."
+    },
+    {
+      "id": "neptune",
+      "package": "P3-C",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Видимый атмосферный продукт с датой/фильтрами; штормы не считать постоянными. При отсутствии карты — подписанная атмосферная модель.",
+      "open": "Цвет не заимствовать из усиленно-синего изображения без пояснения."
+    },
+    {
+      "id": "triton",
+      "package": "P4-E",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Voyager мозаика с картой покрытия; неизвестное полушарие обозначено, струи — отдельная поздняя учебная модель.",
+      "open": "Обратное направление орбиты, южная шапка и неполное покрытие."
+    },
+    {
+      "id": "ceres",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "eris-iau-1",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "eris",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "haumea-iau-1",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "haumea-iau-2",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "haumea",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "makemake-s-2015-136472-1",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "makemake",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "pluto-iau-1",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "pluto-iau-2",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "pluto-iau-3",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "pluto-iau-4",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "pluto-iau-5",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "pluto",
+      "package": "E3 → P3/P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель с источниками параметров; реальные карты или обоснованная реконструкция позже. Хаумеа: художественный эллипсоид. Неизвестные орбиты: явное статичное размещение без линии орбиты.",
+      "open": "Научная сверка табличных оценок/неизвестных полей, конечные форма/материал/эффекты, устройства и приёмка владельца открыты."
+    },
+    {
+      "id": "vesta",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "eros",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "bennu",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "achilles",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "priamus",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "chiron",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "chariklo",
+      "package": "E4 → P3/P5",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная модель; эффективный диаметр SBDB не задаёт форму. Реальная карта или обоснованная реконструкция позже.",
+      "open": "Проверка новых физических оценок, формы/карты/эффекты, устройства и личная приёмка. У Харикло кольца ещё не визуализированы."
+    },
+    {
+      "id": "mimas",
+      "package": "E5-A / P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера по среднему радиусу. Наблюдённая карта, форма и эффекты не реализованы.",
+      "open": "Форма, вращение, карты/покрытие, устройства и личная приёмка открыты."
+    },
+    {
+      "id": "tethys",
+      "package": "E5-A / P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера по среднему радиусу. Наблюдённая карта, форма и эффекты не реализованы.",
+      "open": "Форма, вращение, карты/покрытие, устройства и личная приёмка открыты."
+    },
+    {
+      "id": "hyperion",
+      "package": "E5-A / P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера по среднему радиусу. Наблюдённая карта, форма и эффекты не реализованы.",
+      "open": "Форма, вращение, карты/покрытие, устройства и личная приёмка открыты."
+    },
+    {
+      "id": "umbriel",
+      "package": "E5-A / P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера по среднему радиусу. Наблюдённая карта, форма и эффекты не реализованы.",
+      "open": "Форма, вращение, карты/покрытие, устройства и личная приёмка открыты."
+    },
+    {
+      "id": "neptune-iau-10",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-11",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-12",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-13",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-14",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-2",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-3",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-4",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-5",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-6",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-7",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-8",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-iau-9",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-s-2002-n5",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "neptune-s-2021-n1",
+      "package": "E5-C2 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; источники формы/карт/размеров и конечная детализация открыты.",
+      "open": "Средние элементы, не точная эфемерида. Неизвестные физические величины null; окончательная научная/визуальная приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-10",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-11",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-12",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-13",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-14",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-15",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-16",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-17",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-18",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-19",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-20",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-21",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-22",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-23",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-24",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-25",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-26",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-27",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-28",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-6",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-7",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-8",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-iau-9",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "uranus-s-2023-u1",
+      "package": "E5-C3 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера; карты и формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Исторические радиусы отдельно; неизвестное null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-10",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-11",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-12",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-13",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-14",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-15",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-16",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-17",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-18",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-19",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-20",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-21",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-22",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-23",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-24",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-25",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-26",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-27",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-28",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-29",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-30",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-31",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-32",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-33",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-34",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-35",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-36",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-37",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-38",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-39",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-40",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-41",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-42",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-43",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-44",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-45",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-46",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-47",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-48",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-49",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-5",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-50",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-51",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-52",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-53",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-54",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-55",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-56",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-57",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-58",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-59",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-6",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-60",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-61",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-62",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-63",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-64",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-65",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-66",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-67",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-68",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-69",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-7",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-70",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-71",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-72",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-73",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-8",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-iau-9",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2003-j10",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2003-j12",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2003-j16",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2003-j23",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2003-j24",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2003-j4",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2003-j9",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2010-j3",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2010-j4",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2010-j5",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2010-j6",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2011-j3",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2011-j4",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2011-j5",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2011-j6",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2016-j3",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2016-j4",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j10",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j11",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j12",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j13",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j14",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j15",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j16",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j17",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2017-j18",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2018-j2",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2018-j3",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2018-j4",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2018-j5",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2021-j1",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2021-j2",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2021-j3",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2021-j4",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2021-j5",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2021-j6",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2021-j7",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2021-j8",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2022-j1",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2022-j2",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2022-j3",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "jupiter-s-2024-j1",
+      "package": "E5-C4 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера вблизи, точка вдали; карты/формы открыты.",
+      "open": "Учебная средняя орбита, не эфемерида. Неизвестные радиусы null. Приёмка открыта."
+    },
+    {
+      "id": "saturn-iau-10",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-11",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-12",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-13",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-14",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-15",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-16",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-17",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-18",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-19",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-20",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-21",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-22",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-23",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-24",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-25",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-26",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-27",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-28",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-29",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-30",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-31",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-32",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-33",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-34",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-35",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-36",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-37",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-38",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-39",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-40",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-41",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-42",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-43",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-44",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-45",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-46",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-47",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-48",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-49",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-50",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-51",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-52",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-53",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-54",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-55",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-56",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-57",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-58",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-59",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-60",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-61",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-62",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-63",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-64",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-65",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-66",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-67",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-iau-9",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s12",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s13",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s17",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s21",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s24",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s28",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s31",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s36",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s37",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s39",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s40",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s41",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s42",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s43",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s44",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s45",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s46",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s47",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s48",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s49",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s50",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s51",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s52",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s53",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s54",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s55",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s56",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s57",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s58",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s59",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s60",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2004-s61",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2005-s4",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2005-s5",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2005-s6",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2005-s7",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s1",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s10",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s11",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s12",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s13",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s14",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s15",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s16",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s17",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s18",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s19",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s20",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s21",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s22",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s23",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s24",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s25",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s26",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s27",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s28",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s29",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s3",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2006-s9",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s10",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s11",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s2",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s3",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s5",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s6",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s7",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s8",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2007-s9",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2009-s1",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Нет принятой орбиты; статичное схематичное размещение."
+    },
+    {
+      "id": "saturn-s-2009-s2",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s1",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s10",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s11",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s12",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s13",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s14",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s15",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s16",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s17",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s18",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s19",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s2",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s20",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s21",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s22",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s23",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s24",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s25",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s26",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s27",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s28",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s29",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s3",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s30",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s31",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s32",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s33",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s34",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s35",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s36",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s37",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s38",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s39",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s4",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s40",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s41",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s42",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s43",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s44",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s5",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s6",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s7",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s8",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2019-s9",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s1",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s10",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s11",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s12",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s13",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s14",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s15",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s16",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s17",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s18",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s19",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s2",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s20",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s21",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s22",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s23",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s24",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s25",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s26",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s27",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s28",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s29",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s3",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s30",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s31",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s32",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s33",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s34",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s35",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s36",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s37",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s38",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s39",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s4",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s40",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s41",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s42",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s43",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s44",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s45",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s46",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s47",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s48",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s49",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s5",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s6",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s7",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s8",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2020-s9",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s1",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s10",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s11",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s12",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s13",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s14",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s15",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s16",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s17",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s18",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s19",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s2",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s20",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s21",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s22",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s23",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s24",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s25",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s26",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s27",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s28",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s29",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s3",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s30",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s31",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s32",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s33",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s34",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s35",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s36",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s37",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s38",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s39",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s4",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s40",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s41",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s42",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s43",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s44",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s45",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s46",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s47",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s48",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s49",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s5",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s50",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s51",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s52",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s53",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s54",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s55",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s56",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s57",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s58",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s59",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s6",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s60",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s61",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s62",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s63",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s7",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s8",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    },
+    {
+      "id": "saturn-s-2023-s9",
+      "package": "E5-C5 → P4",
+      "liveMaterial": "placeholder",
+      "visualPlan": "Условная сфера/точка; реальные формы и карты открыты.",
+      "open": "Средние учебные орбиты, не эфемериды/резонансная модель. Неизвестные величины null."
+    }
+  ]
+}

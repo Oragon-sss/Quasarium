@@ -66,3 +66,6 @@ data/raw-snapshots/p1-02b-legacy-orbits-2026-11-14/*-before.json -text -whitespa
 docs/reports/codex/p1-02b-legacy-orbits/*.log -text -whitespace
 data/raw-snapshots/p1-02b-counts-2026-11-14/*-before.json -text -whitespace
 docs/reports/codex/p1-02b-counts/*.log -text -whitespace
+
+# Dated context snapshots have their own byte hashes; do not rewrite their EOLs.
+PROJECT-CONTEXT/** -text -whitespace

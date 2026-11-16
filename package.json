@@ -34,7 +34,7 @@
     "satellites:update": "tsx scripts/check-satellites.ts --write",
     "check:dwarfs": "tsx scripts/check-dwarfs.ts",
     "dwarfs:update": "tsx scripts/check-dwarfs.ts --write",
-    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:small-bodies && pnpm check:encoding && pnpm check:e5-moons && pnpm check:satellite-parameters && pnpm check:neptune-moons && pnpm check:uranus-moons && pnpm check:jupiter-moons && pnpm check:saturn-moons && pnpm check:system-audit && pnpm check:legacy-orbits && pnpm check:parent-counts",
+    "verify": "pnpm typecheck && pnpm lint && pnpm lint:diagnostics && pnpm test && pnpm test:diagnostics && pnpm build && pnpm check:assets && pnpm check:data && pnpm check:atlas && pnpm check:drafts && pnpm check:satellites && pnpm check:dwarfs && pnpm check:small-bodies && pnpm check:encoding && pnpm check:e5-moons && pnpm check:satellite-parameters && pnpm check:neptune-moons && pnpm check:uranus-moons && pnpm check:jupiter-moons && pnpm check:saturn-moons && pnpm check:system-audit && pnpm check:legacy-orbits && pnpm check:parent-counts && pnpm check:context",
     "check:encoding": "tsx scripts/check-encoding.ts",
     "check:small-bodies": "tsx scripts/check-small-bodies.ts",
     "small-bodies:update": "tsx scripts/check-small-bodies.ts --write",
@@ -54,7 +54,9 @@
     "check:legacy-orbits": "tsx scripts/check-legacy-moon-orbits.ts",
     "legacy-orbits:update": "tsx scripts/check-legacy-moon-orbits.ts --write",
     "check:parent-counts": "tsx scripts/check-parent-moon-counts.ts",
-    "parent-counts:update": "tsx scripts/check-parent-moon-counts.ts --write"
+    "parent-counts:update": "tsx scripts/check-parent-moon-counts.ts --write",
+    "check:context": "node scripts/check-project-context.mjs",
+    "context:update": "node scripts/build-project-context.mjs"
   },
   "dependencies": {
     "@react-three/drei": "9.122.0",
