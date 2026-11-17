@@ -1079,3 +1079,15 @@ Source SHA:726ef9c. ZIP SHA-256:57C23258F85413E9589AC0E2E0BEDAE258E4A857CE5A7540
 | Archive | quasarium_full_20261117-152228_p1-04-navigation-labels.zip |
 
 P1-04: stable labels, no Saturn moon flicker, categorised panel with notable moons and expandable families, hover group highlight with caption, Pluto map tint and soft imaging edge, memoised markers and per-tick position cache. 329 unit/integration, 92 e2e. Drag ~5 to ~17 fps on software WebGL. Local only.
+
+## cp/20261117-1637-p1-05-focused-atlas
+
+| | |
+|---|---|
+| Date | 2026-11-17 16:38 |
+| Branch | main |
+| Commit | b14c0fb |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-163748_p1-05-focused-atlas.zip |
+
+P1-05 (ADR-0008): focused atlas of 41 bodies; 445 lesser moons and small bodies removed with the satellite catalogue; only the main belt and Kuiper belt remain, volumetric and visible up close without shimmer; camera tracks orbiting moons and time slows while a system is inspected. 306 unit, 62 e2e, verify PASS. JS heap 73 to 45 MB. Local only.
