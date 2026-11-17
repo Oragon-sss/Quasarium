@@ -1115,3 +1115,15 @@ P1-06 (ADR-0009): site home page at / with a hero rendered from the atlas, fact 
 | Archive | quasarium_full_20261117-193602_p1-07-reader-cards.zip |
 
 P1-07: reader cards for all 41 bodies - 121 NASA-sourced facts (17 new pinned snapshots), portrait header with chips, numbered facts, true-ratio size comparison with Earth or the Moon, icon tiles; fixed the Sun fact-of-the-day link. 310 unit, e2e green, verify PASS. Local only.
+
+## cp/20261117-2010-p1-08-eclipse
+
+| | |
+|---|---|
+| Date | 2026-11-17 20:11 |
+| Branch | main |
+| Commit | 9bcca33 |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-201059_p1-08-eclipse.zip |
+
+P1-08 (ADR-0010): interactive solar eclipse lesson at /eclipse - Earth shading computed per surface point at real scale from atlas data (total/annular/partial/none), drawn scene with true Earth-Moon size ratio, Moon position, node and distance controls, view from Earth; linked from home and Sun/Moon cards. 317 unit, e2e green, verify PASS. Local only.
