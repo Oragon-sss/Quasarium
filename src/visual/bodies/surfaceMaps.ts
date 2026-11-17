@@ -15,6 +15,13 @@ const opal = {
   license: 'CC BY 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
 };
+const usgs = {
+  license: 'USGS · с указанием авторов',
+  licenseUrl: 'https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits',
+};
+/** Common tail for maps reduced from very large mosaics (P3, 2026-11-17). */
+const REDUCED_NOTE =
+  ' В проекте хранится уменьшенная копия 4096 px; хеш оригинала записан. Чёрные области без съёмки закрашены условным цветом модели.';
 export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
   sun: {
     name: 'STEREO / SDO · УФ 304 Å',
@@ -101,7 +108,150 @@ export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
     description:
       'Мозаика атмосферы Hubble: F395N/F502N/F631N. Пробелы наблюдений сохранены. Кольца пока художественные.',
   },
+  mars: {
+    name: 'Viking · цветная мозаика MDIM 2.1',
+    source: 'https://astrogeology.usgs.gov/search/map/mars_viking_colorized_global_mosaic_232m',
+    credit: 'USGS Astrogeology · NASA Ames · NASA Viking · уменьшение 1 км — Wikimedia Commons',
+    license: 'Общественное достояние',
+    licenseUrl: 'https://commons.wikimedia.org/wiki/File:Mars_Viking_MDIM21_ClrMosaic_1km.jpg',
+    description:
+      'Мозаика снимков орбитальных аппаратов Viking, раскрашенная по их цветным фильтрам. Это сборка из тысяч кадров разных сезонов, а не одна фотография; пыль и полярные шапки показаны на разные даты.' +
+      REDUCED_NOTE,
+    uvOffset: 0.25,
+  },
+  mercury: {
+    ...usgs,
+    name: 'MESSENGER · мозаика MDIS',
+    source: 'https://astrogeology.usgs.gov/search/map/mercury_messenger_global_mosaic_enhanced_color_665m',
+    credit: 'NASA · JHUAPL · Carnegie Institution · MESSENGER MDIS · USGS Astrogeology',
+    description:
+      'Глобальная мозаика зонда MESSENGER. Исходник — «усиленные цвета» для учёных; здесь оставлена только яркость, потому что глазу Меркурий кажется почти серым.' +
+      REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  io: {
+    ...usgs,
+    name: 'Galileo и Voyager · цветная мозаика',
+    source: 'https://astrogeology.usgs.gov/search/map/io_galileo_ssi_voyager_global_mosaic_color_merge_1km',
+    credit: 'NASA Galileo SSI · Voyager · USGS Astrogeology',
+    description:
+      'Цветная мозаика снимков Galileo и Voyager, близкая к видимому цвету. Детализация разная; вулканы Ио меняются, это не вид на сегодня.' +
+      REDUCED_NOTE,
+    uvOffset: 0.25,
+  },
+  ganymede: {
+    ...usgs,
+    name: 'Voyager–Galileo · мозаика 1 км',
+    source: 'https://astrogeology.usgs.gov/search/map/ganymede_voyager_galileo_ssi_global_mosaic_1km',
+    credit: 'NASA Voyager · Galileo SSI · USGS Astrogeology',
+    description: 'Чёрно-белая мозаика Voyager и Galileo; детализация неодинакова.' + REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  callisto: {
+    ...usgs,
+    name: 'Voyager–Galileo · мозаика 1 км',
+    source: 'https://astrogeology.usgs.gov/search/map/callisto_voyager_galileo_ssi_global_mosaic_1km',
+    credit: 'NASA Voyager · Galileo SSI · USGS Astrogeology',
+    description: 'Чёрно-белая мозаика Voyager и Galileo; часть поверхности не снята.' + REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  enceladus: {
+    ...usgs,
+    name: 'Cassini ISS · мозаика 110 м',
+    source: 'https://astrogeology.usgs.gov/search/map/enceladus_cassini_iss_global_mosaic_110m',
+    credit: 'NASA/JPL-Caltech/Space Science Institute · Cassini ISS · USGS Astrogeology',
+    description: 'Чёрно-белая мозаика камеры Cassini. Гейзеры на карте не показаны.' + REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  tethys: {
+    ...usgs,
+    name: 'Cassini ISS · мозаика 293 м',
+    source: 'https://astrogeology.usgs.gov/search/map/tethys_cassini_iss_global_mosaic_293m',
+    credit: 'NASA/JPL-Caltech/Space Science Institute · Cassini ISS · USGS Astrogeology',
+    description: 'Чёрно-белая мозаика камеры Cassini.' + REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  dione: {
+    ...usgs,
+    name: 'Cassini–Voyager · мозаика 154 м',
+    source: 'https://astrogeology.usgs.gov/search/map/dione_cassini_voyager_global_mosaic_154m',
+    credit: 'NASA/JPL-Caltech/Space Science Institute · Cassini ISS · Voyager · USGS Astrogeology',
+    description: 'Чёрно-белая мозаика Cassini, дополненная снимками Voyager.' + REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  iapetus: {
+    ...usgs,
+    name: 'Cassini–Voyager · мозаика 783 м',
+    source: 'https://astrogeology.usgs.gov/search/map/iapetus_cassini_voyager_global_mosaic_803m',
+    credit: 'NASA/JPL-Caltech/Space Science Institute · Cassini ISS · Voyager · USGS Astrogeology',
+    description:
+      'Чёрно-белая мозаика Cassini, полюса дополнены Voyager. Яркость в исходнике выровнена, поэтому знаменитая тёмная половина Япета здесь почти не видна.' +
+      REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  triton: {
+    ...usgs,
+    name: 'Voyager 2 · цветная мозаика',
+    source: 'https://astrogeology.usgs.gov/search/map/triton_voyager_2_global_color_mosaic_600m',
+    credit: 'NASA/JPL · Voyager 2 · USGS Astrogeology',
+    description:
+      'Цветная мозаика Voyager 2 (1989). Зонд видел только часть Тритона; неснятая область в исходнике заполнена составителями карты.' +
+      REDUCED_NOTE,
+    uvOffset: 0.25,
+  },
+  pluto: {
+    ...usgs,
+    name: 'New Horizons · мозаика 2017',
+    source: 'https://astrogeology.usgs.gov/search/map/pluto_new_horizons_lorri_mvic_global_mosaic_300m',
+    credit: 'NASA · JHUAPL · SwRI · New Horizons · USGS Astrogeology',
+    description:
+      'Чёрно-белая мозаика пролёта New Horizons в 2015 году; светлое «сердце» — равнина Спутника. Южная часть Плутона тогда была в полярной ночи и не снята.' +
+      REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  'pluto-iau-1': {
+    ...usgs,
+    name: 'New Horizons · мозаика 2017',
+    source: 'https://astrogeology.usgs.gov/search/map/charon_new_horizons_lorri_mvic_global_mosaic_300m',
+    credit: 'NASA · JHUAPL · SwRI · New Horizons · USGS Astrogeology',
+    description:
+      'Мозаика пролёта New Horizons в 2015 году. Южная часть Харона тогда была в тени и не снята.' +
+      REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
+  phobos: {
+    ...usgs,
+    name: 'Viking · мозаика DLR',
+    source: 'https://astrogeology.usgs.gov/search/map/phobos_viking_global_mosaic_40ppd',
+    credit: 'DLR · NASA Viking · USGS Astrogeology',
+    description:
+      'Чёрно-белая мозаика Viking. Фобос на самом деле неправильной формы, как картофелина; здесь карта натянута на шар.' +
+      REDUCED_NOTE,
+    uvOffset: 0.25,
+    monochrome: true,
+  },
 };
+
+/**
+ * Maps exist for Titan (938 nm infrared surface) but the atlas plan asks for
+ * the visible haze by default, so Titan's map stays stored, not active.
+ */
+const STORED_ONLY_MAPS = new Set(['sun', 'titan']);
+const LAYER_MAPS = new Set(['earth-clouds', 'earth-water']);
+
+/** Bodies whose continuous-scene material samples an observed global map. */
+export function hasActiveMap(id: string): boolean {
+  return Boolean(surfaceMaps[id]) && !STORED_ONLY_MAPS.has(id) && !LAYER_MAPS.has(id);
+}
 
 export function surfaceUrl(id: string, tier: string): string {
   return `/assets/surfaces/${id}-${tier}.webp`;

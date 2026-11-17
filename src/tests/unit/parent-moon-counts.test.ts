@@ -3,13 +3,14 @@ import { describe, it, expect } from 'vitest';
 import { buildParentMoonCounts, PARENT_COUNTS, PARENT_COUNT_ROOT } from '../../../scripts/parent-moon-counts';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { satelliteSnapshot } from '@data/satelliteBrowser';
+import { applyLaterLayers } from '../../../scripts/later-layers';
 describe('dated confirmed parent counts', () => {
   it('reconciles six scientific counts with independent census identities and dated completeness sources', () => {
     const accepted = buildParentMoonCounts();
     expect(accepted).toHaveLength(6);
     for (const body of accepted) {
       const live = objectRegistry.require(body.id).body;
-      expect(live).toEqual(body);
+      expect(live).toEqual(applyLaterLayers(body));
       expect(live.satellites!.knownCount).toBe(
         satelliteSnapshot.satellites.filter((s) => s.parentId === body.id).length,
       );

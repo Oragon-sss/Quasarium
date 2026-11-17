@@ -12,9 +12,9 @@
     "polarRadiusKm": null,
     "massKg": 1.30246e+22,
     "densityGCm3": 1.853,
-    "surfaceGravityMs2": null,
+    "surfaceGravityMs2": 0.6,
     "rotationPeriodHours": -153.2928,
-    "axialTiltDeg": null
+    "axialTiltDeg": 119.5
   },
   "orbit": {
     "semiMajorAxisKm": 5922374659.953067,
@@ -29,11 +29,11 @@
     "epochJdTdb": 2457588.5
   },
   "environment": {
-    "meanTemperatureK": null,
+    "meanTemperatureK": 48.15,
     "minTemperatureK": null,
     "maxTemperatureK": null,
-    "atmosphere": null,
-    "hasRings": null
+    "atmosphere": "Очень тонкая: азот 99%, метан 0,5%, угарный газ 0,05%",
+    "hasRings": false
   },
   "satellites": {
     "knownCount": 5,
@@ -46,7 +46,11 @@
       "pluto-iau-5"
     ]
   },
-  "highlights": [],
+  "highlights": [
+    "Плутон — карликовая планета; его диаметр около двух третей диаметра нашей Луны.",
+    "На Плутоне есть светлая ледяная равнина в форме сердца — её снял New Horizons в 2015 году.",
+    "Год на Плутоне длится 248 земных лет."
+  ],
   "presentation": {
     "defaultTextureSet": "pluto"
   },
@@ -173,12 +177,52 @@
       "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=134340&phys-par=1&full-prec=1&sat=1",
       "retrievedAt": "2026-10-28",
       "note": "Date of frozen membership/source retrieval."
+    },
+    {
+      "field": "physical.axialTiltDeg",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Obliquity to orbit from the comparative table; values above 90° mean retrograde rotation."
+    },
+    {
+      "field": "environment.meanTemperatureK",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Published as -225 °C mean temperature; converted with +273.15. Local day/night values differ widely."
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Ring System? row of the comparative table."
+    },
+    {
+      "field": "physical.surfaceGravityMs2",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Rounded comparative-table value."
+    },
+    {
+      "field": "environment.atmosphere",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html",
+      "retrievedAt": "2026-11-17",
+      "note": "Plain-language Russian summary, percentages rounded from the per-body fact sheet."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Pluto",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
-    "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
-    "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
-    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
-    "TODO(data): highlights — editorial review remains open."
+    "TODO(data): physical.polarRadiusKm — not adopted in this dataset.",
+    "TODO(data): environment.minTemperatureK,environment.maxTemperatureK — separate scientific/visual assessment required."
   ]
 }

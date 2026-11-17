@@ -25,7 +25,11 @@
     "hasRings": false
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Солнце — звезда, огромный раскалённый шар из водорода и гелия.",
+    "Внутри Солнца поместилось бы около 1,3 миллиона планет размером с Землю.",
+    "В центре Солнца около 15 миллионов градусов — там идут термоядерные реакции."
+  ],
   "presentation": {
     "defaultTextureSet": "sun",
     "accentColor": "#ff7a18"
@@ -58,11 +62,17 @@
       "sourceUrl": "https://science.nasa.gov/sun/facts/",
       "retrievedAt": "2026-08-20",
       "note": "A star has no ring system."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Sun",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): physical.massKg — NASA Science states mass only as a comparison to Earth, not as a figure",
-    "TODO(data): physical.densityGCm3, surfaceGravityMs2 — not stated on the page consulted",
-    "TODO(data): highlights — editorial text, needs review before release"
+    "TODO(data): physical.densityGCm3, surfaceGravityMs2 — not stated on the page consulted"
   ]
 }

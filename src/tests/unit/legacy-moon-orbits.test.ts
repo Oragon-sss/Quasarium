@@ -9,6 +9,7 @@ import {
 } from '../../../scripts/legacy-moon-orbits';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { J2000_OBLIQUITY } from '@data/ephemeris/referenceFrame';
+import { applyLaterLayers } from '../../../scripts/later-layers';
 
 describe('P1-02B-1 legacy moon orbital requalification', () => {
   it('ships exactly16 full sourced epoch/frame adapters and retires only the closed angle TODO', () => {
@@ -16,7 +17,7 @@ describe('P1-02B-1 legacy moon orbital requalification', () => {
     expect(bodies.map((b) => b.id)).toEqual(LEGACY_ORBIT_IDS);
     expect(bodies.filter((b) => b.orbit!.framePoleRaDeg !== undefined)).toHaveLength(15);
     for (const b of bodies) {
-      expect(objectRegistry.require(b.id).body).toEqual(b);
+      expect(objectRegistry.require(b.id).body).toEqual(applyLaterLayers(b));
       expect(b.orbit!.epochJdTdb).toBe(2451545);
       expect(Object.values(b.orbit!).every((v) => v !== null && v !== undefined)).toBe(true);
       expect(objectRegistry.positionInEcliptic(b.id, 0).isApproximate).toBe(false);

@@ -10,13 +10,9 @@ import { IllustratedAtmosphere } from '@visual/bodies/IllustratedAtmosphere';
 import { EarthLayers } from '@visual/bodies/EarthLayers';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import {
-  coordinateMapper,
-  PROTOTYPE_IDS,
-  isPlaceholderBody,
-  prototypeShape,
-} from '@core/scale/CoordinateMapper';
-import { PlaceholderMaterial } from '@visual/bodies/PlaceholderMaterial';
+import { coordinateMapper, PROTOTYPE_IDS, prototypeShape } from '@core/scale/CoordinateMapper';
+import { hasActiveMap } from '@visual/bodies/surfaceStyles';
+import { AtmosphereHalo } from '@visual/bodies/AtmosphereHalo';
 import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
 import { surfaceQuality } from '@core/assets/AssetManager';
@@ -263,8 +259,8 @@ function BodyMarker({
   const surfaceStyle = useEngineStore((s) => s.surfaceStyle);
   const hitRef = useRef<Mesh>(null);
   const surfaceRef = useRef<Mesh>(null);
+  const haloRef = useRef<Mesh>(null);
   const { body, sceneRadius } = marker;
-  const placeholder = continuous && isPlaceholderBody(body.id);
   const sunDirection = useMemo(() => new Vector3(-1, 0.3, 1), []);
   const level = useEngineStore((state) => state.scale.level);
   const viewport = useEngineStore((state) => state.viewport);
@@ -279,11 +275,11 @@ function BodyMarker({
       (continuous && body.kind !== 'star'
         ? [
             new SphereGeometry(sceneRadius, 16, 12),
-            new SphereGeometry(sceneRadius, placeholder ? 24 : 40, placeholder ? 16 : 28),
-            new SphereGeometry(sceneRadius, placeholder ? 32 : 64, placeholder ? 24 : 48),
+            new SphereGeometry(sceneRadius, 40, 28),
+            new SphereGeometry(sceneRadius, 64, 48),
           ].map((geometry) => geometry.scale(...prototypeShape(body.id)))
         : []),
-    [continuous, body.kind, body.id, sceneRadius, placeholder, unitGeometries],
+    [continuous, body.kind, body.id, sceneRadius, unitGeometries],
   );
   useEffect(
     () => () => {
@@ -330,8 +326,10 @@ function BodyMarker({
       );
       liveGeometryQuality.current = next;
       group.userData.geometryLOD = next;
-      if (surfaceRef.current && ['jupiter', 'saturn'].includes(body.parentId ?? ''))
+      if (surfaceRef.current && ['jupiter', 'saturn'].includes(body.parentId ?? '')) {
         surfaceRef.current.visible = !group.userData.distantPoint;
+        if (haloRef.current) haloRef.current.visible = !group.userData.distantPoint;
+      }
       if (surfaceRef.current && geometries.length)
         surfaceRef.current.geometry = geometries[next === 'high' ? 2 : next === 'medium' ? 1 : 0]!;
       sunDirection.copy(group.position).negate().normalize();
@@ -360,7 +358,10 @@ function BodyMarker({
         <mesh
           ref={surfaceRef}
           scale={unitGeometries ? sceneRadius : 1}
-          userData={{ surfaceBodyId: body.id, ...(placeholder ? { surfaceModel: 'placeholder-v1' } : {}) }}
+          userData={{
+            surfaceBodyId: body.id,
+            surfaceModel: !continuous || hasActiveMap(body.id) ? 'map' : 'procedural-v2',
+          }}
           {...(continuous ? { geometry: geometries[0]! } : {})}
         >
           {!continuous && (
@@ -392,25 +393,25 @@ function BodyMarker({
               ]}
             />
           )}
-          {placeholder ? (
-            <PlaceholderMaterial
-              id={body.id}
-              sunDirection={sunDirection}
-              ringsVisible={ringsVisible}
-              inspectionLight={inspectionLight}
-            />
-          ) : (
-            <PlanetMaterial
-              id={body.id}
-              sunDirection={sunDirection}
-              quality={quality}
-              ringsVisible={ringsVisible}
-              rotation={surfaceRotation}
-              inspectionLight={inspectionLight}
-              illustrated={continuous && surfaceStyle === 'illustrated'}
-            />
-          )}
+          <PlanetMaterial
+            id={body.id}
+            sunDirection={sunDirection}
+            quality={quality}
+            ringsVisible={ringsVisible}
+            rotation={surfaceRotation}
+            inspectionLight={inspectionLight}
+            illustrated={continuous && surfaceStyle === 'illustrated'}
+            observedMap={!continuous || hasActiveMap(body.id)}
+          />
         </mesh>
+      )}
+      {continuous && body.kind !== 'star' && (
+        <AtmosphereHalo
+          ref={haloRef}
+          id={body.id}
+          radius={sceneRadius * Math.max(...prototypeShape(body.id))}
+          sunDirection={sunDirection}
+        />
       )}
       {continuous && body.id === 'earth' && surfaceStyle === 'illustrated' && (
         <IllustratedAtmosphere radius={sceneRadius} active />

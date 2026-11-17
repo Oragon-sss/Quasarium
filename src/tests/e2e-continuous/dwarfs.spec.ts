@@ -59,7 +59,9 @@ test('all five dwarfs and nine confirmed satellites keep one world, correct rout
     if (parent !== 'pluto') {
       const card = page.getByRole('button', { name: 'Карточка', exact: true });
       if (await card.isVisible()) await card.click();
-      await expect(page.getByText(/Условное размещение: проверенная орбита/)).toBeVisible();
+      await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText(
+        'Условное размещение: проверенная орбита',
+      );
       const close = page.getByRole('button', { name: 'Закрыть карточку', exact: true });
       if (await close.isVisible()) await close.click();
     }

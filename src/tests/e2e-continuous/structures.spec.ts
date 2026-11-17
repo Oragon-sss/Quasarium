@@ -43,7 +43,7 @@ test('main belt is persistent, bounded and switchable without replacing its geom
   await page.goto('/');
   await expect.poll(async () => (await belt(page))?.visible).toBe(true);
   const first = (await belt(page))!;
-  await page.locator('.app-layers summary').click();
+  await page.locator('.app-layers > summary').click();
   const width = await page.locator('canvas').evaluate((canvas) => canvas.clientWidth);
   expect(first.count).toBe(width < 768 ? 768 : 1536);
   await capture(page, 'overview-belt-on');

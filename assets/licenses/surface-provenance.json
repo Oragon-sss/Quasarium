@@ -511,5 +511,1199 @@
       "Africa",
       "Siberia"
     ]
+  },
+  {
+    "body": "mars",
+    "tier": "low",
+    "file": "public/assets/surfaces/mars-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 155292,
+    "sha256": "0496c0a2a3acc4b5d0b2895fe637c1f6afd13c0c8515141ff86e23f1250f32fe",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mars_Viking_MDIM21_ClrMosaic_1km.jpg",
+    "source_sha256": "ef756932169da6ae48c032782a4236c208589c0ceb044b8b25d9cba3a5b7355a",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/mars-master.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mars_Viking_MDIM21_ClrMosaic_1km.jpg",
+    "original_bytes": 36708552,
+    "original_sha256": "fdfcd335559c3dc67052b7e8a9565d850e336ac0d1f3ea7f5eb7826ffb44ecb2",
+    "original_size": [
+      21339,
+      10670
+    ],
+    "mapping": null,
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "mars",
+    "tier": "medium",
+    "file": "public/assets/surfaces/mars-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 631302,
+    "sha256": "8d2408863d6ba81e5b76add8433b7c5cad0cbce5b3e1fa498f3132f7c26af5f3",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mars_Viking_MDIM21_ClrMosaic_1km.jpg",
+    "source_sha256": "ef756932169da6ae48c032782a4236c208589c0ceb044b8b25d9cba3a5b7355a",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/mars-master.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mars_Viking_MDIM21_ClrMosaic_1km.jpg",
+    "original_bytes": 36708552,
+    "original_sha256": "fdfcd335559c3dc67052b7e8a9565d850e336ac0d1f3ea7f5eb7826ffb44ecb2",
+    "original_size": [
+      21339,
+      10670
+    ],
+    "mapping": null,
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "mars",
+    "tier": "high",
+    "file": "public/assets/surfaces/mars-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 2319068,
+    "sha256": "129eca0a1260fbcb5db3ad4018172f175ea1740c848f6647840cdfa88a428c69",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mars_Viking_MDIM21_ClrMosaic_1km.jpg",
+    "source_sha256": "ef756932169da6ae48c032782a4236c208589c0ceb044b8b25d9cba3a5b7355a",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/mars-master.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mars_Viking_MDIM21_ClrMosaic_1km.jpg",
+    "original_bytes": 36708552,
+    "original_sha256": "fdfcd335559c3dc67052b7e8a9565d850e336ac0d1f3ea7f5eb7826ffb44ecb2",
+    "original_size": [
+      21339,
+      10670
+    ],
+    "mapping": null,
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "tethys",
+    "tier": "low",
+    "file": "public/assets/surfaces/tethys-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 223058,
+    "sha256": "4447613c8c663b5ba07a32fd7e5472acefd261542c1aa78c1d5df2343a4e921c",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Tethys_Cassini_mosaic_global_293m.tif",
+    "source_sha256": "b91dbad70755ca03b9095fcc9d88102e7525935387a86e7a75d8461a161a51cf",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/tethys-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Tethys_Cassini_mosaic_global_293m.tif",
+    "original_bytes": 66401923,
+    "original_sha256": "40723c3ebfaaa52a657827b37309bc84234811db1cf26a21d086e26aba2b3640",
+    "original_size": [
+      11520,
+      5760
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "tethys",
+    "tier": "medium",
+    "file": "public/assets/surfaces/tethys-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 760904,
+    "sha256": "105591c30ed8ff933b412d2226733d118a102a8722559e64d2420ca0a739ee7d",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Tethys_Cassini_mosaic_global_293m.tif",
+    "source_sha256": "b91dbad70755ca03b9095fcc9d88102e7525935387a86e7a75d8461a161a51cf",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/tethys-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Tethys_Cassini_mosaic_global_293m.tif",
+    "original_bytes": 66401923,
+    "original_sha256": "40723c3ebfaaa52a657827b37309bc84234811db1cf26a21d086e26aba2b3640",
+    "original_size": [
+      11520,
+      5760
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "tethys",
+    "tier": "high",
+    "file": "public/assets/surfaces/tethys-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1974360,
+    "sha256": "62d1bd78877746958f89ff80be7d22152f328a186d8deaf403c472050063a204",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Tethys_Cassini_mosaic_global_293m.tif",
+    "source_sha256": "b91dbad70755ca03b9095fcc9d88102e7525935387a86e7a75d8461a161a51cf",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/tethys-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Tethys_Cassini_mosaic_global_293m.tif",
+    "original_bytes": 66401923,
+    "original_sha256": "40723c3ebfaaa52a657827b37309bc84234811db1cf26a21d086e26aba2b3640",
+    "original_size": [
+      11520,
+      5760
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "enceladus",
+    "tier": "low",
+    "file": "public/assets/surfaces/enceladus-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 210874,
+    "sha256": "6b678ee48ee6e1812ac3f0f26a8ad4cc4805f9a6476cf6267c5cf462a1bac0be",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Enceladus_Cassini_mosaic_global_110m.tif",
+    "source_sha256": "34ece5edbcdfb5886253dbbeec090747ea49a7385b98005693632254780f9e2e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/enceladus-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Enceladus_Cassini_mosaic_global_110m.tif",
+    "original_bytes": 103759864,
+    "original_sha256": "c9d29292141dd986e52b2a24b692df34701d1dabaee69bcb9fb64ebc6baba335",
+    "original_size": [
+      14401,
+      7201
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "enceladus",
+    "tier": "medium",
+    "file": "public/assets/surfaces/enceladus-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 824158,
+    "sha256": "86301af4c7f9ccab961bd9a2507b0bca0eb0fc838eef982d973534ed2ee23a6a",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Enceladus_Cassini_mosaic_global_110m.tif",
+    "source_sha256": "34ece5edbcdfb5886253dbbeec090747ea49a7385b98005693632254780f9e2e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/enceladus-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Enceladus_Cassini_mosaic_global_110m.tif",
+    "original_bytes": 103759864,
+    "original_sha256": "c9d29292141dd986e52b2a24b692df34701d1dabaee69bcb9fb64ebc6baba335",
+    "original_size": [
+      14401,
+      7201
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "enceladus",
+    "tier": "high",
+    "file": "public/assets/surfaces/enceladus-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 2488542,
+    "sha256": "0b0ea51d7f04d08954c5669e377528bedf7fcef4eda66c631a7f35ed14cb4228",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Enceladus_Cassini_mosaic_global_110m.tif",
+    "source_sha256": "34ece5edbcdfb5886253dbbeec090747ea49a7385b98005693632254780f9e2e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/enceladus-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Enceladus_Cassini_mosaic_global_110m.tif",
+    "original_bytes": 103759864,
+    "original_sha256": "c9d29292141dd986e52b2a24b692df34701d1dabaee69bcb9fb64ebc6baba335",
+    "original_size": [
+      14401,
+      7201
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "phobos",
+    "tier": "low",
+    "file": "public/assets/surfaces/phobos-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 140754,
+    "sha256": "e74b7efad82c1d035991008c1e03bd3832d8c47c1fb47384b4065348976d957a",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif",
+    "source_sha256": "8567d624809dd7be9bd29a2ea984736aa3b691bc6a472026feb84aaf720c7b3d",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/phobos-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif",
+    "original_bytes": 103738243,
+    "original_sha256": "d7934d5b209e5f31ed26297e1e85a4713d8d0aa2906111ffe4b3d60d02ae0ccb",
+    "original_size": [
+      14400,
+      7200
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "phobos",
+    "tier": "medium",
+    "file": "public/assets/surfaces/phobos-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 475740,
+    "sha256": "921e4885dd76973d00af6cf94fbaebca5759ed846585fc4ed5785ac4a0620bdd",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif",
+    "source_sha256": "8567d624809dd7be9bd29a2ea984736aa3b691bc6a472026feb84aaf720c7b3d",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/phobos-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif",
+    "original_bytes": 103738243,
+    "original_sha256": "d7934d5b209e5f31ed26297e1e85a4713d8d0aa2906111ffe4b3d60d02ae0ccb",
+    "original_size": [
+      14400,
+      7200
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "phobos",
+    "tier": "high",
+    "file": "public/assets/surfaces/phobos-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1688242,
+    "sha256": "927386d027375e7073953020256781315feb157ffa3d87ea1b319c0d8ee71da7",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif",
+    "source_sha256": "8567d624809dd7be9bd29a2ea984736aa3b691bc6a472026feb84aaf720c7b3d",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/phobos-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif",
+    "original_bytes": 103738243,
+    "original_sha256": "d7934d5b209e5f31ed26297e1e85a4713d8d0aa2906111ffe4b3d60d02ae0ccb",
+    "original_size": [
+      14400,
+      7200
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "callisto",
+    "tier": "low",
+    "file": "public/assets/surfaces/callisto-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 101076,
+    "sha256": "7c75e1c6451ed6fbbfe1debcc56faf03d754b0dd26b482119df46406d6948168",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "source_sha256": "fac5f6351f56bbbc6d2e3405eef7542061fc320cdcac4a066f323f577a78bb68",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/callisto-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "original_bytes": 114640717,
+    "original_sha256": "e1f0bd2e0e05de605d067d6b5f5ededddaf31ca6c064562a1ca770f15a7dbaa3",
+    "original_size": [
+      15138,
+      7569
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "callisto",
+    "tier": "medium",
+    "file": "public/assets/surfaces/callisto-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 423600,
+    "sha256": "2bee4a6e0511118152d108a155c3e6389afea6407c8214cb3f86460cc91814eb",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "source_sha256": "fac5f6351f56bbbc6d2e3405eef7542061fc320cdcac4a066f323f577a78bb68",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/callisto-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "original_bytes": 114640717,
+    "original_sha256": "e1f0bd2e0e05de605d067d6b5f5ededddaf31ca6c064562a1ca770f15a7dbaa3",
+    "original_size": [
+      15138,
+      7569
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "callisto",
+    "tier": "high",
+    "file": "public/assets/surfaces/callisto-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1538080,
+    "sha256": "68ed8dace58d953cade0fa3cb3091f24f18fe4201518e5c15aa46ce99e1f2d4b",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "source_sha256": "fac5f6351f56bbbc6d2e3405eef7542061fc320cdcac4a066f323f577a78bb68",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/callisto-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "original_bytes": 114640717,
+    "original_sha256": "e1f0bd2e0e05de605d067d6b5f5ededddaf31ca6c064562a1ca770f15a7dbaa3",
+    "original_size": [
+      15138,
+      7569
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "ganymede",
+    "tier": "low",
+    "file": "public/assets/surfaces/ganymede-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 96034,
+    "sha256": "001b9afc896a80b0d0cd879508d983a2ec1596b989b4c6030fcb20a3bb43773a",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Ganymede_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "source_sha256": "f1448f84b2b804c4f75e3ff4a551c3d1a37cbd48c390dbf29854b0bef147d11e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/ganymede-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Ganymede_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "original_bytes": 136844537,
+    "original_sha256": "c2c8d9506b8cf8f7a0a90d823d9052e91c8d9885cf7267fdce8de8216f4df888",
+    "original_size": [
+      16539,
+      8270
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "ganymede",
+    "tier": "medium",
+    "file": "public/assets/surfaces/ganymede-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 386054,
+    "sha256": "97ada7da6825570d72fcf101ef4af2fcc99017d264ef8cd9774a2a6272667d16",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Ganymede_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "source_sha256": "f1448f84b2b804c4f75e3ff4a551c3d1a37cbd48c390dbf29854b0bef147d11e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/ganymede-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Ganymede_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "original_bytes": 136844537,
+    "original_sha256": "c2c8d9506b8cf8f7a0a90d823d9052e91c8d9885cf7267fdce8de8216f4df888",
+    "original_size": [
+      16539,
+      8270
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "ganymede",
+    "tier": "high",
+    "file": "public/assets/surfaces/ganymede-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1431088,
+    "sha256": "759c4a67b732b14e92f058b8e8f7a7e2eb9f1d27a210ed1a9dfadec95c089989",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Ganymede_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "source_sha256": "f1448f84b2b804c4f75e3ff4a551c3d1a37cbd48c390dbf29854b0bef147d11e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/ganymede-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Ganymede_Voyager_GalileoSSI_global_mosaic_1km.tif",
+    "original_bytes": 136844537,
+    "original_sha256": "c2c8d9506b8cf8f7a0a90d823d9052e91c8d9885cf7267fdce8de8216f4df888",
+    "original_size": [
+      16539,
+      8270
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "io",
+    "tier": "low",
+    "file": "public/assets/surfaces/io-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 94748,
+    "sha256": "66c3263785962eb3c98a09e1fdb663b70a3b4a8efa8fac9b5f761e91ed43697c",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif",
+    "source_sha256": "816c14a4073fd12c102d378cf2bdc9a3a2b13e2f46a0198ae4432625706cf87e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/io-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif",
+    "original_bytes": 196637696,
+    "original_sha256": "135f88cb645bfdb4e045b380971ab2ba14e230590c96c9c86cfe7310fda881ac",
+    "original_size": [
+      11445,
+      5723
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "io",
+    "tier": "medium",
+    "file": "public/assets/surfaces/io-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 267528,
+    "sha256": "d063f898b4f6cdc188db618904f87602d37c4a2942a29270c6ab9174c813bd0b",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif",
+    "source_sha256": "816c14a4073fd12c102d378cf2bdc9a3a2b13e2f46a0198ae4432625706cf87e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/io-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif",
+    "original_bytes": 196637696,
+    "original_sha256": "135f88cb645bfdb4e045b380971ab2ba14e230590c96c9c86cfe7310fda881ac",
+    "original_size": [
+      11445,
+      5723
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "io",
+    "tier": "high",
+    "file": "public/assets/surfaces/io-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 736556,
+    "sha256": "25c4b1dbfd1ac422207719e980e364b80c87793ce119c3c5eb8c9fdf83ec8273",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif",
+    "source_sha256": "816c14a4073fd12c102d378cf2bdc9a3a2b13e2f46a0198ae4432625706cf87e",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/io-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif",
+    "original_bytes": 196637696,
+    "original_sha256": "135f88cb645bfdb4e045b380971ab2ba14e230590c96c9c86cfe7310fda881ac",
+    "original_size": [
+      11445,
+      5723
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "iapetus",
+    "tier": "low",
+    "file": "public/assets/surfaces/iapetus-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 190568,
+    "sha256": "2d26a925fb521e49c9562473f77e45561dede3228d0f6fc1bcf22c5a483360ee",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Iapetus_Cassini_Voyager_mosaic_global_783m.tif",
+    "source_sha256": "327ed4c16cee039b8427fa2608bea01d666d544bb324f0e2aa5ff1021ee0e935",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/iapetus-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Iapetus_Cassini_Voyager_mosaic_global_783m.tif",
+    "original_bytes": 16612487,
+    "original_sha256": "eb8acdbed3af495102b6ec6d3efce1f03dc6bc39bb43323c23231ce590494d6e",
+    "original_size": [
+      5760,
+      2880
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "iapetus",
+    "tier": "medium",
+    "file": "public/assets/surfaces/iapetus-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 603950,
+    "sha256": "1843452a9b90367db0d9768e88db305990a68ad9735ea89d588af597e696be6c",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Iapetus_Cassini_Voyager_mosaic_global_783m.tif",
+    "source_sha256": "327ed4c16cee039b8427fa2608bea01d666d544bb324f0e2aa5ff1021ee0e935",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/iapetus-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Iapetus_Cassini_Voyager_mosaic_global_783m.tif",
+    "original_bytes": 16612487,
+    "original_sha256": "eb8acdbed3af495102b6ec6d3efce1f03dc6bc39bb43323c23231ce590494d6e",
+    "original_size": [
+      5760,
+      2880
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "iapetus",
+    "tier": "high",
+    "file": "public/assets/surfaces/iapetus-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1447650,
+    "sha256": "b9cc3dc536fa533a5dcf611419ff0a408faecd9e2c7d6df3d2fa86d0ed067dea",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Iapetus_Cassini_Voyager_mosaic_global_783m.tif",
+    "source_sha256": "327ed4c16cee039b8427fa2608bea01d666d544bb324f0e2aa5ff1021ee0e935",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/iapetus-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Iapetus_Cassini_Voyager_mosaic_global_783m.tif",
+    "original_bytes": 16612487,
+    "original_sha256": "eb8acdbed3af495102b6ec6d3efce1f03dc6bc39bb43323c23231ce590494d6e",
+    "original_size": [
+      5760,
+      2880
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "dione",
+    "tier": "low",
+    "file": "public/assets/surfaces/dione-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 232916,
+    "sha256": "fc3711380e326407afc53fdee29ec734e5cf851499af9718a496bc765d79d1d9",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Dione_Cassini_Voyager_mosaic_global_154m.tif",
+    "source_sha256": "ce23ce766cf14b923707f68c3c45c53e28e709a765fe868772275c27a6e4c2e0",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/dione-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Dione_Cassini_Voyager_mosaic_global_154m.tif",
+    "original_bytes": 265490551,
+    "original_sha256": "5c5d796c02e3c99fde5dd034e01dd1f25905699a4885843aed445ded955e08b5",
+    "original_size": [
+      23040,
+      11520
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "dione",
+    "tier": "medium",
+    "file": "public/assets/surfaces/dione-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 842464,
+    "sha256": "c8506ad4ef4567207bf8935a381cb0d25b7276cd5441c3d6838bcd46953f9043",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Dione_Cassini_Voyager_mosaic_global_154m.tif",
+    "source_sha256": "ce23ce766cf14b923707f68c3c45c53e28e709a765fe868772275c27a6e4c2e0",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/dione-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Dione_Cassini_Voyager_mosaic_global_154m.tif",
+    "original_bytes": 265490551,
+    "original_sha256": "5c5d796c02e3c99fde5dd034e01dd1f25905699a4885843aed445ded955e08b5",
+    "original_size": [
+      23040,
+      11520
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "dione",
+    "tier": "high",
+    "file": "public/assets/surfaces/dione-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 2483858,
+    "sha256": "0b9e18307d1be0873a81767a31fffcf377711f9f55d9bb8889bdedd123862347",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Dione_Cassini_Voyager_mosaic_global_154m.tif",
+    "source_sha256": "ce23ce766cf14b923707f68c3c45c53e28e709a765fe868772275c27a6e4c2e0",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/dione-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Dione_Cassini_Voyager_mosaic_global_154m.tif",
+    "original_bytes": 265490551,
+    "original_sha256": "5c5d796c02e3c99fde5dd034e01dd1f25905699a4885843aed445ded955e08b5",
+    "original_size": [
+      23040,
+      11520
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "mono",
+    "master_mode": "L"
+  },
+  {
+    "body": "triton",
+    "tier": "low",
+    "file": "public/assets/surfaces/triton-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 62774,
+    "sha256": "cfb44746be69efe6b0484b20ab8806d54a2970b5bf12de3d276d73f21813be95",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif",
+    "source_sha256": "dbf398609dc800b8c38f47f9be4113eb534c5620c8f3312580199afce53cb14c",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/triton-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif",
+    "original_bytes": 299994887,
+    "original_sha256": "f20ed332e85df469725629b81d3a73ad026897fe561ec59d6245d249a09507db",
+    "original_size": [
+      14138,
+      7069
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "triton",
+    "tier": "medium",
+    "file": "public/assets/surfaces/triton-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 202084,
+    "sha256": "7cdb51516742e3c4dc2002fbc048ce34aa651db44a48719af2d94d579b3011b6",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif",
+    "source_sha256": "dbf398609dc800b8c38f47f9be4113eb534c5620c8f3312580199afce53cb14c",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/triton-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif",
+    "original_bytes": 299994887,
+    "original_sha256": "f20ed332e85df469725629b81d3a73ad026897fe561ec59d6245d249a09507db",
+    "original_size": [
+      14138,
+      7069
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "triton",
+    "tier": "high",
+    "file": "public/assets/surfaces/triton-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 606666,
+    "sha256": "8ef3f4f37fc757f97110abe37b8f7f7e7e43ac6e3951a3c5509acc67266f3fa7",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif",
+    "source_sha256": "dbf398609dc800b8c38f47f9be4113eb534c5620c8f3312580199afce53cb14c",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/triton-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif",
+    "original_bytes": 299994887,
+    "original_sha256": "f20ed332e85df469725629b81d3a73ad026897fe561ec59d6245d249a09507db",
+    "original_size": [
+      14138,
+      7069
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "color",
+    "master_mode": "RGB"
+  },
+  {
+    "body": "pluto",
+    "tier": "low",
+    "file": "public/assets/surfaces/pluto-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 90434,
+    "sha256": "fa3a8ade3d5c658869155b60efa097df6ceb80e8046e98a733b96975614d9c13",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "source_sha256": "f623a5888325b8713445dac0c4fbec14aa48df4f3b7d84a6b34b8ea031b739c7",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/pluto-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "original_bytes": 309806463,
+    "original_sha256": "592b7fb0f88cafa0bedf9f33bb71e983952a250ee8577edf2abfe814b473356b",
+    "original_size": [
+      24888,
+      12444
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "auto",
+    "master_mode": "L"
+  },
+  {
+    "body": "pluto",
+    "tier": "medium",
+    "file": "public/assets/surfaces/pluto-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 313268,
+    "sha256": "e7826f293c615dc7d18157b065534d94a28974e1b9ff3e19978b3897f4e6d461",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "source_sha256": "f623a5888325b8713445dac0c4fbec14aa48df4f3b7d84a6b34b8ea031b739c7",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/pluto-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "original_bytes": 309806463,
+    "original_sha256": "592b7fb0f88cafa0bedf9f33bb71e983952a250ee8577edf2abfe814b473356b",
+    "original_size": [
+      24888,
+      12444
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "auto",
+    "master_mode": "L"
+  },
+  {
+    "body": "pluto",
+    "tier": "high",
+    "file": "public/assets/surfaces/pluto-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 1044448,
+    "sha256": "478e48add269dc5c7973f5595cd375f9f6dd7216691247879e38186e97b1c549",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "source_sha256": "f623a5888325b8713445dac0c4fbec14aa48df4f3b7d84a6b34b8ea031b739c7",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/pluto-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "original_bytes": 309806463,
+    "original_sha256": "592b7fb0f88cafa0bedf9f33bb71e983952a250ee8577edf2abfe814b473356b",
+    "original_size": [
+      24888,
+      12444
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 180.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "auto",
+    "master_mode": "L"
+  },
+  {
+    "body": "pluto-iau-1",
+    "tier": "low",
+    "file": "public/assets/surfaces/pluto-iau-1-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 75796,
+    "sha256": "71485d534c9b729c1d0596882f7b4fa63d57b321beeb426541559121af4f4fbb",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Charon_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "source_sha256": "88022218e21e29e1d98ecbe2d116c22bf0608d63d1db585393057f5ea5a2d340",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/pluto-iau-1-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Charon_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "original_bytes": 80613890,
+    "original_sha256": "4a874809e0a33a851cd026b8e4647f5875ed15807e677d413812367509564b00",
+    "original_size": [
+      12693,
+      6347
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "auto",
+    "master_mode": "L"
+  },
+  {
+    "body": "pluto-iau-1",
+    "tier": "medium",
+    "file": "public/assets/surfaces/pluto-iau-1-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 254160,
+    "sha256": "a4dd7822f767a8981e19703c697d23cd8b0afffd13956c2beeaed78ecab0d1cb",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Charon_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "source_sha256": "88022218e21e29e1d98ecbe2d116c22bf0608d63d1db585393057f5ea5a2d340",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/pluto-iau-1-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Charon_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "original_bytes": 80613890,
+    "original_sha256": "4a874809e0a33a851cd026b8e4647f5875ed15807e677d413812367509564b00",
+    "original_size": [
+      12693,
+      6347
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "auto",
+    "master_mode": "L"
+  },
+  {
+    "body": "pluto-iau-1",
+    "tier": "high",
+    "file": "public/assets/surfaces/pluto-iau-1-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 824574,
+    "sha256": "3caff4bc48adb3c50bef21aeb8594bcf34c756a47e958c7fa4c4713c18b92635",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Charon_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "source_sha256": "88022218e21e29e1d98ecbe2d116c22bf0608d63d1db585393057f5ea5a2d340",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/pluto-iau-1-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Charon_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif",
+    "original_bytes": 80613890,
+    "original_sha256": "4a874809e0a33a851cd026b8e4647f5875ed15807e677d413812367509564b00",
+    "original_size": [
+      12693,
+      6347
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "auto",
+    "master_mode": "L"
+  },
+  {
+    "body": "mercury",
+    "tier": "low",
+    "file": "public/assets/surfaces/mercury-low.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 194230,
+    "sha256": "1ad5550819c03e9e4dd2e988801d9529faf880ce5863afbb15e31afb98a3d46c",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_665m.tif",
+    "source_sha256": "806e13ae521503d6f6fdeed4de46bcbc5a8dc5f55039f53c0ab02998274ad317",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/mercury-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_665m.tif",
+    "original_bytes": 796539539,
+    "original_sha256": "1dc6cf382b739f5a3c5700c4df84177e3f590f6a33b24a02ac7e1760c5242c79",
+    "original_size": [
+      23040,
+      11520
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "luma",
+    "master_mode": "L"
+  },
+  {
+    "body": "mercury",
+    "tier": "medium",
+    "file": "public/assets/surfaces/mercury-medium.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 761300,
+    "sha256": "093ff763f65ee48fcabe872163f4ddf525695c6e9ceb216a226cef82eb2bd6f1",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_665m.tif",
+    "source_sha256": "806e13ae521503d6f6fdeed4de46bcbc5a8dc5f55039f53c0ab02998274ad317",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/mercury-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_665m.tif",
+    "original_bytes": 796539539,
+    "original_sha256": "1dc6cf382b739f5a3c5700c4df84177e3f590f6a33b24a02ac7e1760c5242c79",
+    "original_size": [
+      23040,
+      11520
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "luma",
+    "master_mode": "L"
+  },
+  {
+    "body": "mercury",
+    "tier": "high",
+    "file": "public/assets/surfaces/mercury-high.webp",
+    "width": 4096,
+    "height": 2048,
+    "bytes": 2955586,
+    "sha256": "d099437f30a4e01fb17b8b8b9dc2bf7a95f1efd096a14f61d2302a7efc6ce345",
+    "source_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_665m.tif",
+    "source_sha256": "806e13ae521503d6f6fdeed4de46bcbc5a8dc5f55039f53c0ab02998274ad317",
+    "source_size": [
+      4096,
+      2048
+    ],
+    "master": "assets/source/surfaces/mercury-master.jpg",
+    "original_url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_665m.tif",
+    "original_bytes": 796539539,
+    "original_sha256": "1dc6cf382b739f5a3c5700c4df84177e3f590f6a33b24a02ac7e1760c5242c79",
+    "original_size": [
+      23040,
+      11520
+    ],
+    "mapping": {
+      "projection": "equirectangular (GeoTIFF)",
+      "central_meridian_degrees": 0.0,
+      "north_up": true,
+      "mirrored": false
+    },
+    "colour": "luma",
+    "master_mode": "L"
   }
 ]

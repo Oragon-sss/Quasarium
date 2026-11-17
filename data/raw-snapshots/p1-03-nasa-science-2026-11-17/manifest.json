@@ -1,0 +1,182 @@
+{
+  "retrievedAt": "2026-11-17",
+  "publisher": "NASA Science",
+  "note": "Text extracted from <main> (script/style removed, lines >40 chars). Source HTML hash recorded; HTML not stored.",
+  "sources": [
+    {
+      "id": "sun",
+      "file": "sun.txt",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "sha256": "2858254ae2d1c185d8b340811d429f98597ae8c1dd2677eec19811bde1706d2b",
+      "htmlSha256": "e641e452c4a7907f2a3825c9f479078826d99b381dd1f9e3111833f7c0a86068"
+    },
+    {
+      "id": "mercury",
+      "file": "mercury.txt",
+      "url": "https://science.nasa.gov/mercury/facts/",
+      "sha256": "0cebaf63d6d202f39e16e605ff9ecb50f9a2db2db621738d97a3fb1476fb3d16",
+      "htmlSha256": "798736530cd69f7954d505b7067ce133b2f683c209c3cff9c4b9469492eb24b8"
+    },
+    {
+      "id": "venus",
+      "file": "venus.txt",
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "sha256": "e456aed9f2fdad277f283ea2a5c3eac967e280f7270ed2456d872ff7d0fd7538",
+      "htmlSha256": "66a7d387e6763725765988e6be3b92f7ce9878b9583e23e787cf831bd7c35656"
+    },
+    {
+      "id": "earth",
+      "file": "earth.txt",
+      "url": "https://science.nasa.gov/earth/facts/",
+      "sha256": "c529f1d21cbeaae23147075c19a3a18a68a73b5e91ce7f607cd7086bbd7a3cc7",
+      "htmlSha256": "c21affe9accb20b4c14cac76cf821697f2c9166c497d8da8918bb353dbaef956"
+    },
+    {
+      "id": "moon",
+      "file": "moon.txt",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "sha256": "12d5a13b40900afbf69f63a1acdb4720a2d850e3c26c5d935f721f6b0736d490",
+      "htmlSha256": "6f1f583abb5fa516ced3a5dc985ae9aed3199ae1ee73031dae0060907704ee36"
+    },
+    {
+      "id": "mars",
+      "file": "mars.txt",
+      "url": "https://science.nasa.gov/mars/facts/",
+      "sha256": "ab0e306f60c1588b69ce5e729c5b80c2d0ca243172cf71277248b5db0bd7d315",
+      "htmlSha256": "0f8287ea867a06d7f2101ae14d4b4d5e85757d1a7c0303cd4843ca341d75e9b5"
+    },
+    {
+      "id": "jupiter",
+      "file": "jupiter.txt",
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "sha256": "dcddabb5efde3c196e232dc34b508387b823decce992abf754a21113530a9969",
+      "htmlSha256": "9e57f88d5ab658b79f656c057598b5497f4b04b0ed9097f10c4ffefd59a69789"
+    },
+    {
+      "id": "saturn",
+      "file": "saturn.txt",
+      "url": "https://science.nasa.gov/saturn/facts/",
+      "sha256": "8960bcde3878a3ad4c133c5f36bb00b0f04db55896e0894d8700ed47f4ec5120",
+      "htmlSha256": "b0b5c901f9dbe494fb542286a74bd9b2d5b8a4bd2fb8b4fb999afd6a7f5b26e4"
+    },
+    {
+      "id": "uranus",
+      "file": "uranus.txt",
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "sha256": "68fb4b977e34113b3b1f06f3a6e68b52e7e4889e61b06a4d4c202c632f87f629",
+      "htmlSha256": "352279227aeac55d555273ab4b2036a0bd1f414b13eff7329b25cc5165726513"
+    },
+    {
+      "id": "neptune",
+      "file": "neptune.txt",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/",
+      "sha256": "5cfc1b0fe584320afeff39997e2cfab00190d6a0ec5d1fd6414aeeb20525bc2a",
+      "htmlSha256": "e5f199a479f2430ff96b93de00b1c1a8838284f73a509d79dfc6adb9996a46df"
+    },
+    {
+      "id": "pluto",
+      "file": "pluto.txt",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "sha256": "90a43af7c159f99421c6e703a18b3016f31120888b2f96509fd437cc4a6f9a69",
+      "htmlSha256": "552093c95b4f74ce0efa667627e56fd39b473d83dcc4ec83223b3481dec3574a"
+    },
+    {
+      "id": "io",
+      "file": "io.txt",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+      "sha256": "9f72479edf4e5809ce9fe45ddf47c9189f7fed6a044bb0274e7b00472ee5e4cd",
+      "htmlSha256": "639c5e468b25c4c0f54d94fc0cc8c7623dc74c38d490959e930b6660c93f69e4"
+    },
+    {
+      "id": "europa",
+      "file": "europa.txt",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "sha256": "97e6010e21f87c36c13e93fb54b99fa7e9bc20338b8a92eb804a84176973b02a",
+      "htmlSha256": "3a56ae347347022d1987c1f495c5129b515f12607f107b25e76f3e1df56ef94e"
+    },
+    {
+      "id": "ganymede",
+      "file": "ganymede.txt",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+      "sha256": "5879cf222309a096718cf7ef4a7e1f34d76cc90ee3b70a66310dc587a3fd2552",
+      "htmlSha256": "0fa0c1818bd58e4036369c58c150489e1ce2b0bb9856a7c15b02455ab482e674"
+    },
+    {
+      "id": "callisto",
+      "file": "callisto.txt",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/",
+      "sha256": "bdd74c14ef68b153dd62dc164faf05b322572550f6eb84e74e68b732a7239029",
+      "htmlSha256": "092ecfd52871aa91dd7f23b93e0578c80f9db5aacf12507ec396c58cf144e681"
+    },
+    {
+      "id": "titan",
+      "file": "titan.txt",
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "sha256": "d30acf149b34b6e06e76fafd0174a2dd8242cefbcd587b7505c55398cee331b5",
+      "htmlSha256": "f0ec43cf11ec5c625219e7d6d19547055a0c9e39c297381424298f38708c8377"
+    },
+    {
+      "id": "enceladus",
+      "file": "enceladus.txt",
+      "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "sha256": "bdffe90d268faf77cbb5abf9bb4450bd2c065aaefb142e0d4e3bca70e5649985",
+      "htmlSha256": "81e0d2fb6f067d2f9611bc4da6ce65d566cbe617570c8e617ba5c9afff8cdca2"
+    },
+    {
+      "id": "triton",
+      "file": "triton.txt",
+      "url": "https://science.nasa.gov/neptune/neptune-moons/triton/",
+      "sha256": "4568be6e98d5a2bc0dd30c274c81b5151c3c0b7c4e77420da19c8530e6010149",
+      "htmlSha256": "ccb7e02428d037b6b740a4677500c3dfcbddf31898f3e6ba35bf3bf107d20533"
+    },
+    {
+      "id": "ceres",
+      "file": "ceres.txt",
+      "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+      "sha256": "267a74e4c39bfab2912278a58df1ab3a6df8f776e1bd7e9d17c35cfc957b7cbb",
+      "htmlSha256": "69d098a9bc8015c39e4ac726fb4ca89a9ad77882b53bd495ccd7a3bc7d1b818a"
+    },
+    {
+      "id": "phobos",
+      "file": "phobos.txt",
+      "url": "https://science.nasa.gov/mars/moons/phobos/",
+      "sha256": "681156a6f336cb2b055610bec87ca7958dbfdd7ebc0ce8e416a05bd9bb4c1888",
+      "htmlSha256": "043603eac82412a8a449e3e39f622dda7d2a3603b32d4bbc69682052c77ffd0b"
+    },
+    {
+      "id": "kuiper-belt",
+      "file": "kuiper-belt.txt",
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+      "sha256": "fe384db3b7bb57a2706931f6dc4a128769260bd1796d03cd86d7ff86ccde1cfb",
+      "htmlSha256": "f5abd589f009132989402a89862613f75a8d7ae3a7b81bdbebe1e662aac1fbe1"
+    },
+    {
+      "id": "oort-cloud",
+      "file": "oort-cloud.txt",
+      "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/",
+      "sha256": "14b8fd0514ea577cbb97bfaf7eaa5552571e71bda9a7a85291a7a5951e0ae999",
+      "htmlSha256": "116b9cbea047edbde55239013bc1c1d19ddc9d8cd5b269faa9722a6a0f96ef35"
+    },
+    {
+      "id": "voyager-2",
+      "file": "voyager-2.txt",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-2/",
+      "sha256": "45c944dce82294bcc25562a57ebc026c4bfd082d12e0f7f0257d715acb2ed286",
+      "htmlSha256": "c64fd3635dbc9c87a7f36496ec79f750fef915adcb7adb2615f0a594ea8eeb49"
+    },
+    {
+      "id": "comets",
+      "file": "comets.txt",
+      "url": "https://science.nasa.gov/solar-system/comets/facts/",
+      "sha256": "e3d4ae026b981dcc826465c72e13fd4cdf1c310814a274824f6b1334358c47e9",
+      "htmlSha256": "2caedf3bcd485225dd15d5b4dbabbbe3790444babae8265c0c6827d1b6a462b5"
+    },
+    {
+      "id": "halley",
+      "file": "halley.txt",
+      "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+      "sha256": "21f0a3af7b190f079ad24afa692fc093fbc164727f06192dbc2d3ff5919dbe59",
+      "htmlSha256": "36476fc0eb27ffd9160a95f0c642dca5c1071ced63330c30cf4bbfb7815c9526"
+    }
+  ]
+}

@@ -476,6 +476,98 @@
   color: var(--text-secondary);
 }
 
+/* --- reader-first card ---------------------------------------------------- */
+
+.app-highlights ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.app-highlights li {
+  position: relative;
+  padding: var(--space-2) var(--space-3) var(--space-2) calc(var(--space-3) + 14px);
+  border-radius: var(--radius-md);
+  background: var(--panel-bg-strong);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.app-highlights li::before {
+  content: '';
+  position: absolute;
+  left: var(--space-3);
+  top: calc(var(--space-2) + 0.45em);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-hover);
+  box-shadow: 0 0 8px var(--accent-hover);
+}
+
+.app-friendly {
+  margin: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.app-friendly-row {
+  display: grid;
+  grid-template-columns: minmax(7.5em, 40%) 1fr;
+  gap: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--panel-border);
+  font-size: var(--text-sm);
+}
+
+.app-friendly-row dt {
+  color: var(--text-secondary);
+}
+
+.app-friendly-row dd {
+  margin: 0;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.app-friendly-hint {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.app-card-details {
+  margin-top: var(--space-4);
+  border-top: 1px solid var(--panel-border);
+  padding-top: var(--space-2);
+}
+
+.app-card-details > summary {
+  cursor: pointer;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  padding: var(--space-1) 0;
+}
+
+.app-card-details > summary:hover,
+.app-card-details > summary:focus-visible {
+  color: var(--text-primary);
+}
+
+.app-region-info > summary {
+  cursor: pointer;
+  color: var(--text-primary);
+}
+
+.app-region-info ul {
+  margin: var(--space-1) 0;
+  padding-left: var(--space-4);
+}
+
 /* --- honesty notice ------------------------------------------------------- */
 
 .app-scene-honesty {

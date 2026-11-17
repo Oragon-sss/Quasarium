@@ -161,6 +161,8 @@ test('the Sun renders the disclosed photosphere and retains the historical UV so
   expect((await surface(page, 'sun'))?.materialUuid).toBe(before.materialUuid);
   const card = page.getByRole('button', { name: 'Карточка', exact: true });
   if (await card.isVisible()) await card.click();
+  // Disclosures live in the folded «Как это нарисовано» block since P1-03.
+  await page.getByText('Как это нарисовано', { exact: true }).click();
   await expect(page.getByRole('link', { name: 'Грануляция и пятна · NSO / Inouye' })).toBeVisible();
   await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText('не фотография');
   await page.getByText('Прежняя УФ-карта · архив', { exact: true }).click();

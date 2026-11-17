@@ -1,0 +1,151 @@
+{
+  "id": "moon",
+  "kind": "moon",
+  "parentId": "earth",
+  "names": {
+    "ru": "Луна",
+    "en": "Moon"
+  },
+  "physical": {
+    "radiusKm": 1737.4,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": 7.345789071513118e+22,
+    "densityGCm3": 3.344,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 384400,
+    "eccentricity": 0.0554,
+    "inclinationDeg": 5.16,
+    "orbitalPeriodDays": 27.322,
+    "longitudeOfAscendingNodeDeg": 125.08,
+    "argumentOfPeriapsisDeg": 318.15,
+    "meanAnomalyAtEpochDeg": 135.27,
+    "epoch": "2000-01-01.5",
+    "referenceFrame": "mean ecliptic and equinox of J2000",
+    "epochJdTdb": 2451545
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": false
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "moon"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.1
+    },
+    {
+      "field": "physical.massKg",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published GM of 4902.8 km^3/s^2 using the CODATA 2018 gravitational constant G = 6.6743e-20 km^3 kg^-1 s^-2."
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.001
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "note": "No ring system is attributed to this satellite by the sources consulted."
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean satellite elements DE405/LE405",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    }
+  ],
+  "todo": [
+    "TODO(data): environment.meanTemperatureK — no source consulted published it",
+    "TODO(data): environment.atmosphere — needs a citable source",
+    "TODO(data): physical.axialTiltDeg — needs a citable source",
+    "TODO(data): highlights — editorial text, needs review before release",
+    "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+    "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
+  ]
+}

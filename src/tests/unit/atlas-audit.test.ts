@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { isPlaceholderBody, PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
+import { PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
+import { hasActiveMap } from '@visual/bodies/surfaceStyles';
 import { validateCatalogue } from '@data/schema/celestialBody';
 import { LEGACY_ORBIT_IDS, LEGACY_ORBIT_ROOT } from '../../../scripts/legacy-moon-orbits';
 import { PARENT_COUNTS, PARENT_COUNT_ROOT } from '../../../scripts/parent-moon-counts';
@@ -12,6 +13,10 @@ import {
   todoFields,
   validatePlan,
 } from '../../../scripts/atlas-audit';
+import { LATER_LAYER_IDS } from '../../../scripts/later-layers';
+
+/** Exact records before the P1-03 fact sheet/highlights layers (historical TODO inventory). */
+const P1_03_BEFORE = 'data/raw-snapshots/p1-03-before-2026-11-17';
 
 const plan = atlasPlanSchema.parse(JSON.parse(readFileSync('docs/atlas/plan.json', 'utf8')));
 const catalogue = validateCatalogue(
@@ -28,7 +33,7 @@ describe('body readiness registry', () => {
     expect(validatePlan(plan, bodies)).toEqual([]);
     expect(plan.bodies.map((row) => row.id).sort()).toEqual([...PROTOTYPE_IDS].sort());
     for (const row of plan.bodies)
-      expect(row.liveMaterial === 'placeholder', row.id).toBe(isPlaceholderBody(row.id));
+      expect(row.liveMaterial, row.id).toBe(hasActiveMap(row.id) ? 'mapped' : 'procedural');
   });
 
   it('rejects missing, duplicate and orphan rows', () => {
@@ -59,8 +64,9 @@ describe('body readiness registry', () => {
     const broken = structuredClone(plan);
     Object.assign(broken.bodies[1]!, { approval: 'accepted' });
     expect(atlasPlanSchema.safeParse(broken).success).toBe(false);
-    broken.bodies[1]!.liveMaterial = 'mapped';
-    expect(validatePlan(broken, bodies)).toContain('mercury: mapped without map metadata');
+    const venus = broken.bodies.find((row) => row.id === 'venus')!;
+    venus.liveMaterial = 'mapped';
+    expect(validatePlan(broken, bodies)).toContain('venus: mapped without map metadata');
   });
 
   it('expands comma-shorthand and fails closed on unknown fields/policies', () => {
@@ -107,7 +113,9 @@ describe('body readiness registry', () => {
             ? auditBody(JSON.parse(readFileSync(`${PARENT_COUNT_ROOT}/${row.id}-before.json`, 'utf8')))
             : LEGACY_ORBIT_IDS.some((id) => id === row.id)
               ? auditBody(JSON.parse(readFileSync(`${LEGACY_ORBIT_ROOT}/${row.id}-before.json`, 'utf8')))
-              : row,
+              : LATER_LAYER_IDS.includes(row.id)
+                ? auditBody(JSON.parse(readFileSync(`${P1_03_BEFORE}/${row.id}-before.json`, 'utf8')))
+                : row,
       );
     expect(historical.flatMap((row) => row.declared)).toHaveLength(168);
     expect(audit.totals.declaredTodos).toBeGreaterThan(168);
@@ -130,10 +138,11 @@ describe('body readiness registry', () => {
     const result = renderAtlas(plan, bodies);
     const matrixRows = result.markdown.split('\n').filter((line) => line.startsWith('| ['));
     expect(matrixRows).toHaveLength(486);
-    const jupiter = matrixRows.find((line) => line.includes('jupiter.json'))!;
-    expect(jupiter).toContain('Сохранена, НЕ активна');
-    expect(jupiter).toContain('Болванка');
-    expect(matrixRows.filter((line) => line.includes('Ждёт владельца'))).toHaveLength(3);
+    const titan = matrixRows.find((line) => line.includes('/titan.json'))!;
+    expect(titan).toContain('Сохранена, НЕ активна');
+    expect(titan).toContain('Процедурная модель');
+    expect(matrixRows.find((line) => line.includes('/jupiter.json'))).toContain('Активна');
+    expect(matrixRows.filter((line) => line.includes('Ждёт владельца'))).toHaveLength(486);
     expect(result.markdown).toContain(plan.scopeDecision);
     expect(result.markdown).toContain('Ни одно тело пока не принято целиком');
   });

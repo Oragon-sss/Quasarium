@@ -1,0 +1,106 @@
+{
+  "baselineCommit": "1ecf903f14088245816f0528aec3ef6be134c099",
+  "note": "Exact body records before the P1-03 fact sheet and highlights layers.",
+  "records": [
+    {
+      "id": "callisto",
+      "file": "callisto-before.json",
+      "sha256": "edbd0af1e81e00dd21b12e84ab2a2133de10efae92225b9929e629cd0d90d112"
+    },
+    {
+      "id": "ceres",
+      "file": "ceres-before.json",
+      "sha256": "c6ee5e8395907385f8ef4ae9e3cc13a0d6a8709cf1ab1ad615f5a4df0ca1a4b4"
+    },
+    {
+      "id": "earth",
+      "file": "earth-before.json",
+      "sha256": "25dabcf9ed1cb2252c485ddecab5b8f2ec0af18b6ad3118519e5fc5961672b48"
+    },
+    {
+      "id": "enceladus",
+      "file": "enceladus-before.json",
+      "sha256": "5402579d4335703881b9e0030ab8ca6d56876fc43aa25f2788cf43e0c5f1b2cf"
+    },
+    {
+      "id": "europa",
+      "file": "europa-before.json",
+      "sha256": "eec495a18cc591188c6348081933217c30807090be90544cb13d4460288ab7f5"
+    },
+    {
+      "id": "ganymede",
+      "file": "ganymede-before.json",
+      "sha256": "800715f9ab8642e31934259524dd48323e975f0e55b041d61b80f301a6676895"
+    },
+    {
+      "id": "io",
+      "file": "io-before.json",
+      "sha256": "bb751bb95a6c5e6585eccb2a1d6d1a422282c3f4359cfefdc20a4fe22b2316d0"
+    },
+    {
+      "id": "jupiter",
+      "file": "jupiter-before.json",
+      "sha256": "14cda466cc17af0bff89bd2e778318d4126fc8b20cf3e1e972975393e20bbc4b"
+    },
+    {
+      "id": "mars",
+      "file": "mars-before.json",
+      "sha256": "179d0a0d30d79b0fb62a6a75e19f305a15b98be1ccd2c40a751269c48e0c31b2"
+    },
+    {
+      "id": "mercury",
+      "file": "mercury-before.json",
+      "sha256": "50cd85f49d88a87c43ffe1519d830fc8682367cacc947b6815d50693e333d93a"
+    },
+    {
+      "id": "moon",
+      "file": "moon-before.json",
+      "sha256": "aa755f134eb315e887fa4cf580c8b404f74f65eb11d9f9e51e9c01d0499464df"
+    },
+    {
+      "id": "neptune",
+      "file": "neptune-before.json",
+      "sha256": "2d681b2384df7aa61db170897ae9ac6620f69a2166d80b5bfb0a86f762dbf94c"
+    },
+    {
+      "id": "phobos",
+      "file": "phobos-before.json",
+      "sha256": "679df207d0c3e0c42f2f30f0e2f175dcb6da70c65650ec1ae05d9729162cf1a6"
+    },
+    {
+      "id": "pluto",
+      "file": "pluto-before.json",
+      "sha256": "6b0c0fd0e8963084bf9850f33f842a44b4499422af5cfcc2c20279edac3e21f4"
+    },
+    {
+      "id": "saturn",
+      "file": "saturn-before.json",
+      "sha256": "fa0e4f0a21c6f2cbbc8f9c32e3c83dc5b310ed9875802d8cd08f06a68f186986"
+    },
+    {
+      "id": "sun",
+      "file": "sun-before.json",
+      "sha256": "bdad6aaf572ef9559868906e8369558b8dd6939556ae9e5610dbc6bf93c8779c"
+    },
+    {
+      "id": "titan",
+      "file": "titan-before.json",
+      "sha256": "ceaa693b95b9d5ed3acb1f6d9a89c5dee454783cfb52ccb1ea7a1412a800f6ac"
+    },
+    {
+      "id": "triton",
+      "file": "triton-before.json",
+      "sha256": "bda3fe8e48e820ad7627324ba7b331d6afd7d71b66b12ea02f7d84fadb9f92c9"
+    },
+    {
+      "id": "uranus",
+      "file": "uranus-before.json",
+      "sha256": "5bcc52d5669e353c08264dac53699580c56d067b999eba003ad58aab5a0b7f1e"
+    },
+    {
+      "id": "venus",
+      "file": "venus-before.json",
+      "sha256": "e5943f20364a79aea6803f934fa0a01f31dbcc16a6ad8e20d366c5fd39485d8c"
+    }
+  ]
+}

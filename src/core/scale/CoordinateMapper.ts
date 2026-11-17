@@ -38,10 +38,6 @@ export function prototypeShape(id: string): [number, number, number] {
   return id === 'haumea' ? [1.4, 0.72, 1] : [1, 1, 1];
 }
 
-export function isPlaceholderBody(id: string): boolean {
-  return isPrototypeBody(id) && !['sun', 'earth', 'moon'].includes(id);
-}
-
 export interface ScientificPosition {
   /** Kilometres from the origin of the current level (the Sun, or the parent planet). */
   x: number;

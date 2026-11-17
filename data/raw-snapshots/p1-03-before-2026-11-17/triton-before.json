@@ -1,0 +1,167 @@
+{
+  "id": "triton",
+  "kind": "moon",
+  "parentId": "neptune",
+  "names": {
+    "ru": "Тритон",
+    "en": "Triton"
+  },
+  "physical": {
+    "radiusKm": 1352.6,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": 2.1402925550244972e+22,
+    "densityGCm3": 2.0649,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 354800,
+    "eccentricity": 0,
+    "inclinationDeg": 157.3,
+    "orbitalPeriodDays": 5.8792,
+    "longitudeOfAscendingNodeDeg": 177.7,
+    "argumentOfPeriapsisDeg": 0,
+    "meanAnomalyAtEpochDeg": 63,
+    "epoch": "2000-01-01.5",
+    "referenceFrame": "Neptune equator, PCK00011 pole frozen at J2000; node on ICRF equator",
+    "epochJdTdb": 2451545,
+    "framePoleRaDeg": 299.33373895877264,
+    "framePoleDecDeg": 42.95035902184485
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": false
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "triton"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 2.4
+    },
+    {
+      "field": "physical.massKg",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published GM of 1428.49546 km^3/s^2 using the CODATA 2018 gravitational constant G = 6.6743e-20 km^3 kg^-1 s^-2."
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.011
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "note": "No ring system is attributed to this satellite by the sources consulted."
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Published e=0 at table precision; not proof of an exactly circular physical orbit. Rounded mean elements, not a precise ephemeris."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean elements NEP098",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "Source row code 801, NEP098; angles unchanged, node origin on ICRF equator. Mean orbit for education, NOT precise/current ephemeris. Gregorian TDB calendar converted to JD without UTC/leap-second conversion."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "JPL mean elements NEP098 + NAIF PCK00011",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-29",
+      "note": "PCK Neptune RA=299.36+0.70 sin(N), Dec=43.46-0.51 cos(N), N=357.85deg at J2000. Fixed evaluated plane, not time-varying SPICE orientation."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "JPL mean elements NEP098 + NAIF PCK00011",
+      "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "retrievedAt": "2026-10-29",
+      "note": "PCK Neptune RA=299.36+0.70 sin(N), Dec=43.46-0.51 cos(N), N=357.85deg at J2000. Fixed evaluated plane, not time-varying SPICE orientation."
+    }
+  ],
+  "todo": [
+    "TODO(data): environment.meanTemperatureK — no source consulted published it",
+    "TODO(data): environment.atmosphere — needs a citable source",
+    "TODO(data): physical.axialTiltDeg — needs a citable source",
+    "TODO(data): highlights — editorial text, needs review before release",
+    "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+    "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
+  ]
+}

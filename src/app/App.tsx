@@ -11,13 +11,10 @@ import { useSceneTools } from '@app/useSceneTools';
 import { isWebGLAvailable } from '@core/performance/webglSupport';
 import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import {
-  coordinateMapper,
-  isPrototypeBody,
-  isPlaceholderBody,
-  PROTOTYPE_DISCLOSURE,
-} from '@core/scale/CoordinateMapper';
-import { PLACEHOLDER_DISCLOSURE } from '@visual/bodies/PlaceholderMaterial';
+import { coordinateMapper, isPrototypeBody, PROTOTYPE_DISCLOSURE } from '@core/scale/CoordinateMapper';
+import { hasActiveMap, PROCEDURAL_DISCLOSURE } from '@visual/bodies/surfaceStyles';
+import { friendlyFacts, kindLabel } from './bodyFacts';
+import { ATMOSPHERE_HALOS, ATMOSPHERE_HALO_DISCLOSURE } from '@visual/bodies/AtmosphereHalo';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
 import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
@@ -25,6 +22,8 @@ import './App.css';
 import SatelliteCatalogue from './SatelliteCatalogue';
 import { INITIAL_CATALOGUE, useSatelliteCatalogueRoute } from './routes/useSatelliteCatalogueRoute';
 import { BELT_DISCLOSURE } from '@core/scale/mainBelt';
+import { HELIOSPHERE_DISCLOSURE, KUIPER_DISCLOSURE, OORT_DISCLOSURE } from '@core/scale/outerRegions';
+import { REGIONS, type Region } from '@data/regionFacts';
 import { hasRingModel } from '@core/scale/ringLayout';
 import { isSchematicBody } from '@core/scale/CoordinateMapper';
 import { STRUCTURE_SOURCES } from '@data/structures';
@@ -73,6 +72,11 @@ export function App() {
   const searchRef = useRef<HTMLInputElement>(null);
   const [inspectionLight, setInspectionLight] = useState(true);
   const [showBelt, setShowBelt] = useState(true);
+  const [regions, setRegions] = useState<Record<Region['id'], boolean>>({
+    kuiper: true,
+    heliosphere: true,
+    oort: true,
+  });
   const [showRings, setShowRings] = useState(true);
   const [populations, setPopulations] = useState({ trojan: true, 'near-earth': true, centaur: true });
   const studyLightControl = (
@@ -462,6 +466,7 @@ export function App() {
                   inspectionLight={inspectionLight}
                   showBelt={showBelt}
                   showRings={showRings}
+                  regions={regions}
                   populations={populations}
                 />
               </Canvas>
@@ -516,6 +521,17 @@ export function App() {
                   />{' '}
                   Кольца
                 </label>
+                {REGIONS.map((region) => (
+                  <label key={region.id} className="app-map-light">
+                    <input
+                      type="checkbox"
+                      checked={regions[region.id]}
+                      onChange={(event) => setRegions((r) => ({ ...r, [region.id]: event.target.checked }))}
+                    />{' '}
+                    {region.name}
+                    {region.id === 'oort' && ' (схема)'}
+                  </label>
+                ))}
                 {POPULATION_GROUPS.map((group) => (
                   <label key={group} className="app-map-light">
                     <input
@@ -535,6 +551,20 @@ export function App() {
                     {POPULATION_LABELS[group.id as keyof typeof POPULATION_LABELS]} · {group.records.length}{' '}
                     точек · JPL
                   </a>
+                ))}
+                {REGIONS.map((region) => (
+                  <details key={region.id} className="app-region-info">
+                    <summary>{region.name}: что это</summary>
+                    <ul>
+                      {region.facts.map((fact) => (
+                        <li key={fact.text}>{fact.text}</li>
+                      ))}
+                    </ul>
+                    <p>{REGION_DISCLOSURES[region.id]}</p>
+                    <a href={region.source} target="_blank" rel="noreferrer">
+                      Источник · NASA Science
+                    </a>
+                  </details>
                 ))}
                 <p>{BELT_DISCLOSURE}</p>
                 <a href={STRUCTURE_SOURCES.belt} target="_blank" rel="noreferrer">
@@ -677,6 +707,12 @@ export function App() {
   );
 }
 
+const REGION_DISCLOSURES: Record<Region['id'], string> = {
+  kuiper: KUIPER_DISCLOSURE,
+  heliosphere: HELIOSPHERE_DISCLOSURE,
+  oort: OORT_DISCLOSURE,
+};
+
 const LEVEL_LABELS: Record<string, string> = {
   SOLAR_SYSTEM: 'Солнечная система',
   PLANET_SYSTEM: 'Система планеты',
@@ -695,6 +731,7 @@ function BodyCard({ id }: { id: string }) {
   const body = objectRegistry.require(id).body;
   const map = surfaceMaps[id];
 
+  const friendly = friendlyFacts(body);
   const rows: Array<[string, string]> = [];
   if (body.physical.radiusKm !== null)
     rows.push(
@@ -725,8 +762,35 @@ function BodyCard({ id }: { id: string }) {
   return (
     <article>
       <h2 className="app-card-title">{body.names.ru}</h2>
-      <p className="app-card-subtitle">{body.names.en}</p>
-      {body.kind === 'dwarf_planet' && <p className="app-card-note">Карликовая планета</p>}
+      <p className="app-card-subtitle">
+        {kindLabel(body)} · {body.names.en}
+      </p>
+      {body.highlights.length > 0 && (
+        <section className="app-highlights" aria-label="Интересно знать">
+          <h3 className="app-card-section">Интересно знать</h3>
+          <ul>
+            {body.highlights.map((fact) => (
+              <li key={fact}>{fact}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {friendly.length > 0 && (
+        <>
+          <h3 className="app-card-section">Главное в цифрах</h3>
+          <dl className="app-friendly">
+            {friendly.map((fact) => (
+              <div key={fact.label} className="app-friendly-row">
+                <dt>{fact.label}</dt>
+                <dd>
+                  {fact.value}
+                  {fact.hint && <span className="app-friendly-hint">{fact.hint}</span>}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </>
+      )}
       {body.kind === 'small_body' && (
         <p className="app-card-note">
           Малое тело ·{' '}
@@ -745,192 +809,214 @@ function BodyCard({ id }: { id: string }) {
           относиться к давним измерениям.
         </p>
       )}
-      {id === 'chariklo' && (
-        <p className="app-card-note">У Харикло есть кольца; их визуализация ещё не добавлена.</p>
-      )}
-      {['jupiter', 'uranus', 'neptune', 'saturn'].includes(id) && (
-        <p className="app-card-note app-art-disclosure">
-          Расстояния спутников сжаты логарифмически; орбиты учебные, не текущая эфемерида.
-          {id === 'saturn' && ' Дополнительно сохранён условный зазор над кольцами в перицентре.'}
-          {['jupiter', 'saturn'].includes(id) &&
-            ' Далёкие спутники показаны условными точками, отдельные траектории — при выборе.'}
-          {' Неизвестный радиус не означает измеренный размер условной сферы.'}
-        </p>
-      )}
-      {isSchematicBody(id) && (
-        <p className="app-card-note app-art-disclosure">
-          Условное размещение: проверенная орбита в этом наборе не задана. Спутник неподвижен относительно
-          родителя, линия орбиты не показана. Размер условный; это не наблюдённое положение или форма.
-        </p>
-      )}
-      {body.kind === 'moon' && body.parentId === 'neptune' && (
-        <p className="app-card-note app-art-disclosure">
-          Семейство Нептуна: средние элементы описывают учебную орбиту, не точное положение даже на исходную
-          эпоху. Расстояния сжаты логарифмически.
-          {body.physical.radiusKm === null
-            ? ' Радиус в этом наборе не принят; размер сферы выбран только для видимости.'
-            : ' Малая модель увеличена для видимости; её форма условна.'}
-        </p>
-      )}
-      {body.kind === 'moon' && body.parentId === 'uranus' && body.id.startsWith('uranus-') && (
-        <p className="app-card-note app-art-disclosure">
-          Семейство Урана: средние элементы задают учебную орбиту, не точное положение. Расстояния сжаты
-          логарифмически.
-          {body.physical.radiusKm === null
-            ? ' Радиус в этом наборе не принят; размер сферы условный.'
-            : ' Радиус — историческое среднее IAU2015 из PCK, не современная точная модель формы.'}
-        </p>
-      )}
-      {body.kind === 'moon' &&
-        !isSchematicBody(id) &&
-        ['jupiter', 'saturn'].includes(body.parentId ?? '') &&
-        (body.id.startsWith('jupiter-') || body.id.startsWith('saturn-')) && (
+      <details className="app-card-details">
+        <summary>Как это нарисовано</summary>
+        {id === 'chariklo' && (
+          <p className="app-card-note">У Харикло есть кольца; их визуализация ещё не добавлена.</p>
+        )}
+        {['jupiter', 'uranus', 'neptune', 'saturn'].includes(id) && (
           <p className="app-card-note app-art-disclosure">
-            Средние элементы задают учебную орбиту, не точное положение. Расстояния сжаты логарифмически.
-            Вдали спутники показаны условными точками; траектории нерегулярных — при выборе.
-            {body.parentId === 'saturn' &&
-              ' Обмен орбитами Януса и Эпиметея и резонансы здесь не моделируются.'}
-            {body.physical.radiusKm === null
-              ? ' Радиус в этом наборе не принят; размер сферы условный.'
-              : ' Средний радиус по JPL не описывает форму; сфера увеличена для видимости.'}
+            Расстояния спутников сжаты логарифмически; орбиты учебные, не текущая эфемерида.
+            {id === 'saturn' && ' Дополнительно сохранён условный зазор над кольцами в перицентре.'}
+            {['jupiter', 'saturn'].includes(id) &&
+              ' Далёкие спутники показаны условными точками, отдельные траектории — при выборе.'}
+            {' Неизвестный радиус не означает измеренный размер условной сферы.'}
           </p>
         )}
-      {id === 'haumea' && (
-        <p className="app-card-note">
-          Хаумеа вытянута. Здесь показан условный эллипсоид: пропорции и ориентация художественные, не
-          измеренная трёхосная модель. Табличный средний радиус не описывает её полную форму; кольцо ещё не
-          визуализировано.
-        </p>
-      )}
-      <h3 className="app-card-section">Визуальные материалы</h3>
-      {continuous && surfaceStyle === 'illustrated' && supportsIllustration(id) && (
-        <p className="app-card-note app-art-disclosure">{ILLUSTRATED_DISCLOSURE}</p>
-      )}
-      {hasRingModel(id) && (
-        <p className="app-card-note">
-          {id === 'saturn' || id === 'uranus' ? (
-            'Кольца: художественный профиль, не измеренная карта. Полосы, прозрачность и наклон условные.'
-          ) : (
-            <>
-              Кольца: радиальные размеры по{' '}
+        {isSchematicBody(id) && (
+          <p className="app-card-note app-art-disclosure">
+            Условное размещение: проверенная орбита в этом наборе не задана. Спутник неподвижен относительно
+            родителя, линия орбиты не показана. Размер условный; это не наблюдённое положение или форма.
+          </p>
+        )}
+        {body.kind === 'moon' && body.parentId === 'neptune' && (
+          <p className="app-card-note app-art-disclosure">
+            Семейство Нептуна: средние элементы описывают учебную орбиту, не точное положение даже на исходную
+            эпоху. Расстояния сжаты логарифмически.
+            {body.physical.radiusKm === null
+              ? ' Радиус в этом наборе не принят; размер сферы выбран только для видимости.'
+              : ' Малая модель увеличена для видимости; её форма условна.'}
+          </p>
+        )}
+        {body.kind === 'moon' && body.parentId === 'uranus' && body.id.startsWith('uranus-') && (
+          <p className="app-card-note app-art-disclosure">
+            Семейство Урана: средние элементы задают учебную орбиту, не точное положение. Расстояния сжаты
+            логарифмически.
+            {body.physical.radiusKm === null
+              ? ' Радиус в этом наборе не принят; размер сферы условный.'
+              : ' Радиус — историческое среднее IAU2015 из PCK, не современная точная модель формы.'}
+          </p>
+        )}
+        {body.kind === 'moon' &&
+          !isSchematicBody(id) &&
+          ['jupiter', 'saturn'].includes(body.parentId ?? '') &&
+          (body.id.startsWith('jupiter-') || body.id.startsWith('saturn-')) && (
+            <p className="app-card-note app-art-disclosure">
+              Средние элементы задают учебную орбиту, не точное положение. Расстояния сжаты логарифмически.
+              Вдали спутники показаны условными точками; траектории нерегулярных — при выборе.
+              {body.parentId === 'saturn' &&
+                ' Обмен орбитами Януса и Эпиметея и резонансы здесь не моделируются.'}
+              {body.physical.radiusKm === null
+                ? ' Радиус в этом наборе не принят; размер сферы условный.'
+                : ' Средний радиус по JPL не описывает форму; сфера увеличена для видимости.'}
+            </p>
+          )}
+        {id === 'haumea' && (
+          <p className="app-card-note">
+            Хаумеа вытянута. Здесь показан условный эллипсоид: пропорции и ориентация художественные, не
+            измеренная трёхосная модель. Табличный средний радиус не описывает её полную форму; кольцо ещё не
+            визуализировано.
+          </p>
+        )}
+        <h3 className="app-card-section">Визуальные материалы</h3>
+        {continuous && ATMOSPHERE_HALOS[id] && <p className="app-card-note">{ATMOSPHERE_HALO_DISCLOSURE}</p>}
+        {continuous && surfaceStyle === 'illustrated' && supportsIllustration(id) && (
+          <p className="app-card-note app-art-disclosure">{ILLUSTRATED_DISCLOSURE}</p>
+        )}
+        {hasRingModel(id) && (
+          <p className="app-card-note">
+            {id === 'saturn' || id === 'uranus' ? (
+              'Кольца: художественный профиль, не измеренная карта. Полосы, прозрачность и наклон условные.'
+            ) : (
+              <>
+                Кольца: радиальные размеры по{' '}
+                <a
+                  href={id === 'jupiter' ? STRUCTURE_SOURCES.jupiter : STRUCTURE_SOURCES.neptune}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  источнику
+                </a>
+                . Яркость и тонкие линии усилены для изучения, ориентация условная;{' '}
+                {id === 'neptune'
+                  ? 'дуги — иллюстрация, не положение на сегодня.'
+                  : 'пылевые кольца показаны условно, без измеренной фотометрии.'}
+              </>
+            )}{' '}
+            Геометрические тени планеты и колец рассчитаны для направленного света; рассеяние в частицах,
+            точная оптическая толщина и актуальная ориентация оси не моделируются.
+          </p>
+        )}
+        {continuous && id !== 'sun' && !hasActiveMap(id) ? (
+          <div className="app-card-note">
+            <p>{PROCEDURAL_DISCLOSURE}</p>
+            {id === 'titan' && map && (
+              <details>
+                <summary>Карта поверхности в инфракрасном свете</summary>
+                <a href={map.source} target="_blank" rel="noreferrer">
+                  {map.name}
+                </a>
+                <p>{map.description}</p>
+                <p>
+                  {map.credit} · карта сохранена в проекте; в видимом свете Титан скрыт оранжевой дымкой,
+                  поэтому она не показана на модели.
+                </p>
+              </details>
+            )}
+          </div>
+        ) : id === 'sun' ? (
+          <div className="app-card-note">
+            <p>{SOLAR_DISCLOSURE}</p>
+            <p>
+              <a href={SOLAR_REFERENCES.granulation} target="_blank" rel="noreferrer">
+                Грануляция и пятна · NSO / Inouye
+              </a>
+              {' · '}
+              <a href={SOLAR_REFERENCES.layers} target="_blank" rel="noreferrer">
+                Слои Солнца · NASA
+              </a>
+            </p>
+            <details>
+              <summary>Прежняя УФ-карта · архив</summary>
+              <a href={map!.source} target="_blank" rel="noreferrer">
+                {map!.name}
+              </a>
+              <p>{map!.description}</p>
+              <p>{map!.credit} · карта сохранена в проекте, сейчас не используется для диска.</p>
+            </details>
+          </div>
+        ) : map ? (
+          <div className="app-card-note">
+            <a href={map.source} target="_blank" rel="noreferrer">
+              {map.name}
+            </a>
+            <p>{map.description}</p>
+            {id === 'earth' && (
+              <p>
+                <a href={surfaceMaps['earth-clouds']!.source} target="_blank" rel="noreferrer">
+                  Источник облаков · NASA Blue Marble 2002
+                </a>
+                {' · '}
+                <a href={surfaceMaps['earth-water']!.source} target="_blank" rel="noreferrer">
+                  Маска воды · Natural Earth (public domain)
+                </a>
+              </p>
+            )}
+            <p>
+              {map.credit} ·{' '}
+              <a href={map.licenseUrl} target="_blank" rel="noreferrer">
+                {map.license}
+              </a>
+            </p>
+            <p>
+              Quasarium: уменьшение и WebP-сжатие. При сбое загрузки используется художественная замена.
+              Ориентация и освещение учебные; не текущий вид с Земли.
+            </p>
+            {(id === 'jupiter' || id === 'saturn') && (
+              <details>
+                <summary>Благодарности OPAL</summary>
+                <p>
+                  Использованы данные NASA/ESA HST, программа OPAL (PI: Amy Simon, GO13937), архив STScI,
+                  управляемый AURA по контракту NASA NAS 5-26555.{' '}
+                  <a href="https://doi.org/10.17909/T9G593" target="_blank" rel="noreferrer">
+                    DOI: 10.17909/T9G593
+                  </a>{' '}
+                  ·{' '}
+                  <a href="https://archive.stsci.edu/hlsp/opal" target="_blank" rel="noreferrer">
+                    OPAL и публикации Simon et al. 2015 / Wong et al. 2020
+                  </a>
+                  .
+                </p>
+              </details>
+            )}
+          </div>
+        ) : (
+          <p className="app-card-note">Художественная визуализация. Проверенная карта пока не подключена.</p>
+        )}
+      </details>
+
+      <details className="app-card-details">
+        <summary>Точные данные и источники</summary>
+        <dl className="app-facts">
+          {rows.map(([label, value]) => (
+            <div key={label} className="app-fact">
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <h3 className="app-card-section">Источники</h3>
+        <ul className="app-sources">
+          {sources.map((source) => (
+            <li key={source}>
               <a
-                href={id === 'jupiter' ? STRUCTURE_SOURCES.jupiter : STRUCTURE_SOURCES.neptune}
+                href={body.provenance.find((entry) => entry.source === source)!.sourceUrl}
                 target="_blank"
                 rel="noreferrer"
               >
-                источнику
+                {source}
               </a>
-              . Яркость и тонкие линии усилены для изучения, ориентация условная;{' '}
-              {id === 'neptune'
-                ? 'дуги — иллюстрация, не положение на сегодня.'
-                : 'пылевые кольца показаны условно, без измеренной фотометрии.'}
-            </>
-          )}{' '}
-          Геометрические тени планеты и колец рассчитаны для направленного света; рассеяние в частицах, точная
-          оптическая толщина и актуальная ориентация оси не моделируются.
-        </p>
-      )}
-      {continuous && isPlaceholderBody(id) ? (
-        <p className="app-card-note">{PLACEHOLDER_DISCLOSURE}</p>
-      ) : id === 'sun' ? (
-        <div className="app-card-note">
-          <p>{SOLAR_DISCLOSURE}</p>
-          <p>
-            <a href={SOLAR_REFERENCES.granulation} target="_blank" rel="noreferrer">
-              Грануляция и пятна · NSO / Inouye
-            </a>
-            {' · '}
-            <a href={SOLAR_REFERENCES.layers} target="_blank" rel="noreferrer">
-              Слои Солнца · NASA
-            </a>
-          </p>
-          <details>
-            <summary>Прежняя УФ-карта · архив</summary>
-            <a href={map!.source} target="_blank" rel="noreferrer">
-              {map!.name}
-            </a>
-            <p>{map!.description}</p>
-            <p>{map!.credit} · карта сохранена в проекте, сейчас не используется для диска.</p>
-          </details>
-        </div>
-      ) : map ? (
-        <div className="app-card-note">
-          <a href={map.source} target="_blank" rel="noreferrer">
-            {map.name}
-          </a>
-          <p>{map.description}</p>
-          {id === 'earth' && (
-            <p>
-              <a href={surfaceMaps['earth-clouds']!.source} target="_blank" rel="noreferrer">
-                Источник облаков · NASA Blue Marble 2002
-              </a>
-              {' · '}
-              <a href={surfaceMaps['earth-water']!.source} target="_blank" rel="noreferrer">
-                Маска воды · Natural Earth (public domain)
-              </a>
-            </p>
-          )}
-          <p>
-            {map.credit} ·{' '}
-            <a href={map.licenseUrl} target="_blank" rel="noreferrer">
-              {map.license}
-            </a>
-          </p>
-          <p>
-            Quasarium: уменьшение и WebP-сжатие. При сбое загрузки используется художественная замена.
-            Ориентация и освещение учебные; не текущий вид с Земли.
-          </p>
-          {(id === 'jupiter' || id === 'saturn') && (
-            <details>
-              <summary>Благодарности OPAL</summary>
-              <p>
-                Использованы данные NASA/ESA HST, программа OPAL (PI: Amy Simon, GO13937), архив STScI,
-                управляемый AURA по контракту NASA NAS 5-26555.{' '}
-                <a href="https://doi.org/10.17909/T9G593" target="_blank" rel="noreferrer">
-                  DOI: 10.17909/T9G593
-                </a>{' '}
-                ·{' '}
-                <a href="https://archive.stsci.edu/hlsp/opal" target="_blank" rel="noreferrer">
-                  OPAL и публикации Simon et al. 2015 / Wong et al. 2020
-                </a>
-                .
-              </p>
-            </details>
-          )}
-        </div>
-      ) : (
-        <p className="app-card-note">Художественная визуализация. Проверенная карта пока не подключена.</p>
-      )}
+            </li>
+          ))}
+        </ul>
 
-      <dl className="app-facts">
-        {rows.map(([label, value]) => (
-          <div key={label} className="app-fact">
-            <dt>{label}</dt>
-            <dd>{value}</dd>
-          </div>
-        ))}
-      </dl>
-
-      <h3 className="app-card-section">Источники</h3>
-      <ul className="app-sources">
-        {sources.map((source) => (
-          <li key={source}>
-            <a
-              href={body.provenance.find((entry) => entry.source === source)!.sourceUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {source}
-            </a>
-          </li>
-        ))}
-      </ul>
-
-      {body.todo.length > 0 && (
-        <p className="app-card-note">
-          Часть характеристик ещё не проверена или неизвестна. Пустое поле не означает нулевое значение.
-        </p>
-      )}
+        {body.todo.length > 0 && (
+          <p className="app-card-note">
+            Часть характеристик ещё не проверена или неизвестна. Пустое поле не означает нулевое значение.
+          </p>
+        )}
+      </details>
     </article>
   );
 }

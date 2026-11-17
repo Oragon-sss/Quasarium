@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef } from 'react';
 import { browseSatellites, satelliteLabel, satelliteSnapshot } from '@data/satelliteBrowser';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { isPlaceholderBody } from '@core/scale/CoordinateMapper';
+import { hasActiveMap } from '@visual/bodies/surfaceStyles';
 import type { CatalogueRoute } from './routes/useSatelliteCatalogueRoute';
 import './SatelliteCatalogue.css';
 
@@ -246,9 +246,9 @@ export default function SatelliteCatalogue({
                 </p>
                 <p>
                   {active
-                    ? isPlaceholderBody(selected.id)
-                      ? 'В сцене доступна условная модель. Детальная форма, поверхности и эффекты ещё готовятся.'
-                      : 'Модель доступна в сцене. Материалы и источники указаны в её карточке.'
+                    ? hasActiveMap(selected.id)
+                      ? 'Модель доступна в сцене с картой поверхности по снимкам. Источники указаны в её карточке.'
+                      : 'В сцене есть модель; поверхность нарисована условно, настоящей карты для неё нет.'
                     : 'Идентичность и принадлежность подтверждены источником. Доступные параметры приведены ниже; модель ещё не добавлена, положение в сцене для этой записи не задаётся.'}
                 </p>
                 <dl className="satellite-facts">

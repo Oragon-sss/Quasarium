@@ -14,7 +14,7 @@
     "densityGCm3": 1.27,
     "surfaceGravityMs2": 8.87,
     "rotationPeriodHours": -17.23992,
-    "axialTiltDeg": null
+    "axialTiltDeg": 97.8
   },
   "orbit": {
     "semiMajorAxisKm": 2870658170.655732,
@@ -28,11 +28,11 @@
     "referenceFrame": "mean ecliptic and equinox of J2000"
   },
   "environment": {
-    "meanTemperatureK": null,
+    "meanTemperatureK": 78.15,
     "minTemperatureK": null,
     "maxTemperatureK": null,
-    "atmosphere": null,
-    "hasRings": null
+    "atmosphere": "Водород 82,5%, гелий 15%, метан 2,3%",
+    "hasRings": true
   },
   "satellites": {
     "knownCount": 29,
@@ -69,7 +69,11 @@
       "uranus-s-2023-u1"
     ]
   },
-  "highlights": [],
+  "highlights": [
+    "Уран вращается «лёжа на боку» — его ось наклонена почти на 98°.",
+    "Голубовато-зелёный цвет Урану придаёт газ метан: он поглощает красный свет.",
+    "Первая планета, найденная в телескоп: её открыл Уильям Гершель в 1781 году."
+  ],
   "presentation": {
     "defaultTextureSet": "uranus"
   },
@@ -189,13 +193,42 @@
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/discovery.html",
       "retrievedAt": "2026-10-28",
       "note": "Confirmed membership in frozen2026-10-28 census; 29 natural satellites. Count is independent of featured/visible models. Date is source snapshot, not current-world census or edit date; raw source SHA verified offline."
+    },
+    {
+      "field": "physical.axialTiltDeg",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Obliquity to orbit from the comparative table; values above 90° mean retrograde rotation."
+    },
+    {
+      "field": "environment.meanTemperatureK",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Published as -195 °C, the temperature at the 1 bar level (no solid surface); converted with +273.15."
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Ring System? row of the comparative table."
+    },
+    {
+      "field": "environment.atmosphere",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html",
+      "retrievedAt": "2026-11-17",
+      "note": "Plain-language Russian summary, percentages rounded from the per-body fact sheet."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Uranus",
+      "sourceUrl": "https://science.nasa.gov/uranus/facts/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
-  "todo": [
-    "TODO(data): environment.meanTemperatureK — no source consulted published it",
-    "TODO(data): environment.atmosphere — needs a citable source",
-    "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
-    "TODO(data): environment.hasRings — needs a citable source, not assumed"
-  ]
+  "todo": []
 }

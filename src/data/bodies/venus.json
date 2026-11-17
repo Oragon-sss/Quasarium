@@ -14,7 +14,7 @@
     "densityGCm3": 5.243,
     "surfaceGravityMs2": 8.87,
     "rotationPeriodHours": -5832.432,
-    "axialTiltDeg": null
+    "axialTiltDeg": 177.4
   },
   "orbit": {
     "semiMajorAxisKm": 108209474.53737916,
@@ -28,18 +28,22 @@
     "referenceFrame": "mean ecliptic and equinox of J2000"
   },
   "environment": {
-    "meanTemperatureK": null,
+    "meanTemperatureK": 737.15,
     "minTemperatureK": null,
     "maxTemperatureK": null,
-    "atmosphere": null,
-    "hasRings": null
+    "atmosphere": "Очень плотная: углекислый газ 96,5%, азот 3,5%; давление у поверхности 92 бара",
+    "hasRings": false
   },
   "satellites": {
     "knownCount": 0,
     "knownCountAsOf": "2026-08-20",
     "featured": []
   },
-  "highlights": [],
+  "highlights": [
+    "Самая горячая планета Солнечной системы, хотя Меркурий ближе к Солнцу.",
+    "Венера вращается «задом наперёд»: Солнце там встаёт на западе.",
+    "Сутки на Венере (243 земных дня) длиннее её года (225 дней)."
+  ],
   "presentation": {
     "defaultTextureSet": "venus"
   },
@@ -152,13 +156,42 @@
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/",
       "retrievedAt": "2026-08-20",
       "note": "The page states that no planetary satellites are known around Mercury or Venus."
+    },
+    {
+      "field": "physical.axialTiltDeg",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Obliquity to orbit from the comparative table; values above 90° mean retrograde rotation."
+    },
+    {
+      "field": "environment.meanTemperatureK",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Published as 464 °C mean temperature; converted with +273.15. Local day/night values differ widely."
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Ring System? row of the comparative table."
+    },
+    {
+      "field": "environment.atmosphere",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+      "retrievedAt": "2026-11-17",
+      "note": "Plain-language Russian summary, percentages rounded from the per-body fact sheet."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Venus",
+      "sourceUrl": "https://science.nasa.gov/venus/venus-facts/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
-  "todo": [
-    "TODO(data): environment.meanTemperatureK — no source consulted published it",
-    "TODO(data): environment.atmosphere — needs a citable source",
-    "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
-    "TODO(data): environment.hasRings — needs a citable source, not assumed"
-  ]
+  "todo": []
 }

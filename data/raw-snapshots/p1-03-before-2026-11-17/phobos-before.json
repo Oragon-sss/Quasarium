@@ -1,0 +1,167 @@
+{
+  "id": "phobos",
+  "kind": "moon",
+  "parentId": "mars",
+  "names": {
+    "ru": "Фобос",
+    "en": "Phobos"
+  },
+  "physical": {
+    "radiusKm": 11.08,
+    "equatorialRadiusKm": null,
+    "polarRadiusKm": null,
+    "massKg": 10618341998411820,
+    "densityGCm3": 1.872,
+    "surfaceGravityMs2": null,
+    "rotationPeriodHours": null,
+    "axialTiltDeg": null
+  },
+  "orbit": {
+    "semiMajorAxisKm": 9375,
+    "eccentricity": 0.015,
+    "inclinationDeg": 1.1,
+    "orbitalPeriodDays": 0.3187,
+    "longitudeOfAscendingNodeDeg": 169.2,
+    "argumentOfPeriapsisDeg": 216.3,
+    "meanAnomalyAtEpochDeg": 189.7,
+    "epoch": "2000-01-01.5",
+    "referenceFrame": "JPL local Laplace plane; node on ICRF equator",
+    "epochJdTdb": 2451545,
+    "framePoleRaDeg": 317.7,
+    "framePoleDecDeg": 52.9
+  },
+  "environment": {
+    "meanTemperatureK": null,
+    "minTemperatureK": null,
+    "maxTemperatureK": null,
+    "atmosphere": null,
+    "hasRings": false
+  },
+  "satellites": null,
+  "highlights": [],
+  "presentation": {
+    "defaultTextureSet": "phobos"
+  },
+  "provenance": [
+    {
+      "field": "physical.radiusKm",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.04
+    },
+    {
+      "field": "physical.massKg",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "note": "Derived from the published GM of 0.0007087 km^3/s^2 using the CODATA 2018 gravitational constant G = 6.6743e-20 km^3 kg^-1 s^-2."
+    },
+    {
+      "field": "physical.densityGCm3",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "uncertainty": 0.076
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA/JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "retrievedAt": "2026-08-20",
+      "note": "No ring system is attributed to this satellite by the sources consulted."
+    },
+    {
+      "field": "orbit.semiMajorAxisKm",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.eccentricity",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.inclinationDeg",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.orbitalPeriodDays",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.longitudeOfAscendingNodeDeg",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.argumentOfPeriapsisDeg",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.meanAnomalyAtEpochDeg",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.epoch",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.epochJdTdb",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.referenceFrame",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.framePoleRaDeg",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "orbit.framePoleDecDeg",
+      "source": "JPL mean satellite elements MAR099",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "retrievedAt": "2026-11-12",
+      "note": "JPL code 401; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    }
+  ],
+  "todo": [
+    "TODO(data): environment.meanTemperatureK — no source consulted published it",
+    "TODO(data): environment.atmosphere — needs a citable source",
+    "TODO(data): physical.axialTiltDeg — needs a citable source",
+    "TODO(data): highlights — editorial text, needs review before release",
+    "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
+    "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
+  ]
+}

@@ -294,19 +294,23 @@ export function renderAtlas(plan: AtlasPlan, bodies: CelestialBody[]) {
     const audit = audits[index]!;
     const stored = surfaceMaps[row.id];
     const map =
-      row.liveMaterial === 'procedural'
-        ? 'Процедурная модель; УФ-карта только сохранена'
-        : row.liveMaterial === 'mapped'
-          ? 'Активна; права в asset-registry'
-          : stored
-            ? 'Сохранена, НЕ активна; права в asset-registry'
+      row.liveMaterial === 'mapped'
+        ? 'Активна; права в asset-registry'
+        : stored
+          ? 'Сохранена, НЕ активна; права в asset-registry'
+          : row.liveMaterial === 'procedural'
+            ? 'Нет; процедурная модель раскрыта в карточке'
             : 'Не выбрана; права будущего файла открыты';
     const model =
       row.liveMaterial === 'placeholder'
         ? hasRingModel(row.id)
           ? 'Болванка; учебные кольца реализованы локально, финальная оптика открыта'
           : 'Болванка; эффекты не начаты'
-        : row.id === 'sun'
+        : row.liveMaterial === 'procedural' && row.id !== 'sun'
+          ? hasRingModel(row.id)
+            ? 'Процедурная модель P3; учебные кольца, финальная оптика открыта'
+            : 'Процедурная модель P3; эффекты не финальны'
+          : row.id === 'sun'
           ? 'Реализованы учебные фотосфера/корона/нити'
           : row.id === 'earth'
             ? 'Реализованы вода/облака/дымка; движение P5'

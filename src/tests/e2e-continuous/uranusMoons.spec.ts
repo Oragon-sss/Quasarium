@@ -43,7 +43,9 @@ test('all29 Uranus catalogue entries have models; representative navigation reta
       'не точное положение',
     );
     if (id === 'uranus-iau-26' || id === 'uranus-s-2023-u1')
-      await expect(page.getByText(/Радиус в этом наборе не принят/)).toBeVisible();
+      await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText(
+        'Радиус в этом наборе не принят',
+      );
     const close = page.getByRole('button', { name: 'Закрыть карточку', exact: true });
     if (await close.isVisible()) await close.click();
     await page.goBack();

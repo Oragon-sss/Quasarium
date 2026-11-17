@@ -41,7 +41,10 @@ test('all16 Neptune catalogue entries have models; representative navigation ret
       'не точное положение',
     );
     if (id === 'neptune-iau-14' || id === 'neptune-s-2021-n1')
-      await expect(page.getByText(/Радиус в этом наборе не принят/)).toBeVisible();
+      // Folded into «Как это нарисовано» since P1-03; present, not hidden from the card.
+      await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText(
+        'Радиус в этом наборе не принят',
+      );
     const close = page.getByRole('button', { name: 'Закрыть карточку', exact: true });
     if (await close.isVisible()) await close.click();
     await page.goBack();

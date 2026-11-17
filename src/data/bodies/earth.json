@@ -14,7 +14,7 @@
     "densityGCm3": 5.5134,
     "surfaceGravityMs2": 9.8,
     "rotationPeriodHours": 23.93447232,
-    "axialTiltDeg": null
+    "axialTiltDeg": 23.4
   },
   "orbit": {
     "semiMajorAxisKm": 149598261.1504425,
@@ -28,11 +28,11 @@
     "referenceFrame": "mean ecliptic and equinox of J2000"
   },
   "environment": {
-    "meanTemperatureK": null,
+    "meanTemperatureK": 288.15,
     "minTemperatureK": null,
     "maxTemperatureK": null,
-    "atmosphere": null,
-    "hasRings": null
+    "atmosphere": "Азот 78%, кислород 21%, аргон около 1%; водяной пар около 1%",
+    "hasRings": false
   },
   "satellites": {
     "knownCount": 1,
@@ -41,7 +41,11 @@
       "moon"
     ]
   },
-  "highlights": [],
+  "highlights": [
+    "Земля — единственное известное место во Вселенной, где есть жизнь.",
+    "Большая часть поверхности Земли покрыта жидкой водой.",
+    "Ось Земли наклонена на 23,4° — поэтому у нас сменяются времена года."
+  ],
   "presentation": {
     "defaultTextureSet": "earth"
   },
@@ -163,13 +167,42 @@
       "sourceUrl": "https://science.nasa.gov/moon/facts/",
       "retrievedAt": "2026-10-28",
       "note": "Confirmed membership in frozen2026-10-28 census; 1 natural satellites. Count is independent of featured/visible models. Date is source snapshot, not current-world census or edit date; raw source SHA verified offline."
+    },
+    {
+      "field": "physical.axialTiltDeg",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Obliquity to orbit from the comparative table; values above 90° mean retrograde rotation."
+    },
+    {
+      "field": "environment.meanTemperatureK",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Published as 15 °C mean temperature; converted with +273.15. Local day/night values differ widely."
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Ring System? row of the comparative table."
+    },
+    {
+      "field": "environment.atmosphere",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "retrievedAt": "2026-11-17",
+      "note": "Plain-language Russian summary, percentages rounded from the per-body fact sheet."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Earth",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
-  "todo": [
-    "TODO(data): environment.meanTemperatureK — no source consulted published it",
-    "TODO(data): environment.atmosphere — needs a citable source",
-    "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
-    "TODO(data): environment.hasRings — needs a citable source, not assumed"
-  ]
+  "todo": []
 }

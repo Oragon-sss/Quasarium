@@ -10,6 +10,7 @@ import {
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { J2000_OBLIQUITY } from '@data/ephemeris/referenceFrame';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
+import { applyLaterLayers } from '../../../scripts/later-layers';
 
 describe('E5-C2 Neptune family', () => {
   it('ships exactly16 reproducible Neptune identities within180 moons, with no invented radii/spin', () => {
@@ -21,7 +22,7 @@ describe('E5-C2 Neptune family', () => {
         .sort(),
     ).toEqual(moons.map((b) => b.id).sort());
     expect(moons).toHaveLength(16);
-    for (const b of moons) expect(objectRegistry.require(b.id).body).toEqual(b);
+    for (const b of moons) expect(objectRegistry.require(b.id).body).toEqual(applyLaterLayers(b));
     expect(objectRegistry.all.filter((b) => b.kind === 'moon')).toHaveLength(465);
     expect(moons.filter((b) => b.physical.radiusKm === null)).toHaveLength(8);
     for (const b of moons.filter((b) => b.id !== 'triton')) expect(b.physical.rotationPeriodHours).toBeNull();

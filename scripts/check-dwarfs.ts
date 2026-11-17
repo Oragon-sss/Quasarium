@@ -1,4 +1,6 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+// Later layers (P1-03 fact sheet, highlights) are composed on top before comparison.
+import { applyLaterLayers } from './later-layers';
 import {
   buildDwarfSystems,
   DWARF_SOURCE_ROOT,
@@ -22,7 +24,7 @@ const bodies = buildDwarfSystems(
 );
 for (const body of bodies) {
   const path = `src/data/bodies/${body.id}.json`,
-    content = JSON.stringify(body, null, 2) + '\n';
+    content = JSON.stringify(applyLaterLayers(body), null, 2) + '\n';
   if (process.argv.includes('--write')) writeFileSync(path, content);
   else if (readFileSync(path, 'utf8') !== content) throw new Error(`Generated dwarf record drift: ${path}`);
 }

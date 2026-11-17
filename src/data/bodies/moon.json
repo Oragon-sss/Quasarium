@@ -12,9 +12,9 @@
     "polarRadiusKm": null,
     "massKg": 7.345789071513118e+22,
     "densityGCm3": 3.344,
-    "surfaceGravityMs2": null,
-    "rotationPeriodHours": null,
-    "axialTiltDeg": null
+    "surfaceGravityMs2": 1.6,
+    "rotationPeriodHours": 655.7,
+    "axialTiltDeg": 6.7
   },
   "orbit": {
     "semiMajorAxisKm": 384400,
@@ -29,14 +29,18 @@
     "epochJdTdb": 2451545
   },
   "environment": {
-    "meanTemperatureK": null,
+    "meanTemperatureK": 253.15,
     "minTemperatureK": null,
     "maxTemperatureK": null,
-    "atmosphere": null,
+    "atmosphere": "Почти вакуум: давление ночью около 3·10⁻¹⁵ бар",
     "hasRings": false
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Луна всегда повёрнута к Земле одной стороной; обратную сторону впервые сфотографировали в 1959 году.",
+    "Луна медленно удаляется от Земли — примерно на 2,5 см в год.",
+    "Астронавты «Аполлонов» привезли на Землю 382 кг лунных камней и грунта."
+  ],
   "presentation": {
     "defaultTextureSet": "moon"
   },
@@ -138,14 +142,49 @@
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
       "retrievedAt": "2026-11-12",
       "note": "JPL code 301; complete frozen DE405/LE405 mean-element row, 2000-01-01.5 TDB = JD2451545. J2000 ecliptic row is not rotated into a planetary plane. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "physical.axialTiltDeg",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Obliquity to orbit from the comparative table; values above 90° mean retrograde rotation."
+    },
+    {
+      "field": "environment.meanTemperatureK",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Published as -20 °C mean temperature; converted with +273.15. Local day/night values differ widely."
+    },
+    {
+      "field": "physical.surfaceGravityMs2",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Rounded comparative-table value."
+    },
+    {
+      "field": "physical.rotationPeriodHours",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Comparative-table rotation period; equals the orbital period because the Moon is tidally locked."
+    },
+    {
+      "field": "environment.atmosphere",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "retrievedAt": "2026-11-17",
+      "note": "Night-time surface pressure from the per-body fact sheet."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Moon",
+      "sourceUrl": "https://science.nasa.gov/moon/facts/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
-  "todo": [
-    "TODO(data): environment.meanTemperatureK — no source consulted published it",
-    "TODO(data): environment.atmosphere — needs a citable source",
-    "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
-    "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
-    "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
-  ]
+  "todo": []
 }

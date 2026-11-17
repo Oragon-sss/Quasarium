@@ -2,6 +2,11 @@
 
 Run with Python + Pillow. Downloads are pinned to published primary products.
 Originals stay in assets/source (ZIP backup, not Git); WebP derivatives ship.
+
+REDUCED products (P3, 2026-11-17) are multi-hundred-megabyte mosaics. By the
+owner's decision only a 4096 px JPEG master is kept in assets/source; the
+original's URL, byte size and SHA-256 are pinned in surface-provenance.json.
+Recreate a master with --cache DIR holding the downloaded original.
 """
 import csv
 import argparse
@@ -13,7 +18,7 @@ from urllib.request import urlopen
 from PIL import Image
 
 # The pinned Europa product has 192.7 Mpx; retain a finite safety limit.
-Image.MAX_IMAGE_PIXELS = 220_000_000
+Image.MAX_IMAGE_PIXELS = 400_000_000
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = [
@@ -27,10 +32,103 @@ SOURCES = [
     ("saturn", "https://archive.stsci.edu/missions/hlsp/opal/cycle32/saturn/hlsp_opal_hst_wfc3-uvis_saturn-2025a_f395n-f502n-f631n_v1_globalmap.tif", "https://archive.stsci.edu/hlsp/opal/opal-saturn-cycle-32", "NASA/ESA HST; OPAL; STScI/AURA", "Amy Simon and OPAL team", "CC-BY-4.0", "August 2025; atmospheric mosaic; F395N/F502N/F631N preview; unobserved pixels preserved"),
 ]
 
+USGS = "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/"
+USGS_PAGE = "https://astrogeology.usgs.gov/search/map/"
+# body, original url, landing page, org, author, licence, notes, colour handling
+REDUCED = [
+    ("mars", "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mars_Viking_MDIM21_ClrMosaic_1km.jpg", USGS_PAGE + "mars_viking_colorized_global_mosaic_232m", "USGS / NASA Ames / NASA Viking", "USGS Astrogeology; NASA Ames; Wikimedia Commons 1 km reduction", "Public domain", "Viking MDIM 2.1 colorized global mosaic; 1 km/px Commons reduction of the USGS 232 m product; colour from Viking orbiter filters, not a single photograph; season and dust state mixed", "color"),
+    ("mercury", USGS + "Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_665m.tif", USGS_PAGE + "mercury_messenger_global_mosaic_enhanced_color_665m", "USGS / NASA / JHUAPL / Carnegie MESSENGER", "MESSENGER MDIS team; USGS Astrogeology", "USGS-cite-authors", "MESSENGER MDIS enhanced-colour basemap reduced to luminance; enhanced false colours removed because Mercury looks nearly grey to the eye", "luma"),
+    ("io", USGS + "Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif", USGS_PAGE + "io_galileo_ssi_voyager_global_mosaic_color_merge_1km", "USGS / NASA Galileo and Voyager", "USGS Astrogeology; Galileo SSI and Voyager imaging teams", "USGS-cite-authors", "Galileo SSI and Voyager colour-merged global mosaic; colour approximates visible appearance; uneven resolution", "color"),
+    ("ganymede", USGS + "Ganymede_Voyager_GalileoSSI_global_mosaic_1km.tif", USGS_PAGE + "ganymede_voyager_galileo_ssi_global_mosaic_1km", "USGS / NASA Voyager and Galileo", "USGS Astrogeology; Voyager and Galileo SSI teams", "USGS-cite-authors", "Monochrome Voyager-Galileo global mosaic; uneven coverage", "mono"),
+    ("callisto", USGS + "Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif", USGS_PAGE + "callisto_voyager_galileo_ssi_global_mosaic_1km", "USGS / NASA Voyager and Galileo", "USGS Astrogeology; Voyager and Galileo SSI teams", "USGS-cite-authors", "Monochrome Voyager-Galileo global mosaic; uneven coverage", "mono"),
+    ("enceladus", USGS + "Enceladus_Cassini_mosaic_global_110m.tif", USGS_PAGE + "enceladus_cassini_iss_global_mosaic_110m", "USGS / NASA/JPL-Caltech/SSI Cassini", "Cassini ISS team; USGS Astrogeology", "USGS-cite-authors", "Monochrome Cassini ISS global mosaic", "mono"),
+    ("tethys", USGS + "Tethys_Cassini_mosaic_global_293m.tif", USGS_PAGE + "tethys_cassini_iss_global_mosaic_293m", "USGS / NASA/JPL-Caltech/SSI Cassini", "Cassini ISS team; USGS Astrogeology", "USGS-cite-authors", "Monochrome Cassini ISS global mosaic", "mono"),
+    ("dione", USGS + "Dione_Cassini_Voyager_mosaic_global_154m.tif", USGS_PAGE + "dione_cassini_voyager_global_mosaic_154m", "USGS / NASA Cassini and Voyager", "Cassini ISS and Voyager teams; USGS Astrogeology", "USGS-cite-authors", "Monochrome Cassini-Voyager global mosaic", "mono"),
+    # Rhea: the Voyager-only 833 m product covers scattered patches and the
+    # published file is truncated; Rhea stays a disclosed procedural model.
+    ("iapetus", USGS + "Iapetus_Cassini_Voyager_mosaic_global_783m.tif", USGS_PAGE + "iapetus_cassini_voyager_global_mosaic_803m", "USGS / NASA Cassini and Voyager", "Cassini ISS and Voyager teams; USGS Astrogeology", "USGS-cite-authors", "Monochrome Cassini-Voyager global mosaic; Voyager fills the poles; brightness normalised by the source, so the real dark/bright hemisphere contrast is not shown", "mono"),
+    ("triton", USGS + "Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif", USGS_PAGE + "triton_voyager_2_global_color_mosaic_600m", "USGS / NASA Voyager 2", "Voyager 2 imaging team; USGS Astrogeology", "USGS-cite-authors", "Voyager 2 colour mosaic; unobserved hemisphere filled by the source product", "color"),
+    ("pluto", USGS + "Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif", USGS_PAGE + "pluto_new_horizons_lorri_mvic_global_mosaic_300m", "USGS / NASA / JHUAPL / SwRI New Horizons", "New Horizons team; USGS Astrogeology", "USGS-cite-authors", "New Horizons LORRI/MVIC global mosaic 2017; southern latitudes unobserved during the 2015 flyby", "auto"),
+    ("pluto-iau-1", USGS + "Charon_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif", USGS_PAGE + "charon_new_horizons_lorri_mvic_global_mosaic_300m", "USGS / NASA / JHUAPL / SwRI New Horizons", "New Horizons team; USGS Astrogeology", "USGS-cite-authors", "New Horizons LORRI/MVIC global mosaic 2017; southern latitudes unobserved", "auto"),
+    ("phobos", USGS + "Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif", USGS_PAGE + "phobos_viking_global_mosaic_40ppd", "USGS / DLR / NASA Viking", "DLR; USGS Astrogeology; Viking orbiter team", "USGS-cite-authors", "Monochrome Viking global mosaic of an irregular moon mapped onto a sphere", "mono"),
+]
+
+
+def sha256_file(path):
+    digest = hashlib.sha256()
+    with open(path, "rb") as stream:
+        for chunk in iter(lambda: stream.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def geotiff_mapping(source):
+    """Central meridian and north-up check where GeoTIFF keys exist."""
+    tags = getattr(source, "tag_v2", None)
+    if not tags or 34735 not in tags:
+        return None
+    keys = tags[34735]
+    doubles = tags.get(34736, ())
+    tiepoint = tags.get(33922)
+    central = None
+    for i in range(4, len(keys) - 3, 4):
+        if keys[i] == 3088 and keys[i + 1] == 34736:
+            central = doubles[keys[i + 3]]
+    return {"projection": "equirectangular (GeoTIFF)", "central_meridian_degrees": central,
+            "north_up": bool(tiepoint and tiepoint[4] > 0), "mirrored": False}
+
+
+def to_eight_bit(image):
+    if image.mode in ("RGB", "L"):
+        return image
+    if image.mode in ("I;16", "I;16B", "I", "F"):
+        lo, hi = image.getextrema()
+        scale = 255.0 / max(hi - lo, 1)
+        return image.point(lambda v: (v - lo) * scale).convert("L")
+    return image.convert("RGB")
+
+
+def is_grey(image):
+    small = image.resize((256, 128))
+    return all(max(px) - min(px) <= 3 for px in small.getdata())
+
+
+def build_reduced_master(body, url, mode, cache):
+    master = ROOT / "assets/source/surfaces" / f"{body}-master.jpg"
+    if master.exists():
+        return master, None
+    if not cache:
+        raise SystemExit(f"{body}: master missing; pass --cache with the downloaded original")
+    original = Path(cache) / (body + Path(url).suffix)
+    if not original.exists():
+        raise SystemExit(f"{body}: original not in cache: {original}")
+    with Image.open(original) as source:
+        mapping = geotiff_mapping(source) if original.suffix == ".tif" else None
+        size = source.size
+        if abs(size[0] / size[1] - 2) > 0.02:
+            raise ValueError(f"{body}: unexpected whole-globe aspect {size}")
+        if original.suffix == ".jpg":
+            source.draft("RGB", (8192, 4096))
+        image = to_eight_bit(source)
+        factor = max(1, image.width // 8192)
+        if factor > 1:
+            image = image.reduce(factor)
+        width = min(4096, image.width)
+        image = image.resize((width, width // 2), Image.Resampling.LANCZOS)
+    if mode == "luma" or mode == "mono" or (mode == "auto" and image.mode == "RGB" and is_grey(image)):
+        image = image.convert("L")
+    master.parent.mkdir(parents=True, exist_ok=True)
+    image.save(master, "JPEG", quality=95, optimize=True)
+    return master, {"original_url": url, "original_bytes": original.stat().st_size,
+                    "original_sha256": sha256_file(original), "original_size": list(size),
+                    "mapping": mapping, "colour": mode, "master_mode": image.mode}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--offline', action='store_true', help='Use only already downloaded originals')
-    parser.add_argument('--body', choices=[item[0] for item in SOURCES], help='Update one body without rewriting other assets or their provenance')
+    parser.add_argument('--body', choices=[item[0] for item in SOURCES + REDUCED], help='Update one body without rewriting other assets or their provenance')
+    parser.add_argument('--cache', help='Directory holding downloaded originals of REDUCED products')
     args = parser.parse_args()
     registry = ROOT / "assets/licenses/asset-registry.csv"
     with registry.open(encoding="utf-8", newline="") as stream:
@@ -69,8 +167,8 @@ def main():
             # Projection must be a whole 360 x 180 globe; don't stretch arbitrary photos.
             if abs(image.width / image.height - 2) > 0.02:
                 raise ValueError(f"{body}: unexpected whole-globe aspect {image.size}")
-            retrieved = next((row["retrieved_at"] for row in rows if row["asset_id"].startswith(f"surface-{body}-")), verified)
-            rows = [row for row in rows if not row["asset_id"].startswith(f"surface-{body}-")]
+            retrieved = next((row["retrieved_at"] for row in rows if row["object_id"] == body), verified)
+            rows = [row for row in rows if row["object_id"] != body]
             provenance = [item for item in provenance if item["body"] != body]
             for tier, target in [("low", 1024), ("medium", 2048), ("high", 4096)]:
                 width = min(target, image.width)  # never invent higher source resolution
@@ -82,6 +180,27 @@ def main():
                 if projection:
                     provenance[-1]['source_mapping'] = projection
                 print(body, tier, width, output.stat().st_size, flush=True)
+    for body, url, page, org, author, license_name, notes, mode in REDUCED:
+        if args.body and body != args.body:
+            continue
+        master, original_info = build_reduced_master(body, url, mode, args.cache)
+        previous = next((item for item in provenance if item["body"] == body and "original_sha256" in item), None)
+        if original_info is None:
+            if previous is None:
+                raise SystemExit(f"{body}: master exists but original provenance is missing")
+            original_info = {k: previous[k] for k in ("original_url", "original_bytes", "original_sha256", "original_size", "mapping", "colour", "master_mode")}
+        retrieved = next((row["retrieved_at"] for row in rows if row["object_id"] == body), verified)
+        rows = [row for row in rows if row["object_id"] != body]
+        provenance = [item for item in provenance if item["body"] != body]
+        with Image.open(master) as reduced_master:
+            image = reduced_master.convert("RGB")
+        for tier, target in [("low", 1024), ("medium", 2048), ("high", 4096)]:
+            width = min(target, image.width)
+            output = ROOT / f"public/assets/surfaces/{body}-{tier}.webp"
+            image.resize((width, width // 2), Image.Resampling.LANCZOS).save(output, "WEBP", quality=90, method=6)
+            rows.append(dict(zip(columns, [f"surface-{body}-{tier}", output.relative_to(ROOT).as_posix(), page, org, author, "Credit retained; no endorsement", license_name, "allowed", "yes", "yes", retrieved, verified, body, notes + "; reduced 4096 px master; resize and WebP conversion only"])))
+            provenance.append({"body": body, "tier": tier, "file": output.relative_to(ROOT).as_posix(), "width": width, "height": width // 2, "bytes": output.stat().st_size, "sha256": hashlib.sha256(output.read_bytes()).hexdigest(), "source_url": original_info["original_url"], "source_sha256": sha256_file(master), "source_size": list(image.size), "master": master.relative_to(ROOT).as_posix(), **original_info})
+            print(body, tier, width, output.stat().st_size, flush=True)
     with registry.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=columns, lineterminator="\n")
         writer.writeheader()

@@ -38,7 +38,10 @@
     "hasRings": false
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Тритон — большой спутник, который кружит вокруг Нептуна в обратную сторону.",
+    "Скорее всего, это бывший объект пояса Койпера, захваченный Нептуном."
+  ],
   "presentation": {
     "defaultTextureSet": "triton"
   },
@@ -154,13 +157,19 @@
       "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
       "retrievedAt": "2026-10-29",
       "note": "PCK Neptune RA=299.36+0.70 sin(N), Dec=43.46-0.51 cos(N), N=357.85deg at J2000. Fixed evaluated plane, not time-varying SPICE orientation."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Triton",
+      "sourceUrl": "https://science.nasa.gov/neptune/neptune-moons/triton/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): environment.meanTemperatureK — no source consulted published it",
     "TODO(data): environment.atmosphere — needs a citable source",
     "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
     "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
     "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
   ]

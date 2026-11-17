@@ -10,6 +10,7 @@ import { PrototypeOrbits } from './PrototypeOrbits';
 import { SceneLabels } from './SceneLabels';
 import { MainBelt } from '@visual/environment/MainBelt';
 import { SmallBodyPopulations } from '@visual/environment/SmallBodyPopulations';
+import { OuterRegions } from '@visual/environment/OuterRegions';
 import type { PopulationGroup } from '@core/scale/smallBodyPopulations';
 
 /**
@@ -23,6 +24,7 @@ export function SceneRoot({
   inspectionLight,
   showBelt = true,
   showRings = true,
+  regions = { kuiper: true, heliosphere: true, oort: true },
   populations,
 }: {
   reducedMotion: boolean;
@@ -30,6 +32,7 @@ export function SceneRoot({
   inspectionLight: boolean;
   showBelt?: boolean;
   showRings?: boolean;
+  regions?: { kuiper: boolean; heliosphere: boolean; oort: boolean };
   populations: Record<PopulationGroup, boolean>;
 }) {
   const clock = useRef(0);
@@ -44,6 +47,14 @@ export function SceneRoot({
       {continuous ? <PrototypeOrbits clock={clock} /> : <OrbitPaths />}
       {continuous && <MainBelt visible={showBelt} clock={clock} />}
       {continuous && <SmallBodyPopulations visible={populations} clock={clock} />}
+      {continuous && (
+        <OuterRegions
+          kuiper={regions.kuiper}
+          heliosphere={regions.heliosphere}
+          oort={regions.oort}
+          clock={clock}
+        />
+      )}
       <SceneDiagnostics />
       <ambientLight intensity={0.35} />
       <pointLight position={[0, 0, 0]} intensity={2.4} distance={0} decay={0} color="#ffb45a" />

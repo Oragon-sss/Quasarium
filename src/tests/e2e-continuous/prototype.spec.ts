@@ -491,36 +491,35 @@ const expectedIds = [
 ].sort();
 test.describe.configure({ timeout: 90_000 });
 
-test('placeholder families are selectable without surface downloads or world replacement', async ({
-  page,
-}) => {
+test('map and procedural bodies are selectable, disclosed and never replace the world', async ({ page }) => {
   test.setTimeout(180_000);
-  const extraMaps: string[] = [],
+  const maps: string[] = [],
     errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('request', (r) => {
-    if (/\/surfaces\//.test(r.url()) && !/\/(earth|moon)(-|\.)/.test(r.url())) extraMaps.push(r.url());
+    if (/\/surfaces\//.test(r.url())) maps.push(r.url());
   });
   await ready(page);
   const first = identity(await bodies(page));
-  for (const [name, route] of [
-    ['Меркурий', '/mercury/detail'],
-    ['Венера', '/venus/detail'],
-    ['Марс', '/mars/detail'],
-    ['Фобос', '/mars/phobos'],
-    ['Юпитер', '/jupiter/detail'],
-    ['Европа', '/jupiter/europa'],
-    ['Сатурн', '/saturn/detail'],
-    ['Титан', '/saturn/titan'],
-    ['Уран', '/uranus/detail'],
-    ['Оберон', '/uranus/oberon'],
-    ['Нептун', '/neptune/detail'],
-    ['Тритон', '/neptune/triton'],
-  ]) {
-    await choose(page, name!, route!);
+  const procedural = 'Поверхность нарисована программой';
+  for (const [name, route, disclosure] of [
+    ['Меркурий', '/mercury/detail', 'MESSENGER'],
+    ['Венера', '/venus/detail', procedural],
+    ['Марс', '/mars/detail', 'Viking'],
+    ['Фобос', '/mars/phobos', 'Viking'],
+    ['Юпитер', '/jupiter/detail', 'Hubble OPAL'],
+    ['Европа', '/jupiter/europa', 'Voyager–Galileo'],
+    ['Сатурн', '/saturn/detail', 'Hubble OPAL'],
+    ['Титан', '/saturn/titan', procedural],
+    ['Уран', '/uranus/detail', procedural],
+    ['Оберон', '/uranus/oberon', procedural],
+    ['Нептун', '/neptune/detail', procedural],
+    ['Тритон', '/neptune/triton', 'Voyager 2'],
+  ] as const) {
+    await choose(page, name, route);
     const card = page.getByRole('button', { name: 'Карточка', exact: true });
     if (await card.isVisible()) await card.click();
-    await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText('Болванка:');
+    await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText(disclosure);
     if (await card.isVisible())
       await page.getByRole('button', { name: 'Закрыть карточку', exact: true }).click();
   }
@@ -530,10 +529,11 @@ test('placeholder families are selectable without surface downloads or world rep
   await settled(page);
   await page.waitForTimeout(1100);
   expect(identity(await bodies(page))).toEqual(first);
-  expect(extraMaps).toEqual([]);
+  // Procedural bodies never fetch a surface; Titan's stored infrared map stays unused.
+  expect(maps.filter((url) => /\/(venus|uranus|oberon|neptune|titan)-/.test(url))).toEqual([]);
+  expect(maps.some((url) => /\/mars-/.test(url))).toBe(true);
   expect(errors).toEqual([]);
 });
-
 test('archived internal illustration changes pixels but keeps the default sourced view and identities', async ({
   page,
 }) => {
@@ -870,9 +870,7 @@ async function aim(page: Page) {
     bottom = await page.locator('.app-scene-footer').boundingBox();
   await page.mouse.move(c!.x + c!.width / 2, (top!.y + top!.height + bottom!.y) / 2);
 }
-test('all catalogue bodies are active and placeholder scope and adapted scale are disclosed', async ({
-  page,
-}) => {
+test('all catalogue bodies are active and adapted scale is disclosed', async ({ page }) => {
   await ready(page);
   expect((await bodies(page)).map((b) => b.id).sort()).toEqual(expectedIds);
   await expect(page.locator('.app-scene-honesty')).toContainText('не в реальном масштабе');

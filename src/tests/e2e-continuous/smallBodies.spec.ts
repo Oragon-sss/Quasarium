@@ -34,7 +34,9 @@ test('small-body routes, number search and truthful size/ring cards keep one wor
   }
   const card = page.getByRole('button', { name: 'Карточка', exact: true });
   if (await card.isVisible()) await card.click();
-  await expect(page.getByText('У Харикло есть кольца; их визуализация ещё не добавлена.')).toBeVisible();
+  await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText(
+    'У Харикло есть кольца; их визуализация ещё не добавлена.',
+  );
   const close = page.getByRole('button', { name: 'Закрыть карточку', exact: true });
   if (await close.isVisible()) await close.click();
   const open = page.getByRole('button', { name: 'Объекты', exact: true });
@@ -46,7 +48,7 @@ test('small-body routes, number search and truthful size/ring cards keep one wor
     .click();
   await expect(page).toHaveURL(/\/bennu\/detail$/);
   if (await card.isVisible()) await card.click();
-  await expect(page.locator('dd').filter({ hasText: /242,22 м/ })).toBeVisible();
+  await expect(page.locator('.app-friendly dd').filter({ hasText: /242,22 м/ })).toBeVisible();
   if (await close.isVisible()) await close.click();
   expect(await identities()).toEqual(before);
   await page.reload();
@@ -82,7 +84,7 @@ test('three bounded population layers pause, resume and toggle without replacing
   expect(first.map((s) => s.count).sort()).toEqual(
     testInfo.project.name === 'mobile' ? [64, 64, 64] : [126, 126, 127],
   );
-  await page.locator('.app-layers summary').click();
+  await page.locator('.app-layers > summary').click();
   await expect
     .poll(async () => {
       const panel = await page.locator('.app-layer-panel').boundingBox();
@@ -97,7 +99,7 @@ test('three bounded population layers pause, resume and toggle without replacing
     await page.getByRole('checkbox', { name, exact: true }).check();
   await expect.poll(async () => (await snapshot()).every((s) => s.visible)).toBe(true);
   expect((await snapshot()).map((s) => s.geometry)).toEqual(first.map((s) => s.geometry));
-  await page.locator('.app-layers summary').click();
+  await page.locator('.app-layers > summary').click();
   await page.getByRole('button', { name: 'Продолжить орбиты', exact: true }).click();
   await expect
     .poll(async () => JSON.stringify((await snapshot()).map((s) => s.positions)))

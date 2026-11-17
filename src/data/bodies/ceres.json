@@ -45,7 +45,10 @@
     "knownCountAsOf": "2026-10-28",
     "featured": []
   },
-  "highlights": [],
+  "highlights": [
+    "Церера — самый большой объект пояса астероидов между Марсом и Юпитером.",
+    "Её открыли первой из всех астероидов — в 1801 году."
+  ],
   "presentation": {
     "defaultTextureSet": "ceres"
   },
@@ -177,12 +180,18 @@
       "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=1&phys-par=1&full-prec=1&sat=1",
       "retrievedAt": "2026-10-28",
       "note": "SBDB orbit class MBA; dwarf-planet status is preserved separately."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Ceres",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
     "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
-    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
-    "TODO(data): highlights — editorial review remains open."
+    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required."
   ]
 }

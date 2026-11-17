@@ -42,7 +42,9 @@ test('Saturn293 models paginate, navigate via aliases/designations and preserve4
       id === 'saturn-s-2009-s1' ? 'Условное размещение' : 'не точное положение',
     );
     if (id === 'saturn-s-2009-s2')
-      await expect(page.getByText(/Радиус в этом наборе не принят/)).toBeVisible();
+      await expect(page.getByRole('complementary', { name: 'Карточка объекта' })).toContainText(
+        'Радиус в этом наборе не принят',
+      );
     const close = page.getByRole('button', { name: 'Закрыть карточку', exact: true });
     if (await close.isVisible()) await close.click();
     await page.goBack();

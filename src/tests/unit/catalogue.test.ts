@@ -62,7 +62,7 @@ describe('shipped catalogue', () => {
     for (const body of bodies) {
       for (const entry of body.provenance) {
         expect(entry.sourceUrl, `${body.id}.${entry.field}`).toMatch(
-          /^https:\/\/(ssd\.jpl|ssd-api\.jpl|naif\.jpl|science)\.nasa\.gov\//,
+          /^https:\/\/(ssd\.jpl|ssd-api\.jpl|naif\.jpl|science|nssdc\.gsfc)\.nasa\.gov\//,
         );
         expect(entry.retrievedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       }

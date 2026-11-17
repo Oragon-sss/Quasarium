@@ -14,7 +14,7 @@
     "densityGCm3": 3.934,
     "surfaceGravityMs2": 3.71,
     "rotationPeriodHours": 24.62296224,
-    "axialTiltDeg": null
+    "axialTiltDeg": 25.2
   },
   "orbit": {
     "semiMajorAxisKm": 227943822.42757303,
@@ -28,11 +28,11 @@
     "referenceFrame": "mean ecliptic and equinox of J2000"
   },
   "environment": {
-    "meanTemperatureK": null,
+    "meanTemperatureK": 208.15,
     "minTemperatureK": null,
     "maxTemperatureK": null,
-    "atmosphere": null,
-    "hasRings": null
+    "atmosphere": "Разреженная: углекислый газ 95%, азот 2,6%, аргон 1,9%; давление около 6 миллибар",
+    "hasRings": false
   },
   "satellites": {
     "knownCount": 2,
@@ -42,7 +42,11 @@
       "deimos"
     ]
   },
-  "highlights": [],
+  "highlights": [
+    "Красный цвет Марсу даёт ржавчина: железо в его пыли окислилось.",
+    "Вулкан Олимп поднимается больше чем на 40 км — в несколько раз выше Эвереста.",
+    "Сутки на Марсе почти как земные — 24,6 часа. Их называют «солами»."
+  ],
   "presentation": {
     "defaultTextureSet": "mars"
   },
@@ -162,13 +166,42 @@
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/discovery.html",
       "retrievedAt": "2026-10-28",
       "note": "Confirmed membership in frozen2026-10-28 census; 2 natural satellites. Count is independent of featured/visible models. Date is source snapshot, not current-world census or edit date; raw source SHA verified offline."
+    },
+    {
+      "field": "physical.axialTiltDeg",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Obliquity to orbit from the comparative table; values above 90° mean retrograde rotation."
+    },
+    {
+      "field": "environment.meanTemperatureK",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Published as -65 °C mean temperature; converted with +273.15. Local day/night values differ widely."
+    },
+    {
+      "field": "environment.hasRings",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "retrievedAt": "2026-11-17",
+      "note": "Ring System? row of the comparative table."
+    },
+    {
+      "field": "environment.atmosphere",
+      "source": "NASA NSSDCA — Planetary Fact Sheet (D. R. Williams)",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+      "retrievedAt": "2026-11-17",
+      "note": "Plain-language Russian summary, percentages rounded from the per-body fact sheet."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Mars",
+      "sourceUrl": "https://science.nasa.gov/mars/facts/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
-  "todo": [
-    "TODO(data): environment.meanTemperatureK — no source consulted published it",
-    "TODO(data): environment.atmosphere — needs a citable source",
-    "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
-    "TODO(data): environment.hasRings — needs a citable source, not assumed"
-  ]
+  "todo": []
 }

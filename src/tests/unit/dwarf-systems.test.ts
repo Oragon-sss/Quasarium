@@ -10,6 +10,7 @@ import {
   verifyDwarfSources,
   type DwarfManifest,
 } from '../../../scripts/dwarf-systems';
+import { applyLaterLayers } from '../../../scripts/later-layers';
 const manifest = JSON.parse(readFileSync(`${DWARF_SOURCE_ROOT}/manifest.json`, 'utf8')) as DwarfManifest;
 const bytes = Object.fromEntries(
   manifest.sources.map((s) => [s.file, readFileSync(`${DWARF_SOURCE_ROOT}/${s.file}`)]),
@@ -21,7 +22,9 @@ describe('dwarf systems and honest scientific placement', () => {
   it('reproduces fourteen sourced records without renaming any of the nine confirmed IDs', () => {
     expect(generated).toHaveLength(14);
     for (const body of generated)
-      expect(JSON.parse(readFileSync(`src/data/bodies/${body.id}.json`, 'utf8'))).toEqual(body);
+      expect(JSON.parse(readFileSync(`src/data/bodies/${body.id}.json`, 'utf8'))).toEqual(
+        applyLaterLayers(body),
+      );
     for (const body of generated.filter((body) => body.kind === 'moon'))
       expect(
         census.satellites.some(

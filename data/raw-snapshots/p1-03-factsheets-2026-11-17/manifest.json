@@ -1,0 +1,67 @@
+{
+  "retrievedAt": "2026-11-17",
+  "publisher": "NASA Space Science Data Coordinated Archive (NSSDCA)",
+  "author": "David R. Williams",
+  "sources": [
+    {
+      "file": "earthfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "sha256": "1b06e3ec31249d063d40d1b38837fac89ddcd2f4b25268b38e8a6d5f413e70ef"
+    },
+    {
+      "file": "factsheet.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sha256": "4eec48c665260ca52ba0fcefe30bfb0a04fba2fff28c4a5f4236f0b6dad81518"
+    },
+    {
+      "file": "jupiterfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+      "sha256": "9ac7835ae5387261bc02019a641bbfc8450122ffebebffea5678c3de6c54d0cb"
+    },
+    {
+      "file": "marsfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+      "sha256": "366b0ce9b69cbee370be904956748af954468a41b93dc71a796a986519aa8d74"
+    },
+    {
+      "file": "mercuryfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+      "sha256": "170d9f2d2ba7f7ae322c68d473ccb0b35ab94f4b4aca197bf74fe3b7e4e10f3f"
+    },
+    {
+      "file": "moonfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "sha256": "a468979dfb4179e36a3f6579cd2d1d4a475b5c6da29313fd470fa68ca1aa30c1"
+    },
+    {
+      "file": "neptunefact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html",
+      "sha256": "4b9166f959be2b507eea77a9eef56f4e5679b693ba75151072a28bb228f44328"
+    },
+    {
+      "file": "plutofact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html",
+      "sha256": "cdf13d454e44e0abf141389a1b0554c48b49fc7b46c9e1feea704b91db8e791f"
+    },
+    {
+      "file": "saturnfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html",
+      "sha256": "6d09ba010cacef61c8ae1a1ff137b06e5464e99461faf8f32c107419c474d06d"
+    },
+    {
+      "file": "sunfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+      "sha256": "bcc186a518298636340e7975bf5a32da660cd656b90081f2e7c8aa7ec2b6561a"
+    },
+    {
+      "file": "uranusfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html",
+      "sha256": "02389139f8345a4328fc8f8956012cb72f691c6c7c2854c03c0b2512a063de81"
+    },
+    {
+      "file": "venusfact.html",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+      "sha256": "473c61da0bf7188764ec8ae5b12c0fdc9f922bccd9e3f6b47c885fef0723541c"
+    }
+  ]
+}

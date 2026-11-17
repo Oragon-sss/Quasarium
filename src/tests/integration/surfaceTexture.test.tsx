@@ -114,7 +114,7 @@ describe('surface texture hook', () => {
       await flush();
     });
     expect(result.current).toBe(moon);
-    rerender({ ...f.props, id: 'mars' });
+    rerender({ ...f.props, id: 'venus' });
     expect(result.current).toBeNull();
     expect(f.requests).toHaveLength(2);
     unmount();
