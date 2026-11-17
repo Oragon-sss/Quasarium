@@ -1163,3 +1163,15 @@ P1-10: eclipse page opens with a 7-step guided tour (camera poses, slow motion, 
 | Archive | quasarium_full_20261117-213359_p1-12-sgr-a.zip |
 
 P1-11 eclipse voice narration and Sun-Moon-shadow alignment; P1-12 Sagittarius A* lab (ray-traced Schwarzschild model, pinned sources, unlinked route /lab/sgr-a)
+
+## cp/20261118-0040-p1-13-sun-realism
+
+| | |
+|---|---|
+| Date | 2026-11-18 00:41 |
+| Branch | main |
+| Commit | 6ef2e02 |
+| Committed now | yes |
+| Archive | quasarium_full_20261118-004058_p1-13-sun-realism.zip |
+
+P1-13 more realistic Sun: photosphere-v2 with measured limb darkening, granules, spot groups, faculae; one corona/glow/chromosphere/prominence shell
