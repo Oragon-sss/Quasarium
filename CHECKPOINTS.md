@@ -1151,3 +1151,15 @@ P1-09: first Russian source - IKI RAS mission pages pinned by SHA; card section 
 | Archive | quasarium_full_20261117-204711_p1-10-eclipse-tour.zip |
 
 P1-10: eclipse page opens with a 7-step guided tour (camera poses, slow motion, captions), free play afterwards; example eclipse over European Russia (June solstice tilt, Moscow longitude, node solved for 56N); shadow cones end where the axis meets Earth; narration script. 320 unit, 70 e2e, verify PASS. Local only.
+
+## cp/20261117-2133-p1-12-sgr-a
+
+| | |
+|---|---|
+| Date | 2026-11-17 21:34 |
+| Branch | main |
+| Commit | 5050cc4 |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-213359_p1-12-sgr-a.zip |
+
+P1-11 eclipse voice narration and Sun-Moon-shadow alignment; P1-12 Sagittarius A* lab (ray-traced Schwarzschild model, pinned sources, unlinked route /lab/sgr-a)
