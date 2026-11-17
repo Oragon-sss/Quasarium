@@ -149,7 +149,7 @@ describe('navigation rules', () => {
 
 describe('routes', () => {
   it('reports a route that matches the current state', async () => {
-    expect(currentRoute()).toBe('/');
+    expect(currentRoute()).toBe('/atlas');
 
     await engine.enterPlanetSystem('jupiter');
     expect(currentRoute()).toBe('/jupiter');
@@ -174,7 +174,7 @@ describe('routes', () => {
   });
 
   it('round-trips every reachable route', async () => {
-    for (const route of ['/', '/mars', '/mars/phobos', '/uranus/oberon']) {
+    for (const route of ['/atlas', '/mars', '/mars/phobos', '/uranus/oberon']) {
       applyRoute(route);
       expect(currentRoute()).toBe(route);
     }

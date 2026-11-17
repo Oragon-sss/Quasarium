@@ -186,7 +186,7 @@ describe('application shell', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Солнце Звезда' }));
     await waitFor(() => expect(engine.getState().focusedId).toBe('sun'));
     expect(engine.getState().level).toBe('SOLAR_SYSTEM');
-    expect(window.location.pathname).toBe('/');
+    expect(window.location.pathname).toBe('/atlas');
   });
   it('does not hijack Enter on a native result button for a stale scene hover', () => {
     render(<App />);

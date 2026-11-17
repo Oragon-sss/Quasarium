@@ -25,7 +25,7 @@ describe('continuous camera intentions', () => {
       expect(currentRoute()).toBe(route);
     }
     applyRoute('/jupiter/phobos');
-    expect(currentRoute()).toBe('/');
+    expect(currentRoute()).toBe('/atlas');
     applyRoute('/europa');
     expect(currentRoute()).toBe('/jupiter/europa');
   });
@@ -91,7 +91,7 @@ describe('continuous camera intentions', () => {
     await engine.enterPlanetSystem('earth');
     expect(currentRoute()).toBe('/earth');
     await engine.zoomOut();
-    expect(currentRoute()).toBe('/');
+    expect(currentRoute()).toBe('/atlas');
   });
   it('does not reset through overview when selecting Sun from a moon', async () => {
     await engine.selectBody('moon');

@@ -44,7 +44,7 @@ test('all five dwarfs and five atlas satellites keep one world, correct routes a
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/');
+  await page.goto('/atlas');
   await expect.poll(async () => (await identity(page)).length).toBe(41);
   const initial = await identity(page);
   for (const [id, name] of dwarfs) {

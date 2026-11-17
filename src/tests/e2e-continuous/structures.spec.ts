@@ -40,7 +40,7 @@ test('main belt is persistent, bounded and switchable without replacing its geom
     if (e.type() === 'error' && /WebGL|shader|compile/i.test(e.text())) errors.push(e.text());
   });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/');
+  await page.goto('/atlas');
   await expect.poll(async () => (await belt(page))?.visible).toBe(true);
   const first = (await belt(page))!;
   await page.locator('.app-layers > summary').click();

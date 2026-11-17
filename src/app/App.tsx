@@ -19,6 +19,7 @@ import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
 import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
 import './App.css';
+import { navigateTo } from './routes/navigation';
 import { BELT_DISCLOSURE } from '@core/scale/mainBelt';
 import { KUIPER_DISCLOSURE } from '@core/scale/outerRegions';
 import { REGIONS } from '@data/regionFacts';
@@ -220,7 +221,18 @@ export function App() {
   return (
     <div className="app-shell">
       <header className="app-topbar">
-        <span className="app-logo">QUASARIUM</span>
+        <a
+          className="app-logo"
+          href="/"
+          aria-label="Quasarium — на главную"
+          onClick={(event) => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey) return;
+            event.preventDefault();
+            navigateTo('/');
+          }}
+        >
+          QUASARIUM
+        </a>
         <nav className="app-breadcrumbs" aria-label="Путь">
           <button type="button" onClick={() => void engine.resetView()} className="app-crumb">
             Солнечная система

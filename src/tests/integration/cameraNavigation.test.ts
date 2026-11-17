@@ -35,7 +35,7 @@ describe('wheel scale navigation', () => {
     expect(currentRoute()).toBe('/earth');
     nearEdge(ZOOM_OUT_EDGE);
     engine.zoomCamera(120);
-    expect(currentRoute()).toBe('/');
+    expect(currentRoute()).toBe('/atlas');
   });
   it('zooms a planet system into its planet when no moon is pointed at', async () => {
     await engine.enterPlanetSystem('jupiter');
@@ -50,7 +50,7 @@ describe('wheel scale navigation', () => {
       expect(currentRoute()).toBe(`/${id}/detail`);
       nearEdge(ZOOM_OUT_EDGE);
       engine.zoomCamera(120);
-      expect(currentRoute()).toBe('/');
+      expect(currentRoute()).toBe('/atlas');
     }
   });
   it('inspects the Sun in the existing solar scale and wheels back to the overview', () => {
@@ -64,7 +64,7 @@ describe('wheel scale navigation', () => {
   it('does not choose an arbitrary planet on empty sky or accept unknown IDs', () => {
     nearEdge(ZOOM_IN_EDGE);
     engine.zoomCamera(-120, 'nibiru');
-    expect(currentRoute()).toBe('/');
+    expect(currentRoute()).toBe('/atlas');
     expect(useEngineStore.getState().view.zoom).toBe(ZOOM_IN_EDGE);
   });
   it('bounds close-up zoom so the camera cannot go inside the body', async () => {

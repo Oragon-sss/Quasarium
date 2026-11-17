@@ -15,6 +15,7 @@
 
 import { create } from 'zustand';
 import { coordinateMapper, isPrototypeBody } from '@core/scale/CoordinateMapper';
+import { ATLAS_ROOT } from './routes';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { ringCameraExtent } from '@core/scale/ringLayout';
 import { frameObject, NO_INSETS, type Insets, type Viewport } from '@core/camera/framing';
@@ -555,11 +556,15 @@ export const engine: EngineFacade = {
 export function currentRoute(): string {
   const s = useEngineStore.getState();
   if (s.continuous && s.focusedId === 'sun') return '/sun';
-  return toRoute(s.scale);
+  const route = toRoute(s.scale);
+  // `/` is the site's home page; the atlas overview lives at /atlas.
+  return route === '/' ? ATLAS_ROOT : route;
 }
 
 /** Restores state from a route, ignoring segments that name no known body. */
-export function applyRoute(route: string): void {
+export function applyRoute(address: string): void {
+  // /atlas and /atlas/<body> are the same as / and /<body> inside the atlas.
+  const route = address.replace(/^\/atlas(?=\/|$)/, '') || '/';
   const s = useEngineStore.getState();
   if (s.continuous && route.replace(/\/$/, '') === '/sun') {
     s.navigate(INITIAL_SCALE_STATE, 'sun');

@@ -187,7 +187,7 @@ test('sourced view keeps the disclosed fallback if all Earth map tiers fail', as
 test('body selection is consistent across menu search keyboard and scene with explicit system overview', async ({
   page,
 }) => {
-  await ready(page, '/');
+  await ready(page, '/atlas');
   const first = identity(await bodies(page));
   await choose(page, 'Земля', '/earth/detail');
   const near = await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().camera.distance);
@@ -249,7 +249,7 @@ test('body selection is consistent across menu search keyboard and scene with ex
 });
 
 test('labels avoid each other and overlays without capturing canvas input', async ({ page }) => {
-  await ready(page, '/');
+  await ready(page, '/atlas');
   const first = identity(await bodies(page));
   const check = async () => {
     await expect.poll(() => page.locator('.scene-label-layer').count()).toBe(1);
@@ -376,7 +376,7 @@ test('a failed 4K upgrade retains a sourced Earth map and live scene', async ({ 
   expect((await bodies(page)).map((b) => b.id).sort()).toEqual(expectedIds);
   expect(errors).toEqual([]);
 });
-async function ready(page: Page, route = '/') {
+async function ready(page: Page, route = '/atlas') {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(route);
   await expect(page.locator('canvas')).toHaveAttribute('data-bodies', /moon/);
@@ -452,7 +452,7 @@ test('all world positions radii and instances persist through every view', async
     expect(identity(await bodies(page))).toEqual(first);
   }
   await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
-  await expect(page).toHaveURL(/\/$/);
+  await expect(page).toHaveURL(/\/atlas$/);
   expect(identity(await bodies(page))).toEqual(first);
 });
 test('wheel moves the camera continuously without rescaling bodies', async ({ page }) => {
@@ -542,5 +542,5 @@ test('scientific cards keyboard and pause work for the three active bodies', asy
     await page.evaluate(() => window.__quasariumQA.useEngineStore.getState().hoveredId),
   );
   await page.keyboard.press('Home');
-  await expect(page).toHaveURL(/\/$/);
+  await expect(page).toHaveURL(/\/atlas$/);
 });

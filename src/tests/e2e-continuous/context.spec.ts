@@ -100,7 +100,7 @@ test('all families remain reachable when WebGL cannot be created', async ({ page
       return String(args[0]).startsWith('webgl') ? null : original.apply(this, args);
     } as typeof original;
   });
-  await page.goto('/');
+  await page.goto('/atlas');
   await expect(page.getByRole('alert')).toContainText('браузер не поддерживает WebGL');
   for (const [name, route] of [
     ['Фобос', '/mars/phobos'],

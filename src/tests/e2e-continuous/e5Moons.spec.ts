@@ -6,7 +6,7 @@ test('E5 satellites search, deep links, reload and family return preserve all 41
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  await page.goto('/');
+  await page.goto('/atlas');
   const identity = () =>
     page.locator('canvas').evaluate((c) =>
       JSON.parse((c as HTMLCanvasElement).dataset.bodies ?? '[]')

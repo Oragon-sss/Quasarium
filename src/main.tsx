@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { App } from '@app/App';
+import { Root } from '@app/Root';
 import '@styles/global.css';
 import { useEngineStore } from '@core/engine/engineStore';
 
@@ -14,6 +14,6 @@ if (!container) {
 
 createRoot(container).render(
   <StrictMode>
-    <App />
+    <Root />
   </StrictMode>,
 );

@@ -195,7 +195,7 @@ test('the photosphere needs no solar bitmap and keeps navigation when old tiers 
     }),
   ).toBe(true);
   await page.getByRole('button', { name: 'Ко всей системе', exact: true }).click();
-  await expect(page).toHaveURL(/\/$/);
+  await expect(page).toHaveURL(/\/atlas$/);
   expect(errors).toEqual([]);
   expect(requests).toEqual([]);
 });
