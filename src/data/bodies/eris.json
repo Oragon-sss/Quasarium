@@ -42,7 +42,11 @@
       "eris-iau-1"
     ]
   },
-  "highlights": [],
+  "highlights": [
+    "Эрида размером почти с Плутон, но в три раза дальше от Солнца.",
+    "После открытия Эриды в 2006 году Плутон перестал считаться планетой.",
+    "Один оборот вокруг Солнца у Эриды длится 557 земных лет."
+  ],
   "presentation": {
     "defaultTextureSet": "eris"
   },
@@ -169,12 +173,18 @@
       "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136199&phys-par=1&full-prec=1&sat=1",
       "retrievedAt": "2026-10-28",
       "note": "Date of frozen membership/source retrieval."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Eris",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/eris/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
     "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
-    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
-    "TODO(data): highlights — editorial review remains open."
+    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required."
   ]
 }

@@ -587,6 +587,90 @@
       "url": "https://science.nasa.gov/mars/moons/phobos/",
       "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
       "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-ariel",
+      "url": "https://science.nasa.gov/uranus/moons/ariel/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-charon",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-deimos",
+      "url": "https://science.nasa.gov/mars/moons/deimos/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-dione",
+      "url": "https://science.nasa.gov/saturn/moons/dione/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-iapetus",
+      "url": "https://science.nasa.gov/saturn/moons/iapetus/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-mimas",
+      "url": "https://science.nasa.gov/saturn/moons/mimas/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-miranda",
+      "url": "https://science.nasa.gov/uranus/moons/miranda/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-nereid",
+      "url": "https://science.nasa.gov/neptune/moons/nereid/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-oberon",
+      "url": "https://science.nasa.gov/uranus/moons/oberon/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-proteus",
+      "url": "https://science.nasa.gov/neptune/moons/proteus/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-rhea",
+      "url": "https://science.nasa.gov/saturn/moons/rhea/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-tethys",
+      "url": "https://science.nasa.gov/saturn/moons/tethys/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-titania",
+      "url": "https://science.nasa.gov/uranus/moons/titania/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
+    },
+    {
+      "id": "nasa-science-umbriel",
+      "url": "https://science.nasa.gov/uranus/moons/umbriel/",
+      "scope": "NASA Science: страница для коротких фактов (highlights); каждый факт привязан к точному фрагменту текста в scripts/body-highlights.ts.",
+      "reviewedAt": "2026-11-17"
     }
   ],
   "proposed": [],

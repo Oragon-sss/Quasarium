@@ -43,7 +43,11 @@
       "haumea-iau-2"
     ]
   },
-  "highlights": [],
+  "highlights": [
+    "Хаумеа поворачивается вокруг своей оси всего за 4 часа — одно из самых быстрых вращений среди крупных тел.",
+    "Из-за быстрого вращения Хаумеа вытянулась, как мяч для американского футбола.",
+    "Хаумеа — первый объект пояса Койпера, у которого нашли кольца."
+  ],
   "presentation": {
     "defaultTextureSet": "haumea"
   },
@@ -167,12 +171,18 @@
       "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136108&phys-par=1&full-prec=1&sat=1",
       "retrievedAt": "2026-10-28",
       "note": "Date of frozen membership/source retrieval."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Haumea",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/haumea/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): physical.polarRadiusKm,axialTiltDeg — not adopted in this dataset.",
     "TODO(data): physical.surfaceGravityMs2 — derived gravity not adopted.",
-    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required.",
-    "TODO(data): highlights — editorial review remains open."
+    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — separate scientific/visual assessment required."
   ]
 }

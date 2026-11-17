@@ -2,8 +2,8 @@
   "reviewedAt": "2026-11-14",
   "totals": {
     "bodies": 41,
-    "declaredTodos": 156,
-    "missingFields": 358,
+    "declaredTodos": 135,
+    "missingFields": 337,
     "undeclaredMissingFields": 98
   },
   "policies": {
@@ -406,19 +406,6 @@
         },
         {
           "id": "deimos/todo-4",
-          "note": "TODO(data): highlights — editorial text, needs review before release",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "deimos/todo-5",
           "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
           "fields": [
             "physical.surfaceGravityMs2"
@@ -431,7 +418,7 @@
           ]
         },
         {
-          "id": "deimos/todo-6",
+          "id": "deimos/todo-5",
           "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
           "fields": [
             "physical.rotationPeriodHours"
@@ -489,11 +476,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -1294,19 +1276,6 @@
         },
         {
           "id": "rhea/todo-4",
-          "note": "TODO(data): highlights — editorial text, needs review before release",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "rhea/todo-5",
           "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
           "fields": [
             "physical.surfaceGravityMs2"
@@ -1319,7 +1288,7 @@
           ]
         },
         {
-          "id": "rhea/todo-6",
+          "id": "rhea/todo-5",
           "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
           "fields": [
             "physical.rotationPeriodHours"
@@ -1377,11 +1346,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -1430,19 +1394,6 @@
         },
         {
           "id": "dione/todo-4",
-          "note": "TODO(data): highlights — editorial text, needs review before release",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "dione/todo-5",
           "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
           "fields": [
             "physical.surfaceGravityMs2"
@@ -1455,7 +1406,7 @@
           ]
         },
         {
-          "id": "dione/todo-6",
+          "id": "dione/todo-5",
           "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
           "fields": [
             "physical.rotationPeriodHours"
@@ -1513,11 +1464,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -1566,19 +1512,6 @@
         },
         {
           "id": "iapetus/todo-4",
-          "note": "TODO(data): highlights — editorial text, needs review before release",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "iapetus/todo-5",
           "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
           "fields": [
             "physical.surfaceGravityMs2"
@@ -1591,7 +1524,7 @@
           ]
         },
         {
-          "id": "iapetus/todo-6",
+          "id": "iapetus/todo-5",
           "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
           "fields": [
             "physical.rotationPeriodHours"
@@ -1649,11 +1582,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -1724,19 +1652,6 @@
         },
         {
           "id": "miranda/todo-4",
-          "note": "TODO(data): highlights — editorial text, needs review before release",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "miranda/todo-5",
           "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
           "fields": [
             "physical.surfaceGravityMs2"
@@ -1749,7 +1664,7 @@
           ]
         },
         {
-          "id": "miranda/todo-6",
+          "id": "miranda/todo-5",
           "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
           "fields": [
             "physical.rotationPeriodHours"
@@ -1807,11 +1722,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -1860,19 +1770,6 @@
         },
         {
           "id": "ariel/todo-4",
-          "note": "TODO(data): highlights — editorial text, needs review before release",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "ariel/todo-5",
           "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
           "fields": [
             "physical.surfaceGravityMs2"
@@ -1885,7 +1782,7 @@
           ]
         },
         {
-          "id": "ariel/todo-6",
+          "id": "ariel/todo-5",
           "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
           "fields": [
             "physical.rotationPeriodHours"
@@ -1943,11 +1840,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -1996,19 +1888,6 @@
         },
         {
           "id": "titania/todo-4",
-          "note": "TODO(data): highlights — editorial text, needs review before release",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "titania/todo-5",
           "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
           "fields": [
             "physical.surfaceGravityMs2"
@@ -2021,7 +1900,7 @@
           ]
         },
         {
-          "id": "titania/todo-6",
+          "id": "titania/todo-5",
           "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
           "fields": [
             "physical.rotationPeriodHours"
@@ -2079,11 +1958,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -2132,19 +2006,6 @@
         },
         {
           "id": "oberon/todo-4",
-          "note": "TODO(data): highlights — editorial text, needs review before release",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "oberon/todo-5",
           "note": "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
           "fields": [
             "physical.surfaceGravityMs2"
@@ -2157,7 +2018,7 @@
           ]
         },
         {
-          "id": "oberon/todo-6",
+          "id": "oberon/todo-5",
           "note": "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source",
           "fields": [
             "physical.rotationPeriodHours"
@@ -2215,11 +2076,6 @@
           "field": "environment.atmosphere",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -2562,19 +2418,6 @@
         },
         {
           "id": "eris-iau-1/todo-3",
-          "note": "TODO(data): highlights — editorial review remains open.",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "eris-iau-1/todo-4",
           "note": "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic.",
           "fields": [
             "orbit"
@@ -2657,11 +2500,6 @@
           "field": "orbit",
           "declared": true,
           "policy": "orbit"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -2732,19 +2570,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "eris/todo-4",
-          "note": "TODO(data): highlights — editorial review remains open.",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -2787,11 +2612,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -2882,19 +2702,6 @@
         },
         {
           "id": "haumea-iau-1/todo-3",
-          "note": "TODO(data): highlights — editorial review remains open.",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "haumea-iau-1/todo-4",
           "note": "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic.",
           "fields": [
             "orbit"
@@ -2977,11 +2784,6 @@
           "field": "orbit",
           "declared": true,
           "policy": "orbit"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -3072,19 +2874,6 @@
         },
         {
           "id": "haumea-iau-2/todo-3",
-          "note": "TODO(data): highlights — editorial review remains open.",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "haumea-iau-2/todo-4",
           "note": "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic.",
           "fields": [
             "orbit"
@@ -3167,11 +2956,6 @@
           "field": "orbit",
           "declared": true,
           "policy": "orbit"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -3242,19 +3026,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "haumea/todo-4",
-          "note": "TODO(data): highlights — editorial review remains open.",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -3297,11 +3068,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -3392,19 +3158,6 @@
         },
         {
           "id": "makemake-s-2015-136472-1/todo-3",
-          "note": "TODO(data): highlights — editorial review remains open.",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
-        },
-        {
-          "id": "makemake-s-2015-136472-1/todo-4",
           "note": "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic.",
           "fields": [
             "orbit"
@@ -3487,11 +3240,6 @@
           "field": "orbit",
           "declared": true,
           "policy": "orbit"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -3562,19 +3310,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "makemake/todo-4",
-          "note": "TODO(data): highlights — editorial review remains open.",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -3617,11 +3352,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -3704,19 +3434,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "pluto-iau-1/todo-3",
-          "note": "TODO(data): highlights — editorial review remains open.",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -3779,11 +3496,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -3950,19 +3662,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "mimas/todo-8",
-          "note": "TODO(data): highlights — editorial claims and citations pending",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -4015,11 +3714,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -4132,19 +3826,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "tethys/todo-8",
-          "note": "TODO(data): highlights — editorial claims and citations pending",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -4197,11 +3878,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -4314,19 +3990,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "umbriel/todo-8",
-          "note": "TODO(data): highlights — editorial claims and citations pending",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -4379,11 +4042,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -4466,19 +4124,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "neptune-iau-2/todo-3",
-          "note": "TODO(data): highlights — editorial claims require citations",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -4541,11 +4186,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []
@@ -4623,19 +4263,6 @@
               "policy": "environment"
             }
           ]
-        },
-        {
-          "id": "neptune-iau-8/todo-3",
-          "note": "TODO(data): highlights — editorial claims require citations",
-          "fields": [
-            "highlights"
-          ],
-          "routes": [
-            {
-              "field": "highlights",
-              "policy": "editorial"
-            }
-          ]
         }
       ],
       "missing": [
@@ -4693,11 +4320,6 @@
           "field": "environment.hasRings",
           "declared": true,
           "policy": "environment"
-        },
-        {
-          "field": "highlights",
-          "declared": true,
-          "policy": "editorial"
         }
       ],
       "declaredButPopulated": []

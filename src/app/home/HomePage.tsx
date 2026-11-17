@@ -32,7 +32,10 @@ function go(event: React.MouseEvent<HTMLAnchorElement>, path: string) {
 
 export function HomePage() {
   const fact = useMemo(() => factOfDay(collectFacts(objectRegistry.all), new Date()), []);
-  const factPath = fact ? `/${objectRegistry.require(fact.bodyId).path.join('/')}` : ATLAS_ROOT;
+  // The Sun is the catalogue root (empty path); its atlas address is /sun.
+  const factPath = fact
+    ? `/${objectRegistry.require(fact.bodyId).path.join('/') || fact.bodyId}`
+    : ATLAS_ROOT;
   const counts = useMemo(() => {
     const bodies = objectRegistry.all;
     return {

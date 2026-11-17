@@ -37,7 +37,11 @@
     "hasRings": null
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "У Нереиды одна из самых вытянутых орбит среди всех спутников.",
+    "Нереида так далеко от Нептуна, что облетает его за 360 земных суток.",
+    "Её открыли с Земли, в обычный телескоп, в 1949 году."
+  ],
   "presentation": {
     "defaultTextureSet": "neptune-iau-2"
   },
@@ -119,11 +123,17 @@
       "retrievedAt": "2026-11-12",
       "note": "Volume-equivalent radius, not a measured spherical shape.",
       "uncertainty": 25
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Nereid",
+      "sourceUrl": "https://science.nasa.gov/neptune/moons/nereid/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): physical.equatorialRadiusKm, physical.polarRadiusKm, physical.massKg, physical.densityGCm3, physical.surfaceGravityMs2, physical.rotationPeriodHours, physical.axialTiltDeg — no accepted measurement/definition in this package; GM limits are not masses, no assumed spin or shape",
-    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK, atmosphere, hasRings — not established by the selected numerical sources",
-    "TODO(data): highlights — editorial claims require citations"
+    "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK, atmosphere, hasRings — not established by the selected numerical sources"
   ]
 }

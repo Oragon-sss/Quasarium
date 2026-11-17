@@ -76,6 +76,11 @@ const GENITIVE: Record<string, string> = {
   ceres: 'Цереры',
 };
 
+/** «Сатурна», «Плутона» — the parent's name in the genitive case. */
+export function genitiveOf(planetId: string): string {
+  return GENITIVE[planetId] ?? objectRegistry.require(planetId).body.names.ru;
+}
+
 export function moonFamilyTitle(planetId: string): string {
   return `Спутники ${GENITIVE[planetId] ?? objectRegistry.require(planetId).body.names.ru}`;
 }

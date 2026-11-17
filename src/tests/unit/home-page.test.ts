@@ -26,6 +26,15 @@ describe('home page fact of the day', () => {
   });
 });
 
+describe('fact links', () => {
+  it('every fact points at a real atlas address, the Sun included', () => {
+    for (const fact of collectFacts(objectRegistry.all)) {
+      const path = objectRegistry.require(fact.bodyId).path.join('/') || fact.bodyId;
+      expect(`/${path}`).toMatch(/^\/[a-z0-9-]+(\/[a-z0-9-]+)?$/);
+    }
+  });
+});
+
 describe('site routes', () => {
   it('keeps / for the home page and /atlas for the atlas overview', () => {
     expect(isHomePath('/')).toBe(true);

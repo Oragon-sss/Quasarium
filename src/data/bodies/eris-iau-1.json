@@ -25,7 +25,11 @@
     "hasRings": null
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Дисномия — маленький спутник Эриды: облетает её примерно за 16 суток.",
+    "По движению Дисномии учёные узнали массу Эриды.",
+    "Названа в честь дочери Эриды — богини беззакония."
+  ],
   "presentation": {
     "defaultTextureSet": "eris-iau-1"
   },
@@ -43,12 +47,18 @@
       "sourceUrl": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136199&phys-par=1&full-prec=1&sat=1",
       "retrievedAt": "2026-10-28",
       "note": "Parent designation checked against this SBDB primary and the frozen stable ID."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Eris",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/eris/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): physical.radiusKm,equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; a null is not zero.",
     "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
-    "TODO(data): highlights — editorial review remains open.",
     "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic."
   ]
 }

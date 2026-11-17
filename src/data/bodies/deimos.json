@@ -38,7 +38,11 @@
     "hasRings": false
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Деймос — меньший из двух спутников Марса, всего около 15 × 12 × 11 км.",
+    "Он облетает Марс за 30 часов.",
+    "Имя Деймос означает «ужас»; в мифах он брат Фобоса."
+  ],
   "presentation": {
     "defaultTextureSet": "deimos"
   },
@@ -154,13 +158,19 @@
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
       "retrievedAt": "2026-11-12",
       "note": "JPL code 402; complete frozen MAR099 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Deimos",
+      "sourceUrl": "https://science.nasa.gov/mars/moons/deimos/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): environment.meanTemperatureK — no source consulted published it",
     "TODO(data): environment.atmosphere — needs a citable source",
     "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
     "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
     "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
   ]

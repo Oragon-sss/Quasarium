@@ -38,7 +38,11 @@
     "hasRings": null
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Харон вдвое меньше Плутона — это самый большой спутник по сравнению со своим хозяином.",
+    "Харон не восходит и не заходит: он всегда «висит» над одним местом Плутона.",
+    "На северном полюсе Харона — красноватая «шапка»."
+  ],
   "presentation": {
     "defaultTextureSet": "pluto-iau-1"
   },
@@ -148,11 +152,17 @@
       "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
       "retrievedAt": "2026-10-28",
       "note": "NAIF PCK00011 BODY999 pole, ICRF; fixed at J2000."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Charon",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): physical.equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; tabulated density/GM require separate consistency review.",
-    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
-    "TODO(data): highlights — editorial review remains open."
+    "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required."
   ]
 }

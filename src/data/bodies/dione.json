@@ -38,7 +38,11 @@
     "hasRings": false
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Диона кружит вокруг Сатурна примерно на том же расстоянии, что Луна вокруг Земли.",
+    "Её постоянно засыпает тончайшая ледяная пыль от гейзеров Энцелада.",
+    "Светлые «паутинки» на Дионе оказались ледяными обрывами высотой в сотни метров."
+  ],
   "presentation": {
     "defaultTextureSet": "dione"
   },
@@ -154,13 +158,19 @@
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
       "retrievedAt": "2026-11-12",
       "note": "JPL code 604; complete frozen SAT441 mean-element row, 2000-01-01.5 TDB = JD2451545. Published ICRF Laplace pole used directly; node origin at plane intersection with ICRF equator. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Dione",
+      "sourceUrl": "https://science.nasa.gov/saturn/moons/dione/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): environment.meanTemperatureK — no source consulted published it",
     "TODO(data): environment.atmosphere — needs a citable source",
     "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
     "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
     "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
   ]

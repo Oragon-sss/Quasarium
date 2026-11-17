@@ -31,7 +31,11 @@
     "hasRings": null
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Этот крошечный тёмный спутник Макемаке разглядел телескоп «Хаббл».",
+    "Он более чем в 1300 раз тусклее Макемаке и почти теряется в её блеске.",
+    "Его радиус оценивают примерно в 80 км."
+  ],
   "presentation": {
     "defaultTextureSet": "makemake-s-2015-136472-1"
   },
@@ -56,12 +60,18 @@
       "sourceUrl": "https://science.nasa.gov/dwarf-planets/makemake/",
       "retrievedAt": "2026-10-28",
       "note": "MK 2 is a NASA-described nickname; official designation is retained. Russian search phrase is editorial."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Makemake",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/makemake/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): physical.radiusKm,equatorialRadiusKm,polarRadiusKm,massKg,densityGCm3,surfaceGravityMs2,rotationPeriodHours,axialTiltDeg — not adopted; a null is not zero.",
     "TODO(data): environment.meanTemperatureK,minTemperatureK,maxTemperatureK,atmosphere,hasRings — source review required.",
-    "TODO(data): highlights — editorial review remains open.",
     "TODO(data): orbit — this SBDB satellite record provides no orbital parameters; scene placement is static and explicitly schematic."
   ]
 }

@@ -38,7 +38,11 @@
     "hasRings": false
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Оберон — второй по величине спутник Урана.",
+    "Он весь в кратерах, а одна гора поднимается примерно на 6 км.",
+    "Оберон наполовину изо льда и наполовину из камня."
+  ],
   "presentation": {
     "defaultTextureSet": "oberon"
   },
@@ -154,13 +158,19 @@
       "sourceUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
       "retrievedAt": "2026-10-29",
       "note": "JPL code 704; complete frozen URA182 mean-element row, 2000-01-01.5 TDB = JD2451545. Fixed oriented pole RA77.311 Dec+15.175, antipode of IAU north pole; positive period follows independent Horizons r cross v direction. Rounded mean educational orbit; neither precise positions/phases at epoch nor current ephemerides are promised. No precession, perturbations or resonant dynamics. Source e=0 is rounded, no assumption of exact circularity. Physical/environmental fields unchanged."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Oberon",
+      "sourceUrl": "https://science.nasa.gov/uranus/moons/oberon/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
     "TODO(data): environment.meanTemperatureK — no source consulted published it",
     "TODO(data): environment.atmosphere — needs a citable source",
     "TODO(data): physical.axialTiltDeg — needs a citable source",
-    "TODO(data): highlights — editorial text, needs review before release",
     "TODO(data): physical.surfaceGravityMs2 — derivable from GM and radius, but should be checked against a published figure first",
     "TODO(data): physical.rotationPeriodHours — most of these are tidally locked, but that needs a citable source"
   ]

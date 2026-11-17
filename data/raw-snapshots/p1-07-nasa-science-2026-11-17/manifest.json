@@ -1,0 +1,126 @@
+{
+  "retrievedAt": "2026-11-17",
+  "publisher": "NASA Science",
+  "note": "Text extracted from <main> (script/style removed, lines >40 chars). Source HTML hash recorded; HTML not stored.",
+  "sources": [
+    {
+      "id": "ariel",
+      "file": "ariel.txt",
+      "url": "https://science.nasa.gov/uranus/moons/ariel/",
+      "sha256": "8a277714b81a333dff9bbad42cc9677c3ab0152c6b14a979db44647b72adc61f",
+      "htmlSha256": "0cbd4f4b05a3494d0331db775b7bb12d8691162675baabf3a3d86384f26c25ea"
+    },
+    {
+      "id": "charon",
+      "file": "charon.txt",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+      "sha256": "79a58afdb7246a11c409436610dc9576fbb6f0735ab3eb23be07b30077e827f8",
+      "htmlSha256": "a94856309fe79c9483fe6c1aea3af1a9ee6098cc5b5bcd4e81f3c428912bd47d"
+    },
+    {
+      "id": "deimos",
+      "file": "deimos.txt",
+      "url": "https://science.nasa.gov/mars/moons/deimos/",
+      "sha256": "080d8337b7888cd669a95a3bc47ac4cecb04f3e8b9285601fd1b2bd11f450b19",
+      "htmlSha256": "a69e5cb7827149c03e0944a01f0a18a6df459a68f8c571889314e24c633b7ded"
+    },
+    {
+      "id": "dione",
+      "file": "dione.txt",
+      "url": "https://science.nasa.gov/saturn/moons/dione/",
+      "sha256": "f6d071ddedfdaed1bac8ba818a4f3f27867b5fd30cbcee764df206b48af45004",
+      "htmlSha256": "ad71165175bf5292522e7a48911c273fc7e2bc23aad51d85e1a2919ee3ac16ba"
+    },
+    {
+      "id": "eris",
+      "file": "eris.txt",
+      "url": "https://science.nasa.gov/dwarf-planets/eris/",
+      "sha256": "9f52bb8dba918caf46306cd84f47c947ac057a89aee3bb2b32888241d2d66c1c",
+      "htmlSha256": "3c5c01c65aa829fdd1bd4d9a887f2371a5e26b42c41e768d5f05340b7c974f03"
+    },
+    {
+      "id": "haumea",
+      "file": "haumea.txt",
+      "url": "https://science.nasa.gov/dwarf-planets/haumea/",
+      "sha256": "7d3b9998a0a16705fbbad49db23157e6c730b7a26a313b053468de5f0f9f2bca",
+      "htmlSha256": "31db29216d630b921523bff56c74e4f5e3ec2868f7b7253a4c549936824c40c7"
+    },
+    {
+      "id": "iapetus",
+      "file": "iapetus.txt",
+      "url": "https://science.nasa.gov/saturn/moons/iapetus/",
+      "sha256": "8d537561ec2c9c1d896f9a6be7c33e0b23ad6d984f225abfa952e82c607d3856",
+      "htmlSha256": "4342b6afa95b6e5ddaf23c08f0805390bb2f15fa9c7a87d6e8ef954df19c2d11"
+    },
+    {
+      "id": "makemake",
+      "file": "makemake.txt",
+      "url": "https://science.nasa.gov/dwarf-planets/makemake/",
+      "sha256": "f0d9adcac592ce1d72b12fc8d1a09433aaeddb3841b260de22da3793d585ba56",
+      "htmlSha256": "fd8ba88afd5c43569f83b082fef9c8267384d093e43068fa88e085a39ad69b57"
+    },
+    {
+      "id": "mimas",
+      "file": "mimas.txt",
+      "url": "https://science.nasa.gov/saturn/moons/mimas/",
+      "sha256": "f63633368fec2a1e6cf31f73599c5a86852e08c1abcf997c33af7e5809eebaae",
+      "htmlSha256": "2279c5b67a1e4ca8b9c197c2540904f1b535668c451b54deb44452ff5fe5c431"
+    },
+    {
+      "id": "miranda",
+      "file": "miranda.txt",
+      "url": "https://science.nasa.gov/uranus/moons/miranda/",
+      "sha256": "3a9eadadf78f879d693dd5412f7d70786595a4b4077ca482d9362918603e5a80",
+      "htmlSha256": "76324c7545c8e7a86aa00da2ba50d22f93f681f8b5c0413ec11386e0468a57d6"
+    },
+    {
+      "id": "nereid",
+      "file": "nereid.txt",
+      "url": "https://science.nasa.gov/neptune/moons/nereid/",
+      "sha256": "64f93c9ccf83975759a4af3631bfb4f7986ae9807ae4da47625fa0265b0f5859",
+      "htmlSha256": "8c517912dd5d67aff7c83429fcfeec04eda210562ad75b467685bdfdae4e92b0"
+    },
+    {
+      "id": "oberon",
+      "file": "oberon.txt",
+      "url": "https://science.nasa.gov/uranus/moons/oberon/",
+      "sha256": "13be153abd14d1bca95f325c0432d752ce743524aa8329723d8dcefab475f4b8",
+      "htmlSha256": "54a83cbaeb2bf22d9d7126a3860ac05a9e5b6124b10ba2acf6f9619216733de0"
+    },
+    {
+      "id": "proteus",
+      "file": "proteus.txt",
+      "url": "https://science.nasa.gov/neptune/moons/proteus/",
+      "sha256": "2ab042b7d39d9bab82725e230568277bcac8961e82b48e8fe9a4e5995710135a",
+      "htmlSha256": "2d8a7e08d9d6d181dae66137f1fdab8663689718fbdaf666ef3f385c7153638c"
+    },
+    {
+      "id": "rhea",
+      "file": "rhea.txt",
+      "url": "https://science.nasa.gov/saturn/moons/rhea/",
+      "sha256": "0341bf1bd2bdde8890f790482471fb91bf6649aea1cdbd3153e814fcac327411",
+      "htmlSha256": "7c55f2d75774a76e3f2b244051ac53040df4a65d7bc70efdf99a7a2aa001a4e3"
+    },
+    {
+      "id": "tethys",
+      "file": "tethys.txt",
+      "url": "https://science.nasa.gov/saturn/moons/tethys/",
+      "sha256": "5b82aa277217c97a9d70bb60ffb201a281e54abd85f3eb328c6a74bb40bca6e3",
+      "htmlSha256": "67a113897b067b556158101b243e4d971e0e65ecc5b01522cdf7d12dc92435ec"
+    },
+    {
+      "id": "titania",
+      "file": "titania.txt",
+      "url": "https://science.nasa.gov/uranus/moons/titania/",
+      "sha256": "71871df0a1e2aa8d830d8d841aadd7adc6442d908c49118ed86c44286740f8b0",
+      "htmlSha256": "68de47caa5354f3e821d2c5f26039fd3211378744c4783e2be5e1b5590b8dfcc"
+    },
+    {
+      "id": "umbriel",
+      "file": "umbriel.txt",
+      "url": "https://science.nasa.gov/uranus/moons/umbriel/",
+      "sha256": "bf1ab55d702aaa97cd121c8e1af22c7317ca9d90ea9ff68e2b75f232094f405d",
+      "htmlSha256": "97a148d6cffb940f9f484e61eefa665d1d45b301b31283948db7081fcdddf7e3"
+    }
+  ]
+}

@@ -13,7 +13,8 @@ import { engine, useEngineStore } from '@core/engine/engineStore';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { coordinateMapper, isPrototypeBody, PROTOTYPE_DISCLOSURE } from '@core/scale/CoordinateMapper';
 import { hasActiveMap, PROCEDURAL_DISCLOSURE } from '@visual/bodies/surfaceStyles';
-import { friendlyFacts, kindLabel } from './bodyFacts';
+import { friendlyFacts, kindLabel, sizeComparison } from './bodyFacts';
+import { BodyPortrait, FactIconGlyph, SizeCompare } from './card/CardVisuals';
 import { ATMOSPHERE_HALOS, ATMOSPHERE_HALO_DISCLOSURE } from '@visual/bodies/AtmosphereHalo';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
@@ -30,6 +31,8 @@ import {
   CATEGORY_INFO,
   CATEGORY_ORDER,
   categoryMembers,
+  categoryOf,
+  genitiveOf,
   moonFamilyTitle,
   notableMoons,
   lesserMoonCount,
@@ -732,6 +735,8 @@ function BodyCard({ id }: { id: string }) {
   const map = surfaceMaps[id];
 
   const friendly = friendlyFacts(body);
+  const comparison = sizeComparison(body);
+  const category = categoryOf(body);
   const rows: Array<[string, string]> = [];
   if (body.physical.radiusKm !== null)
     rows.push(
@@ -760,19 +765,38 @@ function BodyCard({ id }: { id: string }) {
   const sources = [...new Set(body.provenance.map((entry) => entry.source))];
 
   return (
-    <article>
-      <h2 className="app-card-title">{body.names.ru}</h2>
-      <p className="app-card-subtitle">
-        {kindLabel(body)} · {body.names.en}
-      </p>
+    <article className={`body-card body-card-${body.kind}`}>
+      <header className="card-hero">
+        <BodyPortrait body={body} />
+        <div className="card-hero-text">
+          <h2 className="app-card-title">{body.names.ru}</h2>
+          <p className="app-card-subtitle">{body.names.en}</p>
+          <ul className="card-chips" aria-label="Что это за объект">
+            {body.kind === 'moon' && body.parentId ? (
+              <li>Спутник {genitiveOf(body.parentId)}</li>
+            ) : (
+              <li>{kindLabel(body)}</li>
+            )}
+            {category && <li>{CATEGORY_INFO[category].title}</li>}
+          </ul>
+        </div>
+      </header>
       {body.highlights.length > 0 && (
         <section className="app-highlights" aria-label="Интересно знать">
           <h3 className="app-card-section">Интересно знать</h3>
-          <ul>
+          <ol>
             {body.highlights.map((fact) => (
               <li key={fact}>{fact}</li>
             ))}
-          </ul>
+          </ol>
+        </section>
+      )}
+      {comparison && (
+        <section aria-label="Размер">
+          <h3 className="app-card-section">
+            Размер рядом с {comparison.referenceId === 'earth' ? 'Землёй' : 'Луной'}
+          </h3>
+          <SizeCompare body={body} comparison={comparison} />
         </section>
       )}
       {friendly.length > 0 && (
@@ -780,7 +804,8 @@ function BodyCard({ id }: { id: string }) {
           <h3 className="app-card-section">Главное в цифрах</h3>
           <dl className="app-friendly">
             {friendly.map((fact) => (
-              <div key={fact.label} className="app-friendly-row">
+              <div key={fact.label} className={`app-friendly-row app-friendly-${fact.icon}`}>
+                <FactIconGlyph icon={fact.icon} />
                 <dt>{fact.label}</dt>
                 <dd>
                   {fact.value}

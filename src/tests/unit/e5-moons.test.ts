@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { isRetired } from '../../../scripts/retired-bodies';
 import { describe, expect, it } from 'vitest';
 import { buildE5Moons, E5_IDS } from '../../../scripts/e5-moons';
+import { applyLaterLayers } from '../../../scripts/later-layers';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { J2000_OBLIQUITY } from '@data/ephemeris/referenceFrame';
 
@@ -10,7 +11,7 @@ describe('E5 first satellite family package', () => {
     const bodies = buildE5Moons();
     expect(bodies.map((b) => b.id)).toEqual(E5_IDS);
     for (const body of bodies.filter((b) => !isRetired(b.id))) {
-      expect(objectRegistry.require(body.id).body).toEqual(body);
+      expect(objectRegistry.require(body.id).body).toEqual(applyLaterLayers(body));
       expect(body.physical.rotationPeriodHours).toBeNull();
       expect(body.physical.polarRadiusKm).toBeNull();
       expect(body.orbit!.epochJdTdb).toBe(2451545);

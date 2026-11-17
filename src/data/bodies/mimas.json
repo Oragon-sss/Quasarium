@@ -38,7 +38,11 @@
     "hasRings": null
   },
   "satellites": null,
-  "highlights": [],
+  "highlights": [
+    "Кратер Гершель занимает треть Мимаса — спутник похож на «Звезду смерти» из «Звёздных войн».",
+    "Мимас почти целиком состоит из водяного льда.",
+    "Мимас облетает Сатурн быстрее, чем за сутки: всего за 22 часа 36 минут."
+  ],
   "presentation": {
     "defaultTextureSet": "mimas"
   },
@@ -149,6 +153,13 @@
       "sourceUrl": "https://ssd.jpl.nasa.gov/sats/elem/",
       "retrievedAt": "2026-10-29",
       "note": "TDB epoch J2000. Laplace pole RA/Dec relative to ICRF; node measured from reference-plane node on ICRF equator. Fixed mean plane, not a current ephemeris."
+    },
+    {
+      "field": "highlights",
+      "source": "NASA Science — Mimas",
+      "sourceUrl": "https://science.nasa.gov/saturn/moons/mimas/",
+      "retrievedAt": "2026-11-17",
+      "note": "Russian plain-language paraphrases; each fact is pinned to an exact English fragment of the stored page text in scripts/body-highlights.ts."
     }
   ],
   "todo": [
@@ -158,7 +169,6 @@
     "TODO(data): physical.axialTiltDeg — source and reference convention need review",
     "TODO(data): environment.meanTemperatureK, minTemperatureK, maxTemperatureK — source, layer and range need review",
     "TODO(data): environment.atmosphere — not established by the consulted numerical tables",
-    "TODO(data): environment.hasRings — absence is not inferred from an omitted column",
-    "TODO(data): highlights — editorial claims and citations pending"
+    "TODO(data): environment.hasRings — absence is not inferred from an omitted column"
   ]
 }
