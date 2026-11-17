@@ -1067,3 +1067,15 @@ P1-03: 19 observed surface maps + disclosed procedural models for the other 467 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 Source SHA:726ef9c. ZIP SHA-256:57C23258F85413E9589AC0E2E0BEDAE258E4A857CE5A75402A4749E096417F07. Archive audit PASS: 2367 entries/0 failed (zip testzip); 2276 tracked files byte-exact except CHECKPOINTS.md (journal appended after archiving, expected); 13 reduced 4096 px surface masters included. Integrity only, not fresh restore/rebuild. Originals of the 13 new maps (~2.6 GB) are deliberately not kept by owner decision 2026-11-17; their URL, size and SHA-256 are pinned in assets/licenses/surface-provenance.json. Checks at source SHA: typecheck/lint/lint:diagnostics PASS; 323 unit+integration, 11 diagnostic; 92 Playwright (46 desktop+46 mobile, local, 0 failed/flaky/skipped/retries); build PASS; all 19 data/asset/context checks PASS incl. new check:factsheet. Performance (FPS/draw calls/heap/VRAM) NOT measured for the new materials; owner review open (Q13). Next: comets (F2). Local only; Sites not published; no credentials requested. GitHub CI result must be checked for the final journal SHA.
+
+## cp/20261117-1522-p1-04-navigation-labels
+
+| | |
+|---|---|
+| Date | 2026-11-17 15:23 |
+| Branch | main |
+| Commit | 61ec95e |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-152228_p1-04-navigation-labels.zip |
+
+P1-04: stable labels, no Saturn moon flicker, categorised panel with notable moons and expandable families, hover group highlight with caption, Pluto map tint and soft imaging edge, memoised markers and per-tick position cache. 329 unit/integration, 92 e2e. Drag ~5 to ~17 fps on software WebGL. Local only.
