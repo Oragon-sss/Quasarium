@@ -5,6 +5,25 @@ import { coordinateMapper, PROTOTYPE_IDS, isSchematicBody } from '@core/scale/Co
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { useEngineStore } from '@core/engine/engineStore';
 
+const INNER_PATHS = new Set([
+  'titan',
+  'enceladus',
+  'rhea',
+  'dione',
+  'iapetus',
+  'mimas',
+  'tethys',
+  'hyperion',
+  'io',
+  'europa',
+  'ganymede',
+  'callisto',
+  'jupiter-iau-5',
+  'jupiter-iau-14',
+  'jupiter-iau-15',
+  'jupiter-iau-16',
+]);
+
 /** Persistent orbit curves; the Moon's curve travels with Earth, not the camera. */
 export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) {
   const groups = useRef(new Map<string, Group>());
@@ -22,35 +41,22 @@ export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) 
     [],
   );
   useFrame(() => {
+    const s = useEngineStore.getState();
+    const focus = s.focusedId ? objectRegistry.require(s.focusedId).body : null;
+    const openSystem = focus?.kind === 'moon' ? focus.parentId : focus?.id;
     for (const path of points) {
-      const p = coordinateMapper.prototypePosition(path.parent, clock.current);
       const group = groups.current.get(path.id);
       if (!group) continue;
-      group.position.set(p.x, p.y, p.z);
       // Large irregular families show a selected/hovered path, not a tangle of107 curves.
-      if (['jupiter', 'saturn'].includes(path.parent)) {
-        const s = useEngineStore.getState();
-        const inner =
-          path.parent === 'saturn'
-            ? ['titan', 'enceladus', 'rhea', 'dione', 'iapetus', 'mimas', 'tethys', 'hyperion'].includes(
-                path.id,
-              )
-            : [
-                'io',
-                'europa',
-                'ganymede',
-                'callisto',
-                'jupiter-iau-5',
-                'jupiter-iau-14',
-                'jupiter-iau-15',
-                'jupiter-iau-16',
-              ].includes(path.id);
-        const focus = s.focusedId ? objectRegistry.require(s.focusedId).body : null;
+      if (path.parent === 'jupiter' || path.parent === 'saturn') {
         group.visible =
           path.id === s.focusedId ||
           path.id === s.hoveredId ||
-          (inner && (focus?.id === path.parent || focus?.parentId === path.parent));
+          (INNER_PATHS.has(path.id) && openSystem === path.parent);
+        if (!group.visible) continue;
       }
+      const p = coordinateMapper.prototypePosition(path.parent, clock.current);
+      group.position.set(p.x, p.y, p.z);
     }
   });
   const curve = (positions: Float32Array) => (

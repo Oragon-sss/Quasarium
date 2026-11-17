@@ -1,7 +1,9 @@
-import { useEffect, useMemo, useRef, type MutableRefObject } from 'react';
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, type MutableRefObject } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
 import { SphereGeometry, Vector3, Mesh, type Group } from 'three';
+import { sceneBodies } from './sceneBodies';
+import { GroupHighlight } from './GroupHighlight';
 import { PlanetRings } from '@visual/bodies/PlanetRings';
 import { hasRingModel } from '@core/scale/ringLayout';
 import { Sun } from '@visual/sun/Sun';
@@ -15,7 +17,7 @@ import { hasActiveMap } from '@visual/bodies/surfaceStyles';
 import { AtmosphereHalo } from '@visual/bodies/AtmosphereHalo';
 import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
-import { surfaceQuality } from '@core/assets/AssetManager';
+import { surfaceQuality, type SurfaceQuality } from '@core/assets/AssetManager';
 import { detailedSatelliteIds } from '@core/scale/satelliteRepresentation';
 import { DistantSatelliteMoons } from './DistantSatelliteMoons';
 
@@ -32,6 +34,9 @@ const MIN_HIT_TARGET_PX = 24;
 
 /** Simulated days per real second. Slow enough to read as motion, not as spinning. */
 const DAYS_PER_SECOND = 2;
+
+/** Moons and small bodies thinner than this are not drawn: sub-pixel spheres shimmer. */
+const MIN_DRAWN_DIAMETER_PX = 0.6;
 
 interface Marker {
   body: CelestialBody;
@@ -58,7 +63,10 @@ export function BodyMarkers({
   const hoveredId = useEngineStore((state) => state.hoveredId);
   const viewportHeight = useEngineStore((state) => state.viewport.height);
   const fovDeg = useEngineStore((state) => state.fovDeg);
-  const cameraDistance = useEngineStore((state) => state.camera.distance * state.view.zoom);
+  // Pick collars of the legacy levels only; the continuous scene sizes them per frame.
+  const cameraDistance = useEngineStore((state) =>
+    state.continuous ? 0 : state.camera.distance * state.view.zoom,
+  );
   // One owned set for the three large moon families, including pick collars.
   // Child meshes scale unit geometry; no per-moon allocation on selection/zoom.
   const satelliteGeometries = useMemo(
@@ -95,7 +103,15 @@ export function BodyMarkers({
     }));
   }, [level, focusedId, continuous]);
 
-  const groups = useRef(new Map<string, Group>());
+  const families = useMemo(
+    () => (['jupiter', 'saturn'] as const).map((family) => markers.filter((m) => m.body.parentId === family)),
+    [markers],
+  );
+  const groups = useRef(sceneBodies);
+  const register = useCallback((id: string, group: Group | null) => {
+    if (group) sceneBodies.set(id, group);
+    else sceneBodies.delete(id);
+  }, []);
   const elapsedDays = useRef(0);
   const projected = useMemo(() => new Vector3(), []);
 
@@ -123,27 +139,25 @@ export function BodyMarkers({
       group.position.set(scene.x, scene.z, scene.y);
     }
     if (continuous)
-      for (const family of ['jupiter', 'saturn']) {
-        const candidates = markers
-          .filter((m) => m.body.parentId === family)
-          .map((m) => {
-            const group = groups.current.get(m.body.id)!;
-            projected.copy(group.position).project(camera);
-            return {
-              id: m.body.id,
-              diameter: projectedDiameterPx(
-                m.sceneRadius,
-                camera.position.distanceTo(group.position),
-                fovDeg,
-                size.height,
-              ),
-              inView:
-                projected.z >= -1 &&
-                projected.z <= 1 &&
-                Math.abs(projected.x) <= 1 &&
-                Math.abs(projected.y) <= 1,
-            };
-          });
+      for (const family of families) {
+        const candidates = family.map((m) => {
+          const group = groups.current.get(m.body.id)!;
+          projected.copy(group.position).project(camera);
+          return {
+            id: m.body.id,
+            diameter: projectedDiameterPx(
+              m.sceneRadius,
+              camera.position.distanceTo(group.position),
+              fovDeg,
+              size.height,
+            ),
+            inView:
+              projected.z >= -1 &&
+              projected.z <= 1 &&
+              Math.abs(projected.x) <= 1 &&
+              Math.abs(projected.y) <= 1,
+          };
+        });
         const details = detailedSatelliteIds(candidates, useEngineStore.getState().focusedId);
         for (const c of candidates) groups.current.get(c.id)!.userData.distantPoint = !details.has(c.id);
       }
@@ -170,20 +184,17 @@ export function BodyMarkers({
           isHovered={
             hoveredId === marker.body.id && !(marker.body.kind === 'star' && focusedId === marker.body.id)
           }
-          hitRadius={hitRadiusFor(marker.sceneRadius, cameraDistance, fovDeg, viewportHeight)}
-          onRegister={(group) => {
-            if (group) groups.current.set(marker.body.id, group);
-            else groups.current.delete(marker.body.id);
-          }}
-          onSelect={() => {
-            void selectBody(marker.body);
-          }}
+          hitRadius={
+            continuous ? 0 : hitRadiusFor(marker.sceneRadius, cameraDistance, fovDeg, viewportHeight)
+          }
+          register={register}
         />
       ))}
       {continuous && (
         <>
           <DistantSatelliteMoons groups={groups} parentId="jupiter" />
           <DistantSatelliteMoons groups={groups} parentId="saturn" />
+          <GroupHighlight />
         </>
       )}
     </group>
@@ -237,18 +248,21 @@ interface BodyMarkerProps {
   marker: Marker;
   isHovered: boolean;
   hitRadius: number;
-  onRegister: (group: Group | null) => void;
-  onSelect: () => void;
+  register: (id: string, group: Group | null) => void;
 }
 
-function BodyMarker({
+/**
+ * Memoised: hovering or zooming re-renders only the markers whose own props
+ * change, never all 486. Camera-driven values are read through selectors or
+ * in the frame loop instead of being passed down.
+ */
+const BodyMarker = memo(function BodyMarker({
   unitGeometries,
   elapsedDays,
   marker,
   isHovered,
   hitRadius,
-  onRegister,
-  onSelect,
+  register,
   reducedMotion,
   surfaceRotation,
   inspectionLight,
@@ -263,12 +277,8 @@ function BodyMarker({
   const { body, sceneRadius } = marker;
   const sunDirection = useMemo(() => new Vector3(-1, 0.3, 1), []);
   const level = useEngineStore((state) => state.scale.level);
-  const viewport = useEngineStore((state) => state.viewport);
-  const cameraDistance = useEngineStore((state) => state.camera.distance * state.view.zoom);
-  const fov = useEngineStore((state) => state.fovDeg);
-  const previousQuality = useRef<ReturnType<typeof surfaceQuality>>('low');
-  const target = useEngineStore((s) => s.camera);
-  const view = useEngineStore((s) => s.view);
+  const mobile = useEngineStore((state) => state.viewport.width < 768);
+  const previousQuality = useRef<SurfaceQuality>('low');
   const geometries = useMemo(
     () =>
       unitGeometries ??
@@ -287,28 +297,26 @@ function BodyMarker({
     },
     [geometries, unitGeometries],
   );
-  let textureDistance = cameraDistance;
-  if (continuous) {
-    const focused = useEngineStore.getState().focusedId;
-    const pivot = focused
-      ? coordinateMapper.prototypePosition(focused, elapsedDays.current)
-      : { x: target.lookAtX, y: target.lookAtY, z: target.lookAtZ };
-    const p = coordinateMapper.prototypePosition(body.id, elapsedDays.current);
-    const r = target.distance * Math.hypot(1, 0.6);
-    textureDistance = Math.hypot(
-      pivot.x + r * Math.sin(view.polar) * Math.sin(view.azimuth) - p.x,
-      pivot.y + r * Math.cos(view.polar) - p.y,
-      pivot.z + r * Math.sin(view.polar) * Math.cos(view.azimuth) - p.z,
-    );
-  }
-  // Event-driven texture prefetch. The mesh's geometry LOD below follows the
-  // actual rendered camera without React/store writes in the frame loop.
-  const quality = surfaceQuality(
-    projectedDiameterPx(sceneRadius, textureDistance, fov, viewport.height),
-    viewport.width < 768,
-    previousQuality.current,
+  // Event-driven texture prefetch through a selector: the marker re-renders
+  // only when its quality tier changes, not on every camera event. The mesh's
+  // geometry LOD below follows the rendered camera in the frame loop.
+  const quality = useEngineStore((s) =>
+    textureQuality(s, body.id, sceneRadius, elapsedDays.current, previousQuality.current),
   );
   previousQuality.current = quality;
+  const setGroup = useCallback(
+    (group: Group | null) => {
+      groupRef.current = group;
+      register(body.id, group);
+    },
+    [register, body.id],
+  );
+  // A stable object: R3F re-applies a new userData wholesale, which used to wipe
+  // the per-frame `distantPoint` flag and made Saturn's moons flash on hover.
+  const userData = useMemo(() => ({ atlasBodyId: body.id, sceneRadius }), [body.id, sceneRadius]);
+  useLayoutEffect(() => {
+    if (groupRef.current) groupRef.current.userData.geometryLOD = quality;
+  }, [quality]);
   const liveGeometryQuality = useRef<ReturnType<typeof surfaceQuality>>('low');
   useFrame(({ camera, size }) => {
     const group = groupRef.current;
@@ -317,7 +325,7 @@ function BodyMarker({
       const diameter = projectedDiameterPx(
         sceneRadius,
         camera.position.distanceTo(group.position),
-        fov,
+        useEngineStore.getState().fovDeg,
         size.height,
       );
       const next = surfaceQuality(diameter, size.width < 768, liveGeometryQuality.current);
@@ -326,9 +334,12 @@ function BodyMarker({
       );
       liveGeometryQuality.current = next;
       group.userData.geometryLOD = next;
-      if (surfaceRef.current && ['jupiter', 'saturn'].includes(body.parentId ?? '')) {
-        surfaceRef.current.visible = !group.userData.distantPoint;
-        if (haloRef.current) haloRef.current.visible = !group.userData.distantPoint;
+      if (surfaceRef.current) {
+        const drawn =
+          !group.userData.distantPoint &&
+          (diameter >= MIN_DRAWN_DIAMETER_PX || (body.kind !== 'moon' && body.kind !== 'small_body'));
+        surfaceRef.current.visible = drawn;
+        if (haloRef.current) haloRef.current.visible = drawn;
       }
       if (surfaceRef.current && geometries.length)
         surfaceRef.current.geometry = geometries[next === 'high' ? 2 : next === 'medium' ? 1 : 0]!;
@@ -345,13 +356,7 @@ function BodyMarker({
   });
 
   return (
-    <group
-      userData={{ atlasBodyId: body.id, geometryLOD: quality, sceneRadius }}
-      ref={(group) => {
-        groupRef.current = group;
-        onRegister(group);
-      }}
-    >
+    <group userData={userData} ref={setGroup}>
       {body.kind === 'star' ? (
         <Sun radius={sceneRadius} reducedMotion={reducedMotion} {...(continuous ? { quality } : {})} />
       ) : (
@@ -375,7 +380,7 @@ function BodyMarker({
                       ? 40
                       : 16
                   : level === 'BODY_DETAIL'
-                    ? viewport.width < 768
+                    ? mobile
                       ? 40
                       : 64
                     : 32,
@@ -386,7 +391,7 @@ function BodyMarker({
                       ? 28
                       : 12
                   : level === 'BODY_DETAIL'
-                    ? viewport.width < 768
+                    ? mobile
                       ? 28
                       : 48
                     : 24,
@@ -468,7 +473,7 @@ function BodyMarker({
         onPointerOut={() => useEngineStore.getState().setHovered(null)}
         onClick={(event) => {
           event.stopPropagation();
-          onSelect();
+          void selectBody(body);
         }}
       >
         {!unitGeometries && (
@@ -492,5 +497,50 @@ function BodyMarker({
         </mesh>
       )}
     </group>
+  );
+});
+
+/** Camera pivot shared by all markers for one store state and clock tick. */
+let pivotCache: {
+  camera: unknown;
+  focusedId: string | null;
+  clock: number;
+  x: number;
+  y: number;
+  z: number;
+} | null = null;
+
+function textureQuality(
+  s: ReturnType<typeof useEngineStore.getState>,
+  id: string,
+  sceneRadius: number,
+  clock: number,
+  previous: SurfaceQuality,
+): SurfaceQuality {
+  let distance = s.camera.distance * s.view.zoom;
+  if (s.continuous) {
+    if (
+      !pivotCache ||
+      pivotCache.camera !== s.camera ||
+      pivotCache.focusedId !== s.focusedId ||
+      pivotCache.clock !== clock
+    ) {
+      const pivot = s.focusedId
+        ? coordinateMapper.prototypePosition(s.focusedId, clock)
+        : { x: s.camera.lookAtX, y: s.camera.lookAtY, z: s.camera.lookAtZ };
+      pivotCache = { camera: s.camera, focusedId: s.focusedId, clock, x: pivot.x, y: pivot.y, z: pivot.z };
+    }
+    const p = coordinateMapper.prototypePosition(id, clock);
+    const r = s.camera.distance * Math.hypot(1, 0.6);
+    distance = Math.hypot(
+      pivotCache.x + r * Math.sin(s.view.polar) * Math.sin(s.view.azimuth) - p.x,
+      pivotCache.y + r * Math.cos(s.view.polar) - p.y,
+      pivotCache.z + r * Math.sin(s.view.polar) * Math.cos(s.view.azimuth) - p.z,
+    );
+  }
+  return surfaceQuality(
+    projectedDiameterPx(sceneRadius, distance, s.fovDeg, s.viewport.height),
+    s.viewport.width < 768,
+    previous,
   );
 }

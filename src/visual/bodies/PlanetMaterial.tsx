@@ -17,6 +17,8 @@ uniform float uMapOffset;
 uniform sampler2D uMap;
 uniform bool uHasMap;
 uniform bool uMapMonochrome;
+uniform bool uMapTint;
+uniform vec2 uSouthFade;
 uniform bool uInspectionLight;
 uniform bool uIllustrated, uEarth;
 uniform vec3 uRingNormal;
@@ -36,11 +38,27 @@ void main(){
   // RepeatWrapping handles longitude; fract() would break implicit texture
   // derivatives at the antimeridian and select a blurred mip as a seam.
   if(uHasMap) {
-    vec3 observed=texture2D(uMap,vec2(vUv.x+uRotation+uMapOffset,vUv.y)).rgb;
+    vec2 mapUv=vec2(vUv.x+uRotation+uMapOffset,vUv.y);
+    vec3 observed=texture2D(uMap,mapUv).rgb;
+    float lum=dot(observed,vec3(.299,.587,.114));
     // No-data pixels are stored as pure black; show the disclosed model there
-    // instead of a black hole. Genuinely dark terrain is far above this level.
-    float gap=1.0-smoothstep(.004,.02,dot(observed,vec3(.299,.587,.114)));
-    color=mix(observed,uMapMonochrome ? vec3(dot(color,vec3(.299,.587,.114))) : color,uEarth ? 0.0 : gap);
+    // instead of a black hole. A blurred mip next to the sharp sample tells how
+    // close the imaging edge is, so the model fades in softly instead of along
+    // a ragged, smeared seam. Genuinely dark terrain keeps ratio ~1.
+    float blurred=dot(texture2D(uMap,mapUv,5.0).rgb,vec3(.299,.587,.114));
+    float coverage=smoothstep(.004,.02,lum)*smoothstep(.3,.8,blurred/max(lum,.04));
+    if(uSouthFade.x>uSouthFade.y) coverage*=smoothstep(uSouthFade.y,uSouthFade.x,vUv.y);
+    if(uMapTint) {
+      // Measured brightness through a palette ramp: dark red-brown, tan, cream.
+      // Thresholds are in linear light (the map is decoded from sRGB).
+      observed=mix(uColorB*.15,uColorB,smoothstep(0.0,.16,lum));
+      observed=mix(observed,uColorA,smoothstep(.16,.5,lum));
+      observed=mix(observed,vec3(1.0,.98,.95),smoothstep(.5,.85,lum)*.5);
+    }
+    // Gap fill: mostly the flat palette, a faint trace of the procedural pattern.
+    vec3 fill=mix(mix(uColorB,uColorA,.42+.22*fbm(p*1.7)),color,.3);
+    if(uMapMonochrome) fill=vec3(dot(fill,vec3(.299,.587,.114)));
+    color=mix(fill,observed,uEarth ? 1.0 : coverage);
   }
   float light=max(0.0,dot(vPosition,normalize(uSun)));
   if(uRingStyle>0.0) light*=ringTransmission(vPosition,normalize(uSun),uRingNormal,uRingBounds,uRingStyle);
@@ -96,7 +114,13 @@ export function PlanetMaterial({
       uHasClouds: { value: false },
       uWaterMap: { value: null as Texture | null },
       uHasWater: { value: false },
-      uMapMonochrome: { value: surfaceMaps[id]?.monochrome ?? false },
+      uMapMonochrome: { value: (surfaceMaps[id]?.monochrome ?? false) && !surfaceMaps[id]?.tint },
+      uMapTint: { value: surfaceMaps[id]?.tint ?? false },
+      uSouthFade: {
+        value: new Vector2(
+          ...((surfaceMaps[id]?.southFade ?? [0, 0]).map((lat) => 0.5 + lat / 180) as [number, number]),
+        ),
+      },
       uRotation: { value: 0 },
       uMapOffset: { value: surfaceMaps[id]?.uvOffset ?? 0 },
       uInspectionLight: { value: false },

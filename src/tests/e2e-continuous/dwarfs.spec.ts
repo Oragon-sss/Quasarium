@@ -32,10 +32,14 @@ const identity = (page: Page) =>
 async function choose(page: Page, name: string) {
   const opener = page.getByRole('button', { name: 'Объекты', exact: true });
   if (await opener.isVisible()) await opener.click();
-  await page
-    .getByRole('navigation', { name: 'Навигация по объектам' })
-    .getByRole('button', { name, exact: true })
-    .click();
+  const nav = page.getByRole('navigation', { name: 'Навигация по объектам' });
+  const target = nav.getByRole('button', { name, exact: true });
+  // Lesser moons sit behind their family's «Ещё N спутников» button.
+  if (!(await target.count())) {
+    const closed = nav.locator('button[aria-expanded="false"]');
+    while ((await closed.count()) > 0 && !(await target.count())) await closed.first().click();
+  }
+  await target.click();
 }
 test('all five dwarfs and nine confirmed satellites keep one world, correct routes and family return', async ({
   page,

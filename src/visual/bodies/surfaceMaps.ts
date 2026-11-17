@@ -9,6 +9,17 @@ export interface SurfaceMap {
   uvOffset?: number;
   /** Preserve monochrome measurements, including the educational rim light. */
   monochrome?: boolean;
+  /**
+   * Colour a monochrome mosaic with the body's palette from colour images:
+   * brightness stays measured, the hue is a disclosed approximation.
+   */
+  tint?: boolean;
+  /**
+   * Latitudes (degrees) where a ragged, smeared imaging edge hands over to the
+   * disclosed model: fully observed north of the first, model south of the second.
+   * Measured from the stored map's row coverage.
+   */
+  southFade?: [number, number];
 }
 const opal = {
   credit: 'NASA/ESA HST · OPAL (Amy Simon) · STScI/AURA',
@@ -212,10 +223,12 @@ export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
     source: 'https://astrogeology.usgs.gov/search/map/pluto_new_horizons_lorri_mvic_global_mosaic_300m',
     credit: 'NASA · JHUAPL · SwRI · New Horizons · USGS Astrogeology',
     description:
-      'Чёрно-белая мозаика пролёта New Horizons в 2015 году; светлое «сердце» — равнина Спутника. Южная часть Плутона тогда была в полярной ночи и не снята.' +
+      'Мозаика пролёта New Horizons в 2015 году; светлое «сердце» — равнина Спутника. Яркость настоящая, а оттенок добавлен по цветным снимкам New Horizons. Южная часть Плутона тогда была в полярной ночи и не снята, а снимки у края размыты: южнее 17° ю. ш. нарисована модель с мягким переходом.' +
       REDUCED_NOTE,
     uvOffset: 0.25,
     monochrome: true,
+    tint: true,
+    southFade: [-17, -31],
   },
   'pluto-iau-1': {
     ...usgs,
@@ -223,10 +236,11 @@ export const surfaceMaps: Readonly<Record<string, SurfaceMap>> = {
     source: 'https://astrogeology.usgs.gov/search/map/charon_new_horizons_lorri_mvic_global_mosaic_300m',
     credit: 'NASA · JHUAPL · SwRI · New Horizons · USGS Astrogeology',
     description:
-      'Мозаика пролёта New Horizons в 2015 году. Южная часть Харона тогда была в тени и не снята.' +
+      'Мозаика пролёта New Horizons в 2015 году. Южная часть Харона тогда была в тени и не снята: там нарисована модель с мягким переходом.' +
       REDUCED_NOTE,
     uvOffset: 0.25,
     monochrome: true,
+    southFade: [-12, -30],
   },
   phobos: {
     ...usgs,

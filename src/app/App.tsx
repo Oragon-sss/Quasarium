@@ -28,6 +28,16 @@ import { hasRingModel } from '@core/scale/ringLayout';
 import { isSchematicBody } from '@core/scale/CoordinateMapper';
 import { STRUCTURE_SOURCES } from '@data/structures';
 import {
+  CATEGORY_INFO,
+  CATEGORY_ORDER,
+  categoryMembers,
+  moonCountText,
+  moonFamilyTitle,
+  notableMoons,
+  otherMoons,
+} from '@core/engine/bodyCategories';
+import type { CelestialBody } from '@data/schema/celestialBody';
+import {
   POPULATION_GROUPS,
   POPULATION_LABELS,
   POPULATION_COLORS,
@@ -68,6 +78,7 @@ export function App() {
   }, []);
   const [mobilePanel, setMobilePanel] = useState<'objects' | 'facts' | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
+  const [openFamilies, setOpenFamilies] = useState<ReadonlySet<string>>(() => new Set());
   const catalogue = useSatelliteCatalogueRoute();
   const searchRef = useRef<HTMLInputElement>(null);
   const [inspectionLight, setInspectionLight] = useState(true);
@@ -187,6 +198,73 @@ export function App() {
     setMobilePanel(null);
     sceneRef.current?.focus({ preventScroll: true });
     void engine.selectBody(id);
+  };
+  const renderMoonFamily = (planet: CelestialBody) => {
+    const all = objectRegistry.featuredMoons(planet.id);
+    if (!all.length) return null;
+    const open = openFamilies.has(planet.id);
+    const notable = new Set(notableMoons(planet.id).map((moon) => moon.id));
+    const others = otherMoons(planet.id);
+    const listed = all.filter((moon) => open || notable.has(moon.id) || moon.id === focusedId);
+    const familyGroup = `moons:${planet.id}`;
+    const toggle = () =>
+      setOpenFamilies((current) => {
+        const next = new Set(current);
+        if (next.has(planet.id)) next.delete(planet.id);
+        else next.add(planet.id);
+        return next;
+      });
+    return (
+      <ul
+        id={`moons-${planet.id}`}
+        className="app-object-list app-moon-list"
+        aria-label={moonFamilyTitle(planet.id)}
+      >
+        {listed.map((moon) => (
+          <li key={moon.id}>
+            <button
+              type="button"
+              className="app-object app-moon-object"
+              aria-current={focusedId === moon.id ? 'true' : undefined}
+              onMouseEnter={() => useEngineStore.getState().setHovered(moon.id)}
+              onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+              onClick={() => selectSearchResult(moon.id)}
+            >
+              {moon.names.ru}
+            </button>
+          </li>
+        ))}
+        {others.length > 0 && (
+          <li>
+            <button
+              type="button"
+              className="app-object app-moon-object app-moon-more"
+              aria-expanded={open}
+              aria-controls={`moons-${planet.id}`}
+              onMouseEnter={() => useEngineStore.getState().setHoveredGroup(familyGroup)}
+              onMouseLeave={() => useEngineStore.getState().setHoveredGroup(null)}
+              onClick={toggle}
+            >
+              {open ? 'Свернуть' : `Ещё ${moonCountText(others.length)}`}
+            </button>
+          </li>
+        )}
+        {open && all.length > 32 && (
+          <li>
+            <button
+              type="button"
+              className="app-object app-moon-object app-moon-more"
+              onClick={() => {
+                setMobilePanel(null);
+                catalogue.update({ ...INITIAL_CATALOGUE, host: planet.id }, true);
+              }}
+            >
+              Таблица всех спутников · {all.length}
+            </button>
+          </li>
+        )}
+      </ul>
+    );
   };
   const prototypeCrumbs = !focused
     ? []
@@ -342,88 +420,133 @@ export function App() {
               >
                 Солнце
               </button>
-              <h2 className="app-sidebar-title">Планеты и карликовые планеты</h2>
-              <ul className="app-object-list">
-                {primaries.map((planet) => (
-                  <li
-                    key={planet.id}
-                    className="app-object-group"
-                    data-active-group={continuous && path[0] === planet.id}
-                  >
-                    <button
-                      type="button"
-                      className="app-object"
-                      aria-current={
-                        (continuous ? focusedId === planet.id : path[0] === planet.id) ? 'true' : undefined
-                      }
-                      onMouseEnter={() => useEngineStore.getState().setHovered(planet.id)}
-                      onMouseLeave={() => useEngineStore.getState().setHovered(null)}
-                      onClick={() => selectSearchResult(planet.id)}
-                    >
-                      {planet.names.ru}
-                    </button>
-                    {continuous && (
-                      <ul
-                        className="app-object-list app-moon-list"
-                        aria-label={`Спутники ${planet.names.ru === 'Земля' ? 'Земли' : planet.names.ru}`}
+              {continuous ? (
+                CATEGORY_ORDER.map((category) => {
+                  const members = categoryMembers(category).filter((body) => isPrototypeBody(body.id));
+                  if (!members.length) return null;
+                  const info = CATEGORY_INFO[category];
+                  return (
+                    <section key={category} className="app-category" aria-label={info.title}>
+                      <h2
+                        className="app-sidebar-title"
+                        title={info.hint}
+                        onMouseEnter={() => useEngineStore.getState().setHoveredGroup(`category:${category}`)}
+                        onMouseLeave={() => useEngineStore.getState().setHoveredGroup(null)}
                       >
-                        {moons
-                          .filter((moon) => moon.parentId === planet.id)
-                          .filter(
-                            (moon, index, family) =>
-                              family.length <= 32 || index < 8 || moon.id === focusedId,
-                          )
-                          .map((moon) => (
-                            <li key={moon.id}>
-                              <button
-                                type="button"
-                                className="app-object app-moon-object"
-                                aria-current={focusedId === moon.id ? 'true' : undefined}
-                                onMouseEnter={() => useEngineStore.getState().setHovered(moon.id)}
-                                onMouseLeave={() => useEngineStore.getState().setHovered(null)}
-                                onClick={() => selectSearchResult(moon.id)}
-                              >
-                                {moon.names.ru}
-                              </button>
-                            </li>
-                          ))}
-                        {objectRegistry.featuredMoons(planet.id).length > 32 && (
-                          <li>
+                        {info.title}
+                      </h2>
+                      <ul className="app-object-list">
+                        {members.map((body) => (
+                          <li
+                            key={body.id}
+                            className="app-object-group"
+                            data-active-group={path[0] === body.id}
+                          >
                             <button
                               type="button"
-                              className="app-object app-moon-object"
-                              onClick={() => {
-                                setMobilePanel(null);
-                                catalogue.update({ ...INITIAL_CATALOGUE, host: planet.id }, true);
-                              }}
+                              className="app-object"
+                              aria-current={focusedId === body.id ? 'true' : undefined}
+                              onMouseEnter={() => useEngineStore.getState().setHovered(body.id)}
+                              onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                              onClick={() => selectSearchResult(body.id)}
                             >
-                              Все спутники · {objectRegistry.featuredMoons(planet.id).length}
+                              {body.names.ru}
                             </button>
+                            {renderMoonFamily(body)}
                           </li>
-                        )}
+                        ))}
                       </ul>
-                    )}
-                  </li>
-                ))}
-              </ul>
+                    </section>
+                  );
+                })
+              ) : (
+                <>
+                  <h2 className="app-sidebar-title">Планеты и карликовые планеты</h2>
+                  <ul className="app-object-list">
+                    {primaries.map((planet) => (
+                      <li
+                        key={planet.id}
+                        className="app-object-group"
+                        data-active-group={continuous && path[0] === planet.id}
+                      >
+                        <button
+                          type="button"
+                          className="app-object"
+                          aria-current={
+                            (continuous ? focusedId === planet.id : path[0] === planet.id)
+                              ? 'true'
+                              : undefined
+                          }
+                          onMouseEnter={() => useEngineStore.getState().setHovered(planet.id)}
+                          onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                          onClick={() => selectSearchResult(planet.id)}
+                        >
+                          {planet.names.ru}
+                        </button>
+                        {continuous && (
+                          <ul
+                            className="app-object-list app-moon-list"
+                            aria-label={`Спутники ${planet.names.ru === 'Земля' ? 'Земли' : planet.names.ru}`}
+                          >
+                            {moons
+                              .filter((moon) => moon.parentId === planet.id)
+                              .filter(
+                                (moon, index, family) =>
+                                  family.length <= 32 || index < 8 || moon.id === focusedId,
+                              )
+                              .map((moon) => (
+                                <li key={moon.id}>
+                                  <button
+                                    type="button"
+                                    className="app-object app-moon-object"
+                                    aria-current={focusedId === moon.id ? 'true' : undefined}
+                                    onMouseEnter={() => useEngineStore.getState().setHovered(moon.id)}
+                                    onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                                    onClick={() => selectSearchResult(moon.id)}
+                                  >
+                                    {moon.names.ru}
+                                  </button>
+                                </li>
+                              ))}
+                            {objectRegistry.featuredMoons(planet.id).length > 32 && (
+                              <li>
+                                <button
+                                  type="button"
+                                  className="app-object app-moon-object"
+                                  onClick={() => {
+                                    setMobilePanel(null);
+                                    catalogue.update({ ...INITIAL_CATALOGUE, host: planet.id }, true);
+                                  }}
+                                >
+                                  Все спутники · {objectRegistry.featuredMoons(planet.id).length}
+                                </button>
+                              </li>
+                            )}
+                          </ul>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
 
-              <h2 className="app-sidebar-title">Малые тела</h2>
-              <ul className="app-object-list">
-                {objectRegistry.smallBodies.map((body) => (
-                  <li key={body.id}>
-                    <button
-                      type="button"
-                      className="app-object"
-                      aria-current={focusedId === body.id ? 'true' : undefined}
-                      onMouseEnter={() => useEngineStore.getState().setHovered(body.id)}
-                      onMouseLeave={() => useEngineStore.getState().setHovered(null)}
-                      onClick={() => selectSearchResult(body.id)}
-                    >
-                      {body.names.ru}
-                    </button>
-                  </li>
-                ))}
-              </ul>
+                  <h2 className="app-sidebar-title">Малые тела</h2>
+                  <ul className="app-object-list">
+                    {objectRegistry.smallBodies.map((body) => (
+                      <li key={body.id}>
+                        <button
+                          type="button"
+                          className="app-object"
+                          aria-current={focusedId === body.id ? 'true' : undefined}
+                          onMouseEnter={() => useEngineStore.getState().setHovered(body.id)}
+                          onMouseLeave={() => useEngineStore.getState().setHovered(null)}
+                          onClick={() => selectSearchResult(body.id)}
+                        >
+                          {body.names.ru}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
 
               {!continuous && moons.length > 0 && (
                 <>

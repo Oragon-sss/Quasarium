@@ -64,6 +64,8 @@ interface EngineStore {
   scale: ScaleState;
   focusedId: BodyId | null;
   hoveredId: BodyId | null;
+  /** A whole group pointed at in the navigation panel (`category:*` or `moons:*`). */
+  hoveredGroup: string | null;
   isTransitioning: boolean;
   camera: CameraTarget;
   view: CameraView;
@@ -82,6 +84,7 @@ interface EngineStore {
 
   setViewport(viewport: Viewport, insets?: Insets): void;
   setHovered(id: BodyId | null): void;
+  setHoveredGroup(id: string | null): void;
   setRendererAttached(attached: boolean): void;
   navigate(next: ScaleState, focusedId: BodyId | null, preserveOrientation?: boolean): void;
   /** Called by the scene once the camera has settled. */
@@ -240,6 +243,7 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
   scale: INITIAL_SCALE_STATE,
   focusedId: null,
   hoveredId: null,
+  hoveredGroup: null,
   isTransitioning: false,
   camera: computeCameraTarget('SOLAR_SYSTEM', null, initialViewport, NO_INSETS, DESKTOP_FOV),
   view: DEFAULT_VIEW,
@@ -278,6 +282,11 @@ export const useEngineStore = create<EngineStore>((set, get) => ({
   setHovered(id) {
     if (get().hoveredId === id) return;
     set({ hoveredId: id });
+  },
+
+  setHoveredGroup(id) {
+    if (get().hoveredGroup === id) return;
+    set({ hoveredGroup: id });
   },
 
   setRendererAttached(attached) {

@@ -158,6 +158,43 @@
   top: 0;
   left: 0;
   visibility: hidden;
+  opacity: 0;
+  will-change: transform;
+}
+/* Fade in only: hiding is immediate, so a vanishing label never overlaps a new one. */
+.scene-label-layer .scene-body-label.is-shown {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.22s ease-out;
+}
+.scene-group-caption {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: min(320px, 80%);
+  padding: 2px var(--space-2);
+  font-size: var(--text-xs, 0.75rem);
+  letter-spacing: 0.02em;
+  color: var(--solar-gold);
+  background: color-mix(in srgb, var(--panel-bg) 85%, transparent);
+  border: 1px solid color-mix(in srgb, var(--solar-gold) 45%, transparent);
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  visibility: hidden;
+  opacity: 0;
+}
+.scene-group-caption.is-shown {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.18s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-label-layer .scene-body-label.is-shown,
+  .scene-group-caption.is-shown {
+    transition: none;
+  }
 }
 .scene-label-layer svg {
   position: absolute;

@@ -148,6 +148,12 @@ export interface Distortion {
 export class CoordinateMapper {
   private readonly configs: Record<ScaleLevel, LevelConfig>;
   private readonly orbitRadii = new Map<string, number>();
+  /**
+   * Last solved local position per body. Every frame dozens of callers ask for
+   * the same body at the same clock (a planet once per moon), so one Kepler
+   * solve per body per tick is enough. Returned objects are read-only.
+   */
+  private readonly localPositions = new Map<string, { days: number; position: ScenePosition }>();
 
   constructor(configs: Record<ScaleLevel, LevelConfig> = LEVEL_CONFIGS) {
     this.configs = configs;
@@ -236,6 +242,14 @@ export class CoordinateMapper {
   }
 
   prototypeLocalPosition(id: string, days: number): ScenePosition {
+    const cached = this.localPositions.get(id);
+    if (cached && cached.days === days) return cached.position;
+    const position = this.solveLocalPosition(id, days);
+    this.localPositions.set(id, { days, position });
+    return position;
+  }
+
+  private solveLocalPosition(id: string, days: number): ScenePosition {
     if (!isPrototypeBody(id)) throw new RangeError(`inactive prototype body: ${id}`);
     if (id === 'sun') return { x: 0, y: 0, z: 0 };
     const body = objectRegistry.require(id).body;
