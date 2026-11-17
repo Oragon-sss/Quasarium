@@ -1103,3 +1103,15 @@ P1-05 (ADR-0008): focused atlas of 41 bodies; 445 lesser moons and small bodies 
 | Archive | quasarium_full_20261117-170059_p1-06-home-page.zip |
 
 P1-06 (ADR-0009): site home page at / with a hero rendered from the atlas, fact of the day from sourced highlights and section cards (atlas + three upcoming); atlas overview moved to /atlas, body links unchanged, atlas lazy-loaded so the home page ships without Three.js. 309 unit, 66 e2e, verify PASS. Local only.
+
+## cp/20261117-1936-p1-07-reader-cards
+
+| | |
+|---|---|
+| Date | 2026-11-17 19:36 |
+| Branch | main |
+| Commit | bad39e0 |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-193602_p1-07-reader-cards.zip |
+
+P1-07: reader cards for all 41 bodies - 121 NASA-sourced facts (17 new pinned snapshots), portrait header with chips, numbered facts, true-ratio size comparison with Earth or the Moon, icon tiles; fixed the Sun fact-of-the-day link. 310 unit, e2e green, verify PASS. Local only.
