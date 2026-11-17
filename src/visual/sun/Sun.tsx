@@ -1,11 +1,14 @@
 import { useLayoutEffect, useMemo, useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
-import type { Group } from 'three';
+import { Vector3, type Group } from 'three';
 import { sphereVertex } from '@visual/shaders/noise';
 import preset from './approved-preset.json';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
 import { SolarActivity } from './SolarActivity';
-import { photosphereFragment, SOLAR_MODEL } from './photosphere';
+import { photosphereFragment, SOLAR_LIMB_EXPONENTS, SOLAR_MODEL } from './photosphere';
+
+/** Granule frequency relative to the preset: readable, still finer than the old tiles. */
+const GRANULE_FREQUENCY = 0.85;
 
 export function Sun({
   radius,
@@ -23,13 +26,18 @@ export function Sun({
       uTime: { value: 0 },
       uScale: { value: preset.granulationScale },
       uActivity: { value: preset.activityStrength },
-      uLimb: { value: preset.limbDarkening },
+      // Fine texture, bright points and the facular network; off on weak devices.
+      uDetail: { value: 1 },
+      // Measured power-law limb darkening replaces the preset's linear 0.5.
+      uLimbAlpha: { value: new Vector3(...SOLAR_LIMB_EXPONENTS) },
     }),
     [],
   );
   useLayoutEffect(() => {
-    // Readable model granules, deliberately larger than physical full-disc granules.
-    uniforms.uScale.value = (low ? preset.mobile.granulationScale : preset.granulationScale) * 0.65;
+    // Model granules stay deliberately larger than physical full-disc granules.
+    uniforms.uScale.value =
+      (low ? preset.mobile.granulationScale : preset.granulationScale) * GRANULE_FREQUENCY;
+    uniforms.uDetail.value = low ? 0 : 1;
   }, [low, uniforms]);
   useFrame((_, delta) => {
     if (!reducedMotion && sphere.current)
@@ -39,11 +47,12 @@ export function Sun({
   return (
     <group ref={sphere}>
       <mesh userData={{ surfaceBodyId: 'sun', surfaceModel: SOLAR_MODEL }}>
-        <sphereGeometry args={[radius, low ? 40 : 64, low ? 28 : 48]} />
+        <sphereGeometry args={[radius, low ? 48 : 96, low ? 32 : 64]} />
         <shaderMaterial
           vertexShader={sphereVertex}
           fragmentShader={photosphereFragment}
           uniforms={uniforms}
+          toneMapped={false}
         />
       </mesh>
       <SolarActivity radius={radius} low={low} time={uniforms} />

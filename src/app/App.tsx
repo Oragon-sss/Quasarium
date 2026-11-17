@@ -958,6 +958,10 @@ function BodyCard({ id }: { id: string }) {
               <a href={SOLAR_REFERENCES.layers} target="_blank" rel="noreferrer">
                 Слои Солнца · NASA
               </a>
+              {' · '}
+              <a href={SOLAR_REFERENCES.limb} target="_blank" rel="noreferrer">
+                Потемнение к краю · Hestroffer &amp; Magnan, 1998
+              </a>
             </p>
             <details>
               <summary>Прежняя УФ-карта · архив</summary>

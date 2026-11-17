@@ -1,5 +1,18 @@
 # Approved Sun: A + C + J
 
+## Update 2026-11-18: P1-13, photosphere-v2 (more realistic Sun)
+
+The owner asked for a more realistic Sun. Still a procedural educational model; no image is sampled.
+
+- Limb darkening: power law I(μ) = μ^α(λ), α ≈ −0.023 + 0.292/λ (Hestroffer & Magnan 1998, A&A 333, 338), per channel at 0.65 / 0.55 / 0.45 μm, passed as `uLimbAlpha`. The preset's linear `limbDarkening` is no longer used.
+- Own near-linear response with a soft shoulder (`toneMapped={false}`): ACES had turned the disc pale cream.
+- Granules: rounded bright cells with per-cell brightness, red-dark lanes of uneven width, bright points in lanes, slow shape evolution through an animated warp; skipped when sub-pixel. Frequency 0.85 × preset (was 0.65).
+- Spots: table of four active regions (leader/follower/pores) in the ±10–25° belts; only the nearest spot is shaded per pixel. Faculae: magnetic network near the limb around active regions.
+- `SolarActivity`: one back shell at 2.6 R with corona (true impact parameter, object-space, equatorial streamers), glow, H-alpha chromosphere rim and noise-based prominences anchored to `PROMINENCE_SITES_DEG`, visible only near the limb. Disc rays are discarded in the shader. The old tube loops are retired.
+- Derivatives are taken outside branches. `uDetail` (0 on narrow canvas) skips fine texture, bright points and the facular noise without replacing the material.
+
+Report: `docs/reports/claude/p1-13-sun-realism/report.md`.
+
 ## Update 2026-10-20: visual-05, sharp modelled photosphere
 
 The owner rejected the blurred visual-02 EUV disc. The default is now a **procedural educational photosphere**, not a photograph, live observation or reconstructed full-Sun map. No external image is sampled by the solar shader. Historical NASA files/provenance remain untouched and linked under an archive disclosure in the card.

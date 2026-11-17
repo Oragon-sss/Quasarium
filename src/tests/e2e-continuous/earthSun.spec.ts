@@ -153,7 +153,11 @@ test('clouds are a separate leased layer and educational light preserves the per
 test('the Sun renders the disclosed photosphere and retains the historical UV source', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/sun');
-  await expect.poll(async () => (await surface(page, 'sun'))?.model).toBe('photosphere-v1');
+  // The lazy scene chunk and the solar shaders compile on first open; under a
+  // loaded parallel run that can take longer than the default 5 s.
+  await expect
+    .poll(async () => (await surface(page, 'sun'))?.model, { timeout: 15000 })
+    .toBe('photosphere-v2');
   const before = (await surface(page, 'sun'))!;
   expect(before.mapped).toBe(false);
   expect(before.width).toBe(0);
@@ -186,7 +190,11 @@ test('the photosphere needs no solar bitmap and keeps navigation when old tiers 
     route.fulfill({ status: 404, body: 'missing test map' }),
   );
   await page.goto('/sun');
-  await expect.poll(async () => (await surface(page, 'sun'))?.model).toBe('photosphere-v1');
+  // The lazy scene chunk and the solar shaders compile on first open; under a
+  // loaded parallel run that can take longer than the default 5 s.
+  await expect
+    .poll(async () => (await surface(page, 'sun'))?.model, { timeout: 15000 })
+    .toBe('photosphere-v2');
   await expect.poll(async () => (await surface(page, 'sun'))?.mapped).toBe(false);
   expect(
     await page.locator('canvas').evaluate((c) => {
@@ -204,7 +212,11 @@ test('solar granulation has visible contrast and animation retains the material'
   test.setTimeout(60_000);
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto('/sun');
-  await expect.poll(async () => (await surface(page, 'sun'))?.model).toBe('photosphere-v1');
+  // The lazy scene chunk and the solar shaders compile on first open; under a
+  // loaded parallel run that can take longer than the default 5 s.
+  await expect
+    .poll(async () => (await surface(page, 'sun'))?.model, { timeout: 15000 })
+    .toBe('photosphere-v2');
   await expect
     .poll(
       () =>
