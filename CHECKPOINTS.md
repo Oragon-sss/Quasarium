@@ -1051,3 +1051,19 @@ Source SHA:1dd0d00c2fcb435b8e8a62789a31b55e41951911. ZIP SHA-256:4B7E8C3B68C9C2C
 Central self-contained project knowledge for next model; full documentation archive,54 vault sections migrated, verified indexes and provenance; app unchanged, local only
 
 Source SHA:ca736bbe06417c6569a66c89e249cd239032fc2f. ZIP SHA-256:9021F03274B394C4118D7FF918F43BEEC0BD73AEE52A8F14E49124ABA53CF37A. Archive audit PASS:3109 entries/0 failed;2156 tracked+10 originals exact bytes; archived HEAD and exclusions verified. Integrity only, not fresh restore/rebuild. Owner-requested model handoff: root START-HERE/PROJECT-HANDBOOK and PROJECT-CONTEXT;289 document/evidence snapshots incl36 selected proofs/reviews,680 media links, inventory/local-original SHA index. Vault project note+54project sections+targeted references exported into21 fragment files;20source notes migrated/readbackPASS, unrelated sections and canonical rules/profile/.obsidian preserved; external vault now pointer only.10 old clipboard temporary attachments unavailable, explicitly disclosed; available originals indexed, not fabricated. Active entrypoints/rules clarify latest owner decisions vs historical Opus/Kimi/no-remote/oldscope/scenes. Manifest/hash/link/memory checks and lintPASS; encoding1320filesPASS. No app/scientific/visual changes; prior functional SHA244e023 remains P1-02B-2(320app+11diagnostic+92browser). Context integrity added to CI/verify. Next physical-data/dispositions then P2-P9; Sites not published, no credentials requested. Separate final journal SHA must pass fullCI; GitHub official checks/annotations plus outputs/handoff-final-proof.json capture final result. The central package is a dated snapshot; final handoff CI is looked up by current final Git HEAD, not confused with archived functional proofs.
+
+## cp/20261117-0941-p1-03-visual-content
+
+| | |
+|---|---|
+| Date | 2026-11-17 09:41 |
+| Branch | main |
+| Commit | 726ef9c |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-094114_p1-03-visual-content.zip |
+
+P1-03: 19 observed surface maps + disclosed procedural models for the other 467 bodies, atmosphere halos, reader-first body card with NASA-pinned facts, NSSDCA environment layer for 8 planets/Moon/Pluto, Kuiper Belt + schematic heliosphere and Oort Cloud layers. Checks: 323 unit/integration, 11 diagnostic, 92 e2e, all data checks PASS. Performance not measured; owner review open. Local only, Sites not published.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+Source SHA:726ef9c. ZIP SHA-256:57C23258F85413E9589AC0E2E0BEDAE258E4A857CE5A75402A4749E096417F07. Archive audit PASS: 2367 entries/0 failed (zip testzip); 2276 tracked files byte-exact except CHECKPOINTS.md (journal appended after archiving, expected); 13 reduced 4096 px surface masters included. Integrity only, not fresh restore/rebuild. Originals of the 13 new maps (~2.6 GB) are deliberately not kept by owner decision 2026-11-17; their URL, size and SHA-256 are pinned in assets/licenses/surface-provenance.json. Checks at source SHA: typecheck/lint/lint:diagnostics PASS; 323 unit+integration, 11 diagnostic; 92 Playwright (46 desktop+46 mobile, local, 0 failed/flaky/skipped/retries); build PASS; all 19 data/asset/context checks PASS incl. new check:factsheet. Performance (FPS/draw calls/heap/VRAM) NOT measured for the new materials; owner review open (Q13). Next: comets (F2). Local only; Sites not published; no credentials requested. GitHub CI result must be checked for the final journal SHA.
