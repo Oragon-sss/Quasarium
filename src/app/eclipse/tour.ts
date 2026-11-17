@@ -25,6 +25,8 @@ export interface TourStep {
   /** Duration of the motion, seconds; the step then holds before moving on. */
   seconds: number;
   showSky: boolean;
+  /** Owner's narration for the step and its length in seconds. */
+  voice: { src: string; seconds: number };
 }
 
 /** Drawn-scene camera poses (Earth at the origin, Moon orbit ≈ 6, Sun at −16). */
@@ -34,7 +36,10 @@ const POSES = {
   // Front-left and a little above: the Moon, its shadow and the sunlit Europe in one view.
   side: { position: [-10.5, 4.8, 8.5], target: [-3.4, 0.5, 0] },
   closeEarth: { position: [-8.6, 5.6, 4.6], target: [-1.6, 0.6, 0] },
-  edge: { position: [-3, 0.35, 15], target: [-3, 0.4, 0] },
+  // Moon and Earth both in frame on wide and tall screens, Europe facing the camera.
+  shadow: { position: [-10, 5.4, 8], target: [-3.1, 0.6, 0] },
+  // Side-on to the ecliptic, high enough to keep the lifted Moon in frame.
+  edge: { position: [-3.5, 2.2, 19], target: [-4, 2.2, 0] },
 } as const satisfies Record<string, CameraPose>;
 
 export const FREE_POSE: CameraPose = POSES.closeEarth;
@@ -50,6 +55,7 @@ export const TOUR: readonly TourStep[] = [
     distance: 'perigee',
     seconds: 7,
     showSky: false,
+    voice: { src: '/assets/eclipse/voice/step-1.m4a', seconds: 14.8 },
   },
   {
     id: 'orbit',
@@ -61,6 +67,7 @@ export const TOUR: readonly TourStep[] = [
     distance: 'perigee',
     seconds: 9,
     showSky: false,
+    voice: { src: '/assets/eclipse/voice/step-2.m4a', seconds: 13.3 },
   },
   {
     id: 'new-moon',
@@ -72,17 +79,19 @@ export const TOUR: readonly TourStep[] = [
     distance: 'perigee',
     seconds: 7,
     showSky: false,
+    voice: { src: '/assets/eclipse/voice/step-3.m4a', seconds: 13.6 },
   },
   {
     id: 'shadow',
     title: 'Тень Луны бежит по Земле',
     text: 'Тень Луны бежит по Европейской части России. Где проходит самая тёмная тень, днём становится темно — это полное солнечное затмение. Вокруг полутень: там Солнце закрыто лишь частично.',
-    pose: POSES.closeEarth,
+    pose: POSES.shadow,
     from: { moonDeg: 179.2, nodeDeg: RUSSIA_NODE },
     to: { moonDeg: 180.4, nodeDeg: RUSSIA_NODE },
     distance: 'perigee',
     seconds: 14,
     showSky: true,
+    voice: { src: '/assets/eclipse/voice/step-4.m4a', seconds: 21.8 },
   },
   {
     id: 'tilt',
@@ -94,17 +103,19 @@ export const TOUR: readonly TourStep[] = [
     distance: 'perigee',
     seconds: 10,
     showSky: true,
+    voice: { src: '/assets/eclipse/voice/step-5.m4a', seconds: 15.7 },
   },
   {
     id: 'annular',
     title: 'Луна далеко — остаётся огненное кольцо',
     text: 'Орбита Луны слегка вытянута. Если затмение случается, когда Луна дальше от Земли, она кажется меньше Солнца и не закрывает его целиком.',
-    pose: POSES.closeEarth,
+    pose: POSES.shadow,
     from: { moonDeg: 179.6, nodeDeg: RUSSIA_NODE_FAR },
     to: { moonDeg: 180, nodeDeg: RUSSIA_NODE_FAR },
     distance: 'apogee',
     seconds: 8,
     showSky: true,
+    voice: { src: '/assets/eclipse/voice/step-6.m4a', seconds: 18.6 },
   },
   {
     id: 'your-turn',
@@ -116,11 +127,19 @@ export const TOUR: readonly TourStep[] = [
     distance: 'perigee',
     seconds: 5,
     showSky: false,
+    voice: { src: '/assets/eclipse/voice/step-7.m4a', seconds: 11.0 },
   },
 ];
 
 /** Pause after the motion before the next step starts automatically. */
 export const HOLD_SECONDS = 3.5;
+/** Pause after the narration ends, when sound is on. */
+export const VOICE_HOLD_SECONDS = 1.5;
+
+/** With sound on, the motion stretches to the narration so both end together. */
+export function motionSeconds(step: TourStep, sound: boolean): number {
+  return sound ? Math.max(step.seconds, step.voice.seconds - 1) : step.seconds;
+}
 
 export function ease(t: number): number {
   const x = Math.min(1, Math.max(0, t));

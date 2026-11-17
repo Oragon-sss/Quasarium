@@ -1,0 +1,39 @@
+Chandra :: Photo Album :: Sagittarius A* :: May 12, 2022
+NASA's flagship mission for X-ray astronomy.
+Sagittarius A*: NASA Telescopes Support Event Horizon Telescope in Studying Milky Way's Black Hole
+Multiple telescopes, including Chandra, observed the Milky Way's giant black hole simultaneously with the Event Horizon Telescope (EHT).
+This combined effort gave insight into what is happening farther out than the field-of-view of the EHT.
+These data will help astronomers better understand the complex process of "accretion" where material falls towards and into the black hole.
+X-rays from Chandra reveal hot gas that was blown away through winds from the black hole known as Sagittarius A*.
+A trio of NASA telescopes, in conjunction with others on the ground, is helping astronomers learn more about the Milky Way's supermassive black hole , captured in the latest remarkable image from the Event Horizon Telescope (EHT). The Chandra X-ray Observatory , Nuclear Spectroscopic Telescope Array (NuSTAR), and the Neil Gehrels Swift Observatory (Swift) all observe X-rays from their positions in Earth orbit. X-rays pass through much of the gas and dust that blocks the optical view of the center of the Galaxy some 27,000 light years from Earth.
+The new EHT image of the Milky Way's central black hole — known as Sagittarius A* (abbreviated as Sgr A*) shows the area close to the "event horizon," the boundary of a black hole from which nothing can escape. The image is based on data obtained in April 2017. As reported in our latest release , simultaneous observations with Chandra, Swift and NuSTAR reveal what is happening farther out, where the gravitational forces from Sgr A* impact the surroundings.
+The main panel of this graphic contains X-ray data from Chandra (blue) depicting hot gas that was blown away from massive stars near the black hole. Two images of infrared light at different wavelengths from NASA's Hubble Space Telescope show stars (orange) and cool gas (purple). These images are seven light years across at the distance of Sgr A*. A pull-out shows the new EHT image, which is only about 1.8 x 10 -5 light years across (0.000018 light years, or about 10 light minutes).
+Along with the X-ray data from Chandra, NuSTAR, and Swift, scientists in the EHT's 2017 campaign also obtained radio data from the East Asian very long-baseline Interferometer (VLBI) network and the Global 3 millimeter VLBI array; and infrared data from the European Southern Observatory's Very Large Telescope in Chile.
+Scientists in the large international collaboration compared the data from EHT, NASA's high-energy missions and the other telescopes to state-of-the-art computational models that consider factors such as Einstein's general theory of relativity, effects of magnetic fields, and predictions of how much radiation the material around the black hole should generate at different wavelengths. A visualization of one of these computer models is given in an accompanying video , which shows material rotating around, falling towards and being blasted away from the black hole.
+Your browser does not support the video tag.
+Visualization of Matter Near Sagittarius A* (Credit: Koushik Chatterjee (BHI, Harvard University) using code H-AMR (Liska et al. 2019). For more details of these simulations of Sgr A* and its flaring see Chatterjee et al. (2021) and Ripperda et al. (2022).)
+The researchers also managed to catch two X-ray flares — or outbursts — from Sgr A* during the EHT observations, a faint one seen with Chandra and Swift, and a moderately bright one seen with Chandra and NuSTAR. The changes in X-ray brightness of Sgr A* over time seen with these three X-ray telescopes are shown in a separate graph, with the two flares highlighted in lightly shaded regions. X-ray flares with a similar intensity to the brighter one are regularly observed with Chandra, but this is the first time that the EHT has been simultaneously observing Sgr A*, offering an extraordinary opportunity to identify the responsible mechanism. The computer model shows bursts of red in the disk of material around Sgr A*, representing hotter gas that is responsible for the X-ray flares.
+Lightcurves Comparison (Credit: McGill University/H. Boyce, D. Haggard; EHT Collaboration; NASA/CXC/Swift/NuSTAR; ALMA (ESO/NAOJ/NRAO); ASIAA/SAO/SMA)
+The intensity and variability observed with EHT and two other radio facilities — also visible in the graph — increases in the few hours immediately after the brighter X-ray flare, a phenomenon not seen in radio observations a few days earlier. The analysis of the EHT data immediately following the flare — and its interpretation — have not been included in the new set of papers but will be reported in future publications.
+The EHT team's results are being published May 12 in a special issue of The Astrophysical Journal Letters . The multiwavelength results are mainly described in papers II and V .
+NASA's Marshall Space Flight Center manages the Chandra program. The Smithsonian Astrophysical Observatory's Chandra X-ray Center controls science operations from Cambridge, Massachusetts, and flight operations from Burlington, Massachusetts.
+X-ray: NASA/CXC/SAO; IR: NASA/HST/STScI. Inset: Radio (EHT Collaboration)
+Main image is about 55 arcsec (7.0 light years) across; Inset image is about 1.4x10 -4 arcsec (10 light minutes) across.
+4 observations: April 6, April 7, April 11, April 12, 2017
+31 hours 45 minutes (1 day 7 hours 45 minutes)
+References The EHT Collaboration, Papers II and V , 2022, ApJ (accepted).
+Main image: X-ray (blue); Near Infrared (yellow); Mid-Infrared (purple). Inset: Radio (red)
+The supermassive black hole at the center of our galaxy.
+With X-ray light from Chandra, radio light from the Event Horizon Telescope (EHT), and infrared light from Hubble.
+The main image is about 7.0 light years across and the inset image is about 10 light minutes across.
+X-rays are blue, radio is red, near infrared is yellow, and mid-infrared is purple.
+Blog: Looking at the Team Behind the Science
+Tour: NASA Connects Little Red Dots With Chandra, Webb
+Brightest Cluster Galaxies Currently 3.95/5
+Timelapses: Crab Nebula and Cassiopeia A Currently 3.95/5
+Help | Image Use Policy | Privacy | Accessibility | Glossary | Q & A | CXC Science
+Chandra X-ray Center, Operated for NASA by
+the Smithsonian Astrophysical Observatory
+This site was developed with funding from NASA under contract NAS8-03060.
+Harvard-Smithsonian Center for Astrophysics
+60 Garden Street, Cambridge, MA 02138 USA

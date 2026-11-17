@@ -7,7 +7,7 @@ import {
 } from '@core/eclipse/eclipseGeometry';
 import { ATLAS_ROOT, navigateTo } from '@app/routes/navigation';
 import { EclipseScene } from './EclipseScene';
-import { ease, HOLD_SECONDS, RUSSIA_NODE, TOUR } from './tour';
+import { ease, HOLD_SECONDS, motionSeconds, RUSSIA_NODE, TOUR, VOICE_HOLD_SECONDS } from './tour';
 import { SkyView } from './SkyView';
 import './EclipsePage.css';
 
@@ -45,7 +45,50 @@ export function EclipsePage() {
   const [mode, setMode] = useState<'tour' | 'free'>('tour');
   const [stepIndex, setStepIndex] = useState(0);
   const [tourPaused, setTourPaused] = useState(false);
+  const [soundOn, setSoundOn] = useState(true);
+  // Browsers may block sound until the reader interacts with the page.
+  const [needsTap, setNeedsTap] = useState(false);
   const step = TOUR[stepIndex]!;
+  const audio = useRef<HTMLAudioElement | null>(null);
+  const voiceEndedAt = useRef<number | null>(null);
+  const voiceActive = mode === 'tour' && soundOn && !needsTap;
+
+  // Owner's narration: one recording per step.
+  useEffect(() => {
+    audio.current ??= new Audio();
+    const player = audio.current;
+    player.onended = () => {
+      voiceEndedAt.current = performance.now();
+    };
+    if (mode !== 'tour' || !soundOn) {
+      player.pause();
+      voiceEndedAt.current = performance.now();
+      return;
+    }
+    voiceEndedAt.current = null;
+    // Opus/WebM where supported (open codec), AAC/M4A otherwise (older Safari).
+    player.src = player.canPlayType('audio/webm; codecs="opus"')
+      ? step.voice.src.replace(/\.m4a$/, '.webm')
+      : step.voice.src;
+    player.currentTime = 0;
+    player.play().then(
+      () => setNeedsTap(false),
+      () => {
+        setNeedsTap(true);
+        voiceEndedAt.current = performance.now();
+      },
+    );
+    return () => player.pause();
+  }, [mode, stepIndex, soundOn, step]);
+  useEffect(() => {
+    const player = audio.current;
+    if (!player || mode !== 'tour' || !soundOn) return;
+    if (tourPaused) player.pause();
+    else if (voiceEndedAt.current === null) void player.play().catch(() => undefined);
+  }, [tourPaused, mode, soundOn]);
+  useEffect(() => () => audio.current?.pause(), []);
+  const voiceActiveRef = useRef(voiceActive);
+  voiceActiveRef.current = voiceActive;
 
   useEffect(() => {
     if (mode !== 'tour') return;
@@ -66,11 +109,15 @@ export function EclipsePage() {
         const elapsed = (now - start) / 1000;
         if (now - last > 1000 / 30) {
           last = now;
-          const k = reduced ? 1 : ease(elapsed / step.seconds);
+          const k = reduced ? 1 : ease(elapsed / motionSeconds(step, voiceActiveRef.current));
           setMoonDeg(step.from.moonDeg + (step.to.moonDeg - step.from.moonDeg) * k);
           setNodeDeg(step.from.nodeDeg + (step.to.nodeDeg - step.from.nodeDeg) * k);
         }
-        if (elapsed > step.seconds + HOLD_SECONDS && stepIndex < TOUR.length - 1) {
+        const ended = voiceEndedAt.current;
+        const done = voiceActiveRef.current
+          ? ended !== null && now - ended > VOICE_HOLD_SECONDS * 1000 && elapsed > motionSeconds(step, true)
+          : elapsed > step.seconds + HOLD_SECONDS;
+        if (done && stepIndex < TOUR.length - 1) {
           setStepIndex((i) => i + 1);
           return;
         }
@@ -136,12 +183,16 @@ export function EclipsePage() {
       <main className="eclipse-layout">
         <section className="eclipse-stage" aria-label="Модель затмения: Солнце, Луна и Земля">
           <EclipseScene input={input} pose={mode === 'tour' ? step.pose : null} />
-          <p className="eclipse-disclosure">
-            Размеры Земли и Луны — в настоящей пропорции. Расстояние до Луны сжато в 10 раз, а её высота над
-            плоскостью орбиты Земли — нет, поэтому наклон орбиты на рисунке кажется большим. Солнце нарисовано
-            условно. Земля показана летом, когда её северная половина наклонена к Солнцу, и повёрнута к нему
-            Европейской частью России. Тень на Земле рассчитана по настоящим размерам и расстояниям.
-          </p>
+          <details className="eclipse-disclosure">
+            <summary>Что на рисунке не в масштабе</summary>
+            <p>
+              Размеры Земли и Луны — в настоящей пропорции. Расстояние до Луны сжато в 10 раз, а её высота над
+              плоскостью орбиты Земли — нет, поэтому наклон орбиты на рисунке кажется большим. Солнце
+              нарисовано условно. Земля показана летом, когда её северная половина наклонена к Солнцу, и
+              повёрнута к нему Европейской частью России. Тень на Земле рассчитана по настоящим размерам и
+              расстояниям.
+            </p>
+          </details>
         </section>
 
         <aside className="eclipse-panel">
@@ -166,6 +217,14 @@ export function EclipsePage() {
                 >
                   Назад
                 </button>
+                <button
+                  type="button"
+                  onClick={() => setSoundOn((on) => !on)}
+                  aria-pressed={soundOn}
+                  aria-label={soundOn ? 'Выключить звук' : 'Включить звук'}
+                >
+                  {soundOn ? 'Звук вкл.' : 'Звук выкл.'}
+                </button>
                 <button type="button" onClick={() => setTourPaused((p) => !p)} aria-pressed={tourPaused}>
                   {tourPaused ? 'Продолжить' : 'Пауза'}
                 </button>
@@ -179,6 +238,19 @@ export function EclipsePage() {
                   </button>
                 )}
               </div>
+              {soundOn && needsTap && (
+                <button
+                  type="button"
+                  className="eclipse-primary eclipse-listen"
+                  onClick={() => {
+                    setNeedsTap(false);
+                    voiceEndedAt.current = null;
+                    void audio.current?.play().catch(() => setNeedsTap(true));
+                  }}
+                >
+                  ▶ Слушать рассказ
+                </button>
+              )}
               {stepIndex < TOUR.length - 1 && (
                 <button type="button" className="eclipse-skip" onClick={startFree}>
                   Пропустить рассказ и попробовать самому

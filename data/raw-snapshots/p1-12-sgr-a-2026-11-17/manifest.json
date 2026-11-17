@@ -1,0 +1,28 @@
+{
+  "retrievedAt": "2026-11-17",
+  "publisher": "ESO, NASA Science, NASA Chandra X-ray Center",
+  "note": "Text extracted from <main> (script/style removed, lines >40 chars). Source HTML hash recorded; HTML not stored.",
+  "sources": [
+    {
+      "id": "chandra-sgra",
+      "file": "chandra-sgra.txt",
+      "url": "https://chandra.harvard.edu/photo/2022/sgra/",
+      "sha256": "17962062d6005245f34b293c046beb32df0f8899e454b82619cb3e6e320a3f03",
+      "htmlSha256": "49d8a0960263352ac4b87fb4536959227a0c52dac49e4f490ca275a579483474"
+    },
+    {
+      "id": "eso2208",
+      "file": "eso2208.txt",
+      "url": "https://www.eso.org/public/news/eso2208-eht-mw/",
+      "sha256": "bc09526b1e816382ce645805d366d0afcd20273cca17aaa96d767c7debe86e0a",
+      "htmlSha256": "feb36567a6a4a1b5b565f05223475fa85f9b4886cf01daa41c216335b10f67b0"
+    },
+    {
+      "id": "nasa-black-holes",
+      "file": "nasa-black-holes.txt",
+      "url": "https://science.nasa.gov/universe/black-holes/",
+      "sha256": "776f5840751d3c73e51572d0d39ac963bd463ecfdb6e1d2b480ea40b86130a56",
+      "htmlSha256": "2ae10515bfb8041c74ad6eca9f5a486c280ace391813177fa7142d8ffe8a7ca1"
+    }
+  ]
+}
