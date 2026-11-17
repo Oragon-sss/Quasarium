@@ -1139,3 +1139,15 @@ P1-08 (ADR-0010): interactive solar eclipse lesson at /eclipse - Earth shading c
 | Archive | quasarium_full_20261117-202221_p1-09-russian-sources.zip |
 
 P1-09: first Russian source - IKI RAS mission pages pinned by SHA; card section 'How it was explored: Russia's contribution' for Mercury, Venus, the Moon and Mars (10 evidence-checked items). Roscosmos unreachable on 2026-11-17 (bot challenge, 504), not cited. 319 unit, 70 e2e, verify PASS. Local only.
+
+## cp/20261117-2047-p1-10-eclipse-tour
+
+| | |
+|---|---|
+| Date | 2026-11-17 20:47 |
+| Branch | main |
+| Commit | 357fe00 |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-204711_p1-10-eclipse-tour.zip |
+
+P1-10: eclipse page opens with a 7-step guided tour (camera poses, slow motion, captions), free play afterwards; example eclipse over European Russia (June solstice tilt, Moscow longitude, node solved for 56N); shadow cones end where the axis meets Earth; narration script. 320 unit, 70 e2e, verify PASS. Local only.
