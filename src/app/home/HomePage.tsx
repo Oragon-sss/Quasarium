@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { ATLAS_ROOT, navigateTo } from '@app/routes/navigation';
+import { ATLAS_ROOT, ECLIPSE_ROUTE, navigateTo } from '@app/routes/navigation';
 import { collectFacts, factOfDay } from './factOfDay';
 import './HomePage.css';
 
@@ -113,6 +113,20 @@ export function HomePage() {
                   Интерактивный 3D-атлас: планеты, их спутники, пояс астероидов и пояс Койпера.
                 </span>
                 <span className="home-card-status">Открыть</span>
+              </a>
+            </li>
+            <li>
+              <a
+                className="home-card home-card-active"
+                href={ECLIPSE_ROUTE}
+                onClick={(e) => go(e, ECLIPSE_ROUTE)}
+              >
+                <span className="home-card-orb home-card-orb-eclipse" aria-hidden="true" />
+                <span className="home-card-title">Солнечное затмение</span>
+                <span className="home-card-text">
+                  Подвигай Луну и посмотри, как её тень падает на Землю и почему затмения бывают редко.
+                </span>
+                <span className="home-card-status">Попробовать</span>
               </a>
             </li>
             {UPCOMING.map((section) => (

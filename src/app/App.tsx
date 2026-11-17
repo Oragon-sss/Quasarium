@@ -20,7 +20,7 @@ import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
 import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
 import './App.css';
-import { navigateTo } from './routes/navigation';
+import { ECLIPSE_ROUTE, navigateTo } from './routes/navigation';
 import { BELT_DISCLOSURE } from '@core/scale/mainBelt';
 import { KUIPER_DISCLOSURE } from '@core/scale/outerRegions';
 import { REGIONS } from '@data/regionFacts';
@@ -790,6 +790,19 @@ function BodyCard({ id }: { id: string }) {
             ))}
           </ol>
         </section>
+      )}
+      {(id === 'sun' || id === 'moon') && (
+        <a
+          className="card-lesson"
+          href={ECLIPSE_ROUTE}
+          onClick={(event) => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey) return;
+            event.preventDefault();
+            navigateTo(ECLIPSE_ROUTE);
+          }}
+        >
+          Как бывает солнечное затмение →
+        </a>
       )}
       {comparison && (
         <section aria-label="Размер">

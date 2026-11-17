@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 
 export { ATLAS_ROOT } from '@core/engine/routes';
 export const HOME_ROUTE = '/';
+/** Interactive solar eclipse lesson (ADR-0010). */
+export const ECLIPSE_ROUTE = '/eclipse';
 
 export function isHomePath(pathname: string): boolean {
   return pathname === HOME_ROUTE || pathname === '/index.html';

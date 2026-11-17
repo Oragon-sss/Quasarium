@@ -184,6 +184,15 @@
   background: radial-gradient(circle at 35% 35%, #fff2c4, var(--solar-orange) 45%, var(--ember) 80%);
   box-shadow: 0 0 24px rgb(255 122 24 / 55%);
 }
+.home-card-orb-eclipse {
+  background: radial-gradient(
+    circle at 50% 50%,
+    #0b0812 0 46%,
+    #fff6d8 50%,
+    rgb(255 180 90 / 50%) 60%,
+    transparent 72%
+  );
+}
 .home-card-orb-stars {
   background: radial-gradient(circle at 40% 40%, #ffffff, #b9c8ff 35%, var(--cosmic-violet) 85%);
 }

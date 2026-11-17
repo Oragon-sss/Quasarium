@@ -1,5 +1,5 @@
 import { useLayoutEffect, useMemo } from 'react';
-import { Color, Vector2, type Vector3, type Texture } from 'three';
+import { Color, Vector2, Vector4, type Vector3, type Texture } from 'three';
 import { hasRingModel, ringModels, ringTransforms, ringProfileUniforms, ringShadowGLSL } from './rings';
 import { noiseGLSL } from '@visual/shaders/noise';
 import type { SurfaceQuality } from '@core/assets/AssetManager';
@@ -24,6 +24,9 @@ uniform bool uIllustrated, uEarth;
 uniform vec3 uRingNormal;
 uniform vec2 uRingBounds;
 uniform float uRingStyle;
+// Solar eclipse teaching mode: Sun and Moon in Earth radii, Earth at the origin.
+uniform bool uEclipseOn;
+uniform vec4 uEclipseSun, uEclipseMoon;
 varying vec2 vUv;
 varying vec3 vPosition, vNormal, vView;
 ${noiseGLSL}
@@ -31,6 +34,22 @@ ${proceduralGLSL}
 ${illustratedGLSL}
 ${earthOpticsGLSL}
 ${ringShadowGLSL}
+// Share of the Sun's disc visible from surface point p (Earth radii), the
+// overlap of two discs on the sky. atan2(|a×b|, a·b) keeps tiny angles exact.
+float sunVisibility(vec3 p){
+  vec3 ds=uEclipseSun.xyz-p, dm=uEclipseMoon.xyz-p;
+  if(dot(ds,dm)<=0.0) return 1.0;
+  float rs=asin(clamp(uEclipseSun.w/length(ds),0.0,1.0));
+  float rm=asin(clamp(uEclipseMoon.w/length(dm),0.0,1.0));
+  vec3 a=normalize(ds), b=normalize(dm);
+  float d=atan(length(cross(a,b)),dot(a,b));
+  if(d>=rs+rm) return 1.0;
+  if(d<=abs(rs-rm)) return rm>=rs ? 0.0 : 1.0-(rm*rm)/(rs*rs);
+  float a1=rs*rs*acos(clamp((d*d+rs*rs-rm*rm)/(2.0*d*rs),-1.0,1.0));
+  float a2=rm*rm*acos(clamp((d*d+rm*rm-rs*rs)/(2.0*d*rm),-1.0,1.0));
+  float a3=0.5*sqrt(max(0.0,(-d+rs+rm)*(d+rs-rm)*(d-rs+rm)*(d+rs+rm)));
+  return clamp(1.0-(a1+a2-a3)/(3.14159265*rs*rs),0.0,1.0);
+}
 void main(){
   float a=uRotation*6.28318530718;
   vec3 p=vec3(cos(a)*vPosition.x-sin(a)*vPosition.z,vPosition.y,sin(a)*vPosition.x+cos(a)*vPosition.z);
@@ -73,6 +92,12 @@ void main(){
   float rim=pow(1.0-max(0.0,dot(normalize(vNormal),normalize(vView))),4.0);
   vec3 rimColor=uHasMap && uMapMonochrome ? vec3(.65) : uColorA;
   color+=uIllustrated ? (uEarth ? vec3(.025,.16,.40) : vec3(.12))*rim*.65 : (uEarth ? vec3(0.) : rimColor*rim*light*.16);
+  if(uEclipseOn){
+    vec3 surface=normalize(vWorldNormal);
+    float day=smoothstep(-0.03,0.12,dot(surface,normalize(uEclipseSun.xyz)));
+    // Umbra goes almost night-dark; the penumbra dims with the covered share.
+    color*=mix(1.0,mix(0.07,1.0,sunVisibility(surface)),day);
+  }
   gl_FragColor=vec4(color,1.0);
   #include <tonemapping_fragment>
   #include <colorspace_fragment>
@@ -86,6 +111,7 @@ export function PlanetMaterial({
   illustrated = false,
   ringsVisible = true,
   observedMap = true,
+  eclipse,
 }: {
   id: string;
   sunDirection: Vector3;
@@ -96,6 +122,8 @@ export function PlanetMaterial({
   ringsVisible?: boolean;
   /** False draws the disclosed procedural model even when a stored map exists. */
   observedMap?: boolean;
+  /** Eclipse page only: live Sun/Moon (xyz in Earth radii, w = radius); updated in place. */
+  eclipse?: { sun: Vector4; moon: Vector4 };
 }) {
   const texture = useSurfaceTexture(observedMap ? id : '', quality);
   const clouds = useSurfaceTexture(id === 'earth' ? 'earth-clouds' : '', quality);
@@ -130,8 +158,11 @@ export function PlanetMaterial({
       ...ringProfileUniforms(id),
       uRingBounds: { value: new Vector2(ring?.inner ?? 0, ring?.outer ?? 0) },
       uRingStyle: { value: ring?.style ?? 0 },
+      uEclipseOn: { value: Boolean(eclipse) },
+      uEclipseSun: { value: eclipse?.sun ?? new Vector4() },
+      uEclipseMoon: { value: eclipse?.moon ?? new Vector4() },
     };
-  }, [id, sunDirection]);
+  }, [id, sunDirection, eclipse]);
   useLayoutEffect(() => {
     // Three caches the uniform objects at program creation. Keep their identity
     // stable and change values, otherwise an async map is never uploaded.
