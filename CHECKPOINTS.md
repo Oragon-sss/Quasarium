@@ -1091,3 +1091,15 @@ P1-04: stable labels, no Saturn moon flicker, categorised panel with notable moo
 | Archive | quasarium_full_20261117-163748_p1-05-focused-atlas.zip |
 
 P1-05 (ADR-0008): focused atlas of 41 bodies; 445 lesser moons and small bodies removed with the satellite catalogue; only the main belt and Kuiper belt remain, volumetric and visible up close without shimmer; camera tracks orbiting moons and time slows while a system is inspected. 306 unit, 62 e2e, verify PASS. JS heap 73 to 45 MB. Local only.
+
+## cp/20261117-1700-p1-06-home-page
+
+| | |
+|---|---|
+| Date | 2026-11-17 17:01 |
+| Branch | main |
+| Commit | 8a63ff3 |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-170059_p1-06-home-page.zip |
+
+P1-06 (ADR-0009): site home page at / with a hero rendered from the atlas, fact of the day from sourced highlights and section cards (atlas + three upcoming); atlas overview moved to /atlas, body links unchanged, atlas lazy-loaded so the home page ships without Three.js. 309 unit, 66 e2e, verify PASS. Local only.
