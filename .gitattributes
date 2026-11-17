@@ -72,3 +72,4 @@ PROJECT-CONTEXT/** -text -whitespace
 data/raw-snapshots/p1-03-nasa-science-2026-11-17/*.txt -text -whitespace
 
 data/raw-snapshots/p1-07-nasa-science-2026-11-17/*.txt -text -whitespace
+data/raw-snapshots/p1-09-iki-2026-11-17/*.txt -text -whitespace

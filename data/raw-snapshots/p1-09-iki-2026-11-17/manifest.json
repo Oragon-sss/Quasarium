@@ -1,0 +1,91 @@
+{
+  "retrievedAt": "2026-11-17",
+  "publisher": "ИКИ РАН (Институт космических исследований Российской академии наук)",
+  "note": "Text extracted from <main> or the page body (script/style removed, lines >40 chars). Source HTML hash recorded; HTML not stored.",
+  "sources": [
+    {
+      "id": "bepikolombo",
+      "file": "bepikolombo.txt",
+      "url": "https://iki.cosmos.ru/research/missions/bepikolombo",
+      "sha256": "1d44c3f25b84a2881c6d7c20e0c215174364853334dd53053e9a188169f29435",
+      "htmlSha256": "36879cac5d08cf0bcf58fbb326be0101850cd27d0999122e09b4d40156d1ffc1"
+    },
+    {
+      "id": "dan-curiosity",
+      "file": "dan-curiosity.txt",
+      "url": "https://iki.cosmos.ru/research/missions/dan-curiosity",
+      "sha256": "27af4a48eb68e8e347476080c2c20b8c00f56e2a022c75675df22e03e2c7bb3b",
+      "htmlSha256": "32586f1a2144957822a57a13c6c46279feb0c4b584e4ce5c6e39cca81aae37c1"
+    },
+    {
+      "id": "exomars",
+      "file": "exomars.txt",
+      "url": "https://iki.cosmos.ru/research/missions/exomars",
+      "sha256": "2502834c8bc317d3d7261895662ec8ade2f3794f4ccf534622f53d603974c473",
+      "htmlSha256": "1756c07e3ecb5b0e682cd8733091a49fe6a8446d2836e094c36513e742d1148a"
+    },
+    {
+      "id": "hend",
+      "file": "hend.txt",
+      "url": "https://iki.cosmos.ru/research/missions/hend",
+      "sha256": "f58f81c0d3cc27361f4f976fadb47ee6097d834e04249618ce21e9b09bd6e631",
+      "htmlSha256": "d63b51a9198956526e215cfe04ae35abe30c2e8239c3e9291fc728f808557875"
+    },
+    {
+      "id": "lend",
+      "file": "lend.txt",
+      "url": "https://iki.cosmos.ru/research/missions/lend",
+      "sha256": "dbeb2bd10b122703d0eedcdada7172c5b04aeb3841933c85099013654891b87a",
+      "htmlSha256": "cf42364d8773ff165f30163f9d4cf51f127efdb6e6a1c9b2b000be76d877c4c7"
+    },
+    {
+      "id": "luna-25",
+      "file": "luna-25.txt",
+      "url": "https://iki.cosmos.ru/research/missions/luna-25",
+      "sha256": "e56ba0f1a2f6c09f85b01dc5bb2a288c22f9397fb3af1e6b87fa051a9c7c0b60",
+      "htmlSha256": "4fc1b53ba815a9145b7c5d1d9d8d5ac9bc46b8875b929ab3ae67182b97ea26c5"
+    },
+    {
+      "id": "luna-26",
+      "file": "luna-26.txt",
+      "url": "https://iki.cosmos.ru/research/missions/luna-26",
+      "sha256": "87286a362532c13bf42fdc83d634e7890f418a273913b6ea613979e64d997114",
+      "htmlSha256": "44b75cef1ae89cc3cdab3572e868c607284ece5d28f6c2e630907e6239d2f442"
+    },
+    {
+      "id": "luna-27",
+      "file": "luna-27.txt",
+      "url": "https://iki.cosmos.ru/research/missions/luna-27",
+      "sha256": "7e46d3eb041076b15279afc14582e0aaf272509a28051aa9bd17c323d11ada0a",
+      "htmlSha256": "89679284360560bf4d5f15f68aeb8e7a64c82305ccd0f04373bd8cdaf39d0315"
+    },
+    {
+      "id": "mars-express",
+      "file": "mars-express.txt",
+      "url": "https://iki.cosmos.ru/research/missions/mars-express",
+      "sha256": "f73cf81e2df4a8135749180ab0481e6aa824d2fd1756c131758a56efc7e0941f",
+      "htmlSha256": "f65cb177ffe0f1388a29c4becac39eca57b50d801a2e90a9b0d869da0e9ec12b"
+    },
+    {
+      "id": "venera-4",
+      "file": "venera-4.txt",
+      "url": "https://iki.cosmos.ru/research/missions/venera-4",
+      "sha256": "916cf7f16125ff9a8a47605f2aadc0045d057355905bbeefa0e877ff4b4c9876",
+      "htmlSha256": "af9c8833aa96201160af9e7afe4ae6a048f0d461899e670106680626279bf87c"
+    },
+    {
+      "id": "venera-d",
+      "file": "venera-d.txt",
+      "url": "https://iki.cosmos.ru/research/missions/venera-d",
+      "sha256": "b11fa7455e5e17c0533805e7b00a23a8569d9a22bf7da30e077961c407e87f1e",
+      "htmlSha256": "43754fc5500a2503b6a6a13c0f25af51a832b646028b729ff58ba1f24df32d34"
+    },
+    {
+      "id": "venera-ekspress",
+      "file": "venera-ekspress.txt",
+      "url": "https://iki.cosmos.ru/research/missions/venera-ekspress",
+      "sha256": "f96e335552d4ed2d8d599314e9c2a97a592cf8a48d56b7acd7dc2f17b32bfc17",
+      "htmlSha256": "21f58a936534bbf419b88c1de9e46d6916019ed5acd2180927c01bbc4ae6807f"
+    }
+  ]
+}

@@ -15,6 +15,7 @@ import { coordinateMapper, isPrototypeBody, PROTOTYPE_DISCLOSURE } from '@core/s
 import { hasActiveMap, PROCEDURAL_DISCLOSURE } from '@visual/bodies/surfaceStyles';
 import { friendlyFacts, kindLabel, sizeComparison } from './bodyFacts';
 import { BodyPortrait, FactIconGlyph, SizeCompare } from './card/CardVisuals';
+import { explorationFor, IKI_PUBLISHER } from '@data/russianExploration';
 import { ATMOSPHERE_HALOS, ATMOSPHERE_HALO_DISCLOSURE } from '@visual/bodies/AtmosphereHalo';
 import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
@@ -736,6 +737,7 @@ function BodyCard({ id }: { id: string }) {
 
   const friendly = friendlyFacts(body);
   const comparison = sizeComparison(body);
+  const exploration = explorationFor(id);
   const category = categoryOf(body);
   const rows: Array<[string, string]> = [];
   if (body.physical.radiusKm !== null)
@@ -828,6 +830,22 @@ function BodyCard({ id }: { id: string }) {
             ))}
           </dl>
         </>
+      )}
+      {exploration.length > 0 && (
+        <section className="card-explore" aria-label="Как изучали: вклад России">
+          <h3 className="app-card-section">Как изучали: вклад России</h3>
+          <ul>
+            {exploration.map((item) => (
+              <li key={item.mission}>
+                <span className="card-explore-mission">{item.mission}</span>
+                <span>{item.text}</span>
+                <a href={item.url} target="_blank" rel="noreferrer">
+                  Источник · {IKI_PUBLISHER}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
       <details className="app-card-details">
         <summary>Как это нарисовано</summary>
