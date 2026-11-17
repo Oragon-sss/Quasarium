@@ -1127,3 +1127,15 @@ P1-07: reader cards for all 41 bodies - 121 NASA-sourced facts (17 new pinned sn
 | Archive | quasarium_full_20261117-201059_p1-08-eclipse.zip |
 
 P1-08 (ADR-0010): interactive solar eclipse lesson at /eclipse - Earth shading computed per surface point at real scale from atlas data (total/annular/partial/none), drawn scene with true Earth-Moon size ratio, Moon position, node and distance controls, view from Earth; linked from home and Sun/Moon cards. 317 unit, e2e green, verify PASS. Local only.
+
+## cp/20261117-2022-p1-09-russian-sources
+
+| | |
+|---|---|
+| Date | 2026-11-17 20:22 |
+| Branch | main |
+| Commit | 7412a71 |
+| Committed now | yes |
+| Archive | quasarium_full_20261117-202221_p1-09-russian-sources.zip |
+
+P1-09: first Russian source - IKI RAS mission pages pinned by SHA; card section 'How it was explored: Russia's contribution' for Mercury, Venus, the Moon and Mars (10 evidence-checked items). Roscosmos unreachable on 2026-11-17 (bot challenge, 504), not cited. 319 unit, 70 e2e, verify PASS. Local only.
