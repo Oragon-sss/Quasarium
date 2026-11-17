@@ -1,10 +1,18 @@
-import { useMemo, useRef } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
+import { useMemo, useRef, type ComponentRef, type RefObject } from 'react';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Html, Line, OrbitControls } from '@react-three/drei';
+import { FREE_POSE, type CameraPose } from './tour';
 import { DoubleSide, Vector3, Vector4, type Mesh } from 'three';
 import { PlanetMaterial } from '@visual/bodies/PlanetMaterial';
 import { Sun } from '@visual/sun/Sun';
-import { eclipseState, moonDirection, umbraLengthEr, type EclipseInput } from '@core/eclipse/eclipseGeometry';
+import {
+  earthTiltDeg,
+  eclipseState,
+  EXAMPLE_LONGITUDE_DEG,
+  moonDirection,
+  umbraLengthEr,
+  type EclipseInput,
+} from '@core/eclipse/eclipseGeometry';
 
 /**
  * Drawing of the eclipse (ADR-0010). Earth and Moon keep their true size ratio;
@@ -15,6 +23,8 @@ import { eclipseState, moonDirection, umbraLengthEr, type EclipseInput } from '@
  */
 export const DRAWN_MOON_DISTANCE = 6;
 const SUN_DRAWN = new Vector3(-16, 0, 0);
+/** Texture turn (degrees) that puts Moscow's longitude on the subsolar meridian. */
+const EARTH_TEXTURE_TURN = 180 + EXAMPLE_LONGITUDE_DEG;
 const SUN_DRAWN_RADIUS = 2.2;
 
 function drawnMoon(input: EclipseInput) {
@@ -24,7 +34,7 @@ function drawnMoon(input: EclipseInput) {
 }
 
 interface Cone {
-  /** Distances from the Moon along the shadow axis, real Earth radii. */
+  /** Drawn distances from the Moon along the shadow axis. */
   from: number;
   to: number;
   /** Radii at `from` and `to`, Earth radii (drawn at true size). */
@@ -32,23 +42,41 @@ interface Cone {
   r1: number;
 }
 
-/** Penumbra, umbra and (beyond its tip) antumbra, in real units. */
+/**
+ * Penumbra, umbra and (beyond its tip) antumbra. Radii come from real
+ * distances; the cones end exactly where the shadow axis meets the drawn Earth
+ * (or run past it when the shadow misses), so the cone tip and the computed
+ * spot on Earth coincide.
+ */
 function shadowCones(input: EclipseInput) {
   const s = eclipseState(input);
   const dSunMoon = Math.hypot(s.moon.x - s.sun.x, s.moon.y, s.moon.z);
   const rPen = (d: number) => s.moon.r + (d * (s.sun.r + s.moon.r)) / dSunMoon;
   const rUmb = (d: number) => s.moon.r - (d * (s.sun.r - s.moon.r)) / dSunMoon;
   const k = DRAWN_MOON_DISTANCE / s.moonDistanceEr;
-  const toEarth = -s.moon.x;
-  // Cones stop at the drawn Earth surface, so the computed shading on Earth stays visible.
-  const end = Math.max(0.1, toEarth - 1 / k);
-  const tip = Math.min(umbraLengthEr(s), end);
+  const moonDrawnX = s.moon.x * k;
+  // Offset of the axis from Earth's centre: true height, drawn sideways offset.
+  const offset = Math.hypot(s.moon.y, s.moon.z * k);
+  const hits = offset < 1;
+  const surfaceX = hits ? -Math.sqrt(1 - offset * offset) : 2.5;
+  // Real distance from the Moon to that point (Earth drawn at true size).
+  const endReal = -s.moon.x + surfaceX;
+  const drawnLength = surfaceX - moonDrawnX;
+  const scale = drawnLength / endReal;
+  const tipReal = Math.min(umbraLengthEr(s), endReal);
   const cones: Array<Cone & { kind: 'penumbra' | 'umbra' | 'antumbra' }> = [
-    { kind: 'penumbra', from: 0, to: end, r0: rPen(0), r1: rPen(end) },
-    { kind: 'umbra', from: 0, to: tip, r0: rUmb(0), r1: Math.max(0, rUmb(tip)) },
+    { kind: 'penumbra', from: 0, to: drawnLength, r0: rPen(0), r1: rPen(endReal) },
+    { kind: 'umbra', from: 0, to: tipReal * scale, r0: rUmb(0), r1: Math.max(0, rUmb(tipReal)) },
   ];
-  if (tip < end) cones.push({ kind: 'antumbra', from: tip, to: end, r0: 0, r1: Math.abs(rUmb(end)) });
-  return { onSunSide: s.moon.x < 0, cones, k, labelRadius: rPen(toEarth * 0.55) };
+  if (tipReal < endReal)
+    cones.push({
+      kind: 'antumbra',
+      from: tipReal * scale,
+      to: drawnLength,
+      r0: 0,
+      r1: Math.abs(rUmb(endReal)),
+    });
+  return { onSunSide: s.moon.x < 0, cones, labelRadius: rPen(endReal * 0.55) };
 }
 
 const CONE_LOOK = {
@@ -59,7 +87,7 @@ const CONE_LOOK = {
 
 function Shadows({ input }: { input: EclipseInput }) {
   const { position } = drawnMoon(input);
-  const { onSunSide, cones, k, labelRadius } = useMemo(() => shadowCones(input), [input]);
+  const { onSunSide, cones, labelRadius } = useMemo(() => shadowCones(input), [input]);
   if (!onSunSide) return null;
   return (
     <group>
@@ -67,18 +95,11 @@ function Shadows({ input }: { input: EclipseInput }) {
         // Cylinders run along y; rotated to point away from the Sun (+x).
         <mesh
           key={cone.kind}
-          position={[position.x + ((cone.from + cone.to) / 2) * k, position.y, position.z]}
+          position={[position.x + (cone.from + cone.to) / 2, position.y, position.z]}
           rotation={[0, 0, -Math.PI / 2]}
         >
           <cylinderGeometry
-            args={[
-              Math.max(cone.r1, 0.001),
-              Math.max(cone.r0, 0.001),
-              (cone.to - cone.from) * k,
-              48,
-              1,
-              true,
-            ]}
+            args={[Math.max(cone.r1, 0.001), Math.max(cone.r0, 0.001), cone.to - cone.from, 48, 1, true]}
           />
           <meshBasicMaterial
             color={CONE_LOOK[cone.kind].color}
@@ -122,18 +143,19 @@ function Bodies({ input }: { input: EclipseInput }) {
           <span className="eclipse-tag">Солнце</span>
         </Html>
       </group>
-      <mesh>
+      {/* June solstice: the north pole leans toward the Sun by the atlas axial tilt. */}
+      <mesh rotation={[0, 0, (earthTiltDeg() * Math.PI) / 180]}>
         <sphereGeometry args={[1, 96, 64]} />
         <PlanetMaterial
           id="earth"
           sunDirection={sunDirection}
           quality="medium"
-          rotation={200}
+          rotation={EARTH_TEXTURE_TURN}
           inspectionLight={false}
           eclipse={eclipse}
         />
       </mesh>
-      <Html position={[0, -1.45, 0]} center>
+      <Html position={[0, -1.4, 0.35]} center>
         <span className="eclipse-tag">Земля</span>
       </Html>
       <mesh ref={moon} position={position}>
@@ -166,12 +188,51 @@ function Bodies({ input }: { input: EclipseInput }) {
   );
 }
 
-export function EclipseScene({ input }: { input: EclipseInput }) {
+/**
+ * During the guided tour the camera eases toward each step's pose; in free
+ * play it is left to OrbitControls. No React state is touched per frame.
+ */
+type OrbitControlsImpl = ComponentRef<typeof OrbitControls>;
+
+function CameraDirector({
+  pose,
+  controls,
+}: {
+  pose: CameraPose | null;
+  controls: RefObject<OrbitControlsImpl | null>;
+}) {
+  const camera = useThree((state) => state.camera);
+  const target = useMemo(() => new Vector3(), []);
+  const position = useMemo(() => new Vector3(), []);
+  useFrame((_, delta) => {
+    const orbit = controls.current;
+    if (!pose || !orbit) return;
+    const t = 1 - Math.exp(-1.4 * Math.min(delta, 0.1));
+    position.set(...pose.position);
+    target.set(...pose.target);
+    camera.position.lerp(position, t);
+    orbit.target.lerp(target, t);
+    orbit.update();
+  });
+  return null;
+}
+
+export function EclipseScene({ input, pose }: { input: EclipseInput; pose: CameraPose | null }) {
+  const controls = useRef<OrbitControlsImpl>(null);
+  const start = pose ?? FREE_POSE;
   return (
-    <Canvas camera={{ fov: 40, position: [-9, 2.6, 5.2], near: 0.05, far: 400 }} dpr={[1, 1.5]}>
+    <Canvas camera={{ fov: 40, position: start.position, near: 0.05, far: 400 }} dpr={[1, 1.5]}>
       <ambientLight intensity={0.25} />
       <Bodies input={input} />
-      <OrbitControls target={[-2.2, 0, 0]} enablePan={false} minDistance={4} maxDistance={60} />
+      <OrbitControls
+        ref={controls}
+        target={start.target}
+        enabled={!pose}
+        enablePan={false}
+        minDistance={4}
+        maxDistance={60}
+      />
+      <CameraDirector pose={pose} controls={controls} />
     </Canvas>
   );
 }

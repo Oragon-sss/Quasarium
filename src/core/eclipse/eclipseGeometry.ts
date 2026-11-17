@@ -188,3 +188,29 @@ export function umbraLengthEr(state: EclipseState): number {
   const dSunMoon = len(sub(state.moon, state.sun));
   return (state.moon.r * dSunMoon) / (state.sun.r - state.moon.r);
 }
+
+/**
+ * Teaching example over Russia (owner request 2026-11-17): Earth is shown at
+ * the June solstice (axis tilted toward the Sun by the atlas axial tilt) and
+ * turned so the subsolar meridian runs through Moscow's longitude.
+ */
+export const EXAMPLE_LATITUDE_DEG = 56;
+export const EXAMPLE_LONGITUDE_DEG = 38;
+
+export function earthTiltDeg(): number {
+  const tilt = objectRegistry.require('earth').body.physical.axialTiltDeg;
+  if (tilt == null) throw new Error('eclipse needs Earth axial tilt');
+  return tilt;
+}
+
+/**
+ * Node longitude that puts the shadow axis over `latDeg` (geographic, on the
+ * subsolar meridian) at new moon, for a tilted Earth: the axis must cross
+ * Earth's distance sin(lat − tilt) Earth radii above the ecliptic.
+ */
+export function nodeForShadowLatitude(latDeg: number, distance: MoonDistance, moonDeg = 180): number {
+  const heightEr = Math.sin(rad(latDeg - earthTiltDeg()));
+  const beta = Math.asin(heightEr / (moonDistanceKm(distance) / eclipseConstants().earthKm));
+  const u = Math.asin(Math.sin(beta) / Math.sin(rad(eclipseConstants().inclinationDeg)));
+  return moonDeg - (u * 180) / Math.PI;
+}

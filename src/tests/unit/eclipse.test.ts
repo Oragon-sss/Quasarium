@@ -5,6 +5,9 @@ import {
   moonDirection,
   umbraLengthEr,
   visibleFraction,
+  nodeForShadowLatitude,
+  earthTiltDeg,
+  EXAMPLE_LATITUDE_DEG,
 } from '@core/eclipse/eclipseGeometry';
 
 describe('solar eclipse geometry (real scale)', () => {
@@ -58,5 +61,17 @@ describe('solar eclipse geometry (real scale)', () => {
       (deg) => eclipseState({ moonDeg: deg, nodeDeg: 180, distance: 'mean' }).kind,
     );
     expect(kinds).toContain('partial');
+  });
+
+  it('places the example eclipse over Russia (about 56° N on the tilted summer Earth)', () => {
+    for (const distance of ['perigee', 'apogee'] as const) {
+      const node = nodeForShadowLatitude(EXAMPLE_LATITUDE_DEG, distance);
+      const s = eclipseState({ moonDeg: 180, nodeDeg: node, distance });
+      expect(s.kind === 'total' || s.kind === 'annular').toBe(true);
+      // Observer latitude in the ecliptic frame plus the tilt gives the geographic latitude.
+      const latitude = (Math.asin(s.observer.y) * 180) / Math.PI + earthTiltDeg();
+      expect(latitude).toBeGreaterThan(50);
+      expect(latitude).toBeLessThan(62);
+    }
   });
 });
