@@ -16,6 +16,11 @@ import type { ScaleLevel } from './scaleLevel';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { ringCameraExtent } from './ringLayout';
 
+/**
+ * Owner decision 2026-11-17 (ADR-0008): the atlas keeps the Sun, the planets,
+ * the dwarf planets and their well-known moons; lesser moons and individual
+ * small bodies were removed from the data. Populations stay as point clouds.
+ */
 export const PROTOTYPE_IDS: readonly string[] = [
   objectRegistry.root.id,
   ...objectRegistry.heliocentric.flatMap((body) => [
@@ -23,11 +28,11 @@ export const PROTOTYPE_IDS: readonly string[] = [
     ...objectRegistry.featuredMoons(body.id).map((m) => m.id),
   ]),
 ];
+const PROTOTYPE_SET = new Set(PROTOTYPE_IDS);
 export function isPrototypeBody(id: string): boolean {
-  return (PROTOTYPE_IDS as readonly string[]).includes(id);
+  return PROTOTYPE_SET.has(id);
 }
-export const PROTOTYPE_DISCLOSURE =
-  '8 планет, 5 карликовых, 465 спутников и 7 малых тел; каталог спутников на 2026-10-28. Новые модели условны, размеры и расстояния не в реальном масштабе. Орбиты учебные, не на сегодня; пять спутников размещены схематично. Подробности — в карточках.';
+export const PROTOTYPE_DISCLOSURE = `8 планет, 5 карликовых и ${PROTOTYPE_IDS.length - 14} известных спутников. Размеры и расстояния не в реальном масштабе, орбиты учебные. Подробности — в карточках.`;
 
 export function isSchematicBody(id: string): boolean {
   const body = objectRegistry.require(id).body;
@@ -184,7 +189,7 @@ export class CoordinateMapper {
     return this.prototypeRadius(id) * Math.max(ringCameraExtent(id), ...prototypeShape(id));
   }
 
-  /** Fixed continuous-world adapter, also used by statistical populations. */
+  /** Fixed continuous-world adapter, also used by the belt samples. */
   prototypeHeliocentricDistance(km: number): number {
     if (!Number.isFinite(km) || km < 0) throw new RangeError('distance must be finite and non-negative');
     return 60 * Math.sqrt(km / objectRegistry.require('earth').body.orbit!.semiMajorAxisKm!);
@@ -199,7 +204,6 @@ export class CoordinateMapper {
     if (body.parentId === 'sun') return this.prototypeHeliocentricDistance(body.orbit!.semiMajorAxisKm!);
     const parent = objectRegistry.require(body.parentId!).body;
     const radius = this.prototypeRadius(parent.id);
-    if (id === 'saturn-s-2009-s1') return radius * 4;
     if (isSchematicBody(id))
       return radius * (4 + 2 * objectRegistry.featuredMoons(parent.id).findIndex((m) => m.id === id));
     const first = Math.min(
@@ -255,10 +259,7 @@ export class CoordinateMapper {
     const body = objectRegistry.require(id).body;
     if (isSchematicBody(id)) {
       const siblings = objectRegistry.featuredMoons(body.parentId!);
-      const angle =
-        id === 'saturn-s-2009-s1'
-          ? 0.4
-          : 0.4 + (Math.PI * 2 * siblings.findIndex((m) => m.id === id)) / siblings.length;
+      const angle = 0.4 + (Math.PI * 2 * siblings.findIndex((m) => m.id === id)) / siblings.length;
       const radius = this.prototypeOrbitRadius(id);
       return { x: radius * Math.cos(angle), y: 0, z: radius * Math.sin(angle) };
     }

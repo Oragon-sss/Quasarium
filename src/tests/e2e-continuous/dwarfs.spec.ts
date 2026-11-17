@@ -9,10 +9,6 @@ const dwarfs = [
 ] as const;
 const children = [
   ['pluto', 'pluto-iau-1', 'Харон'],
-  ['pluto', 'pluto-iau-2', 'Никта'],
-  ['pluto', 'pluto-iau-3', 'Гидра'],
-  ['pluto', 'pluto-iau-4', 'Кербер'],
-  ['pluto', 'pluto-iau-5', 'Стикс'],
   ['eris', 'eris-iau-1', 'Дисномия'],
   ['haumea', 'haumea-iau-1', 'Хииака'],
   ['haumea', 'haumea-iau-2', 'Намака'],
@@ -41,7 +37,7 @@ async function choose(page: Page, name: string) {
   }
   await target.click();
 }
-test('all five dwarfs and nine confirmed satellites keep one world, correct routes and family return', async ({
+test('all five dwarfs and five atlas satellites keep one world, correct routes and family return', async ({
   page,
 }) => {
   test.setTimeout(150000);
@@ -49,7 +45,7 @@ test('all five dwarfs and nine confirmed satellites keep one world, correct rout
   page.on('pageerror', (e) => errors.push(e.message));
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
-  await expect.poll(async () => (await identity(page)).length).toBe(486);
+  await expect.poll(async () => (await identity(page)).length).toBe(41);
   const initial = await identity(page);
   for (const [id, name] of dwarfs) {
     await choose(page, name);

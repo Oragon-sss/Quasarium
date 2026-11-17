@@ -3,7 +3,7 @@ import { ObjectRegistry, objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('registry structure', () => {
   it('loads the whole shipped catalogue', () => {
-    expect(objectRegistry.all).toHaveLength(486);
+    expect(objectRegistry.all).toHaveLength(41);
   });
 
   it('finds the Sun at the root', () => {
@@ -29,7 +29,7 @@ describe('registry structure', () => {
 
   it('returns the featured moons in catalogue order', () => {
     const moons = objectRegistry.featuredMoons('jupiter').map((moon) => moon.id);
-    expect(moons).toHaveLength(115);
+    expect(moons).toHaveLength(4);
     expect(moons.slice(0, 4)).toEqual(['io', 'europa', 'ganymede', 'callisto']);
     expect(moons).toEqual(objectRegistry.require('jupiter').body.satellites!.featured);
   });
@@ -38,15 +38,15 @@ describe('registry structure', () => {
 describe('visibility per level', () => {
   it('shows the Sun and the planets at the top level', () => {
     const visible = objectRegistry.visibleAt('SOLAR_SYSTEM', null);
-    expect(visible).toHaveLength(21);
+    expect(visible).toHaveLength(14);
     expect(visible.map((body) => body.id)).toContain('sun');
     expect(visible.map((body) => body.id)).toContain('neptune');
   });
 
   it('shows a planet with its featured moons one level down', () => {
     const visible = objectRegistry.visibleAt('PLANET_SYSTEM', 'saturn');
-    expect(visible).toHaveLength(294);
-    expect(visible.map((body) => body.id).slice(0, 9)).toEqual([
+    expect(visible).toHaveLength(8);
+    expect(visible.map((body) => body.id)).toEqual([
       'saturn',
       'titan',
       'enceladus',
@@ -55,7 +55,6 @@ describe('visibility per level', () => {
       'iapetus',
       'mimas',
       'tethys',
-      'hyperion',
     ]);
   });
 

@@ -19,11 +19,9 @@ import { surfaceMaps } from '@visual/bodies/surfaceMaps';
 import { SOLAR_DISCLOSURE, SOLAR_REFERENCES } from '@visual/sun/photosphere';
 import { ILLUSTRATED_DISCLOSURE, supportsIllustration } from '@visual/bodies/illustratedStyle';
 import './App.css';
-import SatelliteCatalogue from './SatelliteCatalogue';
-import { INITIAL_CATALOGUE, useSatelliteCatalogueRoute } from './routes/useSatelliteCatalogueRoute';
 import { BELT_DISCLOSURE } from '@core/scale/mainBelt';
-import { HELIOSPHERE_DISCLOSURE, KUIPER_DISCLOSURE, OORT_DISCLOSURE } from '@core/scale/outerRegions';
-import { REGIONS, type Region } from '@data/regionFacts';
+import { KUIPER_DISCLOSURE } from '@core/scale/outerRegions';
+import { REGIONS } from '@data/regionFacts';
 import { hasRingModel } from '@core/scale/ringLayout';
 import { isSchematicBody } from '@core/scale/CoordinateMapper';
 import { STRUCTURE_SOURCES } from '@data/structures';
@@ -31,19 +29,12 @@ import {
   CATEGORY_INFO,
   CATEGORY_ORDER,
   categoryMembers,
-  moonCountText,
   moonFamilyTitle,
   notableMoons,
-  otherMoons,
+  lesserMoonCount,
+  lesserMoonsText,
 } from '@core/engine/bodyCategories';
 import type { CelestialBody } from '@data/schema/celestialBody';
-import {
-  POPULATION_GROUPS,
-  POPULATION_LABELS,
-  POPULATION_COLORS,
-  POPULATION_DISCLOSURE,
-  populationSamples,
-} from '@core/scale/smallBodyPopulations';
 
 /**
  * Application shell.
@@ -78,18 +69,11 @@ export function App() {
   }, []);
   const [mobilePanel, setMobilePanel] = useState<'objects' | 'facts' | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
-  const [openFamilies, setOpenFamilies] = useState<ReadonlySet<string>>(() => new Set());
-  const catalogue = useSatelliteCatalogueRoute();
   const searchRef = useRef<HTMLInputElement>(null);
   const [inspectionLight, setInspectionLight] = useState(true);
   const [showBelt, setShowBelt] = useState(true);
-  const [regions, setRegions] = useState<Record<Region['id'], boolean>>({
-    kuiper: true,
-    heliosphere: true,
-    oort: true,
-  });
+  const [showKuiper, setShowKuiper] = useState(true);
   const [showRings, setShowRings] = useState(true);
-  const [populations, setPopulations] = useState({ trojan: true, 'near-earth': true, centaur: true });
   const studyLightControl = (
     <label className="app-map-light" title="Подсветка ночной стороны для изучения — не физическое освещение">
       <input
@@ -200,26 +184,11 @@ export function App() {
     void engine.selectBody(id);
   };
   const renderMoonFamily = (planet: CelestialBody) => {
-    const all = objectRegistry.featuredMoons(planet.id);
-    if (!all.length) return null;
-    const open = openFamilies.has(planet.id);
-    const notable = new Set(notableMoons(planet.id).map((moon) => moon.id));
-    const others = otherMoons(planet.id);
-    const listed = all.filter((moon) => open || notable.has(moon.id) || moon.id === focusedId);
-    const familyGroup = `moons:${planet.id}`;
-    const toggle = () =>
-      setOpenFamilies((current) => {
-        const next = new Set(current);
-        if (next.has(planet.id)) next.delete(planet.id);
-        else next.add(planet.id);
-        return next;
-      });
+    const listed = notableMoons(planet.id);
+    const lesser = lesserMoonCount(planet.id);
+    if (!listed.length) return null;
     return (
-      <ul
-        id={`moons-${planet.id}`}
-        className="app-object-list app-moon-list"
-        aria-label={moonFamilyTitle(planet.id)}
-      >
+      <ul className="app-object-list app-moon-list" aria-label={moonFamilyTitle(planet.id)}>
         {listed.map((moon) => (
           <li key={moon.id}>
             <button
@@ -234,35 +203,7 @@ export function App() {
             </button>
           </li>
         ))}
-        {others.length > 0 && (
-          <li>
-            <button
-              type="button"
-              className="app-object app-moon-object app-moon-more"
-              aria-expanded={open}
-              aria-controls={`moons-${planet.id}`}
-              onMouseEnter={() => useEngineStore.getState().setHoveredGroup(familyGroup)}
-              onMouseLeave={() => useEngineStore.getState().setHoveredGroup(null)}
-              onClick={toggle}
-            >
-              {open ? 'Свернуть' : `Ещё ${moonCountText(others.length)}`}
-            </button>
-          </li>
-        )}
-        {open && all.length > 32 && (
-          <li>
-            <button
-              type="button"
-              className="app-object app-moon-object app-moon-more"
-              onClick={() => {
-                setMobilePanel(null);
-                catalogue.update({ ...INITIAL_CATALOGUE, host: planet.id }, true);
-              }}
-            >
-              Таблица всех спутников · {all.length}
-            </button>
-          </li>
-        )}
+        {lesser > 0 && <li className="app-moon-note">и ещё {lesserMoonsText(lesser)}</li>}
       </ul>
     );
   };
@@ -335,17 +276,6 @@ export function App() {
             Закрыть список
           </button>
           <div className="app-search">
-            <button
-              type="button"
-              id="satellite-catalogue-open"
-              className="satellite-catalogue-launch"
-              onClick={() => {
-                setMobilePanel(null);
-                catalogue.update({ ...INITIAL_CATALOGUE }, true);
-              }}
-            >
-              Каталог спутников · 465
-            </button>
             <label htmlFor="catalog-search">Найти объект</label>
             <div className="app-search-field">
               <input
@@ -374,7 +304,7 @@ export function App() {
             </div>
             <p id="catalog-search-hint" className="app-search-note">
               {continuous
-                ? '8 планет, 5 карликовых, 465 спутников (срез 2026-10-28), 7 выбранных малых тел. Новые модели условны; пять спутников размещены схематично. Поиск по названию или номеру малого тела.'
+                ? 'Солнце, 8 планет, 5 карликовых и их известные спутники. Поиск по русскому или английскому названию.'
                 : `Русское или английское название. В каталоге ${objectRegistry.all.length} объектов; спутники по срезу 2026-10-28.`}
             </p>
           </div>
@@ -508,20 +438,6 @@ export function App() {
                                   </button>
                                 </li>
                               ))}
-                            {objectRegistry.featuredMoons(planet.id).length > 32 && (
-                              <li>
-                                <button
-                                  type="button"
-                                  className="app-object app-moon-object"
-                                  onClick={() => {
-                                    setMobilePanel(null);
-                                    catalogue.update({ ...INITIAL_CATALOGUE, host: planet.id }, true);
-                                  }}
-                                >
-                                  Все спутники · {objectRegistry.featuredMoons(planet.id).length}
-                                </button>
-                              </li>
-                            )}
                           </ul>
                         )}
                       </li>
@@ -589,8 +505,7 @@ export function App() {
                   inspectionLight={inspectionLight}
                   showBelt={showBelt}
                   showRings={showRings}
-                  regions={regions}
-                  populations={populations}
+                  showKuiper={showKuiper}
                 />
               </Canvas>
             ) : (
@@ -644,37 +559,14 @@ export function App() {
                   />{' '}
                   Кольца
                 </label>
-                {REGIONS.map((region) => (
-                  <label key={region.id} className="app-map-light">
-                    <input
-                      type="checkbox"
-                      checked={regions[region.id]}
-                      onChange={(event) => setRegions((r) => ({ ...r, [region.id]: event.target.checked }))}
-                    />{' '}
-                    {region.name}
-                    {region.id === 'oort' && ' (схема)'}
-                  </label>
-                ))}
-                {POPULATION_GROUPS.map((group) => (
-                  <label key={group} className="app-map-light">
-                    <input
-                      type="checkbox"
-                      checked={populations[group]}
-                      onChange={(event) => setPopulations((s) => ({ ...s, [group]: event.target.checked }))}
-                    />
-                    <span style={{ color: POPULATION_COLORS[group] }}>{POPULATION_LABELS[group]}</span>
-                  </label>
-                ))}
-                <p>
-                  {POPULATION_DISCLOSURE} На мобильном показано до64 точек каждого слоя. Выбранные модели
-                  доступны отдельно.
-                </p>
-                {populationSamples.map((group) => (
-                  <a key={group.id} href={group.sourceUrl} target="_blank" rel="noreferrer">
-                    {POPULATION_LABELS[group.id as keyof typeof POPULATION_LABELS]} · {group.records.length}{' '}
-                    точек · JPL
-                  </a>
-                ))}
+                <label className="app-map-light">
+                  <input
+                    type="checkbox"
+                    checked={showKuiper}
+                    onChange={(event) => setShowKuiper(event.target.checked)}
+                  />{' '}
+                  Пояс Койпера
+                </label>
                 {REGIONS.map((region) => (
                   <details key={region.id} className="app-region-info">
                     <summary>{region.name}: что это</summary>
@@ -683,7 +575,7 @@ export function App() {
                         <li key={fact.text}>{fact.text}</li>
                       ))}
                     </ul>
-                    <p>{REGION_DISCLOSURES[region.id]}</p>
+                    <p>{KUIPER_DISCLOSURE}</p>
                     <a href={region.source} target="_blank" rel="noreferrer">
                       Источник · NASA Science
                     </a>
@@ -805,36 +697,9 @@ export function App() {
           )}
         </aside>
       </div>
-      {catalogue.route && (
-        <SatelliteCatalogue
-          route={catalogue.route}
-          onChange={catalogue.update}
-          onClose={() => catalogue.close()}
-          onModel={(id) => {
-            catalogue.navigate(`/${objectRegistry.require(id).path.join('/')}`);
-            selectSearchResult(id);
-            requestAnimationFrame(() => sceneRef.current?.focus({ preventScroll: true }));
-          }}
-          onSystem={(id) => {
-            catalogue.navigate(`/${id}`);
-            setMobilePanel(null);
-            setSearchQuery('');
-            useEngineStore.getState().setHovered(null);
-            sceneRef.current?.focus({ preventScroll: true });
-            void engine.enterPlanetSystem(id);
-            requestAnimationFrame(() => sceneRef.current?.focus({ preventScroll: true }));
-          }}
-        />
-      )}
     </div>
   );
 }
-
-const REGION_DISCLOSURES: Record<Region['id'], string> = {
-  kuiper: KUIPER_DISCLOSURE,
-  heliosphere: HELIOSPHERE_DISCLOSURE,
-  oort: OORT_DISCLOSURE,
-};
 
 const LEVEL_LABELS: Record<string, string> = {
   SOLAR_SYSTEM: 'Солнечная система',
@@ -914,35 +779,12 @@ function BodyCard({ id }: { id: string }) {
           </dl>
         </>
       )}
-      {body.kind === 'small_body' && (
-        <p className="app-card-note">
-          Малое тело ·{' '}
-          {body.classification?.groups
-            .map(
-              (group) =>
-                ({
-                  main_belt: 'Главный пояс',
-                  near_earth: 'Околоземные астероиды',
-                  trojan: 'Троянцы Юпитера',
-                  centaur: 'Кентавры',
-                })[group],
-            )
-            .join(', ')}
-          . Размер — половина принятого справочного диаметра, форма модели условная. Числа SBDB могут
-          относиться к давним измерениям.
-        </p>
-      )}
       <details className="app-card-details">
         <summary>Как это нарисовано</summary>
-        {id === 'chariklo' && (
-          <p className="app-card-note">У Харикло есть кольца; их визуализация ещё не добавлена.</p>
-        )}
         {['jupiter', 'uranus', 'neptune', 'saturn'].includes(id) && (
           <p className="app-card-note app-art-disclosure">
             Расстояния спутников сжаты логарифмически; орбиты учебные, не текущая эфемерида.
             {id === 'saturn' && ' Дополнительно сохранён условный зазор над кольцами в перицентре.'}
-            {['jupiter', 'saturn'].includes(id) &&
-              ' Далёкие спутники показаны условными точками, отдельные траектории — при выборе.'}
             {' Неизвестный радиус не означает измеренный размер условной сферы.'}
           </p>
         )}

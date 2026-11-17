@@ -58,11 +58,15 @@ describe('continuous-world structures', () => {
     const { positions, axes } = createMainBelt();
     expect(axes).toHaveLength(BELT_MAX_POINTS);
     for (let i = 0; i < axes.length; i++) {
-      const radius = Math.hypot(positions[i * 3]!, positions[i * 3 + 2]!);
-      expect(radius).toBeGreaterThan(coordinateMapper.prototypeOrbitRadius('mars'));
+      const radius = Math.hypot(positions[i * 3]!, positions[i * 3 + 1]!, positions[i * 3 + 2]!);
+      const planar = Math.hypot(positions[i * 3]!, positions[i * 3 + 2]!);
+      expect(planar).toBeGreaterThan(coordinateMapper.prototypeOrbitRadius('mars'));
       expect(radius).toBeLessThan(coordinateMapper.prototypeOrbitRadius('jupiter'));
-      expect(radius).toBeCloseTo(coordinateMapper.prototypeHeliocentricDistance(axes[i]! * AU_KM), 4);
-      expect(Math.abs(positions[i * 3 + 1]!)).toBeLessThan(radius * 0.023);
+      expect(radius).toBeCloseTo(coordinateMapper.prototypeHeliocentricDistance(axes[i]! * AU_KM), 3);
+      // Inclined orbits up to 25°: a thick torus, not a flat ring.
+      expect(Math.abs(positions[i * 3 + 1]!)).toBeLessThanOrEqual(
+        radius * Math.sin((25 * Math.PI) / 180) + 1e-6,
+      );
     }
   });
   it('is reproducible with a bounded allocation and rejects invalid distances/sample sizes', () => {

@@ -56,8 +56,6 @@ const SPECS: Record<string, StyleSpec> = {
   // Moons and dwarfs without maps: colours from mission/telescope imagery.
   deimos: { style: 'rocky', colors: ['#958a7e', '#5f564c'] },
   mimas: { style: 'icy', colors: ['#d6d5d1', '#8e8c87'] },
-  hyperion: { style: 'rocky', colors: ['#c4b49c', '#6e6050'] },
-  'saturn-iau-9': { style: 'rocky', colors: ['#6a655f', '#353230'] },
   miranda: { style: 'icy', colors: ['#c9c7c2', '#7c7a75'] },
   ariel: { style: 'icy', colors: ['#cfccc6', '#8a8781'] },
   umbriel: { style: 'rocky', colors: ['#7b7874', '#4a4846'] },
@@ -67,13 +65,6 @@ const SPECS: Record<string, StyleSpec> = {
   eris: { style: 'icy', colors: ['#f0efec', '#c9c7c2'] },
   haumea: { style: 'icy', colors: ['#ecebe8', '#bdbbb6'] },
   makemake: { style: 'icy', colors: ['#dcbea2', '#a3805f'] },
-  vesta: { style: 'rocky', colors: ['#aaa196', '#635c54'] },
-  eros: { style: 'rocky', colors: ['#a8957c', '#5f5242'] },
-  bennu: { style: 'rocky', colors: ['#5c5955', '#2f2d2b'] },
-  achilles: { style: 'rocky', colors: ['#776a5e', '#3f3730'] },
-  priamus: { style: 'rocky', colors: ['#776a5e', '#3f3730'] },
-  chiron: { style: 'rocky', colors: ['#7f7c75', '#46433f'] },
-  chariklo: { style: 'rocky', colors: ['#6b625a', '#39332e'] },
 };
 
 const ICY_PARENTS = new Set(['saturn', 'uranus', 'neptune', 'pluto', 'eris', 'haumea', 'makemake']);

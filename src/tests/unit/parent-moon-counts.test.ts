@@ -2,7 +2,10 @@ import { readFileSync } from 'node:fs';
 import { describe, it, expect } from 'vitest';
 import { buildParentMoonCounts, PARENT_COUNTS, PARENT_COUNT_ROOT } from '../../../scripts/parent-moon-counts';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { satelliteSnapshot } from '@data/satelliteBrowser';
+import snapshot from '../../../data/catalogues/satellites-2026-10-28.json';
+import type { SatelliteCatalogue } from '@data/schema/satelliteCatalogue';
+
+const satelliteSnapshot = snapshot as SatelliteCatalogue;
 import { applyLaterLayers } from '../../../scripts/later-layers';
 describe('dated confirmed parent counts', () => {
   it('reconciles six scientific counts with independent census identities and dated completeness sources', () => {

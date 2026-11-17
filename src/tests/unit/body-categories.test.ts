@@ -7,7 +7,8 @@ import {
   groupOf,
   moonCountText,
   notableMoons,
-  otherMoons,
+  lesserMoonCount,
+  lesserMoonsText,
 } from '@core/engine/bodyCategories';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { layoutLabels, type LabelAnchor } from '@core/camera/labelLayout';
@@ -21,14 +22,13 @@ describe('reader categories', () => {
     expect(categoryMembers('dwarfs')).toHaveLength(5);
   });
 
-  it('shows well-known moons by default and keeps every other moon one click away', () => {
-    for (const planet of objectRegistry.primaries) {
-      const all = objectRegistry.featuredMoons(planet.id).map((m) => m.id);
-      const shown = notableMoons(planet.id).map((m) => m.id);
-      const hidden = otherMoons(planet.id).map((m) => m.id);
-      expect([...shown, ...hidden].sort()).toEqual([...all].sort());
-      if (all.length <= 3) expect(hidden).toEqual([]);
-    }
+  it('keeps only well-known moons as bodies and counts the rest from the dated census', () => {
+    for (const planet of objectRegistry.primaries)
+      expect(notableMoons(planet.id)).toEqual(objectRegistry.featuredMoons(planet.id));
+    expect(lesserMoonCount('saturn')).toBe(293 - 7);
+    expect(lesserMoonCount('jupiter')).toBe(115 - 4);
+    expect(lesserMoonCount('earth')).toBe(0);
+    expect(lesserMoonCount('pluto')).toBe(4);
     expect(notableMoons('saturn').map((m) => m.id)).toContain('titan');
     expect(notableMoons('jupiter').map((m) => m.names.ru)).toEqual(['Ио', 'Европа', 'Ганимед', 'Каллисто']);
     expect(notableMoons('pluto').map((m) => m.id)).toEqual(['pluto-iau-1']);
@@ -37,10 +37,23 @@ describe('reader categories', () => {
   it('groups a moon with its family and a planet with its category', () => {
     expect(groupIdOf('titan')).toBe('moons:saturn');
     expect(groupOf('titan')?.title).toBe('Спутники Сатурна');
-    expect(groupOf('titan')?.members).toHaveLength(objectRegistry.featuredMoons('saturn').length);
+    expect(groupOf('titan')?.members).toHaveLength(7);
+    expect(groupOf('titan')?.hint).toBe('7 спутников в атласе, всего известно 293');
     expect(groupOf('jupiter')?.members).toEqual(['jupiter', 'saturn']);
     expect(groupIdOf('sun')).toBeNull();
     expect(groupById('category:nope')).toBeNull();
+  });
+
+  it('declines «мелкий спутник» correctly', () => {
+    expect([1, 4, 13, 21, 24, 111, 286].map(lesserMoonsText)).toEqual([
+      '1 мелкий спутник',
+      '4 мелких спутника',
+      '13 мелких спутников',
+      '21 мелкий спутник',
+      '24 мелких спутника',
+      '111 мелких спутников',
+      '286 мелких спутников',
+    ]);
   });
 
   it('declines «спутник» correctly', () => {

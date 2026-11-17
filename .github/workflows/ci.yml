@@ -53,8 +53,6 @@ jobs:
       - name: Dwarf systems and source snapshots
         run: pnpm check:dwarfs
 
-      - name: Small bodies and bounded source samples
-        run: pnpm check:small-bodies
 
       - name: Satellite parameter source integrity and offline generation
         run: pnpm check:satellite-parameters
@@ -65,17 +63,9 @@ jobs:
       - name: Neptune satellite adapters and source records
         run: pnpm check:neptune-moons
 
-      - name: Uranus satellite records and sources
-        run: pnpm check:uranus-moons
 
-      - name: Jupiter satellite records and sources
-        run: pnpm check:jupiter-moons
 
-      - name: Saturn satellite records and sources
-        run: pnpm check:saturn-moons
 
-      - name: Whole system membership and scientific dispositions
-        run: pnpm check:system-audit
 
       - name: Legacy satellite orbit qualification
         run: pnpm check:legacy-orbits

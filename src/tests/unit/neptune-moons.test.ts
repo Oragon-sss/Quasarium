@@ -1,3 +1,4 @@
+import { isRetired } from '../../../scripts/retired-bodies';
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import {
@@ -7,7 +8,7 @@ import {
   tdbCalendarJd,
   NEPTUNE_ROOT,
 } from '../../../scripts/neptune-moons';
-import { objectRegistry } from '@core/engine/ObjectRegistry';
+import { objectRegistry, ObjectRegistry } from '@core/engine/ObjectRegistry';
 import { J2000_OBLIQUITY } from '@data/ephemeris/referenceFrame';
 import { coordinateMapper } from '@core/scale/CoordinateMapper';
 import { applyLaterLayers } from '../../../scripts/later-layers';
@@ -20,10 +21,16 @@ describe('E5-C2 Neptune family', () => {
         .featuredMoons('neptune')
         .map((b) => b.id)
         .sort(),
-    ).toEqual(moons.map((b) => b.id).sort());
+    ).toEqual(
+      moons
+        .filter((b) => !isRetired(b.id))
+        .map((b) => b.id)
+        .sort(),
+    );
     expect(moons).toHaveLength(16);
-    for (const b of moons) expect(objectRegistry.require(b.id).body).toEqual(applyLaterLayers(b));
-    expect(objectRegistry.all.filter((b) => b.kind === 'moon')).toHaveLength(465);
+    for (const b of moons.filter((b) => !isRetired(b.id)))
+      expect(objectRegistry.require(b.id).body).toEqual(applyLaterLayers(b));
+    expect(objectRegistry.featuredMoons('neptune')).toHaveLength(3);
     expect(moons.filter((b) => b.physical.radiusKm === null)).toHaveLength(8);
     for (const b of moons.filter((b) => b.id !== 'triton')) expect(b.physical.rotationPeriodHours).toBeNull();
     const before = JSON.parse(readFileSync(`${NEPTUNE_ROOT}/triton-before.json`, 'utf8'));
@@ -40,6 +47,11 @@ describe('E5-C2 Neptune family', () => {
     expect(moons.filter((b) => b.orbit!.epochJdTdb === 2458849.5)).toHaveLength(8);
   });
   it('matches independent oriented Horizons planes without pretending mean positions are ephemerides', () => {
+    // The whole generated family, including moons removed from the atlas (ADR-0008).
+    const familyRegistry = new ObjectRegistry([
+      ...objectRegistry.all.filter((b) => b.parentId !== 'neptune'),
+      ...buildNeptuneMoons().map((b) => applyLaterLayers(b)),
+    ]);
     const cross = (a: number[], b: number[]) => [
       a[1]! * b[2]! - a[2]! * b[1]!,
       a[2]! * b[0]! - a[0]! * b[2]!,
@@ -58,8 +70,8 @@ describe('E5-C2 Neptune family', () => {
         Math.cos(J2000_OBLIQUITY) * n[1]! + Math.sin(J2000_OBLIQUITY) * n[2]!,
         -Math.sin(J2000_OBLIQUITY) * n[1]! + Math.cos(J2000_OBLIQUITY) * n[2]!,
       ];
-      const p = objectRegistry.positionInEcliptic(id, epoch).position;
-      const q = objectRegistry.positionInEcliptic(id, epoch + 0.00001).position;
+      const p = familyRegistry.positionInEcliptic(id, epoch).position;
+      const q = familyRegistry.positionInEcliptic(id, epoch + 0.00001).position;
       const predicted = cross([p.x, p.y, p.z], [q.x, q.y, q.z]);
       const cosine =
         predicted.reduce((s, x, i) => s + x * observed[i]!, 0) /

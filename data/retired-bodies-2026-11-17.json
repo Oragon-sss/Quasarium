@@ -1,0 +1,3120 @@
+{
+  "decision": "ADR-0008, owner 2026-11-17: remove lesser moons and individual small bodies from the atlas for a lighter scene. Records remain in git history (tag cp/20261117-1522-p1-04-navigation-labels) and raw snapshots.",
+  "bodies": [
+    {
+      "id": "achilles",
+      "kind": "small_body",
+      "parentId": "sun",
+      "en": "Achilles",
+      "ru": "Ахиллес"
+    },
+    {
+      "id": "bennu",
+      "kind": "small_body",
+      "parentId": "sun",
+      "en": "Bennu",
+      "ru": "Бенну"
+    },
+    {
+      "id": "chariklo",
+      "kind": "small_body",
+      "parentId": "sun",
+      "en": "Chariklo",
+      "ru": "Харикло"
+    },
+    {
+      "id": "chiron",
+      "kind": "small_body",
+      "parentId": "sun",
+      "en": "Chiron",
+      "ru": "Хирон"
+    },
+    {
+      "id": "eros",
+      "kind": "small_body",
+      "parentId": "sun",
+      "en": "Eros",
+      "ru": "Эрос"
+    },
+    {
+      "id": "hyperion",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Hyperion",
+      "ru": "Гиперион"
+    },
+    {
+      "id": "jupiter-iau-10",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Lysithea",
+      "ru": "Лиситея"
+    },
+    {
+      "id": "jupiter-iau-11",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Carme",
+      "ru": "Карме"
+    },
+    {
+      "id": "jupiter-iau-12",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Ananke",
+      "ru": "Ананке"
+    },
+    {
+      "id": "jupiter-iau-13",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Leda",
+      "ru": "Леда"
+    },
+    {
+      "id": "jupiter-iau-14",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Thebe",
+      "ru": "Фива"
+    },
+    {
+      "id": "jupiter-iau-15",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Adrastea",
+      "ru": "Адрастея"
+    },
+    {
+      "id": "jupiter-iau-16",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Metis",
+      "ru": "Метида"
+    },
+    {
+      "id": "jupiter-iau-17",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Callirrhoe",
+      "ru": "Каллирое"
+    },
+    {
+      "id": "jupiter-iau-18",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Themisto",
+      "ru": "Фемисто"
+    },
+    {
+      "id": "jupiter-iau-19",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Megaclite",
+      "ru": "Мегаклите"
+    },
+    {
+      "id": "jupiter-iau-20",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Taygete",
+      "ru": "Тайгете"
+    },
+    {
+      "id": "jupiter-iau-21",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Chaldene",
+      "ru": "Халдене"
+    },
+    {
+      "id": "jupiter-iau-22",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Harpalyke",
+      "ru": "Гарпалике"
+    },
+    {
+      "id": "jupiter-iau-23",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Kalyke",
+      "ru": "Калике"
+    },
+    {
+      "id": "jupiter-iau-24",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Iocaste",
+      "ru": "Иокасте"
+    },
+    {
+      "id": "jupiter-iau-25",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Erinome",
+      "ru": "Эриноме"
+    },
+    {
+      "id": "jupiter-iau-26",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Isonoe",
+      "ru": "Исоное"
+    },
+    {
+      "id": "jupiter-iau-27",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Praxidike",
+      "ru": "Праксидике"
+    },
+    {
+      "id": "jupiter-iau-28",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Autonoe",
+      "ru": "Автоное"
+    },
+    {
+      "id": "jupiter-iau-29",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Thyone",
+      "ru": "Тионе"
+    },
+    {
+      "id": "jupiter-iau-30",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Hermippe",
+      "ru": "Гермиппе"
+    },
+    {
+      "id": "jupiter-iau-31",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Aitne",
+      "ru": "Этне"
+    },
+    {
+      "id": "jupiter-iau-32",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Eurydome",
+      "ru": "Эвридоме"
+    },
+    {
+      "id": "jupiter-iau-33",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Euanthe",
+      "ru": "Эванте"
+    },
+    {
+      "id": "jupiter-iau-34",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Euporie",
+      "ru": "Эвпорие"
+    },
+    {
+      "id": "jupiter-iau-35",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Orthosie",
+      "ru": "Ортозие"
+    },
+    {
+      "id": "jupiter-iau-36",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Sponde",
+      "ru": "Спонде"
+    },
+    {
+      "id": "jupiter-iau-37",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Kale",
+      "ru": "Кале"
+    },
+    {
+      "id": "jupiter-iau-38",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Pasithee",
+      "ru": "Паситее"
+    },
+    {
+      "id": "jupiter-iau-39",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Hegemone",
+      "ru": "Гегемоне"
+    },
+    {
+      "id": "jupiter-iau-40",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Mneme",
+      "ru": "Мнеме"
+    },
+    {
+      "id": "jupiter-iau-41",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Aoede",
+      "ru": "Аоэде"
+    },
+    {
+      "id": "jupiter-iau-42",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Thelxinoe",
+      "ru": "Телксиное"
+    },
+    {
+      "id": "jupiter-iau-43",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Arche",
+      "ru": "Архе"
+    },
+    {
+      "id": "jupiter-iau-44",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Kallichore",
+      "ru": "Каллихоре"
+    },
+    {
+      "id": "jupiter-iau-45",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Helike",
+      "ru": "Гелике"
+    },
+    {
+      "id": "jupiter-iau-46",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Carpo",
+      "ru": "Карпо"
+    },
+    {
+      "id": "jupiter-iau-47",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Eukelade",
+      "ru": "Эвкеладе"
+    },
+    {
+      "id": "jupiter-iau-48",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Cyllene",
+      "ru": "Киллене"
+    },
+    {
+      "id": "jupiter-iau-49",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Kore",
+      "ru": "Коре"
+    },
+    {
+      "id": "jupiter-iau-5",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Amalthea",
+      "ru": "Амальтея"
+    },
+    {
+      "id": "jupiter-iau-50",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Herse",
+      "ru": "Герсе"
+    },
+    {
+      "id": "jupiter-iau-51",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2010 J1",
+      "ru": "S/2010 J1"
+    },
+    {
+      "id": "jupiter-iau-52",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2010 J2",
+      "ru": "S/2010 J2"
+    },
+    {
+      "id": "jupiter-iau-53",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Dia",
+      "ru": "Дия"
+    },
+    {
+      "id": "jupiter-iau-54",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2016 J1",
+      "ru": "S/2016 J1"
+    },
+    {
+      "id": "jupiter-iau-55",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J18",
+      "ru": "S/2003 J18"
+    },
+    {
+      "id": "jupiter-iau-56",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2011 J2",
+      "ru": "S/2011 J2"
+    },
+    {
+      "id": "jupiter-iau-57",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Eirene",
+      "ru": "Эйрене"
+    },
+    {
+      "id": "jupiter-iau-58",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Philophrosyne",
+      "ru": "Филофросине"
+    },
+    {
+      "id": "jupiter-iau-59",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J1",
+      "ru": "S/2017 J1"
+    },
+    {
+      "id": "jupiter-iau-6",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Himalia",
+      "ru": "Гималия"
+    },
+    {
+      "id": "jupiter-iau-60",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Eupheme",
+      "ru": "Эвфеме"
+    },
+    {
+      "id": "jupiter-iau-61",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J19",
+      "ru": "S/2003 J19"
+    },
+    {
+      "id": "jupiter-iau-62",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Valetudo",
+      "ru": "Валетудо"
+    },
+    {
+      "id": "jupiter-iau-63",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J2",
+      "ru": "S/2017 J2"
+    },
+    {
+      "id": "jupiter-iau-64",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J3",
+      "ru": "S/2017 J3"
+    },
+    {
+      "id": "jupiter-iau-65",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Pandia",
+      "ru": "Пандия"
+    },
+    {
+      "id": "jupiter-iau-66",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J5",
+      "ru": "S/2017 J5"
+    },
+    {
+      "id": "jupiter-iau-67",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J6",
+      "ru": "S/2017 J6"
+    },
+    {
+      "id": "jupiter-iau-68",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J7",
+      "ru": "S/2017 J7"
+    },
+    {
+      "id": "jupiter-iau-69",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J8",
+      "ru": "S/2017 J8"
+    },
+    {
+      "id": "jupiter-iau-7",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Elara",
+      "ru": "Элара"
+    },
+    {
+      "id": "jupiter-iau-70",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J9",
+      "ru": "S/2017 J9"
+    },
+    {
+      "id": "jupiter-iau-71",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Ersa",
+      "ru": "Эрса"
+    },
+    {
+      "id": "jupiter-iau-72",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2011 J1",
+      "ru": "S/2011 J1"
+    },
+    {
+      "id": "jupiter-iau-73",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J2",
+      "ru": "S/2003 J2"
+    },
+    {
+      "id": "jupiter-iau-8",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Pasiphae",
+      "ru": "Пасифе"
+    },
+    {
+      "id": "jupiter-iau-9",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "Sinope",
+      "ru": "Синопе"
+    },
+    {
+      "id": "jupiter-s-2003-j10",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J10",
+      "ru": "S/2003 J10"
+    },
+    {
+      "id": "jupiter-s-2003-j12",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J12",
+      "ru": "S/2003 J12"
+    },
+    {
+      "id": "jupiter-s-2003-j16",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J16",
+      "ru": "S/2003 J16"
+    },
+    {
+      "id": "jupiter-s-2003-j23",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J23",
+      "ru": "S/2003 J23"
+    },
+    {
+      "id": "jupiter-s-2003-j24",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J24",
+      "ru": "S/2003 J24"
+    },
+    {
+      "id": "jupiter-s-2003-j4",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J4",
+      "ru": "S/2003 J4"
+    },
+    {
+      "id": "jupiter-s-2003-j9",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2003 J9",
+      "ru": "S/2003 J9"
+    },
+    {
+      "id": "jupiter-s-2010-j3",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2010 J3",
+      "ru": "S/2010 J3"
+    },
+    {
+      "id": "jupiter-s-2010-j4",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2010 J4",
+      "ru": "S/2010 J4"
+    },
+    {
+      "id": "jupiter-s-2010-j5",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2010 J5",
+      "ru": "S/2010 J5"
+    },
+    {
+      "id": "jupiter-s-2010-j6",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2010 J6",
+      "ru": "S/2010 J6"
+    },
+    {
+      "id": "jupiter-s-2011-j3",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2011 J3",
+      "ru": "S/2011 J3"
+    },
+    {
+      "id": "jupiter-s-2011-j4",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2011 J4",
+      "ru": "S/2011 J4"
+    },
+    {
+      "id": "jupiter-s-2011-j5",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2011 J5",
+      "ru": "S/2011 J5"
+    },
+    {
+      "id": "jupiter-s-2011-j6",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2011 J6",
+      "ru": "S/2011 J6"
+    },
+    {
+      "id": "jupiter-s-2016-j3",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2016 J3",
+      "ru": "S/2016 J3"
+    },
+    {
+      "id": "jupiter-s-2016-j4",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2016 J4",
+      "ru": "S/2016 J4"
+    },
+    {
+      "id": "jupiter-s-2017-j10",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J10",
+      "ru": "S/2017 J10"
+    },
+    {
+      "id": "jupiter-s-2017-j11",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J11",
+      "ru": "S/2017 J11"
+    },
+    {
+      "id": "jupiter-s-2017-j12",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J12",
+      "ru": "S/2017 J12"
+    },
+    {
+      "id": "jupiter-s-2017-j13",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J13",
+      "ru": "S/2017 J13"
+    },
+    {
+      "id": "jupiter-s-2017-j14",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J14",
+      "ru": "S/2017 J14"
+    },
+    {
+      "id": "jupiter-s-2017-j15",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J15",
+      "ru": "S/2017 J15"
+    },
+    {
+      "id": "jupiter-s-2017-j16",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J16",
+      "ru": "S/2017 J16"
+    },
+    {
+      "id": "jupiter-s-2017-j17",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J17",
+      "ru": "S/2017 J17"
+    },
+    {
+      "id": "jupiter-s-2017-j18",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2017 J18",
+      "ru": "S/2017 J18"
+    },
+    {
+      "id": "jupiter-s-2018-j2",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2018 J2",
+      "ru": "S/2018 J2"
+    },
+    {
+      "id": "jupiter-s-2018-j3",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2018 J3",
+      "ru": "S/2018 J3"
+    },
+    {
+      "id": "jupiter-s-2018-j4",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2018 J4",
+      "ru": "S/2018 J4"
+    },
+    {
+      "id": "jupiter-s-2018-j5",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2018 J5",
+      "ru": "S/2018 J5"
+    },
+    {
+      "id": "jupiter-s-2021-j1",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2021 J1",
+      "ru": "S/2021 J1"
+    },
+    {
+      "id": "jupiter-s-2021-j2",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2021 J2",
+      "ru": "S/2021 J2"
+    },
+    {
+      "id": "jupiter-s-2021-j3",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2021 J3",
+      "ru": "S/2021 J3"
+    },
+    {
+      "id": "jupiter-s-2021-j4",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2021 J4",
+      "ru": "S/2021 J4"
+    },
+    {
+      "id": "jupiter-s-2021-j5",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2021 J5",
+      "ru": "S/2021 J5"
+    },
+    {
+      "id": "jupiter-s-2021-j6",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2021 J6",
+      "ru": "S/2021 J6"
+    },
+    {
+      "id": "jupiter-s-2021-j7",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2021 J7",
+      "ru": "S/2021 J7"
+    },
+    {
+      "id": "jupiter-s-2021-j8",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2021 J8",
+      "ru": "S/2021 J8"
+    },
+    {
+      "id": "jupiter-s-2022-j1",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2022 J1",
+      "ru": "S/2022 J1"
+    },
+    {
+      "id": "jupiter-s-2022-j2",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2022 J2",
+      "ru": "S/2022 J2"
+    },
+    {
+      "id": "jupiter-s-2022-j3",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2022 J3",
+      "ru": "S/2022 J3"
+    },
+    {
+      "id": "jupiter-s-2024-j1",
+      "kind": "moon",
+      "parentId": "jupiter",
+      "en": "S/2024 J1",
+      "ru": "S/2024 J1"
+    },
+    {
+      "id": "neptune-iau-10",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Psamathe",
+      "ru": "Псамафа"
+    },
+    {
+      "id": "neptune-iau-11",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Sao",
+      "ru": "Сао"
+    },
+    {
+      "id": "neptune-iau-12",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Laomedeia",
+      "ru": "Лаомедея"
+    },
+    {
+      "id": "neptune-iau-13",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Neso",
+      "ru": "Несо"
+    },
+    {
+      "id": "neptune-iau-14",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Hippocamp",
+      "ru": "Гиппокамп"
+    },
+    {
+      "id": "neptune-iau-3",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Naiad",
+      "ru": "Наяда"
+    },
+    {
+      "id": "neptune-iau-4",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Thalassa",
+      "ru": "Таласса"
+    },
+    {
+      "id": "neptune-iau-5",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Despina",
+      "ru": "Деспина"
+    },
+    {
+      "id": "neptune-iau-6",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Galatea",
+      "ru": "Галатея"
+    },
+    {
+      "id": "neptune-iau-7",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Larissa",
+      "ru": "Ларисса"
+    },
+    {
+      "id": "neptune-iau-9",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "Halimede",
+      "ru": "Галимеда"
+    },
+    {
+      "id": "neptune-s-2002-n5",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "S/2002 N5",
+      "ru": "S/2002 N5"
+    },
+    {
+      "id": "neptune-s-2021-n1",
+      "kind": "moon",
+      "parentId": "neptune",
+      "en": "S/2021 N1",
+      "ru": "S/2021 N1"
+    },
+    {
+      "id": "pluto-iau-2",
+      "kind": "moon",
+      "parentId": "pluto",
+      "en": "Nix",
+      "ru": "Никта"
+    },
+    {
+      "id": "pluto-iau-3",
+      "kind": "moon",
+      "parentId": "pluto",
+      "en": "Hydra",
+      "ru": "Гидра"
+    },
+    {
+      "id": "pluto-iau-4",
+      "kind": "moon",
+      "parentId": "pluto",
+      "en": "Kerberos",
+      "ru": "Кербер"
+    },
+    {
+      "id": "pluto-iau-5",
+      "kind": "moon",
+      "parentId": "pluto",
+      "en": "Styx",
+      "ru": "Стикс"
+    },
+    {
+      "id": "priamus",
+      "kind": "small_body",
+      "parentId": "sun",
+      "en": "Priamus",
+      "ru": "Приам"
+    },
+    {
+      "id": "saturn-iau-10",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Janus",
+      "ru": "Янус"
+    },
+    {
+      "id": "saturn-iau-11",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Epimetheus",
+      "ru": "Эпиметей"
+    },
+    {
+      "id": "saturn-iau-12",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Helene",
+      "ru": "Елена"
+    },
+    {
+      "id": "saturn-iau-13",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Telesto",
+      "ru": "Телесто"
+    },
+    {
+      "id": "saturn-iau-14",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Calypso",
+      "ru": "Калипсо"
+    },
+    {
+      "id": "saturn-iau-15",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Atlas",
+      "ru": "Атлас"
+    },
+    {
+      "id": "saturn-iau-16",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Prometheus",
+      "ru": "Прометей"
+    },
+    {
+      "id": "saturn-iau-17",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Pandora",
+      "ru": "Пандора"
+    },
+    {
+      "id": "saturn-iau-18",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Pan",
+      "ru": "Пан"
+    },
+    {
+      "id": "saturn-iau-19",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Ymir",
+      "ru": "Имир"
+    },
+    {
+      "id": "saturn-iau-20",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Paaliaq",
+      "ru": "Палиак"
+    },
+    {
+      "id": "saturn-iau-21",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Tarvos",
+      "ru": "Тарвос"
+    },
+    {
+      "id": "saturn-iau-22",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Ijiraq",
+      "ru": "Иджирак"
+    },
+    {
+      "id": "saturn-iau-23",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Suttungr",
+      "ru": "Суттунг"
+    },
+    {
+      "id": "saturn-iau-24",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Kiviuq",
+      "ru": "Кивиук"
+    },
+    {
+      "id": "saturn-iau-25",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Mundilfari",
+      "ru": "Мундильфари"
+    },
+    {
+      "id": "saturn-iau-26",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Albiorix",
+      "ru": "Альбиорикс"
+    },
+    {
+      "id": "saturn-iau-27",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Skathi",
+      "ru": "Скади"
+    },
+    {
+      "id": "saturn-iau-28",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Erriapus",
+      "ru": "Эрриап"
+    },
+    {
+      "id": "saturn-iau-29",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Siarnaq",
+      "ru": "Сиарнак"
+    },
+    {
+      "id": "saturn-iau-30",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Thrymr",
+      "ru": "Трюм"
+    },
+    {
+      "id": "saturn-iau-31",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Narvi",
+      "ru": "Нарви"
+    },
+    {
+      "id": "saturn-iau-32",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Methone",
+      "ru": "Мефона"
+    },
+    {
+      "id": "saturn-iau-33",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Pallene",
+      "ru": "Паллена"
+    },
+    {
+      "id": "saturn-iau-34",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Polydeuces",
+      "ru": "Полидевк"
+    },
+    {
+      "id": "saturn-iau-35",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Daphnis",
+      "ru": "Дафнис"
+    },
+    {
+      "id": "saturn-iau-36",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Aegir",
+      "ru": "Эгир"
+    },
+    {
+      "id": "saturn-iau-37",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Bebhionn",
+      "ru": "Бефинд"
+    },
+    {
+      "id": "saturn-iau-38",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Bergelmir",
+      "ru": "Бергельмир"
+    },
+    {
+      "id": "saturn-iau-39",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Bestla",
+      "ru": "Бестла"
+    },
+    {
+      "id": "saturn-iau-40",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Farbauti",
+      "ru": "Фарбаути"
+    },
+    {
+      "id": "saturn-iau-41",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Fenrir",
+      "ru": "Фенрир"
+    },
+    {
+      "id": "saturn-iau-42",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Fornjot",
+      "ru": "Форньот"
+    },
+    {
+      "id": "saturn-iau-43",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Hati",
+      "ru": "Хати"
+    },
+    {
+      "id": "saturn-iau-44",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Hyrrokkin",
+      "ru": "Гирроккин"
+    },
+    {
+      "id": "saturn-iau-45",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Kari",
+      "ru": "Кари"
+    },
+    {
+      "id": "saturn-iau-46",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Loge",
+      "ru": "Логи"
+    },
+    {
+      "id": "saturn-iau-47",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Skoll",
+      "ru": "Сколль"
+    },
+    {
+      "id": "saturn-iau-48",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Surtur",
+      "ru": "Сурт"
+    },
+    {
+      "id": "saturn-iau-49",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Anthe",
+      "ru": "Анфа"
+    },
+    {
+      "id": "saturn-iau-50",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Jarnsaxa",
+      "ru": "Ярнсакса"
+    },
+    {
+      "id": "saturn-iau-51",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Greip",
+      "ru": "Грейп"
+    },
+    {
+      "id": "saturn-iau-52",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Tarqeq",
+      "ru": "Таркек"
+    },
+    {
+      "id": "saturn-iau-53",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Aegaeon",
+      "ru": "Эгеон"
+    },
+    {
+      "id": "saturn-iau-54",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Gridr",
+      "ru": "Грид"
+    },
+    {
+      "id": "saturn-iau-55",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Angrboda",
+      "ru": "Ангрбода"
+    },
+    {
+      "id": "saturn-iau-56",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Skrymir",
+      "ru": "Скрюмир"
+    },
+    {
+      "id": "saturn-iau-57",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Gerd",
+      "ru": "Герд"
+    },
+    {
+      "id": "saturn-iau-58",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S26",
+      "ru": "S/2004 S26"
+    },
+    {
+      "id": "saturn-iau-59",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Eggther",
+      "ru": "Эггтер"
+    },
+    {
+      "id": "saturn-iau-60",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S29",
+      "ru": "S/2004 S29"
+    },
+    {
+      "id": "saturn-iau-61",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Beli",
+      "ru": "Бели"
+    },
+    {
+      "id": "saturn-iau-62",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Gunnlod",
+      "ru": "Гуннлёд"
+    },
+    {
+      "id": "saturn-iau-63",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Thiazzi",
+      "ru": "Тьяцци"
+    },
+    {
+      "id": "saturn-iau-64",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S34",
+      "ru": "S/2004 S34"
+    },
+    {
+      "id": "saturn-iau-65",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Alvaldi",
+      "ru": "Альвальди"
+    },
+    {
+      "id": "saturn-iau-66",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Geirrod",
+      "ru": "Гейррёд"
+    },
+    {
+      "id": "saturn-iau-67",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S7",
+      "ru": "S/2004 S7"
+    },
+    {
+      "id": "saturn-iau-9",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "Phoebe",
+      "ru": "Феба"
+    },
+    {
+      "id": "saturn-s-2004-s12",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S12",
+      "ru": "S/2004 S12"
+    },
+    {
+      "id": "saturn-s-2004-s13",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S13",
+      "ru": "S/2004 S13"
+    },
+    {
+      "id": "saturn-s-2004-s17",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S17",
+      "ru": "S/2004 S17"
+    },
+    {
+      "id": "saturn-s-2004-s21",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S21",
+      "ru": "S/2004 S21"
+    },
+    {
+      "id": "saturn-s-2004-s24",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S24",
+      "ru": "S/2004 S24"
+    },
+    {
+      "id": "saturn-s-2004-s28",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S28",
+      "ru": "S/2004 S28"
+    },
+    {
+      "id": "saturn-s-2004-s31",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S31",
+      "ru": "S/2004 S31"
+    },
+    {
+      "id": "saturn-s-2004-s36",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S36",
+      "ru": "S/2004 S36"
+    },
+    {
+      "id": "saturn-s-2004-s37",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S37",
+      "ru": "S/2004 S37"
+    },
+    {
+      "id": "saturn-s-2004-s39",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S39",
+      "ru": "S/2004 S39"
+    },
+    {
+      "id": "saturn-s-2004-s40",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S40",
+      "ru": "S/2004 S40"
+    },
+    {
+      "id": "saturn-s-2004-s41",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S41",
+      "ru": "S/2004 S41"
+    },
+    {
+      "id": "saturn-s-2004-s42",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S42",
+      "ru": "S/2004 S42"
+    },
+    {
+      "id": "saturn-s-2004-s43",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S43",
+      "ru": "S/2004 S43"
+    },
+    {
+      "id": "saturn-s-2004-s44",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S44",
+      "ru": "S/2004 S44"
+    },
+    {
+      "id": "saturn-s-2004-s45",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S45",
+      "ru": "S/2004 S45"
+    },
+    {
+      "id": "saturn-s-2004-s46",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S46",
+      "ru": "S/2004 S46"
+    },
+    {
+      "id": "saturn-s-2004-s47",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S47",
+      "ru": "S/2004 S47"
+    },
+    {
+      "id": "saturn-s-2004-s48",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S48",
+      "ru": "S/2004 S48"
+    },
+    {
+      "id": "saturn-s-2004-s49",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S49",
+      "ru": "S/2004 S49"
+    },
+    {
+      "id": "saturn-s-2004-s50",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S50",
+      "ru": "S/2004 S50"
+    },
+    {
+      "id": "saturn-s-2004-s51",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S51",
+      "ru": "S/2004 S51"
+    },
+    {
+      "id": "saturn-s-2004-s52",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S52",
+      "ru": "S/2004 S52"
+    },
+    {
+      "id": "saturn-s-2004-s53",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S53",
+      "ru": "S/2004 S53"
+    },
+    {
+      "id": "saturn-s-2004-s54",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S54",
+      "ru": "S/2004 S54"
+    },
+    {
+      "id": "saturn-s-2004-s55",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S55",
+      "ru": "S/2004 S55"
+    },
+    {
+      "id": "saturn-s-2004-s56",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S56",
+      "ru": "S/2004 S56"
+    },
+    {
+      "id": "saturn-s-2004-s57",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S57",
+      "ru": "S/2004 S57"
+    },
+    {
+      "id": "saturn-s-2004-s58",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S58",
+      "ru": "S/2004 S58"
+    },
+    {
+      "id": "saturn-s-2004-s59",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S59",
+      "ru": "S/2004 S59"
+    },
+    {
+      "id": "saturn-s-2004-s60",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S60",
+      "ru": "S/2004 S60"
+    },
+    {
+      "id": "saturn-s-2004-s61",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2004 S61",
+      "ru": "S/2004 S61"
+    },
+    {
+      "id": "saturn-s-2005-s4",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2005 S4",
+      "ru": "S/2005 S4"
+    },
+    {
+      "id": "saturn-s-2005-s5",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2005 S5",
+      "ru": "S/2005 S5"
+    },
+    {
+      "id": "saturn-s-2005-s6",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2005 S6",
+      "ru": "S/2005 S6"
+    },
+    {
+      "id": "saturn-s-2005-s7",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2005 S7",
+      "ru": "S/2005 S7"
+    },
+    {
+      "id": "saturn-s-2006-s1",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S1",
+      "ru": "S/2006 S1"
+    },
+    {
+      "id": "saturn-s-2006-s10",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S10",
+      "ru": "S/2006 S10"
+    },
+    {
+      "id": "saturn-s-2006-s11",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S11",
+      "ru": "S/2006 S11"
+    },
+    {
+      "id": "saturn-s-2006-s12",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S12",
+      "ru": "S/2006 S12"
+    },
+    {
+      "id": "saturn-s-2006-s13",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S13",
+      "ru": "S/2006 S13"
+    },
+    {
+      "id": "saturn-s-2006-s14",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S14",
+      "ru": "S/2006 S14"
+    },
+    {
+      "id": "saturn-s-2006-s15",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S15",
+      "ru": "S/2006 S15"
+    },
+    {
+      "id": "saturn-s-2006-s16",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S16",
+      "ru": "S/2006 S16"
+    },
+    {
+      "id": "saturn-s-2006-s17",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S17",
+      "ru": "S/2006 S17"
+    },
+    {
+      "id": "saturn-s-2006-s18",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S18",
+      "ru": "S/2006 S18"
+    },
+    {
+      "id": "saturn-s-2006-s19",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S19",
+      "ru": "S/2006 S19"
+    },
+    {
+      "id": "saturn-s-2006-s20",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S20",
+      "ru": "S/2006 S20"
+    },
+    {
+      "id": "saturn-s-2006-s21",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S21",
+      "ru": "S/2006 S21"
+    },
+    {
+      "id": "saturn-s-2006-s22",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S22",
+      "ru": "S/2006 S22"
+    },
+    {
+      "id": "saturn-s-2006-s23",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S23",
+      "ru": "S/2006 S23"
+    },
+    {
+      "id": "saturn-s-2006-s24",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S24",
+      "ru": "S/2006 S24"
+    },
+    {
+      "id": "saturn-s-2006-s25",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S25",
+      "ru": "S/2006 S25"
+    },
+    {
+      "id": "saturn-s-2006-s26",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S26",
+      "ru": "S/2006 S26"
+    },
+    {
+      "id": "saturn-s-2006-s27",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S27",
+      "ru": "S/2006 S27"
+    },
+    {
+      "id": "saturn-s-2006-s28",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S28",
+      "ru": "S/2006 S28"
+    },
+    {
+      "id": "saturn-s-2006-s29",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S29",
+      "ru": "S/2006 S29"
+    },
+    {
+      "id": "saturn-s-2006-s3",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S3",
+      "ru": "S/2006 S3"
+    },
+    {
+      "id": "saturn-s-2006-s9",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2006 S9",
+      "ru": "S/2006 S9"
+    },
+    {
+      "id": "saturn-s-2007-s10",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S10",
+      "ru": "S/2007 S10"
+    },
+    {
+      "id": "saturn-s-2007-s11",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S11",
+      "ru": "S/2007 S11"
+    },
+    {
+      "id": "saturn-s-2007-s2",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S2",
+      "ru": "S/2007 S2"
+    },
+    {
+      "id": "saturn-s-2007-s3",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S3",
+      "ru": "S/2007 S3"
+    },
+    {
+      "id": "saturn-s-2007-s5",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S5",
+      "ru": "S/2007 S5"
+    },
+    {
+      "id": "saturn-s-2007-s6",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S6",
+      "ru": "S/2007 S6"
+    },
+    {
+      "id": "saturn-s-2007-s7",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S7",
+      "ru": "S/2007 S7"
+    },
+    {
+      "id": "saturn-s-2007-s8",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S8",
+      "ru": "S/2007 S8"
+    },
+    {
+      "id": "saturn-s-2007-s9",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2007 S9",
+      "ru": "S/2007 S9"
+    },
+    {
+      "id": "saturn-s-2009-s1",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2009 S1",
+      "ru": "S/2009 S1"
+    },
+    {
+      "id": "saturn-s-2009-s2",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2009 S2",
+      "ru": "S/2009 S2"
+    },
+    {
+      "id": "saturn-s-2019-s1",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S1",
+      "ru": "S/2019 S1"
+    },
+    {
+      "id": "saturn-s-2019-s10",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S10",
+      "ru": "S/2019 S10"
+    },
+    {
+      "id": "saturn-s-2019-s11",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S11",
+      "ru": "S/2019 S11"
+    },
+    {
+      "id": "saturn-s-2019-s12",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S12",
+      "ru": "S/2019 S12"
+    },
+    {
+      "id": "saturn-s-2019-s13",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S13",
+      "ru": "S/2019 S13"
+    },
+    {
+      "id": "saturn-s-2019-s14",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S14",
+      "ru": "S/2019 S14"
+    },
+    {
+      "id": "saturn-s-2019-s15",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S15",
+      "ru": "S/2019 S15"
+    },
+    {
+      "id": "saturn-s-2019-s16",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S16",
+      "ru": "S/2019 S16"
+    },
+    {
+      "id": "saturn-s-2019-s17",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S17",
+      "ru": "S/2019 S17"
+    },
+    {
+      "id": "saturn-s-2019-s18",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S18",
+      "ru": "S/2019 S18"
+    },
+    {
+      "id": "saturn-s-2019-s19",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S19",
+      "ru": "S/2019 S19"
+    },
+    {
+      "id": "saturn-s-2019-s2",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S2",
+      "ru": "S/2019 S2"
+    },
+    {
+      "id": "saturn-s-2019-s20",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S20",
+      "ru": "S/2019 S20"
+    },
+    {
+      "id": "saturn-s-2019-s21",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S21",
+      "ru": "S/2019 S21"
+    },
+    {
+      "id": "saturn-s-2019-s22",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S22",
+      "ru": "S/2019 S22"
+    },
+    {
+      "id": "saturn-s-2019-s23",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S23",
+      "ru": "S/2019 S23"
+    },
+    {
+      "id": "saturn-s-2019-s24",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S24",
+      "ru": "S/2019 S24"
+    },
+    {
+      "id": "saturn-s-2019-s25",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S25",
+      "ru": "S/2019 S25"
+    },
+    {
+      "id": "saturn-s-2019-s26",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S26",
+      "ru": "S/2019 S26"
+    },
+    {
+      "id": "saturn-s-2019-s27",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S27",
+      "ru": "S/2019 S27"
+    },
+    {
+      "id": "saturn-s-2019-s28",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S28",
+      "ru": "S/2019 S28"
+    },
+    {
+      "id": "saturn-s-2019-s29",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S29",
+      "ru": "S/2019 S29"
+    },
+    {
+      "id": "saturn-s-2019-s3",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S3",
+      "ru": "S/2019 S3"
+    },
+    {
+      "id": "saturn-s-2019-s30",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S30",
+      "ru": "S/2019 S30"
+    },
+    {
+      "id": "saturn-s-2019-s31",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S31",
+      "ru": "S/2019 S31"
+    },
+    {
+      "id": "saturn-s-2019-s32",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S32",
+      "ru": "S/2019 S32"
+    },
+    {
+      "id": "saturn-s-2019-s33",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S33",
+      "ru": "S/2019 S33"
+    },
+    {
+      "id": "saturn-s-2019-s34",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S34",
+      "ru": "S/2019 S34"
+    },
+    {
+      "id": "saturn-s-2019-s35",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S35",
+      "ru": "S/2019 S35"
+    },
+    {
+      "id": "saturn-s-2019-s36",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S36",
+      "ru": "S/2019 S36"
+    },
+    {
+      "id": "saturn-s-2019-s37",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S37",
+      "ru": "S/2019 S37"
+    },
+    {
+      "id": "saturn-s-2019-s38",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S38",
+      "ru": "S/2019 S38"
+    },
+    {
+      "id": "saturn-s-2019-s39",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S39",
+      "ru": "S/2019 S39"
+    },
+    {
+      "id": "saturn-s-2019-s4",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S4",
+      "ru": "S/2019 S4"
+    },
+    {
+      "id": "saturn-s-2019-s40",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S40",
+      "ru": "S/2019 S40"
+    },
+    {
+      "id": "saturn-s-2019-s41",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S41",
+      "ru": "S/2019 S41"
+    },
+    {
+      "id": "saturn-s-2019-s42",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S42",
+      "ru": "S/2019 S42"
+    },
+    {
+      "id": "saturn-s-2019-s43",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S43",
+      "ru": "S/2019 S43"
+    },
+    {
+      "id": "saturn-s-2019-s44",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S44",
+      "ru": "S/2019 S44"
+    },
+    {
+      "id": "saturn-s-2019-s5",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S5",
+      "ru": "S/2019 S5"
+    },
+    {
+      "id": "saturn-s-2019-s6",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S6",
+      "ru": "S/2019 S6"
+    },
+    {
+      "id": "saturn-s-2019-s7",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S7",
+      "ru": "S/2019 S7"
+    },
+    {
+      "id": "saturn-s-2019-s8",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S8",
+      "ru": "S/2019 S8"
+    },
+    {
+      "id": "saturn-s-2019-s9",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2019 S9",
+      "ru": "S/2019 S9"
+    },
+    {
+      "id": "saturn-s-2020-s1",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S1",
+      "ru": "S/2020 S1"
+    },
+    {
+      "id": "saturn-s-2020-s10",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S10",
+      "ru": "S/2020 S10"
+    },
+    {
+      "id": "saturn-s-2020-s11",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S11",
+      "ru": "S/2020 S11"
+    },
+    {
+      "id": "saturn-s-2020-s12",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S12",
+      "ru": "S/2020 S12"
+    },
+    {
+      "id": "saturn-s-2020-s13",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S13",
+      "ru": "S/2020 S13"
+    },
+    {
+      "id": "saturn-s-2020-s14",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S14",
+      "ru": "S/2020 S14"
+    },
+    {
+      "id": "saturn-s-2020-s15",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S15",
+      "ru": "S/2020 S15"
+    },
+    {
+      "id": "saturn-s-2020-s16",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S16",
+      "ru": "S/2020 S16"
+    },
+    {
+      "id": "saturn-s-2020-s17",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S17",
+      "ru": "S/2020 S17"
+    },
+    {
+      "id": "saturn-s-2020-s18",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S18",
+      "ru": "S/2020 S18"
+    },
+    {
+      "id": "saturn-s-2020-s19",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S19",
+      "ru": "S/2020 S19"
+    },
+    {
+      "id": "saturn-s-2020-s2",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S2",
+      "ru": "S/2020 S2"
+    },
+    {
+      "id": "saturn-s-2020-s20",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S20",
+      "ru": "S/2020 S20"
+    },
+    {
+      "id": "saturn-s-2020-s21",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S21",
+      "ru": "S/2020 S21"
+    },
+    {
+      "id": "saturn-s-2020-s22",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S22",
+      "ru": "S/2020 S22"
+    },
+    {
+      "id": "saturn-s-2020-s23",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S23",
+      "ru": "S/2020 S23"
+    },
+    {
+      "id": "saturn-s-2020-s24",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S24",
+      "ru": "S/2020 S24"
+    },
+    {
+      "id": "saturn-s-2020-s25",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S25",
+      "ru": "S/2020 S25"
+    },
+    {
+      "id": "saturn-s-2020-s26",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S26",
+      "ru": "S/2020 S26"
+    },
+    {
+      "id": "saturn-s-2020-s27",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S27",
+      "ru": "S/2020 S27"
+    },
+    {
+      "id": "saturn-s-2020-s28",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S28",
+      "ru": "S/2020 S28"
+    },
+    {
+      "id": "saturn-s-2020-s29",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S29",
+      "ru": "S/2020 S29"
+    },
+    {
+      "id": "saturn-s-2020-s3",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S3",
+      "ru": "S/2020 S3"
+    },
+    {
+      "id": "saturn-s-2020-s30",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S30",
+      "ru": "S/2020 S30"
+    },
+    {
+      "id": "saturn-s-2020-s31",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S31",
+      "ru": "S/2020 S31"
+    },
+    {
+      "id": "saturn-s-2020-s32",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S32",
+      "ru": "S/2020 S32"
+    },
+    {
+      "id": "saturn-s-2020-s33",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S33",
+      "ru": "S/2020 S33"
+    },
+    {
+      "id": "saturn-s-2020-s34",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S34",
+      "ru": "S/2020 S34"
+    },
+    {
+      "id": "saturn-s-2020-s35",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S35",
+      "ru": "S/2020 S35"
+    },
+    {
+      "id": "saturn-s-2020-s36",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S36",
+      "ru": "S/2020 S36"
+    },
+    {
+      "id": "saturn-s-2020-s37",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S37",
+      "ru": "S/2020 S37"
+    },
+    {
+      "id": "saturn-s-2020-s38",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S38",
+      "ru": "S/2020 S38"
+    },
+    {
+      "id": "saturn-s-2020-s39",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S39",
+      "ru": "S/2020 S39"
+    },
+    {
+      "id": "saturn-s-2020-s4",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S4",
+      "ru": "S/2020 S4"
+    },
+    {
+      "id": "saturn-s-2020-s40",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S40",
+      "ru": "S/2020 S40"
+    },
+    {
+      "id": "saturn-s-2020-s41",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S41",
+      "ru": "S/2020 S41"
+    },
+    {
+      "id": "saturn-s-2020-s42",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S42",
+      "ru": "S/2020 S42"
+    },
+    {
+      "id": "saturn-s-2020-s43",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S43",
+      "ru": "S/2020 S43"
+    },
+    {
+      "id": "saturn-s-2020-s44",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S44",
+      "ru": "S/2020 S44"
+    },
+    {
+      "id": "saturn-s-2020-s45",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S45",
+      "ru": "S/2020 S45"
+    },
+    {
+      "id": "saturn-s-2020-s46",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S46",
+      "ru": "S/2020 S46"
+    },
+    {
+      "id": "saturn-s-2020-s47",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S47",
+      "ru": "S/2020 S47"
+    },
+    {
+      "id": "saturn-s-2020-s48",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S48",
+      "ru": "S/2020 S48"
+    },
+    {
+      "id": "saturn-s-2020-s49",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S49",
+      "ru": "S/2020 S49"
+    },
+    {
+      "id": "saturn-s-2020-s5",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S5",
+      "ru": "S/2020 S5"
+    },
+    {
+      "id": "saturn-s-2020-s6",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S6",
+      "ru": "S/2020 S6"
+    },
+    {
+      "id": "saturn-s-2020-s7",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S7",
+      "ru": "S/2020 S7"
+    },
+    {
+      "id": "saturn-s-2020-s8",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S8",
+      "ru": "S/2020 S8"
+    },
+    {
+      "id": "saturn-s-2020-s9",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2020 S9",
+      "ru": "S/2020 S9"
+    },
+    {
+      "id": "saturn-s-2023-s1",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S1",
+      "ru": "S/2023 S1"
+    },
+    {
+      "id": "saturn-s-2023-s10",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S10",
+      "ru": "S/2023 S10"
+    },
+    {
+      "id": "saturn-s-2023-s11",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S11",
+      "ru": "S/2023 S11"
+    },
+    {
+      "id": "saturn-s-2023-s12",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S12",
+      "ru": "S/2023 S12"
+    },
+    {
+      "id": "saturn-s-2023-s13",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S13",
+      "ru": "S/2023 S13"
+    },
+    {
+      "id": "saturn-s-2023-s14",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S14",
+      "ru": "S/2023 S14"
+    },
+    {
+      "id": "saturn-s-2023-s15",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S15",
+      "ru": "S/2023 S15"
+    },
+    {
+      "id": "saturn-s-2023-s16",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S16",
+      "ru": "S/2023 S16"
+    },
+    {
+      "id": "saturn-s-2023-s17",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S17",
+      "ru": "S/2023 S17"
+    },
+    {
+      "id": "saturn-s-2023-s18",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S18",
+      "ru": "S/2023 S18"
+    },
+    {
+      "id": "saturn-s-2023-s19",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S19",
+      "ru": "S/2023 S19"
+    },
+    {
+      "id": "saturn-s-2023-s2",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S2",
+      "ru": "S/2023 S2"
+    },
+    {
+      "id": "saturn-s-2023-s20",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S20",
+      "ru": "S/2023 S20"
+    },
+    {
+      "id": "saturn-s-2023-s21",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S21",
+      "ru": "S/2023 S21"
+    },
+    {
+      "id": "saturn-s-2023-s22",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S22",
+      "ru": "S/2023 S22"
+    },
+    {
+      "id": "saturn-s-2023-s23",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S23",
+      "ru": "S/2023 S23"
+    },
+    {
+      "id": "saturn-s-2023-s24",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S24",
+      "ru": "S/2023 S24"
+    },
+    {
+      "id": "saturn-s-2023-s25",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S25",
+      "ru": "S/2023 S25"
+    },
+    {
+      "id": "saturn-s-2023-s26",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S26",
+      "ru": "S/2023 S26"
+    },
+    {
+      "id": "saturn-s-2023-s27",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S27",
+      "ru": "S/2023 S27"
+    },
+    {
+      "id": "saturn-s-2023-s28",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S28",
+      "ru": "S/2023 S28"
+    },
+    {
+      "id": "saturn-s-2023-s29",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S29",
+      "ru": "S/2023 S29"
+    },
+    {
+      "id": "saturn-s-2023-s3",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S3",
+      "ru": "S/2023 S3"
+    },
+    {
+      "id": "saturn-s-2023-s30",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S30",
+      "ru": "S/2023 S30"
+    },
+    {
+      "id": "saturn-s-2023-s31",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S31",
+      "ru": "S/2023 S31"
+    },
+    {
+      "id": "saturn-s-2023-s32",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S32",
+      "ru": "S/2023 S32"
+    },
+    {
+      "id": "saturn-s-2023-s33",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S33",
+      "ru": "S/2023 S33"
+    },
+    {
+      "id": "saturn-s-2023-s34",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S34",
+      "ru": "S/2023 S34"
+    },
+    {
+      "id": "saturn-s-2023-s35",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S35",
+      "ru": "S/2023 S35"
+    },
+    {
+      "id": "saturn-s-2023-s36",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S36",
+      "ru": "S/2023 S36"
+    },
+    {
+      "id": "saturn-s-2023-s37",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S37",
+      "ru": "S/2023 S37"
+    },
+    {
+      "id": "saturn-s-2023-s38",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S38",
+      "ru": "S/2023 S38"
+    },
+    {
+      "id": "saturn-s-2023-s39",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S39",
+      "ru": "S/2023 S39"
+    },
+    {
+      "id": "saturn-s-2023-s4",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S4",
+      "ru": "S/2023 S4"
+    },
+    {
+      "id": "saturn-s-2023-s40",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S40",
+      "ru": "S/2023 S40"
+    },
+    {
+      "id": "saturn-s-2023-s41",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S41",
+      "ru": "S/2023 S41"
+    },
+    {
+      "id": "saturn-s-2023-s42",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S42",
+      "ru": "S/2023 S42"
+    },
+    {
+      "id": "saturn-s-2023-s43",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S43",
+      "ru": "S/2023 S43"
+    },
+    {
+      "id": "saturn-s-2023-s44",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S44",
+      "ru": "S/2023 S44"
+    },
+    {
+      "id": "saturn-s-2023-s45",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S45",
+      "ru": "S/2023 S45"
+    },
+    {
+      "id": "saturn-s-2023-s46",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S46",
+      "ru": "S/2023 S46"
+    },
+    {
+      "id": "saturn-s-2023-s47",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S47",
+      "ru": "S/2023 S47"
+    },
+    {
+      "id": "saturn-s-2023-s48",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S48",
+      "ru": "S/2023 S48"
+    },
+    {
+      "id": "saturn-s-2023-s49",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S49",
+      "ru": "S/2023 S49"
+    },
+    {
+      "id": "saturn-s-2023-s5",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S5",
+      "ru": "S/2023 S5"
+    },
+    {
+      "id": "saturn-s-2023-s50",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S50",
+      "ru": "S/2023 S50"
+    },
+    {
+      "id": "saturn-s-2023-s51",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S51",
+      "ru": "S/2023 S51"
+    },
+    {
+      "id": "saturn-s-2023-s52",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S52",
+      "ru": "S/2023 S52"
+    },
+    {
+      "id": "saturn-s-2023-s53",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S53",
+      "ru": "S/2023 S53"
+    },
+    {
+      "id": "saturn-s-2023-s54",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S54",
+      "ru": "S/2023 S54"
+    },
+    {
+      "id": "saturn-s-2023-s55",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S55",
+      "ru": "S/2023 S55"
+    },
+    {
+      "id": "saturn-s-2023-s56",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S56",
+      "ru": "S/2023 S56"
+    },
+    {
+      "id": "saturn-s-2023-s57",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S57",
+      "ru": "S/2023 S57"
+    },
+    {
+      "id": "saturn-s-2023-s58",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S58",
+      "ru": "S/2023 S58"
+    },
+    {
+      "id": "saturn-s-2023-s59",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S59",
+      "ru": "S/2023 S59"
+    },
+    {
+      "id": "saturn-s-2023-s6",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S6",
+      "ru": "S/2023 S6"
+    },
+    {
+      "id": "saturn-s-2023-s60",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S60",
+      "ru": "S/2023 S60"
+    },
+    {
+      "id": "saturn-s-2023-s61",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S61",
+      "ru": "S/2023 S61"
+    },
+    {
+      "id": "saturn-s-2023-s62",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S62",
+      "ru": "S/2023 S62"
+    },
+    {
+      "id": "saturn-s-2023-s63",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S63",
+      "ru": "S/2023 S63"
+    },
+    {
+      "id": "saturn-s-2023-s7",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S7",
+      "ru": "S/2023 S7"
+    },
+    {
+      "id": "saturn-s-2023-s8",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S8",
+      "ru": "S/2023 S8"
+    },
+    {
+      "id": "saturn-s-2023-s9",
+      "kind": "moon",
+      "parentId": "saturn",
+      "en": "S/2023 S9",
+      "ru": "S/2023 S9"
+    },
+    {
+      "id": "uranus-iau-10",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Desdemona",
+      "ru": "Дездемона"
+    },
+    {
+      "id": "uranus-iau-11",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Juliet",
+      "ru": "Джульетта"
+    },
+    {
+      "id": "uranus-iau-12",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Portia",
+      "ru": "Порция"
+    },
+    {
+      "id": "uranus-iau-13",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Rosalind",
+      "ru": "Розалинда"
+    },
+    {
+      "id": "uranus-iau-14",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Belinda",
+      "ru": "Белинда"
+    },
+    {
+      "id": "uranus-iau-15",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Puck",
+      "ru": "Пак"
+    },
+    {
+      "id": "uranus-iau-16",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Caliban",
+      "ru": "Калибан"
+    },
+    {
+      "id": "uranus-iau-17",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Sycorax",
+      "ru": "Сикоракса"
+    },
+    {
+      "id": "uranus-iau-18",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Prospero",
+      "ru": "Просперо"
+    },
+    {
+      "id": "uranus-iau-19",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Setebos",
+      "ru": "Сетебос"
+    },
+    {
+      "id": "uranus-iau-20",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Stephano",
+      "ru": "Стефано"
+    },
+    {
+      "id": "uranus-iau-21",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Trinculo",
+      "ru": "Тринкуло"
+    },
+    {
+      "id": "uranus-iau-22",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Francisco",
+      "ru": "Франциско"
+    },
+    {
+      "id": "uranus-iau-23",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Margaret",
+      "ru": "Маргарита"
+    },
+    {
+      "id": "uranus-iau-24",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Ferdinand",
+      "ru": "Фердинанд"
+    },
+    {
+      "id": "uranus-iau-25",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Perdita",
+      "ru": "Пердита"
+    },
+    {
+      "id": "uranus-iau-26",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Mab",
+      "ru": "Маб"
+    },
+    {
+      "id": "uranus-iau-27",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Cupid",
+      "ru": "Купидон"
+    },
+    {
+      "id": "uranus-iau-28",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "S/2025 U1",
+      "ru": "S/2025 U1"
+    },
+    {
+      "id": "uranus-iau-6",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Cordelia",
+      "ru": "Корделия"
+    },
+    {
+      "id": "uranus-iau-7",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Ophelia",
+      "ru": "Офелия"
+    },
+    {
+      "id": "uranus-iau-8",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Bianca",
+      "ru": "Бианка"
+    },
+    {
+      "id": "uranus-iau-9",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "Cressida",
+      "ru": "Крессида"
+    },
+    {
+      "id": "uranus-s-2023-u1",
+      "kind": "moon",
+      "parentId": "uranus",
+      "en": "S/2023 U1",
+      "ru": "S/2023 U1"
+    },
+    {
+      "id": "vesta",
+      "kind": "small_body",
+      "parentId": "sun",
+      "en": "Vesta",
+      "ru": "Веста"
+    }
+  ]
+}

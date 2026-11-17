@@ -77,7 +77,7 @@ export function friendlyFacts(body: CelestialBody): FriendlyFact[] {
   const e = body.environment;
   const isEarth = body.id === 'earth';
 
-  if (p.radiusKm !== null && body.kind !== 'small_body') {
+  if (p.radiusKm !== null) {
     const diameter = p.radiusKm * 2;
     facts.push({
       label: 'Диаметр',
@@ -94,12 +94,6 @@ export function friendlyFacts(body: CelestialBody): FriendlyFact[] {
           }),
     });
   }
-  if (p.radiusKm !== null && body.kind === 'small_body')
-    facts.push({
-      label: 'Радиус',
-      value: p.radiusKm < 1 ? `${n(p.radiusKm * 1000, 2)} м` : `${n(p.radiusKm, 1)} км`,
-      hint: 'половина справочного диаметра; форма неправильная',
-    });
   if (p.massKg !== null && !isEarth && earth.physical.massKg)
     facts.push({
       label: 'Масса',

@@ -35,12 +35,12 @@ describe('shipped catalogue', () => {
     expect(errors).toEqual([]);
   });
 
-  it('contains the Sun, eight planets, five dwarfs and465 featured moons', () => {
+  it('contains the Sun, eight planets, five dwarfs and 27 well-known moons', () => {
     expect(bodies.filter((body) => body.kind === 'star')).toHaveLength(1);
     expect(bodies.filter((body) => body.kind === 'planet')).toHaveLength(8);
     expect(bodies.filter((body) => body.kind === 'dwarf_planet')).toHaveLength(5);
-    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(465);
-    expect(bodies).toHaveLength(486);
+    expect(bodies.filter((body) => body.kind === 'moon')).toHaveLength(27);
+    expect(bodies).toHaveLength(41);
   });
 
   it('gives every populated field a source', () => {
@@ -97,16 +97,18 @@ describe('catalogue structure', () => {
   it('lists the featured moons the MVP promises', () => {
     expect(need('earth').satellites?.featured).toEqual(['moon']);
     expect(need('mars').satellites?.featured).toEqual(['phobos', 'deimos']);
-    expect(need('jupiter').satellites?.featured).toHaveLength(115);
+    expect(need('jupiter').satellites?.featured).toHaveLength(4);
     expect(need('jupiter').satellites?.featured.slice(0, 4)).toEqual([
       'io',
       'europa',
       'ganymede',
       'callisto',
     ]);
-    expect(need('saturn').satellites?.featured).toHaveLength(293);
-    expect(need('uranus').satellites?.featured).toHaveLength(29);
-    expect(need('neptune').satellites?.featured).toHaveLength(16);
+    // ADR-0008: well-known moons only; the dated census count stays on the planet.
+    expect(need('saturn').satellites?.featured).toHaveLength(7);
+    expect(need('saturn').satellites?.knownCount).toBe(293);
+    expect(need('uranus').satellites?.featured).toHaveLength(5);
+    expect(need('neptune').satellites?.featured).toHaveLength(3);
     expect(need('neptune').satellites?.featured).toContain('triton');
   });
 

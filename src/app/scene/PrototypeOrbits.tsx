@@ -3,26 +3,6 @@ import { useFrame } from '@react-three/fiber';
 import { type Group } from 'three';
 import { coordinateMapper, PROTOTYPE_IDS, isSchematicBody } from '@core/scale/CoordinateMapper';
 import { objectRegistry } from '@core/engine/ObjectRegistry';
-import { useEngineStore } from '@core/engine/engineStore';
-
-const INNER_PATHS = new Set([
-  'titan',
-  'enceladus',
-  'rhea',
-  'dione',
-  'iapetus',
-  'mimas',
-  'tethys',
-  'hyperion',
-  'io',
-  'europa',
-  'ganymede',
-  'callisto',
-  'jupiter-iau-5',
-  'jupiter-iau-14',
-  'jupiter-iau-15',
-  'jupiter-iau-16',
-]);
 
 /** Persistent orbit curves; the Moon's curve travels with Earth, not the camera. */
 export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) {
@@ -41,20 +21,9 @@ export function PrototypeOrbits({ clock }: { clock: MutableRefObject<number> }) 
     [],
   );
   useFrame(() => {
-    const s = useEngineStore.getState();
-    const focus = s.focusedId ? objectRegistry.require(s.focusedId).body : null;
-    const openSystem = focus?.kind === 'moon' ? focus.parentId : focus?.id;
     for (const path of points) {
       const group = groups.current.get(path.id);
       if (!group) continue;
-      // Large irregular families show a selected/hovered path, not a tangle of107 curves.
-      if (path.parent === 'jupiter' || path.parent === 'saturn') {
-        group.visible =
-          path.id === s.focusedId ||
-          path.id === s.hoveredId ||
-          (INNER_PATHS.has(path.id) && openSystem === path.parent);
-        if (!group.visible) continue;
-      }
       const p = coordinateMapper.prototypePosition(path.parent, clock.current);
       group.position.set(p.x, p.y, p.z);
     }

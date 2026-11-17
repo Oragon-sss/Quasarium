@@ -43,6 +43,15 @@ const links: SatelliteLink[] = [
     name: body.names.en,
     aliases: [body.id, body.names.en, body.names.ru],
   }));
+// Moons removed from the atlas (ADR-0008) keep their ids in the frozen catalogue.
+const retired = (
+  JSON.parse(readFileSync('data/retired-bodies-2026-11-17.json', 'utf8')) as {
+    bodies: Array<{ id: string; kind: string; parentId: string; ru: string; en: string }>;
+  }
+).bodies;
+for (const body of retired)
+  if (body.kind === 'moon' && !links.some((link) => link.id === body.id))
+    links.push({ id: body.id, parentId: body.parentId, name: body.en, aliases: [body.id, body.en, body.ru] });
 const { catalogue, audit } = buildSatelliteCatalogue(manifest, files, links);
 
 describe('full confirmed satellite catalogue', () => {

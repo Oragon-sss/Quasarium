@@ -6,7 +6,7 @@ import { objectRegistry } from '@core/engine/ObjectRegistry';
 import { projectedDiameterPx } from '@core/camera/framing';
 import { layoutLabels, type LabelAnchor } from '@core/camera/labelLayout';
 import { PROTOTYPE_IDS } from '@core/scale/CoordinateMapper';
-import { groupById, groupIdOf, isNotableMoon } from '@core/engine/bodyCategories';
+import { groupById, groupIdOf } from '@core/engine/bodyCategories';
 import type { CelestialBody } from '@data/schema/celestialBody';
 import { sceneBodies } from './sceneBodies';
 
@@ -27,9 +27,7 @@ function rankOf(body: CelestialBody): number {
   if (body.kind === 'star') return 1;
   if (body.kind === 'planet') return 2;
   if (body.kind === 'dwarf_planet') return 3;
-  if (isNotableMoon(body)) return 4;
-  if (body.kind === 'small_body') return 5;
-  return 6;
+  return 4;
 }
 
 const MIN_LABEL_SPACING = 8;
@@ -38,8 +36,8 @@ const MIN_LABEL_SPACING = 8;
  * One decorative screen-space layer; native canvas input passes through it.
  *
  * Stability rules (labels used to blink as bodies drifted):
- *   - only planets, dwarf planets, small bodies and well-known moons of the
- *     open system are labelled; any other moon only while hovered;
+ *   - the Sun, planets, dwarf planets and the moons of the open system are
+ *     labelled; any other moon only while hovered;
  *   - labels shown last frame are placed first and try their previous slot;
  *   - DOM is written only when a label's state actually changes.
  */
@@ -109,10 +107,7 @@ export function SceneLabels() {
       if (!object) continue;
       const { body } = entry;
       const hovered = id === state.hoveredId;
-      if (body.kind === 'moon' && !hovered) {
-        if (body.parentId !== openSystem || entry.rank > 4) continue;
-        if (object.userData.distantPoint) continue;
-      }
+      if (body.kind === 'moon' && !hovered && body.parentId !== openSystem) continue;
       object.getWorldPosition(point.current);
       const distance = camera.position.distanceTo(point.current);
       point.current.project(camera);

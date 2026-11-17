@@ -142,6 +142,11 @@
 .app-moon-object {
   font-size: var(--text-sm);
 }
+.app-moon-note {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
 .app-object-group[data-active-group='true'] > .app-moon-list {
   border-color: var(--control-border);
 }

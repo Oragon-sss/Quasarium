@@ -3,10 +3,16 @@ import { coordinateMapper, PROTOTYPE_IDS, isPrototypeBody } from '@core/scale/Co
 import { objectRegistry } from '@core/engine/ObjectRegistry';
 
 describe('fixed presentation world', () => {
-  it('activates the dated model families without inventing scientific data', () => {
+  it('keeps the focused atlas: Sun, planets, dwarfs and well-known moons (ADR-0008)', () => {
     expect(new Set(PROTOTYPE_IDS)).toEqual(new Set(objectRegistry.all.map((b) => b.id)));
-    expect(PROTOTYPE_IDS).toHaveLength(486);
-    expect(objectRegistry.all).toHaveLength(486);
+    expect(PROTOTYPE_IDS).toHaveLength(41);
+    expect(objectRegistry.all).toHaveLength(41);
+    const kinds = objectRegistry.all.map((b) => b.kind);
+    expect(kinds.filter((k) => k === 'planet')).toHaveLength(8);
+    expect(kinds.filter((k) => k === 'dwarf_planet')).toHaveLength(5);
+    expect(kinds.filter((k) => k === 'moon')).toHaveLength(27);
+    expect(kinds).not.toContain('small_body');
+    expect(objectRegistry.get('saturn-iau-18')).toBeUndefined();
     expect(isPrototypeBody('jupiter')).toBe(true);
     expect(isPrototypeBody('unknown')).toBe(false);
     expect(() => coordinateMapper.prototypePosition('unknown')).toThrow();

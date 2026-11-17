@@ -1,4 +1,5 @@
 import { readFileSync, readdirSync } from 'node:fs';
+import { isRetired } from '../../../scripts/retired-bodies';
 import { describe, it, expect } from 'vitest';
 import { celestialBodySchema } from '@data/schema/celestialBody';
 import { ObjectRegistry, objectRegistry } from '@core/engine/ObjectRegistry';
@@ -21,7 +22,9 @@ const generated = buildDwarfSystems(manifest, files, census);
 describe('dwarf systems and honest scientific placement', () => {
   it('reproduces fourteen sourced records without renaming any of the nine confirmed IDs', () => {
     expect(generated).toHaveLength(14);
-    for (const body of generated)
+    // ADR-0008: Nix, Hydra, Kerberos and Styx were removed from the atlas.
+    expect(generated.filter((body) => isRetired(body.id))).toHaveLength(4);
+    for (const body of generated.filter((body) => !isRetired(body.id)))
       expect(JSON.parse(readFileSync(`src/data/bodies/${body.id}.json`, 'utf8'))).toEqual(
         applyLaterLayers(body),
       );
@@ -108,7 +111,7 @@ describe('dwarf systems and honest scientific placement', () => {
     expect(celestialBodySchema.safeParse(broken).success).toBe(false);
     expect(objectRegistry.planets).toHaveLength(8);
     expect(objectRegistry.primaries).toHaveLength(13);
-    expect(objectRegistry.featuredMoons('pluto')).toHaveLength(5);
+    expect(objectRegistry.featuredMoons('pluto')).toHaveLength(1);
     expect(objectRegistry.featuredMoons('ceres')).toHaveLength(0);
     expect(objectRegistry.search('MK2').map((body) => body.id)).toEqual(['makemake-s-2015-136472-1']);
     expect(coordinateMapper.prototypeVisualRadius('haumea')).toBe(
@@ -120,6 +123,6 @@ describe('dwarf systems and honest scientific placement', () => {
           .filter((f) => f.endsWith('.json'))
           .map((f) => JSON.parse(readFileSync(`src/data/bodies/${f}`, 'utf8'))),
       ).all,
-    ).toHaveLength(486);
+    ).toHaveLength(41);
   });
 });

@@ -45,7 +45,7 @@ test('main belt is persistent, bounded and switchable without replacing its geom
   const first = (await belt(page))!;
   await page.locator('.app-layers > summary').click();
   const width = await page.locator('canvas').evaluate((canvas) => canvas.clientWidth);
-  expect(first.count).toBe(width < 768 ? 768 : 1536);
+  expect(first.count).toBe(width < 768 ? 2500 : 6000);
   await capture(page, 'overview-belt-on');
   await page.getByRole('checkbox', { name: 'Пояс астероидов', exact: true }).uncheck();
   await expect.poll(async () => (await belt(page))?.visible).toBe(false);

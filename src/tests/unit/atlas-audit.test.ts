@@ -118,8 +118,9 @@ describe('body readiness registry', () => {
                 : row,
       );
     expect(historical.flatMap((row) => row.declared)).toHaveLength(168);
-    expect(audit.totals.declaredTodos).toBeGreaterThan(168);
-    expect(audit.totals.missingFields).toBeGreaterThan(168);
+    // ADR-0008 removed 445 bodies with their own TODOs; the 168 historical ones are still inventoried.
+    expect(audit.totals.declaredTodos).toBeGreaterThan(0);
+    expect(audit.totals.missingFields).toBeGreaterThan(0);
     expect(audit.totals.undeclaredMissingFields).toBeGreaterThan(0);
     expect(historical.flatMap((body) => body.declared.map((gap) => gap.id))).toHaveLength(168);
     expect(
@@ -137,12 +138,12 @@ describe('body readiness registry', () => {
   it('keeps stored maps distinct from active materials and leaves every body unaccepted', () => {
     const result = renderAtlas(plan, bodies);
     const matrixRows = result.markdown.split('\n').filter((line) => line.startsWith('| ['));
-    expect(matrixRows).toHaveLength(486);
+    expect(matrixRows).toHaveLength(bodies.length);
     const titan = matrixRows.find((line) => line.includes('/titan.json'))!;
     expect(titan).toContain('Сохранена, НЕ активна');
     expect(titan).toContain('Процедурная модель');
     expect(matrixRows.find((line) => line.includes('/jupiter.json'))).toContain('Активна');
-    expect(matrixRows.filter((line) => line.includes('Ждёт владельца'))).toHaveLength(486);
+    expect(matrixRows.filter((line) => line.includes('Ждёт владельца'))).toHaveLength(bodies.length);
     expect(result.markdown).toContain(plan.scopeDecision);
     expect(result.markdown).toContain('Ни одно тело пока не принято целиком');
   });
@@ -172,7 +173,7 @@ describe('body readiness registry', () => {
       ['ceres', 'pluto', 'eris', 'haumea', 'makemake'].sort(),
     );
     expect(plan.proposed).toHaveLength(0);
-    expect(bodies).toHaveLength(486);
+    expect(bodies).toHaveLength(41);
     const markdown = renderAtlas(plan, bodies).markdown;
     expect(markdown).toContain('предел 30 тел /21 спутник отменён');
     expect(markdown).toContain('Число объектов до сверки не зафиксировано');

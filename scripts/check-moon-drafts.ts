@@ -45,4 +45,6 @@ for (const document of documents) {
   )
     throw new Error(`${document.path} is stale; run pnpm drafts:update and review`);
 }
-console.log(`moon-draft-check: ${drafts.length} historical drafts; ${active.bodies.length} active; no scene mutation`);
+console.log(
+  `moon-draft-check: ${drafts.length} historical drafts; ${active.bodies.length} active; no scene mutation`,
+);

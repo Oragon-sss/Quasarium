@@ -1,3 +1,4 @@
+import { RETIRED_PATH } from './retired-bodies';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { atlasPlanSchema } from './atlas-audit';
 import {
@@ -39,14 +40,29 @@ const prepared = plan.proposed.map((entry) => {
 });
 const linked = validateCatalogue([...active.bodies, ...prepared]);
 if (linked.errors.length) throw new Error(linked.errors.join('\n'));
-const links: SatelliteLink[] = linked.bodies
-  .filter((body) => body.kind === 'moon')
-  .map((body) => ({
+// Moons removed from the atlas (ADR-0008) keep their stable ids in the frozen
+// identity catalogue, so the snapshot stays byte-identical.
+const retiredMoons = (
+  JSON.parse(readFileSync(RETIRED_PATH, 'utf8')) as {
+    bodies: Array<{ id: string; kind: string; parentId: string; ru: string; en: string }>;
+  }
+).bodies.filter((body) => body.kind === 'moon');
+const links: SatelliteLink[] = [
+  ...linked.bodies
+    .filter((body) => body.kind === 'moon')
+    .map((body) => ({
+      id: body.id,
+      parentId: body.parentId!,
+      name: body.names.en,
+      aliases: [body.id, body.names.ru, body.names.en],
+    })),
+  ...retiredMoons.map((body) => ({
     id: body.id,
-    parentId: body.parentId!,
-    name: body.names.en,
-    aliases: [body.id, body.names.ru, body.names.en],
-  }));
+    parentId: body.parentId,
+    name: body.en,
+    aliases: [body.id, body.ru, body.en],
+  })),
+];
 const result = buildSatelliteCatalogue(manifest, files, links);
 if (
   result.catalogue.hosts
@@ -56,15 +72,18 @@ if (
 )
   throw new Error('satellite catalogue hosts differ from approved scope');
 const activeIds = new Set(active.bodies.map((body) => body.id));
-const preparedIds = new Set(links.filter((link) => !activeIds.has(link.id)).map((link) => link.id));
+const retiredIds = new Set(retiredMoons.map((body) => body.id));
+const preparedIds = new Set(
+  links.filter((link) => !activeIds.has(link.id) && !retiredIds.has(link.id)).map((link) => link.id),
+);
 const lines = [
   '# Полный реестр подтверждённых спутников · E1',
   '',
   `Срез источников: **${result.catalogue.asOf}**. **${result.catalogue.satellites.length} записей** у восьми планет и пяти выбранных карликовых планет. Датированный каталог принадлежности/идентификаторов, не полный набор физических параметров и не точная эфемерида.`,
   '',
-  `Активная сцена: ${links.filter((link) => activeIds.has(link.id)).length} спутников; отдельно подготовленные научные записи: ${preparedIds.size}. У ${result.audit.unnamed} записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.`,
+  `Активная сцена: ${links.filter((link) => activeIds.has(link.id)).length} спутников; отдельно подготовленные научные записи: ${preparedIds.size}; удалены из атласа решением владельца 2026-11-17 (ADR-0008): ${retiredIds.size}, их записи остаются в этом реестре. У ${result.audit.unnamed} записей нет официального имени: временные обозначения сохраняются. Сам импорт не добавляет модели в сцену.`,
   '',
-  'E5-B: весь реестр доступен в меню «Объекты» → «Каталог спутников ·465»: семейства, поиск, фильтры модели/каталога, страницы и источники. [Результат и ограничения интерфейса](../../reports/codex/e5b-satellite-catalogue/report.md). Статус модели не означает финальный визуал или приёмку.',
+  'Каталог спутников в интерфейсе убран вместе с мелкими спутниками (ADR-0008, 2026-11-17); реестр остаётся источником датированных счётчиков спутников у планет.',
   '',
   'Обновить воспроизводимо: `pnpm satellites:update`; проверить raw SHA/схему/полноту/связи/генерацию: `pnpm check:satellites`. Команды работают офлайн с сохранёнными источниками; не скачивают и не публикуют данные.',
   '',
@@ -99,9 +118,11 @@ for (const entry of result.catalogue.satellites) {
   const name = [entry.iauName, ...entry.designations].filter(Boolean).join('; ');
   const status = activeIds.has(entry.id)
     ? `[активная](../../../src/data/bodies/${entry.id}.json)`
-    : preparedIds.has(entry.id)
-      ? `[научная заготовка](../drafts/${entry.id}.json)`
-      : 'Только каталог; модель/числовые данные не подготовлены';
+    : retiredIds.has(entry.id)
+      ? 'удалён из атласа (ADR-0008)'
+      : preparedIds.has(entry.id)
+        ? `[научная заготовка](../drafts/${entry.id}.json)`
+        : 'Только каталог; модель/числовые данные не подготовлены';
   lines.push(`| ${entry.id} | ${entry.parentId} | ${name} | ${status} |`);
 }
 lines.push(

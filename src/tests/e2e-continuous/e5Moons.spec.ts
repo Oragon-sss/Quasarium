@@ -1,5 +1,5 @@
 import { test, expect } from '../e2e/fixtures';
-test('E5 satellites search, deep links, reload and family return preserve all486 models', async ({
+test('E5 satellites search, deep links, reload and family return preserve all 41 models', async ({
   page,
 }) => {
   test.setTimeout(150000);
@@ -13,12 +13,11 @@ test('E5 satellites search, deep links, reload and family return preserve all486
         .map((b: { id: string; uuid: string }) => `${b.id}:${b.uuid}`)
         .sort(),
     );
-  await expect.poll(async () => (await identity()).length).toBe(486);
+  await expect.poll(async () => (await identity()).length).toBe(41);
   const before = await identity();
   for (const [id, name, parent, parentName] of [
     ['mimas', 'Мимас', 'saturn', 'Сатурн'],
     ['tethys', 'Тефия', 'saturn', 'Сатурн'],
-    ['hyperion', 'Гиперион', 'saturn', 'Сатурн'],
     ['umbriel', 'Умбриэль', 'uranus', 'Уран'],
   ]) {
     const open = page.getByRole('button', { name: 'Объекты', exact: true });

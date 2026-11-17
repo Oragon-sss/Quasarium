@@ -18,8 +18,6 @@ import { AtmosphereHalo } from '@visual/bodies/AtmosphereHalo';
 import { projectedDiameterPx } from '@core/camera/framing';
 import type { CelestialBody } from '@data/schema/celestialBody';
 import { surfaceQuality, type SurfaceQuality } from '@core/assets/AssetManager';
-import { detailedSatelliteIds } from '@core/scale/satelliteRepresentation';
-import { DistantSatelliteMoons } from './DistantSatelliteMoons';
 
 /**
  * Scientific scene composition with procedural visual materials.
@@ -35,7 +33,7 @@ const MIN_HIT_TARGET_PX = 24;
 /** Simulated days per real second. Slow enough to read as motion, not as spinning. */
 const DAYS_PER_SECOND = 2;
 
-/** Moons and small bodies thinner than this are not drawn: sub-pixel spheres shimmer. */
+/** Moons thinner than this are not drawn: sub-pixel spheres shimmer. */
 const MIN_DRAWN_DIAMETER_PX = 0.6;
 
 interface Marker {
@@ -103,19 +101,14 @@ export function BodyMarkers({
     }));
   }, [level, focusedId, continuous]);
 
-  const families = useMemo(
-    () => (['jupiter', 'saturn'] as const).map((family) => markers.filter((m) => m.body.parentId === family)),
-    [markers],
-  );
   const groups = useRef(sceneBodies);
   const register = useCallback((id: string, group: Group | null) => {
     if (group) sceneBodies.set(id, group);
     else sceneBodies.delete(id);
   }, []);
   const elapsedDays = useRef(0);
-  const projected = useMemo(() => new Vector3(), []);
 
-  useFrame(({ camera, size }, delta) => {
+  useFrame((_, delta) => {
     if (!reducedMotion) elapsedDays.current += delta * DAYS_PER_SECOND;
 
     // Positions are written straight onto the Three.js objects. No React state
@@ -138,29 +131,6 @@ export function BodyMarkers({
       const scene = coordinateMapper.toScene(position, level);
       group.position.set(scene.x, scene.z, scene.y);
     }
-    if (continuous)
-      for (const family of families) {
-        const candidates = family.map((m) => {
-          const group = groups.current.get(m.body.id)!;
-          projected.copy(group.position).project(camera);
-          return {
-            id: m.body.id,
-            diameter: projectedDiameterPx(
-              m.sceneRadius,
-              camera.position.distanceTo(group.position),
-              fovDeg,
-              size.height,
-            ),
-            inView:
-              projected.z >= -1 &&
-              projected.z <= 1 &&
-              Math.abs(projected.x) <= 1 &&
-              Math.abs(projected.y) <= 1,
-          };
-        });
-        const details = detailedSatelliteIds(candidates, useEngineStore.getState().focusedId);
-        for (const c of candidates) groups.current.get(c.id)!.userData.distantPoint = !details.has(c.id);
-      }
   });
 
   return (
@@ -192,8 +162,6 @@ export function BodyMarkers({
       ))}
       {continuous && (
         <>
-          <DistantSatelliteMoons groups={groups} parentId="jupiter" />
-          <DistantSatelliteMoons groups={groups} parentId="saturn" />
           <GroupHighlight />
         </>
       )}
@@ -253,7 +221,7 @@ interface BodyMarkerProps {
 
 /**
  * Memoised: hovering or zooming re-renders only the markers whose own props
- * change, never all 486. Camera-driven values are read through selectors or
+ * change, never every marker. Camera-driven values are read through selectors or
  * in the frame loop instead of being passed down.
  */
 const BodyMarker = memo(function BodyMarker({
@@ -312,7 +280,7 @@ const BodyMarker = memo(function BodyMarker({
     [register, body.id],
   );
   // A stable object: R3F re-applies a new userData wholesale, which used to wipe
-  // the per-frame `distantPoint` flag and made Saturn's moons flash on hover.
+  // per-frame flags and made Saturn's moons flash on hover.
   const userData = useMemo(() => ({ atlasBodyId: body.id, sceneRadius }), [body.id, sceneRadius]);
   useLayoutEffect(() => {
     if (groupRef.current) groupRef.current.userData.geometryLOD = quality;
@@ -335,9 +303,7 @@ const BodyMarker = memo(function BodyMarker({
       liveGeometryQuality.current = next;
       group.userData.geometryLOD = next;
       if (surfaceRef.current) {
-        const drawn =
-          !group.userData.distantPoint &&
-          (diameter >= MIN_DRAWN_DIAMETER_PX || (body.kind !== 'moon' && body.kind !== 'small_body'));
+        const drawn = diameter >= MIN_DRAWN_DIAMETER_PX || body.kind !== 'moon';
         surfaceRef.current.visible = drawn;
         if (haloRef.current) haloRef.current.visible = drawn;
       }
