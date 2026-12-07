@@ -1175,3 +1175,15 @@ P1-11 eclipse voice narration and Sun-Moon-shadow alignment; P1-12 Sagittarius A
 | Archive | quasarium_full_20261118-004058_p1-13-sun-realism.zip |
 
 P1-13 more realistic Sun: photosphere-v2 with measured limb darkening, granules, spot groups, faculae; one corona/glow/chromosphere/prominence shell
+
+## cp/20261208-0114-github-showcase
+
+| | |
+|---|---|
+| Date | 2026-12-08 01:14 |
+| Branch | main |
+| Commit | 8b00a45 |
+| Committed now | yes |
+| Archive | quasarium_full_20261208-011401_github-showcase.zip |
+
+Bilingual Quasarium project page, 29 annotated captures and an illustrated gallery with links to original images.
